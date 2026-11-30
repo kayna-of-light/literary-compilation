@@ -26,7 +26,7 @@ Perhaps Swedenborg's most psychologically modern insight is his conception of He
 
 ### **The Logical Rejection of Cyclical Return**
 
-Given this framework, Swedenborg's system contains specific doctrinal and philosophical elements that create insurmountable barriers to the concept of reincarnation *as a universal norm*. He explicitly rejected the idea, arguing that it would undermine the finality of the choices made in the earthly "seed-state." If a person could return to Earth to "redo" lessons, their initial free decisions would never be final, stripping human life of its ultimate purpose. This is further reinforced by his unique doctrine on the soul's origin, which posits that the soul originates from the father's seed and is inextricably linked to its specific physical incarnation, making the transfer to a new body a logical impossibility within his framework. The entire system is built upon the unique, unbroken chain of identity, memory, and spiritual development that begins on Earth and continues, uninterrupted, for eternity.
+Given this framework, Swedenborg's system contains specific doctrinal and philosophical elements that create insurmountable barriers to the concept of reincarnation *as a universal norm*. He explicitly rejected the idea, ranking the belief "that the soul of one person passes into another" among the fables of the ancients (*True Christian Religion* §171) and explaining the ancients' conviction that they had returned into a former life as "an influx from the memory of spirits into their ideas of thought" (*Heaven and Hell* §256). Within his system a return would also undermine the finality of the choices made in the earthly "seed-state": if a person could return to Earth to "redo" lessons, their initial free decisions would never be final, stripping human life of its ultimate purpose. This is further reinforced by his doctrine on the soul's origin, which holds that "the soul, which is from the father, is the man himself; while the body, which is from the mother, is not the man in himself" (*True Christian Religion* §103), binding the soul to the line of its own conception and making the transfer to a new body a logical impossibility within his framework. The entire system is built upon the unique, unbroken chain of identity, memory, and spiritual development that begins on Earth and continues, uninterrupted, for eternity.
 
 This systematic and internally coherent model, however, is directly challenged by a persistent, cross-cultural body of empirical data that its doctrine of "spirit influence" struggles to adequately explain.
 
@@ -38,25 +38,25 @@ The reincarnation hypothesis stands in stark contrast to Swedenborg's linear mod
 
 The systematic, scientific study of this phenomenon was pioneered by psychiatrist Dr. Ian Stevenson at the University of Virginia's Division of Perceptual Studies (DOPS). The research focuses on the spontaneous past-life memories of young children, yielding a consistent pattern of evidentiary features observed across cultures.
 
-* **Spontaneity and Age:** The memories arise spontaneously in children, typically between the ages of 2 and 4, and tend to fade naturally by ages 6 to 7\. This specific developmental window minimizes the likelihood of confounding factors like social conditioning or cryptomnesia (forgotten memories).  
+* **Spontaneity and Age:** The memories arise spontaneously in children, typically between the ages of 2 and 4, and tend to fade naturally between ages 5 and 8 (Tucker 2007; Matlock 2017). This specific developmental window minimizes the likelihood of confounding factors like social conditioning or cryptomnesia (forgotten memories).  
 * **Specific, Verifiable Statements:** Children often provide precise details about names, places, and events from a previous life, which, in a significant number of cases, have allowed researchers to identify a single deceased individual matching the child's detailed descriptions.  
-* **The Violent Death Correlation:** A striking anomaly is that in over 70% of the cases studied worldwide, the previous personality is found to have died by unnatural means, such as accidents, murders, or combat. This suggests that the trauma of a sudden death may be a key factor in the carry-over of memories.  
-* **Behavioral and Physical Correlates:** Many children exhibit phobias related to the mode of death (e.g., a fear of water after recalling a drowning) or unusual play that mimics a previous occupation. Most compellingly, some children are born with birthmarks or birth defects that correspond precisely to wounds sustained by the deceased person, as verified by medical records.
+* **The Violent Death Correlation:** A striking anomaly is that in over 70% of the cases studied worldwide, the previous personality is found to have died by unnatural means, such as accidents, murders, or combat (Tucker 2007). This suggests that the trauma of a sudden death may be a key factor in the carry-over of memories.  
+* **Behavioral and Physical Correlates:** Many children exhibit phobias related to the mode of death (e.g., a fear of water after recalling a drowning) or unusual play that mimics a previous occupation. Most compellingly, some children are born with birthmarks or birth defects that correspond precisely to wounds sustained by the deceased person, as verified by medical records: where a postmortem report or other medical document was obtained, it confirmed the correspondence in 43 of 49 cases (Stevenson 1993).
 
 ### **Benchmark Case Studies**
 
 Two American cases stand out for the specificity of their claims and the thoroughness of their verification, illustrating the strength of the evidence.
 
-* **The Case of James Leininger:** At age two, James Leininger began having horrific nightmares of an airplane crash. He made numerous specific claims about being a World War II pilot who had flown a Corsair off a ship named the "Natoma" and was shot down by the Japanese at Iwo Jima. He also named a friend, "Jack Larsen." His father’s research eventually identified a pilot, James M. Huston Jr., whose plane had been **shot in the engine** and crashed into the sea. The USS *Natoma Bay* was a real escort carrier that participated in the battle, and a pilot named Jack Larsen had indeed served alongside Huston.  
-* **The Case of Ryan Hammons:** At age four, Ryan Hammons claimed to have been a powerful Hollywood agent whose heart had "exploded." While looking at a book, he identified an uncredited extra in a photograph from a 1932 film as himself. With the help of Dr. Jim Tucker from DOPS, the man was identified as Marty Martyn. An investigation subsequently verified 55 of Ryan's specific claims about Martyn's life, including details about his work, marriages, travels, and his death from a cerebral hemorrhage.
+* **The Case of James Leininger:** At age two, James Leininger began having horrific nightmares of an airplane crash. He made numerous specific claims about being a World War II pilot who had flown a Corsair off a boat named the "Natoma" and was shot down by the Japanese; pointing to an aerial photograph of Iwo Jima, he said, "That's where my plane was shot down." He also named a friend, "Jack Larsen." His father’s research eventually identified a pilot, James M. Huston Jr., the only pilot from the USS *Natoma Bay* killed during the Iwo Jima operation, whose plane was **hit in the engine** and crashed into the water during a strike against transport vessels at nearby Chichi-jima. The *Natoma Bay* was a real escort carrier, and Jack Larsen, a pilot who had served on it, flew the plane next to Huston's in that strike (Tucker 2016).  
+* **The Case of Ryan Hammons:** At age four, Ryan Hammons claimed to have been a Hollywood agent whose agency changed people's names. While looking at a book, he identified an uncredited extra in a photograph from the 1932 film *Night After Night* as himself. After his mother wrote to Dr. Jim Tucker of DOPS and the case was taken up for a television documentary, a film archivist identified the extra as Marty Martyn. Of the 230 statements his mother recorded, 55 proved correct for Martyn's life—including details about his work, his many marriages, his travels, and his age at death—and fifteen proved wrong or doubtful, among them that his heart had "exploded": Martyn died of a cerebral haemorrhage (Matlock 2021).
 
 ### **The Biological Challenge: Scars of a Former Life**
 
-Perhaps the most profound evidence for reincarnation involves physical, biological phenomena. In his **two-volume, 2,200-page magnum opus**, *Reincarnation and Biology*, Dr. Ian Stevenson documented over 200 cases where children were born with birthmarks or birth defects that corresponded with remarkable precision to wounds sustained by a previous personality. Examples include a boy born with stubbed fingers on one hand who recalled a life where his fingers were lost in a chopping machine, and a boy from Thailand with two birthmarks that precisely matched the entry and exit wounds of a rifle shot that had killed his paternal uncle. This physical evidence is exceptionally difficult to explain via conventional models or non-reincarnationist paranormal theories, as it suggests a causal link operating at a biological level on the developing fetus.
+Perhaps the most profound evidence for reincarnation involves physical, biological phenomena. In his **two-volume, 2,268-page magnum opus**, *Reincarnation and Biology*, Dr. Ian Stevenson documented 225 cases where children were born with birthmarks or birth defects that corresponded with remarkable precision to wounds sustained by a previous personality (Stevenson 1997, reported in Tucker 2008). Examples include a boy of India born with fingers almost absent on one hand, mere stubs, who remembered the life of a boy who had put his hand into the blades of a fodder-chopping machine and lost his fingers, and a Thai boy with a small, round birthmark on the back of his head and a larger, irregular one at the front, matching the wounds of entry and exit of a man shot in the head from behind with a rifle (Stevenson 1993). This physical evidence is exceptionally difficult to explain via conventional models or non-reincarnationist paranormal theories, as it suggests a causal link operating at a biological level on the developing fetus.
 
 ### **The Liminal State: NDEs and Memories of the Intermission**
 
-A final layer of evidence comes from reports of the period *between* lives. In a significant number of reincarnation cases, children report memories of an "intermission" between the death of the previous person and their own birth. These accounts show striking and undeniable parallels to the themes reported in Near-Death Experiences (NDEs). Both NDErs and children recalling intermissions describe out-of-body experiences, transitioning to an otherworldly realm of light, and meeting spiritual beings or deceased relatives before returning to a physical body. The intermission memories appear to be a more complete version of the journey that NDErs begin but do not finish, suggesting both phenomena are glimpses of the same underlying post-mortem reality.
+A final layer of evidence comes from reports of the period *between* lives. In a significant number of reincarnation cases—about 20% (Matlock 2017)—children report memories of an "intermission" between the death of the previous person and their own birth. These accounts show striking and undeniable parallels to the themes reported in Near-Death Experiences (NDEs). Both NDErs and children recalling intermissions describe out-of-body experiences, transitioning to an otherworldly realm of light, and meeting spiritual beings or deceased relatives before returning to a physical body. The intermission memories appear to be a more complete version of the journey that NDErs begin but do not finish, suggesting both phenomena are glimpses of the same underlying post-mortem reality.
 
 This challenging empirical evidence from multiple, converging lines of inquiry requires a direct analytical comparison with the alternative explanations offered by competing models.
 
@@ -66,7 +66,7 @@ This section provides a direct comparative analysis to adjudicate which model—
 
 ### **Swedenborg's Alternative Hypothesis: Spirit Influence**
 
-Swedenborg did not simply dismiss experiences suggestive of past lives. He offered a specific paranormal explanation, attributing them to "spirit influence." He taught that every living person is associated with discarnate spirits. In certain states, a person's mind can temporarily resonate with the memory field of one of these spirits, causing the living person to perceive those memories so vividly that they feel like their own. In this model, a child recalling a past life is not accessing their own memories but is experiencing an influx of memory from an external, discarnate entity.
+Swedenborg did not simply dismiss experiences suggestive of past lives. He offered a specific paranormal explanation, attributing them to "spirit influence." He taught that every living person is associated with discarnate spirits. If a spirit were to speak from its own memory with a person, "the man would not know otherwise than that the thoughts then in his mind were his own"; it would be "like the recollection of something which the man had never heard or seen" (*Heaven and Hell* §256). In this model, a child recalling a past life is not accessing their own memories but is experiencing an influx of memory from an external, discarnate entity.
 
 ### **The Test of Explanatory Power**
 
@@ -100,8 +100,8 @@ The first tier of this model repurposes Swedenborg's doctrine of "spirit influen
 
 While Tier 1 acts as a filter, it cannot adequately account for the most compelling childhood cases with their constellation of verified statements and corresponding birthmarks. The second tier of the hybrid model posits that these are instances of genuine, but exceptional, reincarnation. These exceptions appear to follow two distinct paths, suggesting different purposes for returning.
 
-* **Path A: The Restorative Incarnation (Traumatic Interruption):** This path addresses the high prevalence of violent or premature death in recalled past lives. If an earthly "seed-state" is traumatically interrupted, preventing the full formation of one's "ruling love," a return to the physical plane may be permitted as an act of divine mercy. This is not a karmic cycle but a "second chance" to achieve the balance and completion intended by a normal life, allowing the soul to process trauma before proceeding on the standard linear path into the spiritual world.  
-* **Path B: The Volunteer Soul (Mission-Based Incarnation):** This path is not restorative but purposeful. It posits that an advanced soul who has *already completed* its regeneration and achieved a stable, heavenly state may choose to incarnate for a specific mission of service. Such a being returns not to *form* its character, but to *use* its already-formed character to help humanity. This concept strengthens Swedenborg's theology by offering a more elegant solution for figures like the biblical prophets. Rather than being temporarily "possessed" by spirits to deliver a message—a process Swedenborg himself described awkwardly—such individuals can be understood as advanced beings whose will is so aligned with the Divine that their incarnation *is* the mission.
+* **Path A: The Restorative Incarnation (Traumatic Interruption):** This path addresses the high prevalence of violent or premature death in recalled past lives (*The Restorative Return*). If an earthly "seed-state" is traumatically interrupted, preventing the full formation of one's "ruling love," a return to the physical plane may be permitted as an act of divine mercy. This is not a karmic cycle but a "second chance" to achieve the balance and completion intended by a normal life, allowing the soul to process trauma before proceeding on the standard linear path into the spiritual world.  
+* **Path B: The Volunteer Soul (Mission-Based Incarnation):** This path is not restorative but purposeful (*A Substantial Profile of the Volunteer Soul Incarnation*). It posits that an advanced soul who has *already completed* its regeneration and achieved a stable, heavenly state may choose to incarnate for a specific mission of service. Such a being returns not to *form* its character, but to *use* its already-formed character to help humanity. This concept strengthens Swedenborg's theology by offering a more elegant solution for figures like the biblical prophets. Rather than receiving the message by dictation from spirits whom the Lord had filled with His look, so that "it was not influx but dictation"—a process Swedenborg himself described (*Heaven and Hell* §254)—such individuals can be understood as advanced beings whose will is so aligned with the Divine that their incarnation *is* the mission.
 
 ### **Table 2: A Typology of Past-Life Claims within the Hybrid Model**
 
@@ -142,35 +142,27 @@ The ultimate implication of this synthesized model is that it reframes the funda
 
 Ultimately, the convergence of evidence from these disparate sources—one internal and systematic, the other external and empirical—presents a formidable challenge to a purely materialistic worldview. It points toward the persistence of an individual stream of consciousness after the death of the physical body. While the precise path of that persistence remains a subject for continued investigation, the combined data strongly suggests that what lies beyond the veil is not an abyss of nothingness, but a continuation of the journey of consciousness.
 
-## **8.0 References**
+## **8.0 Works Cited**
 
-* A Brief Guide to Emanuel Swedenborg: Founder of the New Church. NewChurch Live.  
-* An Experimental Investigation of Past-Life Experiences. Rivier University.  
-* Children Who Claim to Remember Previous Lives. Division of Perceptual Studies, University of Virginia.  
-* Children Who Report Memories of Previous Lives. Division of Perceptual Studies, University of Virginia.  
-* Children's Reports of Past-Life Memories: A Review. ResearchGate.  
-* Cryptomnesia. Wikipedia.  
-* Emanuel Swedenborg. Wikipedia.  
-* Emanuel Swedenborg's Journal of Dreams and Spiritual Experiences. The Public Domain Review.  
-* Goodenough, Dan. Why Not Reincarnation? Swedenborg Study.  
-* Hall, Charles A. Rebirth and Reincarnation. Swedenborg Study.  
-* Ian Stevenson. Wikipedia.  
-* Jamison, Leslie. Giving Up the Ghost. Harper's Magazine.  
-* Life After Death According to Swedenborg: The Spiritual Journey. NewChurch Live.  
-* Menon, Anil. Review: 20 Cases Suggestive Of Reincarnation by Ian Stevenson.  
-* Near-death studies. Wikipedia.  
-* Past life regression. Wikipedia.  
-* Reincarnation. Wikipedia.  
-* Reincarnation. Britannica.  
-* Stevenson, Ian. Reincarnation and Biology: A Contribution to the Etiology of Birthmarks and Birth Defects.  
-* Swedenborg and Reincarnation: Rebirth in the Body vs. Rebirth of Spirit. Swedenborg Foundation.  
-* Swedenborg's Theology. Swedenborg Foundation.  
-* The Bible, Emanuel Swedenborg, and Reincarnation. Spiritual Insights for Everyday Life.  
-* The Case of James Leininger: An American Case of the Reincarnation Type. Division of Perceptual Studies, University of Virginia.  
-* The mystery of reincarnation. PMC (PubMed Central).  
-* The New Church (Swedenborgian). Wikipedia.  
-* The Science of Reincarnation. UVA Magazine.  
-* Theological Works. The Swedenborgian Church of North America.  
-* Tucker, Jim B. Ian Stevenson and Cases of the Reincarnation Type. Division of Perceptual Studies, University of Virginia.  
-* Twenty Cases Suggestive of Reincarnation. Wikipedia.
+**Primary Sources:**
 
+1. Swedenborg, Emanuel. *Heaven and Its Wonders and Hell* (*De Coelo et Ejus Mirabilibus et de Inferno*). Translated by John C. Ager. London, 1758. Cited by section number (§).
+2. Swedenborg, Emanuel. *True Christian Religion* (*Vera Christiana Religio*). Translated by John C. Ager. Amsterdam, 1771. Cited by section number (§).
+
+**Scholarly Works:**
+
+3. Stevenson, Ian. "Birthmarks and Birth Defects Corresponding to Wounds on Deceased Persons." *Journal of Scientific Exploration* 7, no. 4 (1993): 403–410.
+4. Stevenson, Ian. *Reincarnation and Biology: A Contribution to the Etiology of Birthmarks and Birth Defects.* 2 vols. Westport, CT: Praeger, 1997.
+5. Tucker, Jim B. "Children Who Claim to Remember Previous Lives: Past, Present, and Future Research." *Journal of Scientific Exploration* 21, no. 3 (2007): 543–552.
+6. Tucker, Jim B. "Ian Stevenson and Cases of the Reincarnation Type." *Journal of Scientific Exploration* 22, no. 1 (2008): 36–43.
+7. Tucker, Jim B. "The Case of James Leininger: An American Case of the Reincarnation Type." *Explore* 12, no. 3 (2016): 200–207.
+
+**Internal Library Documents:**
+
+8. [A Substantial Profile of the Volunteer Soul Incarnation: A Synthesized Analysis of Phenomenological and Psychological Data](A%20Substantial%20Profile%20of%20the%20Volunteer%20Soul%20Incarnation_%20A%20Synthesized%20Analysis%20of%20Phenomenological%20and%20Psychological%20Data.md). The profile of the mission-based return that Path B describes.
+9. [The Restorative Return: An Empirical and Phenomenological Audit of the "Unfinished Business" Hypothesis in the DOPS Archive](The%20Restorative%20Return_%20An%20Empirical%20and%20Phenomenological%20Audit%20of%20the%20Unfinished%20Business%20Hypothesis%20in%20the%20DOPS%20Archive.md). The DOPS evidence for the trauma-driven return that Path A describes.
+
+**Web Sources:**
+
+10. Matlock, James G. "Reincarnation Case Patterns." *Psi Encyclopedia*, Society for Psychical Research, 2017. https://psi-encyclopedia.spr.ac.uk/articles/patterns-reincarnation-cases.
+11. Matlock, James G. "Ryan Hammons (Reincarnation Case)." *Psi Encyclopedia*, Society for Psychical Research, 2021. https://psi-encyclopedia.spr.ac.uk/articles/ryan-hammons-reincarnation-case/.

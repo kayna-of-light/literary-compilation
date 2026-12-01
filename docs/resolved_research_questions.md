@@ -2023,21 +2023,49 @@ Leads to verify (from general knowledge, unchecked — none is to be cited until
 
 ---
 
+## Resolved 2026-12-01 (nightly source audit)
+
+---
+
+### [GDR] *The Seed and the Sun* — inline scholarly attributions that are not in the Works Cited
+
+**Priority**: MEDIUM
+**Related Document**: `data/00_Master_Theses/The Seed and the Sun_ ...md`, §§ 3.6, 6.4
+
+**Context**:
+Narrowed 2026-09-24. Of the eight body attributions logged on 2026-09-22, six are now cited in the Works Cited after verification: Stevenson 1993 (*JSE* 7.4: 403–410); Matlock 2023 (*Explore* 19.2: 170–175 — 36 cases, 32 with birthmarks, 27 violent, exactly as § 6.3 states); Dean et al. 2019 (*Scientific Reports* 9: 9333 — the DMT paper, whose first author is Dean; the body's "Borjigin et al. (2019)" was corrected, Borjigin being senior author); Kerr et al. 2014 (*J Palliat Med* 17.3: 296–303); Moorjani 2012 (*Dying to Be Me*, Hay House — her first-person account of the tumour reduction); and the placebo meta-analysis. Tachibana needs no entry — the body names only Ohkado & Greyson's 22 interviews, which is already cited.
+
+One remains open (the Peters figure was resolved 2026-10-04):
+
+| Attribution in body | § | Status |
+|---|---|---|
+| William Peters / Shared Crossing Project: "over 60% of shared death experiences occur remotely" | 3.6 | **Resolved 2026-10-04**: 64% in SCRI's data, as Peters reports it ("Shared Death Experiences", *Death Is Not the End*, 7 Dec 2025); now cited in § 3.6. |
+| "Stevenson and Cook's cross-cultural analysis of 326 cases across eight cultures … (p < 0.01)" | 6.4 | The violent-death / shorter-intermission association is well attested (Stevenson's 616 cases from ten cultures, median 15 months), but no Stevenson–Cook publication with 326 cases and eight cultures was found. Needs the actual paper. |
+
+**Research Question**:
+Identify the publication behind each figure and cite it; if none states it, the figure needs correcting to what the found source reports.
+
+**Status**: ✅ RESOLVED (2026-12-01)
+
+**Resolution**: The paper is **N. K. Chadha and Ian Stevenson, "Two Correlates of Violent Death in Cases of the Reincarnation Type," *Journal of the Society for Psychical Research* 55 (1988): 71–79** — the DOPS file `STE26.pdf` that *The Restorative Return* cited, misattributed to "Stevenson and Cook". Matlock ("Past Life Memory Case Studies," *Advances in Parapsychological Research 6*, 1990, 184–267; author's PDF at jamesgmatlock.com) reports it: violent-death cases had a significantly (p < .01) shorter intermission, "although this finding held only overall for 326 cases from eight cultures and individually for 108 Indian cases"; in solved cases the mean intermission was 72.60 months after natural and 46.50 after violent deaths, and the mean age at first speaking 42.96 vs 32.14 months (p < .01); Matlock 1989a (56 published cases) did not confirm it. Sadeghi, Pehlivanova and Cozzolino 2026 (*Psychology of Consciousness*, doi 10.1037/cns0000493; 1,678 DOPS cases) confirm the association at scale (median intervals 40–45% shorter for the most unexpected deaths). *The Seed and the Sun* §6.4 and *The Restorative Return* §3 now cite Chadha and Stevenson via Matlock 1990, with Stevenson 2001 for the 15-month median and Matlock 2020 (Psi Encyclopedia) for the suicide cases (eleven solved, median about eight weeks — not "twelve, three months").
+
+---
+
 ## Statistics
 
 | Category | Count |
 |----------|-------|
-| **Total Resolved** | 51 |
+| **Total Resolved** | 52 |
 | **NDE Domain** | 14 |
 | **BIBL Domain** | 6 |
 | **SWED Domain** | 3 |
 | **CROSS Domain** | 1 |
 | **EARLY Domain** | 2 |
 | **GNOS Domain** | 2 |
-| **GDR Domain** | 19 |
+| **GDR Domain** | 20 |
 | **Critical Priority** | 3 |
 | **High Priority** | 16 |
-| **Medium Priority** | 23 |
+| **Medium Priority** | 24 |
 | **Low Priority** | 9 |
 
-**Last Updated**: 2026-11-18
+**Last Updated**: 2026-12-01

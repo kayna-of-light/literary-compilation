@@ -260,7 +260,7 @@ This reconstruction aligns the "natural factual basis" (Talpiot) with the "inner
 
 8. Conzelmann, Hans. *1 Corinthians: A Commentary on the First Epistle to the Corinthians*. Translated by James W. Leitch. Hermeneia. Philadelphia: Fortress, 1975.
 9. Crossan, John Dominic. *Jesus: A Revolutionary Biography*. San Francisco: HarperSanFrancisco, 1994.
-10. Feuerverger, Andrey. "Statistical Analysis of an Archeological Find." *Annals of Applied Statistics* 2, no. 1 (2008): 3–54. https://doi.org/10.1214/08-AOAS99.
+10. Feuerverger, Andrey. "Statistical Analysis of an Archeological Find." *Annals of Applied Statistics* 2, no. 1 (2008): 3–54. https://doi.org/10.1214/08-AOAS99. Page references are to the arXiv reprint, arXiv:0804.0079.
 11. Fuller, Reginald H. *The Formation of the Resurrection Narratives*. New York: Macmillan, 1971.
 12. Gerhardsson, Birger. *Memory and Manuscript: Oral Tradition and Written Transmission in Rabbinic Judaism and Early Christianity*. Acta Seminarii Neotestamentici Upsaliensis 22. Lund: Gleerup; Copenhagen: Munksgaard, 1961.
 13. Shimron, Aryeh E., Moshe Shirav, Kevin T. Kilty, Ludwik Halicz, Rolf B. Pedersen, and Harald Furnes. "The Geochemistry of Intrusive Sediment Sampled from the 1st Century CE Inscribed Ossuaries of James and the Talpiot Tomb, Jerusalem." *Archaeological Discovery* 8, no. 1 (2020): 92–115. https://doi.org/10.4236/ad.2020.81006.

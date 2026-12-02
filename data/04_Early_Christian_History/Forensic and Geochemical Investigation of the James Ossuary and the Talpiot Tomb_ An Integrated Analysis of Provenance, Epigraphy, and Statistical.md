@@ -185,8 +185,8 @@ A critical, often overlooked forensic detail that drastically alters the statist
 
 The ossuary inscribed *Mariamene e Mara* is written in Greek. The interpretation of this name is pivotal for the statistical model.
 
-* **Translation:** "Mariamne the Master" or "Mariamne and Martha."  
-* **Link to Mary Magdalene:** Proponents link this name to Mary Magdalene based on non-canonical texts like the *Acts of Philip*, which refer to Mary Magdalene as "Mariamne" and describe her as an apostle/leader.  
+* **Translation:** "Mariamene who is \[also called\] Mara" (Rahmani's reading, with *Mara* a short form of Martha; read as a title, "The Master") or, with Stephen Pfann, "Mariame and Mara."  
+* **Link to Mary Magdalene:** Proponents link this name to Mary Magdalene based on non-canonical texts like the *Acts of Philip*, which give the name Mariamne to Philip's sister, an apostle and leader whom François Bovon identifies as Mary Magdalene.  
 * **Critique:** Critics argue that the *Acts of Philip* is a late (4th century) text and the identification is tenuous.  
 * **Statistical Impact:** Even if one discounts the Magdalene identification and treats "Mariamne" simply as a variant of Mary, the cluster remains statistically potent due to the *Yoseh* and *James* matches.
 

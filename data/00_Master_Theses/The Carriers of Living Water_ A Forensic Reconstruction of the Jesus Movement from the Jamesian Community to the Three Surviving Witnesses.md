@@ -281,7 +281,7 @@ The Talpiot tomb ossuary IAA 80-500 preserves this title on stone: **ΜΑΡΙΑ�
 
 Her socio-economic status was not that of a "camp follower." Luke 8:1-3 identifies her as a woman of independent means (*hyparchonton* — property, the means of support), associating her with Joanna, a member of the Herodian court. She was a patron in the Roman sense — a financier of the *Ebionim* movement. Her association with the highest strata of Galilean society, combined with her titles of spiritual authority, identifies her as the institutional foundation on which the peripatetic community rested.
 
-The DNA evidence from the Talpiot tomb supports the spousal relationship. Mitochondrial DNA extracted from the *Yeshua bar Yehosef* and *Mariamene e Mara* ossuaries confirmed that these two individuals were not maternally related. In a small, private family tomb of this period, a man and a woman of different maternal lines are most naturally husband and wife.
+The DNA evidence from the Talpiot tomb supports the spousal relationship. Mitochondrial DNA extracted from the *Yeshua bar Yehosef* and *Mariamene e Mara* ossuaries confirmed that these two individuals were not maternally related. In a small, private family tomb of this period, a married woman was buried with her husband's family (Feuerverger 2008, 13), so a man and a woman of different maternal lines are most naturally husband and wife — and the same tomb holds *Yehuda bar Yeshua*, a son of its Yeshua.
 
 ### 4.2 The Mistress Who Became a Sister: The Martha-Mary Fission
 

@@ -413,7 +413,7 @@ The Q double standard is therefore not an additional problem alongside the refus
 
 ### 5.1 What Shimron Found: The Geochemical Fingerprint
 
-In March 1980, a construction crew preparing the foundation for an apartment complex in the East Talpiot neighborhood of Jerusalem detonated a blast that sheared off the vestibule of a rock-cut tomb. The Israel Department of Antiquities dispatched a salvage team under Yosef Gath. Inside the tomb — a standard *loculi* (kokhim) burial from the Second Temple period, carved into the soft Senonian chalk of the Mount Scopus Group — the excavators found ten limestone ossuaries. Six bore inscriptions. The inscriptions read: *Yeshua bar Yehosef*, *Maria*, *Yoseh*, *Mariamene e Mara*, *Yehuda bar Yeshua*, and *Matya*. Jesus son of Joseph. Mary. Joses. Mariamne the Master. Judah son of Jesus. Matthew.
+In March 1980, a construction crew preparing an apartment complex in the East Talpiot neighborhood of Jerusalem exposed a rock-cut tomb, its bulldozers destroying the southern wall and part of the roof of the antechamber. The Israel Department of Antiquities and Museums sent Yosef Gat to carry out a salvage excavation (28 March–14 April 1980, Permit 938). Inside the tomb — a standard *loculi* (kokhim) burial from the Second Temple period, carved into the soft Senonian chalk of the Mount Scopus Group — the excavators found ten limestone ossuaries. Six bore inscriptions. The inscriptions read: *Yeshua bar Yehosef*, *Maria*, *Yoseh*, *Mariamene e Mara*, *Yehuda bar Yeshua*, and *Matya*. Jesus son of Joseph. Mary. Joses. Mariamne the Master. Judah son of Jesus. Matthew.
 
 The excavators cataloged the ossuaries, stored them at the IAA warehouse, and reburied the bones in accordance with Orthodox Jewish requirements. The tomb was sealed beneath the apartment building. The most significant archaeological find in the history of biblical studies was filed and forgotten.
 
@@ -466,7 +466,7 @@ In 2004, Oded Golan — the collector who possessed the James Ossuary — was in
 
 The trial lasted eight years — from 2004 to 2012. It was the longest trial in Israeli history at the time. The prosecution's principal expert witness was Yuval Goren of Tel Aviv University, who claimed that the inscription was covered with a fake patina made of ground chalk and hot water.
 
-The defense presented Wolfgang Krumbein, a world-renowned geobiologist, who found natural, ancient biogenic patina *within* the letter grooves of the "brother of Jesus" portion of the inscription — inside the tool marks, continuous with the patina of the ossuary's surface — a patina that takes many decades to form and cannot be artificially accelerated. Under cross-examination Goren himself conceded that original ancient patina was present in some of the letters, including one letter of the word "Jesus." The patina was ancient. The letters beneath it were ancient. The inscription was not forged.
+The defense presented Wolfgang Krumbein, a world-renowned geobiologist, who found natural, ancient biogenic patina *within* the letter grooves of the "brother of Jesus" portion of the inscription — inside the tool marks, continuous with the patina of the ossuary's surface — a patina whose composition, he concluded, required "a period of at least 50-100 years" to form, the inscription having with "a high probability" been produced "many hundred years ago." Under cross-examination Goren himself conceded that original ancient patina was present in some of the letters, including one letter of the word "Jesus." The patina was ancient. The letters beneath it were ancient. The inscription was not forged.
 
 In March 2012, Judge Aharon Farkash acquitted Golan on all forgery charges. The verdict did not merely state insufficient evidence; it stated that the prosecution had failed to prove beyond reasonable doubt that the inscription was not genuine. The judge explicitly criticized the prosecution's evidence as inadequate.
 
@@ -780,7 +780,7 @@ The evidence is patient. It will wait for a discipline brave enough to look at i
 ### Secondary Sources — Forensic and Archaeological Science
 
 - Richards, Gerald B. FBI Forensic Imaging Report (1976 photograph authentication). Presented at Golan forgery trial, Jerusalem District Court, 2004–2012.
-- Krumbein, Wolfgang E. Geobiological testimony. Golan forgery trial, Jerusalem District Court, 2004–2012.
+- Krumbein, Wolfgang E. *Preliminary Report: External Expert Opinion on Three Stone Items*. Oldenburg: Carl von Ossietzky University of Oldenburg, September 2005. Expert report for the defense, Golan forgery trial, Jerusalem District Court.
 - Farkash, Aharon (Judge). Verdict, State of Israel v. Oded Golan. Jerusalem District Court, March 14, 2012.
 
 ### Companion Theses

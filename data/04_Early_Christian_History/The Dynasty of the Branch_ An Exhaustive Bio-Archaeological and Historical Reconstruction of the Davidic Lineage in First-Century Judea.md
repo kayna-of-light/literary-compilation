@@ -162,7 +162,7 @@ The "Talpiot Tomb," discovered in 1980 during construction work, contained ten o
 
 The "Lost Tomb" hypothesis posits that this is the family crypt of the *Desposyni*. The primary scientific link between the "homeless" James Ossuary and the Talpiot Tomb is soil chemistry.
 
-* **The Soil Evidence:** In 2015, geologist Aryeh Shimron conducted tests on the *rendzina* soil found ingrained in the patina of the James Ossuary and compared it to the specific chemical signature of the soil in the Talpiot tomb.  
+* **The Soil Evidence:** In 2015, geologist Aryeh Shimron conducted tests on the *rendzina* soil found inside the James Ossuary and compared it to the specific chemical signature of the soil in the Talpiot tomb.  
 * **The Match:** The Talpiot tomb possesses a unique chemical signature due to specific earthquake activity that flooded the tomb with a slurry of soil and rock distinct from other tombs in the area. The study concluded that the soil inside the James Ossuary matched the Talpiot tomb soil chemically.1
 
 ### **6.3 Implications for the "Resurrection"**

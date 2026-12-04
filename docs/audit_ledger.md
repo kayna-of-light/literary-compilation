@@ -24,7 +24,16 @@ Each nightly run starts as a fresh session with no memory of the last one. This 
 > (§ 4.1, the Drive, web-fetch agent) fail, name it in the notification and the PR under **"Requested from the author"** (author, title,
 > year, id/DOI/URL, and what it would settle), and list it below until it arrives. Never leave it as a silent "not reachable".
 >
-> **Requested from the author**: none open. **Received 2026-12-03** (author's upload; also in the author's Drive): Kloner, *'Atiqot*
+> **Requested from the author** (2026-12-04): (1) **Camil Fuchs, "Demography, Literacy and Names Distribution in Ancient
+> Jerusalem – How Many James/Jacob Son of Joseph Brother of Jesus Were There?", *Polish Journal of Biblical Research* 4.1 (2005):
+> 3–30** — would settle his expected count (1.71; reported upper 95% bound 3.63), his population input and his explanation of why the
+> brother is named, with page numbers; *Bulwark* § 7.1 and *Dynasty* § 6.1 now cite it "as reported in Kloner and Reich 2003". Searched:
+> Drive full text (no copy), two web searches, pjbr.org (does not resolve), enigmapress.pl (522), ossuary-bai.org (Golan collection
+> site: figures only, no link). Note: the library's old "population approx. 80,000" was **Lemaire's** BAR 2002 estimate (~80,000, about
+> 20 men who could be "James son of Joseph brother of Jesus" — BAS 2012 e-book, p. 15), not Fuchs's. (2) **Karen H. Jobes, *Letters to the
+> Church* (Zondervan, 2011), p. 206 and the Sirach comparison chart in her James chapter** — would settle the "transposes it by
+> Jesus' teaching" wording, now cited "quoted in Long 2018". Searched: Drive (no copy), web (only the blog and a review), Google Books
+> API (quota exhausted). Both were cited second-hand on the night without these searches; corrected 2026-12-04 on the author's question. **Received 2026-12-03** (author's upload; also in the author's Drive): Kloner, *'Atiqot*
 > 29 (1996): 15–22 (photographed scan, no text layer — read the pages as images) and Krumbein's *Preliminary Report* (September 2005, 36
 > pp., text layer). Both read in full; see the 2026-12-03 paragraph below.
 >

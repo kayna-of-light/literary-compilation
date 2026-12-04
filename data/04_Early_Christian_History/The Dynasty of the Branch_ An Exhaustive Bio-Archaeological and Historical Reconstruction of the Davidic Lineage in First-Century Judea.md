@@ -153,8 +153,8 @@ This reconstruction rejects the "bodily assumption" in favor of historical proba
 In 2002, an ossuary (bone box) appeared on the antiquities market bearing the Aramaic inscription: *Ya'akov bar Yosef akhui di Yeshua* ("James, son of Joseph, brother of Jesus") (Lemaire 2003).
 
 * **Authenticity:** Despite a high-profile forgery trial, which ended in 2012 with Golan's acquittal of all forgery charges because the prosecution failed to prove the inscription was not authentic (Shanks 2012), the ossuary was returned to its owner, Oded Golan (Shimron et al. 2020). Scientific analysis by geologists (Rosenfeld, Ilani, Krumbein) confirmed the presence of ancient *bio-patina*—micro-organisms and fungi that grow over centuries—inside the grooves of the inscription, including the *shin* and *ayin* of "Yeshua," continuous with the patina of the rest of the box. Krumbein concluded that it required "a period of at least 50-100 years" to form and that there is "a high probability" that the inscription was produced "many hundred years ago" (Krumbein 2005, 6, 8–9).  
-* **Statistical Probability:** While the names James, Joseph, and Jesus were common, the population of Jerusalem was small (about 82,500 by 70 CE, on the estimate Fuchs adopted; Feuerverger 2008, 24). Camil Fuchs of Tel Aviv University calculated that "there were 1.71 persons that the inscription on the ossuary may have referred to" in Jerusalem of that era (Fuchs 2005, as reported in Kloner and Reich 2003).  
-* **The Mention of a Brother:** Naming a brother on an ossuary was exceptionally rare, attested only once before, on ossuary no. 570 of Rahmani's catalogue (Lemaire 2003, 306). This implies the brother was a figure of immense public renown, fitting the profile of Jesus of Nazareth perfectly.
+* **Statistical Probability:** While the names James, Joseph, and Jesus were common, the population of Jerusalem was small: 38,500 in 20 BCE and 82,500 by 70 CE, on Magen Broshi's estimates, which Fuchs adopted as the conservative choice (Fuchs 2004, 10–11). Camil Fuchs of Tel Aviv University calculated that among the Jewish males of affluent and literate families who could have been buried in an inscribed ossuary between 6 and 70 CE—some 7,530 (Fuchs 2004, 16)—the expected number named James, with a father Joseph and a brother Jesus, is 1.71, with an upper 95% confidence bound of 3.63 (Fuchs 2004, 3, 21, 23).
+* **The Mention of a Brother:** Naming a brother on an ossuary was exceptionally rare, attested only once before, on ossuary no. 570 of Rahmani's catalogue (Lemaire 2003, 306). This implies the brother was a figure of immense public renown, fitting the profile of Jesus of Nazareth perfectly; in Fuchs's words, "there is little doubt that this was done only when there was a very meaningful reason to refer to a family member of the deceased, usually due to his importance and fame" (Fuchs 2004, 8).
 
 ### **6.2 The Talpiot Tomb Connection: Geo-Chemical Fingerprinting**
 
@@ -250,7 +250,7 @@ The "Church of James" was the original trunk of the tree—Torah-observant, dual
 **Scholarly Works:**
 
 12. Feuerverger, Andrey. "Statistical Analysis of an Archeological Find." *Annals of Applied Statistics* 2, no. 1 (2008): 3–54. https://doi.org/10.1214/08-AOAS99. Page references are to the arXiv reprint, arXiv:0804.0079.
-13. Fuchs, Camil. "Demography, Literacy and Names Distribution in Ancient Jerusalem: How Many James/Jacob Son of Joseph Brother of Jesus/Yeshua Were There?" *Polish Journal of Biblical Research* 4, no. 1 (2005): 3–30.
+13. Fuchs, Camil. "Demography, Literacy and Names Distribution in Ancient Jerusalem: How Many James/Jacob Son of Joseph Brother of Jesus Were There?" *Polish Journal of Biblical Research* 4, no. 1 (7) (December 2004): 3–30.
 14. Kloner, Amos. "A Tomb with Inscribed Ossuaries in East Talpiyot, Jerusalem." *'Atiqot* 29 (1996): 15–22.
 15. Krumbein, Wolfgang E. *Preliminary Report: External Expert Opinion on Three Stone Items*. Oldenburg: Carl von Ossietzky University of Oldenburg, September 2005. Expert report for the defense in the Golan trial.
 16. Lemaire, André. "Trois inscriptions araméennes sur ossuaire et leur intérêt historique." *Comptes rendus des séances de l'Académie des Inscriptions et Belles-Lettres* 147, no. 1 (2003): 301–319. https://doi.org/10.3406/crai.2003.22559.
@@ -265,5 +265,4 @@ The "Church of James" was the original trunk of the tree—Torah-observant, dual
 
 **Web Sources:**
 
-22. Kloner, Amos, and Ronny Reich. "The 'James son of Joseph' Ossuary." *Bible and Interpretation*, May 2003. https://bibleinterp.arizona.edu/articles/james-son-joseph-ossuary. The IAA committee members' reports, with Reich's letters of April–June 2003 reporting Fuchs's study.
-23. Shanks, Hershel. "Verdict: Not Guilty." *Bible History Daily*, Biblical Archaeology Society, 14 March 2012. https://www.biblicalarchaeology.org/daily/news/verdict-not-guilty/.
+22. Shanks, Hershel. "Verdict: Not Guilty." *Bible History Daily*, Biblical Archaeology Society, 14 March 2012. https://www.biblicalarchaeology.org/daily/news/verdict-not-guilty/.

@@ -197,7 +197,7 @@ The *Gospel of Thomas* (Logion 12) preserves what may be the oldest succession t
 
 Paul confirms James's supreme authority in Galatians 2:9, listing the "pillars" of the Jerusalem church: "James, Cephas, and John." The order is not accidental. James comes first. Paul's entire description of the Jerusalem visit radiates reluctance — he went "because of a revelation" (2:2), presented his gospel "privately" out of fear that he was "running in vain," and emerged with a handshake agreement that immediately collapsed at Antioch. When "men from James" arrived (Galatians 2:12), Peter changed his behaviour instantly. Peter feared the representatives of James. This is not the behaviour of a man who outranks James. This is the behaviour of a subordinate who has been caught violating policy.
 
-The *Pseudo-Clementine* literature (*Homilies* and *Recognitions*), which preserves early Jewish-Christian source material despite its 3rd/4th-century final form, makes the hierarchy explicit. James is titled "the Lord and Bishop of Bishops" and "Bishop of the Holy Church of the Hebrews." Peter sends annual reports to James — not the reverse. Peter preaches, but he must report back to the "throne" in Jerusalem for validation. The image is unmistakable: James is the monarch, Peter is the field officer.
+The *Pseudo-Clementine* literature (*Homilies* and *Recognitions*), which preserves early Jewish-Christian source material despite its 3rd/4th-century final form, makes the hierarchy explicit. James is titled "the lord, and the bishop of bishops, who rules Jerusalem, the holy church of the Hebrews" (*Ep. Clem.* 1). Peter sends annual reports to James — not the reverse. Peter preaches, but he must report back to the "throne" in Jerusalem for validation. The image is unmistakable: James is the monarch, Peter is the field officer.
 
 The biological relationship between James and Jesus is established by the convergence of the earliest sources. Mark 6:3 identifies James among Jesus's brothers. Josephus identifies "the brother of Jesus, who was called Christ, whose name was James" (*Antiquities* 20.200) — a casual reference embedded in the account of James's execution, so incidental that it cannot be a Christian insertion. Paul identifies James as "the Lord's brother" (Galatians 1:19). The Helvidian view — that James was a biological brother, a son of Joseph and Mary — is the reading supported by the natural sense of the Greek *adelphos*, by Tertullian, and by the priority of simplicity. Jerome's "cousin" theory (383 CE) is philologically strained: Greek has a distinct word for cousin (*anepsios*), which Hegesippus uses for Symeon but explicitly does not use for James.
 
@@ -207,7 +207,7 @@ The community was led by the biological family of Jesus — the *Desposyni* ("th
 
 This distinction is critical because it explains a pattern that has confused every observer for two millennia. The family behaved like a dynasty — successive leadership within the biological line, the appointment of Symeon son of Clopas (a cousin) after James's murder, the tracking of descendants through the generations. But they did not behave like a dynasty *seeking power*. When given the opportunity to speak for themselves, they consistently described what they carried in terms no political dynasty would use.
 
-The Domitian interrogation (c. 95 CE, recorded by Hegesippus, preserved in Eusebius *HE* 3.20) is the diagnostic event. The Emperor of Rome — the most powerful human being on the planet — personally interrogated the grandsons of Jude, identified in the tradition as relatives of Jesus, as potential Davidic pretenders to the throne of Judea. Roman imperial intelligence was tracking the biological family of Jesus nearly seventy years after the crucifixion. The grandsons showed their calloused hands, described their small agricultural holdings (39 *plethra* of land, 9,000 denarii in property), and explained that Christ's kingdom was "not of this world (*kosmikos*) but heavenly and angelic, to appear at the end of the age." Domitian released them as simpletons.
+The Domitian interrogation (c. 95 CE, recorded by Hegesippus, preserved in Eusebius *HE* 3.20) is the diagnostic event. The Emperor of Rome — the most powerful human being on the planet — personally interrogated the grandsons of Jude, identified in the tradition as relatives of Jesus, as potential Davidic pretenders to the throne of Judea. Roman imperial intelligence was tracking the biological family of Jesus nearly seventy years after the crucifixion. The grandsons showed their calloused hands, described their small agricultural holdings (39 *plethra* of land, 9,000 denarii in property), and explained that Christ's kingdom was "not a temporal nor an earthly kingdom, but a heavenly and angelic one, which would appear at the end of the world." Domitian, "despising them as of no account," let them go (Eusebius, *Hist. eccl.* 3.20.6–7)—harmless simpletons, in his eyes.
 
 But they were not simpletons. They were telling the precise truth. Their kingdom was heavenly — it operated at a degree the empire could not perceive and therefore could not threaten. The calloused hands were real. The land was real. The knowledge of the divine kingdom was real. All three were true simultaneously. The family understood what they had always understood. The empire heard what it needed to hear. And the tradition that followed made absolutely certain that nobody would understand what these men actually were.
 
@@ -215,7 +215,7 @@ After James's murder, the community did not hold an election. They appointed Sym
 
 ### 3.3 The Opposition High Priest: Nazirite, Rekhabite, Oblias
 
-One of the most remarkable traditions about James — and one with no parallel in later Christian ecclesiology — is recorded by Epiphanius and Hegesippus: James wore the *petalon*, the golden headplate of the High Priest inscribed "Holiness to YHWH," and entered the Holy of Holies (or the Holy Place) to intercede for the people.
+One of the most remarkable traditions about James — and one with no parallel in later Christian ecclesiology — is recorded by Hegesippus and Epiphanius: Hegesippus, that "he alone was permitted to enter into the holy place," where he knelt asking forgiveness for the people (Eusebius, *Hist. eccl.* 2.23.6); Epiphanius, that James wore the *petalon*, the golden headplate of the High Priest inscribed "Holiness to YHWH," and entered the Holy of Holies once a year (Epiphanius, *Pan.* 29.4).
 
 James was of the tribe of Judah, not Levi. Under strict Mosaic Law, his entry into the inner sanctum should have been a capital offense. But this is precisely the point. James was not claiming Levitical priesthood. He was claiming Melchizedekian priesthood — the order of the priest-king who antedates and supersedes the Levitical system. His claim was intelligible within first-century sectarian Judaism, where the Essenes of Qumran and other groups viewed the Herodian-appointed High Priests as illegitimate usurpers who had purchased their sacred office from a colonial power. The Sadducean aristocracy were "Wicked Priests" — collaborators with Rome who had defiled the Temple with their corruption.
 
@@ -351,7 +351,7 @@ Hegesippus records that Emperor Domitian had commanded that the descendants of D
 
 Three things happened. First, the grandsons admitted they were of the House of David — they did not deny the lineage. Second, they showed their calloused hands and described their modest property: 39 *plethra* of land (approximately nine acres), valued at 9,000 denarii, which they farmed themselves. They were not wealthy aristocrats funding a rebellion. They were farmers. Third, they described the kingdom: "not a temporal nor an earthly kingdom, but a heavenly and angelic one, which would appear at the end of the world" (Eusebius, *Hist. eccl.* 3.20).
 
-Domitian released them as simpletons.
+Domitian, despising them as of no account, let them go.
 
 But this scene is not simple. It is the external observer pattern in its purest form. Rome saw dynasty and hunted pretenders. The family showed calloused hands and described a kingdom that operates at a degree the empire cannot perceive. The disparity between what Rome expected to find and what it actually found is the diagnostic: the family was not what any external observer assumed it was.
 
@@ -373,7 +373,7 @@ The target was not random. James had spent thirty years as an immovable presence
 
 Ananus convened a Sanhedrin. This was illegal. Under Roman law, the High Priest could not convene the supreme court without the procurator's approval. Josephus provides the skeletal record: James was accused of "breaking the law" (*Antiquities* 20.9.1) — a charge so transparently absurd when applied to a lifelong Nazirite of legendary piety that it reveals more about the accuser than the accused. Hegesippus adds the visceral details. The Scribes and Pharisees, alarmed by the people's devotion to James, demanded he stand on the Temple pinnacle at Passover to dissuade the masses from following Jesus. Instead, James preached: "Why do you ask me concerning Jesus, the Son of Man? He himself sits in heaven at the right hand of the Great Power, and is about to come upon the clouds of heaven."
 
-They threw him from the pinnacle. He survived the fall. He rose to his knees and prayed: "Father, forgive them, for they know not what they do." The mob stoned him. A Rekhabite priest cried out to stop the violence. Finally, a fuller took the heavy club used to beat clothes and struck James's skull, killing him instantly.
+They threw him from the pinnacle. He survived the fall. He rose to his knees and prayed: "I entreat you, Lord God our Father, forgive them, for they know not what they do" (Eusebius, *Hist. eccl.* 2.23.16). The mob stoned him. A Rekhabite priest cried out to stop the violence. Finally, a fuller took the heavy club used to beat clothes and struck James's skull, killing him instantly.
 
 The reaction was immediate and revealing. Josephus records that the "most fair-minded citizens" — the Pharisees — secretly contacted King Agrippa II and the incoming governor Albinus, demanding Ananus be deposed for convening an illegal Sanhedrin. The protest worked: Ananus was stripped of the High Priesthood after only three months. Eusebius and Origen both attest that many Jews believed the destruction of Jerusalem in 70 CE — just eight years later — was divine retribution for James's murder.
 
@@ -1042,7 +1042,7 @@ The water survived. It always does.
 1. Linssen, Martijn A. T. *Nag Hammadi Library Complete Transcription.* Thomas Miscellaneous, Part X. 2024. The Coptic of the Teachings of Silvanus (§9.6) is quoted from it, in translation, by codex page and line.
 2. Athanasius. *Festal Letter* 39. Translated by R. Payne-Smith. In *Nicene and Post-Nicene Fathers*, Second Series, vol. 4, edited by Philip Schaff and Henry Wace. New York: Christian Literature Company, 1892. The Greek portion; the apocrypha as "an invention of heretics" at §7.
 
-3. Eusebius of Caesarea. *Historia Ecclesiastica* (*Church History*). Trans. G. A. Williamson. Penguin Classics, 1989. Quotations of 3.20 follow the translation of Arthur Cushman McGiffert (Nicene and Post-Nicene Fathers, 2nd ser., vol. 1, 1890). Key passages: 3.19-20 (Domitian interrogation), 3.11 (Symeon succession), 2.23 (James the Just).
+3. Eusebius of Caesarea. *Historia Ecclesiastica* (*Church History*). Trans. G. A. Williamson. Penguin Classics, 1989. Quotations of 2.23 and 3.20 follow the translation of Arthur Cushman McGiffert (Nicene and Post-Nicene Fathers, 2nd ser., vol. 1, 1890). Key passages: 3.19-20 (Domitian interrogation), 3.11 (Symeon succession), 2.23 (James the Just).
 4. Josephus, Flavius. *Antiquities of the Jews*, Book 20. Trans. William Whiston. Key passage: 20.9.1 (execution of James).
 5. Tacitus, Cornelius. *Annals*, Book 15. Trans. J. Jackson. Loeb Classical Library. Key passage: 15.44 (crucifixion under Pilate).
 6. Novum Testamentum Graece (NA28). Ed. E. Nestle, B. Aland, et al. 28th rev. ed. Deutsche Bibelgesellschaft, 2012.
@@ -1055,62 +1055,64 @@ The water survived. It always does.
 13. The Quran. Trans. M. A. S. Abdel Haleem. Oxford University Press, 2004.
 14. Epiphanius. *Ancoratus und Panarion*. Vol. 2, *Panarion haer. 34–64*. Edited by Karl Holl. GCS 31. Leipzig: Hinrichs, 1922.
 15. Tertullian. *Adversus Marcionem*. Edited and translated by Ernest Evans. 2 vols. Oxford: Clarendon Press, 1972.
+16. Epiphanius of Salamis. *The Panarion of Epiphanius of Salamis, Book I (Sects 1–46)*. Translated by Frank Williams. 2nd ed. Nag Hammadi and Manichaean Studies 63. Leiden: Brill, 2009. Cited as *Pan.* (James and the priestly plate, 29.4.)
+17. *Clementine Homilies*, with the *Epistle of Clement to James*. Translated by Peter Peterson. In *Ante-Nicene Fathers*, vol. 8, edited by Alexander Roberts, James Donaldson, and A. Cleveland Coxe. Buffalo: Christian Literature, 1886. Cited as *Ep. Clem.*
 
 ### Secondary Sources — Talpiot Tomb and James Ossuary
 
-16. Shimron, Aryeh E., Moshe Shirav, Kevin T. Kilty, Ludwik Halicz, Rolf B. Pedersen, and Harald Furnes. "The Geochemistry of Intrusive Sediment Sampled from the 1st Century CE Inscribed Ossuaries of James and the Talpiot Tomb, Jerusalem." *Archaeological Discovery* 8, no. 1 (2020): 92–115.
-17. Feuerverger, Andrey. "Statistical Analysis of an Archeological Find." *Annals of Applied Statistics* 2, no. 1 (2008): 3-54.
-18. Kilty, Kevin, and Mark Elliott. "The James Ossuary in Talpiot." *Bible and Interpretation*, May 2011. https://bibleinterp.arizona.edu/articles/kilell358029.
-19. Jacobovici, Simcha, and Charles Pellegrino. *The Jesus Family Tomb*. San Francisco: HarperSanFrancisco, 2007.
-20. Tabor, James D. *The Jesus Dynasty*. New York: Simon & Schuster, 2006.
-21. Kloner, Amos. "A Tomb with Inscribed Ossuaries in East Talpiyot, Jerusalem." *'Atiqot* 29 (1996): 15-22.
+18. Shimron, Aryeh E., Moshe Shirav, Kevin T. Kilty, Ludwik Halicz, Rolf B. Pedersen, and Harald Furnes. "The Geochemistry of Intrusive Sediment Sampled from the 1st Century CE Inscribed Ossuaries of James and the Talpiot Tomb, Jerusalem." *Archaeological Discovery* 8, no. 1 (2020): 92–115.
+19. Feuerverger, Andrey. "Statistical Analysis of an Archeological Find." *Annals of Applied Statistics* 2, no. 1 (2008): 3-54.
+20. Kilty, Kevin, and Mark Elliott. "The James Ossuary in Talpiot." *Bible and Interpretation*, May 2011. https://bibleinterp.arizona.edu/articles/kilell358029.
+21. Jacobovici, Simcha, and Charles Pellegrino. *The Jesus Family Tomb*. San Francisco: HarperSanFrancisco, 2007.
+22. Tabor, James D. *The Jesus Dynasty*. New York: Simon & Schuster, 2006.
+23. Kloner, Amos. "A Tomb with Inscribed Ossuaries in East Talpiyot, Jerusalem." *'Atiqot* 29 (1996): 15-22.
 
 ### Secondary Sources — Biblical Scholarship and Historical-Critical Method
 
-22. Klinghardt, Matthias. *The Oldest Gospel and the Formation of the Canonical Gospels*. 2 vols. Leuven: Peeters, 2021.
-23. BeDuhn, Jason. *The First New Testament: Marcion's Scriptural Canon*. Salem, OR: Polebridge, 2013.
-24. Vinzent, Markus. *Marcion and the Dating of the Synoptic Gospels*. Studia Patristica Supplements 2. Leuven: Peeters, 2014.
-25. Streeter, B. H. *The Four Gospels: A Study of Origins*. London: Macmillan, 1924.
-26. Westcott, Brooke Foss, and Fenton John Anthony Hort. *The New Testament in the Original Greek*. 2 vols. Cambridge: Macmillan, 1881.
-27. Bauer, Walter. *Orthodoxy and Heresy in Earliest Christianity*. Trans. Philadelphia Seminar on Christian Origins. Philadelphia: Fortress Press, 1971 [1934].
-28. Eisenman, Robert. *James the Brother of Jesus*. New York: Viking, 1997.
-29. Ehrman, Bart D. *The Orthodox Corruption of Scripture*. Oxford: Oxford University Press, 1993.
-30. Pagels, Elaine. *The Gnostic Paul*. Philadelphia: Fortress Press, 1975.
-31. DeConick, April D. *Recovering the Original Gospel of Thomas*. London: T&T Clark, 2005.
-32. Gathercole, Simon. *The Composition of the Gospel of Thomas*. Cambridge: Cambridge University Press, 2012.
-33. Pervo, Richard I. *Dating Acts: Between the Evangelists and the Apologists*. Polebridge, 2006.
-34. Charlesworth, James H., ed. *The Old Testament Pseudepigrapha*, vol. 1. New York: Doubleday, 1983.
+24. Klinghardt, Matthias. *The Oldest Gospel and the Formation of the Canonical Gospels*. 2 vols. Leuven: Peeters, 2021.
+25. BeDuhn, Jason. *The First New Testament: Marcion's Scriptural Canon*. Salem, OR: Polebridge, 2013.
+26. Vinzent, Markus. *Marcion and the Dating of the Synoptic Gospels*. Studia Patristica Supplements 2. Leuven: Peeters, 2014.
+27. Streeter, B. H. *The Four Gospels: A Study of Origins*. London: Macmillan, 1924.
+28. Westcott, Brooke Foss, and Fenton John Anthony Hort. *The New Testament in the Original Greek*. 2 vols. Cambridge: Macmillan, 1881.
+29. Bauer, Walter. *Orthodoxy and Heresy in Earliest Christianity*. Trans. Philadelphia Seminar on Christian Origins. Philadelphia: Fortress Press, 1971 [1934].
+30. Eisenman, Robert. *James the Brother of Jesus*. New York: Viking, 1997.
+31. Ehrman, Bart D. *The Orthodox Corruption of Scripture*. Oxford: Oxford University Press, 1993.
+32. Pagels, Elaine. *The Gnostic Paul*. Philadelphia: Fortress Press, 1975.
+33. DeConick, April D. *Recovering the Original Gospel of Thomas*. London: T&T Clark, 2005.
+34. Gathercole, Simon. *The Composition of the Gospel of Thomas*. Cambridge: Cambridge University Press, 2012.
+35. Pervo, Richard I. *Dating Acts: Between the Evangelists and the Apologists*. Polebridge, 2006.
+36. Charlesworth, James H., ed. *The Old Testament Pseudepigrapha*, vol. 1. New York: Doubleday, 1983.
 
 ### Secondary Sources — Manichaean and Zoroastrian Studies
 
-35. Boyce, Mary. *A History of Zoroastrianism*, vol. 1. Leiden: Brill, 1975.
-36. Henning, W. B. "The Book of the Giants." *Bulletin of the School of Oriental and African Studies* 11, no. 1 (1943): 52-74.
-37. Anklesaria, Behramgore Tehmuras, trans. *Zand-Ākāsīh: Iranian or Greater Bundahišn.* Bombay: Rahnumae Mazdayasnan Sabha, 1956.
-38. Widengren, Geo. *Mani and Manichaeism*. Trans. Charles Kessler. London: Weidenfeld and Nicolson, 1965.
+37. Boyce, Mary. *A History of Zoroastrianism*, vol. 1. Leiden: Brill, 1975.
+38. Henning, W. B. "The Book of the Giants." *Bulletin of the School of Oriental and African Studies* 11, no. 1 (1943): 52-74.
+39. Anklesaria, Behramgore Tehmuras, trans. *Zand-Ākāsīh: Iranian or Greater Bundahišn.* Bombay: Rahnumae Mazdayasnan Sabha, 1956.
+40. Widengren, Geo. *Mani and Manichaeism*. Trans. Charles Kessler. London: Weidenfeld and Nicolson, 1965.
 
 ### Secondary Sources — Nag Hammadi and Gnostic Studies
-39. Lundhaug, Hugo, and Christian H. Bull, eds. *The Nag Hammadi Codices as Monastic Books.* Studien und Texte zu Antike und Christentum 134. Tübingen: Mohr Siebeck, 2023. Open access. The cartonnage of Codex VII (latest date 348) as the production terminus, production from the mid-fourth to the early fifth century (Falkenberg, 88 n.; Linjamaa, 228), and the history of the 367 link since Doresse (Lundhaug and Bull, 5).
+41. Lundhaug, Hugo, and Christian H. Bull, eds. *The Nag Hammadi Codices as Monastic Books.* Studien und Texte zu Antike und Christentum 134. Tübingen: Mohr Siebeck, 2023. Open access. The cartonnage of Codex VII (latest date 348) as the production terminus, production from the mid-fourth to the early fifth century (Falkenberg, 88 n.; Linjamaa, 228), and the history of the 367 link since Doresse (Lundhaug and Bull, 5).
 
-40. Pagels, Elaine. *The Gnostic Gospels*. New York: Random House, 1979.
-41. Turner, John D. *Sethian Gnosticism and the Platonic Tradition*. Quebec: Les Presses de l'Université Laval, 2001.
-42. Pearson, Birger A. *Ancient Gnosticism*. Minneapolis: Fortress Press, 2007.
-43. Williams, Michael A. *Rethinking "Gnosticism"*. Princeton: Princeton University Press, 1996.
+42. Pagels, Elaine. *The Gnostic Gospels*. New York: Random House, 1979.
+43. Turner, John D. *Sethian Gnosticism and the Platonic Tradition*. Quebec: Les Presses de l'Université Laval, 2001.
+44. Pearson, Birger A. *Ancient Gnosticism*. Minneapolis: Fortress Press, 2007.
+45. Williams, Michael A. *Rethinking "Gnosticism"*. Princeton: Princeton University Press, 1996.
 
 ### Internal Library Documents
 
-44. [They Killed His Brother and Took His Name: A Forensic Reconstruction of the Suppression of the Jamesian Church and the Editorial Invention of Pauline Christianity](../04_Early_Christian_History/They%20Killed%20His%20Brother%20and%20Took%20His%20Name_%20A%20Forensic%20Reconstruction%20of%20the%20Suppression%20of%20the%20Jamesian%20Church%20and%20the%20Editorial%20Invention%20of%20Pauline%20Christianity.md). Master thesis on the editorial programme.
-45. [The Ancient Word Recovered: Extracting the Correspondential Substrate of the Kephalaia](../00_Framework/The%20Ancient%20Word%20Recovered_%20Extracting%20the%20Correspondential%20Substrate%20of%20the%20Kephalaia.md). Computational extraction of the pre-Manichaean substrate.
-46. [The Living Library: Correspondential Architecture Across the Nag Hammadi Collection](../08_Correspondential_Texts/The%20Living%20Library_%20Correspondential%20Architecture%20Across%20the%20Nag%20Hammadi%20Collection.md). Systematic correspondential analysis of all 45 NHL texts.
-47. [The Evidence They Will Not Touch: Twenty-Six Datapoints, Six Evidence Types, and the Methodological Disgrace of Historical Jesus Scholarship](../04_Early_Christian_History/The%20Evidence%20They%20Will%20Not%20Touch_%20Twenty-Six%20Datapoints%2C%20Six%20Evidence%20Types%2C%20and%20the%20Methodological%20Disgrace%20of%20Historical%20Jesus%20Scholarship.md). The complete evidential chain for the historical Jesus.
-48. [The Mistress Who Became a Sister: A Forensic Deconstruction of the Martha-Mary Pericope and the Recovery of Mariamene Marta](../04_Early_Christian_History/The%20Mistress%20Who%20Became%20a%20Sister_%20A%20Forensic%20Deconstruction%20of%20the%20Martha-Mary%20Pericope%20and%20the%20Recovery%20of%20Mariamene%20Marta.md). Six independent evidence lines for the one-person reading.
-49. [The Lost Son: The Yehuda bar Yeshua Ossuary and the Textual Traces of Jesus's Child](../04_Early_Christian_History/The%20Lost%20Son_%20Yehuda%20bar%20Yeshua%20and%20the%20Evidence%20for%20a%20Jesuine%20Lineage.md). The reclassification mechanism.
-50. [The Enochic Thread in the Johannine Corpus: Testing the Jamesian Origin Hypothesis](../03_Biblical_Scholarship/The%20Enochic%20Thread%20in%20the%20Johannine%20Corpus_%20Testing%20the%20Jamesian%20Origin%20Hypothesis.md). The Enochic substrate of the Fourth Gospel.
-51. [The Correction of the Archons: A Forensic Reconstruction of the Quranic Isa in Counter-Distinction to the Pauline Gnostic Construct](../04_Early_Christian_History/The%20Correction%20of%20the%20Archons_%20A%20Forensic%20Reconstruction%20of%20the%20Quranic%20Isa%20in%20Counter-Distinction%20to%20the%20Pauline%20Gnostic%20Construct.md). The Quranic Jesus as Jamesian restoration.
-52. [The Apostle of the Archons: A Forensic Validation of the Gnostic Substrate in the Pauline Corpus and the Imperial Co-optation of the Pneuma](../04_Early_Christian_History/The%20Apostle%20of%20the%20Archons_%20A%20Forensic%20Validation%20of%20the%20Gnostic%20Substrate%20in%20the%20Pauline%20Corpus%20and%20the%20Imperial%20Co-optation%20of%20the%20Pneuma.md). Paul's Gnostic roots.
-53. [The Architecture of Autonomy: The Gnostic Impulse as the Operational Mechanic of Selfhood](../05_The_Self/The%20Architecture%20of%20Autonomy_%20A%20Pneumatological%20and%20Historical%20Validation%20of%20the%20Gnostic%20Impulse%20as%20the%20Operational%20Mechanic%20of%20Selfhood.md). The self's drive for autonomy.
-54. [No Original Exists: The Universal Reconstruction of Biblical Texts and the Forensic Recovery of Proto-Luke](../03_Biblical_Scholarship/No%20Original%20Exists_%20The%20Universal%20Reconstruction%20of%20Biblical%20Texts%20and%20the%20Forensic%20Recovery%20of%20Proto-Luke.md). Epistemic parity of Proto-Luke and canonical reconstruction.
-55. [The Correspondential Architecture of the Four Gospels](../03_Biblical_Scholarship/The%20Correspondential%20Architecture%20of%20the%20Four%20Gospels_%20A%20Compositional%20Analysis%20Through%20the%20Lens%20of%20Ontological%20Correspondence.md). Correspondential diagnostic applied to all four Gospels.
-56. [A Prophet Mighty in Deed and Word: Understanding Jesus Through Proto-Luke, Consciousness Studies, and the Doctrine of Correspondences](../00_Framework/A%20Prophet%20Mighty%20in%20Deed%20and%20Word_%20Understanding%20Jesus%20Through%20Proto-Luke,%20Consciousness%20Studies,%20and%20the%20Doctrine%20of%20Correspondences.md). Jesus within expanded physics.
-57. [The Bulwark of the People: An Exhaustive Historical and Theological Profile of James the Brother of Jesus](../04_Early_Christian_History/The%20Bulwark%20of%20the%20People_%20An%20Exhaustive%20Historical%20and%20Theological%20Profile%20of%20James%20the%20Brother%20of%20Jesus.md). The comprehensive James profile.
-58. [The Imperial Gnosis: A Forensic Validation of the Displacement of Early Heterodoxies by the Roman Ecclesiastical Machine](../04_Early_Christian_History/The%20Imperial%20Gnosis_%20A%20Forensic%20Validation%20of%20the%20Displacement%20of%20Early%20Heterodoxies%20by%20the%20Roman%20Ecclesiastical%20Machine.md). How Rome pushed out native Christianity.
-59. [Truth Does Not Force Its Way: The Desposyni Between Perception and Providence](../04_Early_Christian_History/Truth%20Does%20Not%20Force%20Its%20Way_%20The%20Desposyni%20Between%20Perception%20and%20Providence.md). The three transmission channels and the behavioural signature.
+46. [They Killed His Brother and Took His Name: A Forensic Reconstruction of the Suppression of the Jamesian Church and the Editorial Invention of Pauline Christianity](../04_Early_Christian_History/They%20Killed%20His%20Brother%20and%20Took%20His%20Name_%20A%20Forensic%20Reconstruction%20of%20the%20Suppression%20of%20the%20Jamesian%20Church%20and%20the%20Editorial%20Invention%20of%20Pauline%20Christianity.md). Master thesis on the editorial programme.
+47. [The Ancient Word Recovered: Extracting the Correspondential Substrate of the Kephalaia](../00_Framework/The%20Ancient%20Word%20Recovered_%20Extracting%20the%20Correspondential%20Substrate%20of%20the%20Kephalaia.md). Computational extraction of the pre-Manichaean substrate.
+48. [The Living Library: Correspondential Architecture Across the Nag Hammadi Collection](../08_Correspondential_Texts/The%20Living%20Library_%20Correspondential%20Architecture%20Across%20the%20Nag%20Hammadi%20Collection.md). Systematic correspondential analysis of all 45 NHL texts.
+49. [The Evidence They Will Not Touch: Twenty-Six Datapoints, Six Evidence Types, and the Methodological Disgrace of Historical Jesus Scholarship](../04_Early_Christian_History/The%20Evidence%20They%20Will%20Not%20Touch_%20Twenty-Six%20Datapoints%2C%20Six%20Evidence%20Types%2C%20and%20the%20Methodological%20Disgrace%20of%20Historical%20Jesus%20Scholarship.md). The complete evidential chain for the historical Jesus.
+50. [The Mistress Who Became a Sister: A Forensic Deconstruction of the Martha-Mary Pericope and the Recovery of Mariamene Marta](../04_Early_Christian_History/The%20Mistress%20Who%20Became%20a%20Sister_%20A%20Forensic%20Deconstruction%20of%20the%20Martha-Mary%20Pericope%20and%20the%20Recovery%20of%20Mariamene%20Marta.md). Six independent evidence lines for the one-person reading.
+51. [The Lost Son: The Yehuda bar Yeshua Ossuary and the Textual Traces of Jesus's Child](../04_Early_Christian_History/The%20Lost%20Son_%20Yehuda%20bar%20Yeshua%20and%20the%20Evidence%20for%20a%20Jesuine%20Lineage.md). The reclassification mechanism.
+52. [The Enochic Thread in the Johannine Corpus: Testing the Jamesian Origin Hypothesis](../03_Biblical_Scholarship/The%20Enochic%20Thread%20in%20the%20Johannine%20Corpus_%20Testing%20the%20Jamesian%20Origin%20Hypothesis.md). The Enochic substrate of the Fourth Gospel.
+53. [The Correction of the Archons: A Forensic Reconstruction of the Quranic Isa in Counter-Distinction to the Pauline Gnostic Construct](../04_Early_Christian_History/The%20Correction%20of%20the%20Archons_%20A%20Forensic%20Reconstruction%20of%20the%20Quranic%20Isa%20in%20Counter-Distinction%20to%20the%20Pauline%20Gnostic%20Construct.md). The Quranic Jesus as Jamesian restoration.
+54. [The Apostle of the Archons: A Forensic Validation of the Gnostic Substrate in the Pauline Corpus and the Imperial Co-optation of the Pneuma](../04_Early_Christian_History/The%20Apostle%20of%20the%20Archons_%20A%20Forensic%20Validation%20of%20the%20Gnostic%20Substrate%20in%20the%20Pauline%20Corpus%20and%20the%20Imperial%20Co-optation%20of%20the%20Pneuma.md). Paul's Gnostic roots.
+55. [The Architecture of Autonomy: The Gnostic Impulse as the Operational Mechanic of Selfhood](../05_The_Self/The%20Architecture%20of%20Autonomy_%20A%20Pneumatological%20and%20Historical%20Validation%20of%20the%20Gnostic%20Impulse%20as%20the%20Operational%20Mechanic%20of%20Selfhood.md). The self's drive for autonomy.
+56. [No Original Exists: The Universal Reconstruction of Biblical Texts and the Forensic Recovery of Proto-Luke](../03_Biblical_Scholarship/No%20Original%20Exists_%20The%20Universal%20Reconstruction%20of%20Biblical%20Texts%20and%20the%20Forensic%20Recovery%20of%20Proto-Luke.md). Epistemic parity of Proto-Luke and canonical reconstruction.
+57. [The Correspondential Architecture of the Four Gospels](../03_Biblical_Scholarship/The%20Correspondential%20Architecture%20of%20the%20Four%20Gospels_%20A%20Compositional%20Analysis%20Through%20the%20Lens%20of%20Ontological%20Correspondence.md). Correspondential diagnostic applied to all four Gospels.
+58. [A Prophet Mighty in Deed and Word: Understanding Jesus Through Proto-Luke, Consciousness Studies, and the Doctrine of Correspondences](../00_Framework/A%20Prophet%20Mighty%20in%20Deed%20and%20Word_%20Understanding%20Jesus%20Through%20Proto-Luke,%20Consciousness%20Studies,%20and%20the%20Doctrine%20of%20Correspondences.md). Jesus within expanded physics.
+59. [The Bulwark of the People: An Exhaustive Historical and Theological Profile of James the Brother of Jesus](../04_Early_Christian_History/The%20Bulwark%20of%20the%20People_%20An%20Exhaustive%20Historical%20and%20Theological%20Profile%20of%20James%20the%20Brother%20of%20Jesus.md). The comprehensive James profile.
+60. [The Imperial Gnosis: A Forensic Validation of the Displacement of Early Heterodoxies by the Roman Ecclesiastical Machine](../04_Early_Christian_History/The%20Imperial%20Gnosis_%20A%20Forensic%20Validation%20of%20the%20Displacement%20of%20Early%20Heterodoxies%20by%20the%20Roman%20Ecclesiastical%20Machine.md). How Rome pushed out native Christianity.
+61. [Truth Does Not Force Its Way: The Desposyni Between Perception and Providence](../04_Early_Christian_History/Truth%20Does%20Not%20Force%20Its%20Way_%20The%20Desposyni%20Between%20Perception%20and%20Providence.md). The three transmission channels and the behavioural signature.

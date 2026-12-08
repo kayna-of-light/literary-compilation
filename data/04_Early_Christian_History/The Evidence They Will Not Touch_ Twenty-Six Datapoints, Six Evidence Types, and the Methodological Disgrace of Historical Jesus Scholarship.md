@@ -473,7 +473,7 @@ The James Ossuary's inscription reads *Ya'akov bar Yosef akhui diYeshua* — "Ja
 
 The suppression of the Talpiot evidence operates through a circular rejection pattern so brazen that it would be comedic if the consequences were not so serious for the integrity of an academic discipline.
 
-**Step 1: Reject the venue.** A study linking an ossuary to the "Jesus family tomb" is a career risk for editors, peer reviewers, and the journal itself. When Shimron's findings were first reported in 2015, they were faulted for not yet having been peer-reviewed; the study appeared in 2020 in *Archaeological Discovery*, an open-access journal of SCIRP (*Scientific Research Publishing*).
+**Step 1: Reject the venue.** A study linking an ossuary to the "Jesus family tomb" is a career risk for editors, peer reviewers, and the journal itself. When Shimron's findings were first reported in 2015, they were faulted for not yet having been peer-reviewed (Witherington 2015); the study appeared in 2020 in *Archaeological Discovery*, an open-access journal of SCIRP (*Scientific Research Publishing*).
 
 **Step 2: Dismiss the study for being in the venue that was forced on it.** Biblical scholars — not geochemists, not forensic archaeologists, but biblical scholars whose expertise is in Greek manuscripts and editorial theory — dismissed Shimron's work by noting that SCIRP is an "open-access" or "fringe" journal. This is circular: the study is first faulted for lacking peer review, and then dismissed for the venue in which it was reviewed. The geochemistry does not change because of the journal it appears in. Cr/Ni concentrations are not affected by peer review venue. Either the analytical chemistry is sound or it is not — and no one has published a scientific challenge to the chemistry.
 
@@ -793,3 +793,4 @@ The evidence is patient. It will wait for a discipline brave enough to look at i
 49. Goodacre, Mark. "Tomb Statistics: Feuerverger Responds." *NT Blog*, 4 March 2007. https://ntweblog.blogspot.com/2007/03/tomb-statistics-feuerverger-responds.html. Quotes Feuerverger's homepage statement "The Tomb Computation" of the same date.
 50. Lampman, Jane. "Claims Swirl around 'Tomb of Jesus.'" *Christian Science Monitor*, 1 March 2007. https://www.csmonitor.com/2007/0301/p13s02-lire.html.
 51. Shanks, Hershel. "Verdict: Not Guilty." *Bible History Daily*, Biblical Archaeology Society, 14 March 2012. https://www.biblicalarchaeology.org/daily/news/verdict-not-guilty/.
+52. Witherington, Ben. "Once More with Feeling— Did the James Ossuary Come Out of the Talpiot Tomb?" *The Bible and Culture*, Patheos, 5 April 2015. https://www.patheos.com/blogs/bibleandculture/?p=13214.

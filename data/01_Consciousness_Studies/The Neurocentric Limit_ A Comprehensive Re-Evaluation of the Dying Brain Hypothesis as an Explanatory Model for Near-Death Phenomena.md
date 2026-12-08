@@ -34,7 +34,7 @@ To validate the DBH, it is not enough to show that the brain *can* hallucinate. 
 
 * **Hyper-Lucidity:** Mental clarity, speed, and logical structure exceeding normal waking states, occurring during physiological compromise (*Consciousness as a Selective Pressure*).  
 * **Veridical Perception:** The acquisition of accurate visual or auditory information from a vantage point outside the body (Fracasso and Friedman 2011).  
-* **Empathetic Life Review:** A panoramic re-experiencing of one's life, characterized by feeling the emotions of others (Zigarelli 2024).  
+* **Empathetic Life Review:** A panoramic re-experiencing of one's life, characterized by feeling the emotions of others (Zigarelli 2024). It is reported in 17.5% of accounts, and the empathetic perspective in 18.0% of those reviews (*The East-West NDE Dichotomy*; *Sequential Structure in Near-Death Experience*).  
 * **Transcendental Consistency:** The cross-cultural stability of themes (light, tunnel, entities) despite varying expectations (Shushan 2025).
 
 ### **1.3 Methodology of Evaluation**
@@ -359,18 +359,20 @@ To continue to assert the Dying Brain Hypothesis as the *only* valid scientific 
 
 43. [Consciousness as a Selective Pressure: A Scientific and Philosophical Analysis of the Consciousness-Driven Evolution Hypothesis](Consciousness%20as%20a%20Selective%20Pressure_%20A%20Scientific%20and%20Philosophical%20Analysis%20of%20the%20Consciousness-Driven%20Evolution%20Hypothesis.md). Sets out the dying-brain models and the lucidity paradox — hyper-lucid, "more real than real" experience against the confusion of hypoxia — that §§ 1–2 and 6.3 develop.
 44. [The Phenomenology of Consensual Reality in Extremis: A Comparative Analysis of First-Hand Accounts of Group Near-Death Experiences](The%20Phenomenology%20of%20Consensual%20Reality%20in%20Extremis_%20A%20Comparative%20Analysis%20of%20First-Hand%20Accounts%20of%20Group%20Near-Death%20Experiences.md). Defines the shared-death experience against the group NDE, the distinction § 8 relies on.
+45. [The East-West NDE Dichotomy: Challenging Cultural Paradigms Through Empirical Analysis](The%20East-West%20NDE%20Dichotomy_%20Challenging%20Cultural%20Paradigms%20Through%20Empirical%20Analysis.md). The prevalence of the life review (17.5% of 6,751 accounts) and of the other core features.
+46. [Sequential Structure in Near-Death Experience: Evaluating the Normative Path Model](Sequential%20Structure%20in%20Near-Death%20Experience_%20Validating%20the%20Normative%20Path%20Model.md). The empathetic perspective in 18.0% of life reviews.
 
 **Web Sources:**
 
-45. Egnor, Michael. "Neuroscience Can't Dismiss Near Death Experiences." *Mind Matters*, 28 May 2020. https://mindmatters.ai/2020/05/neuroscience-cant-dismiss-near-death-experiences/.
-46. Fan, Shelly. "A Mysterious Surge of Brain Activity During Death Probes the Edges of Consciousness." *Singularity Hub*, 9 May 2023. https://singularityhub.com/2023/05/09/a-surge-of-brain-activity-during-death-probes-the-edges-of-consciousness/.
-47. Michigan Medicine. "Evidence of Conscious-Like Activity in the Dying Brain." *Michigan Medicine Health Lab*, n.d. https://www.michiganmedicine.org/health-lab/evidence-conscious-activity-dying-brain.
-48. NHS Health Research Authority. "AWARE II." Research summary, n.d. https://www.hra.nhs.uk/planning-and-improving-research/application-summaries/research-summaries/aware-ii/.
-49. Novella, Steven. "AWARE-II Near Death Experience Study." *NeuroLogica Blog*, 7 November 2022. https://theness.com/neurologicablog/aware-ii-near-death-experience-study/.
-50. NYU Langone Health, Parnia Lab. "Consciousness, Awareness & Cognitive Experiences During Cardiac Arrest." n.d. https://med.nyu.edu/research/parnia-lab/consciousness/consciousness-awareness-cognitive-experiences-during-cardiac-arrest.
-51. NYU Langone News. "Patients Recall Death Experiences After Cardiac Arrest." 14 September 2023. https://nyulangone.org/news/patients-recall-death-experiences-after-cardiac-arrest.
-52. Rivas, Titus. "Near-Death Experiences – Paranormal Aspects." *Psi Encyclopedia*, Society for Psychical Research, 2021. https://psi-encyclopedia.spr.ac.uk/articles/near-death-experiences-paranormal-aspects/.
-53. University of Southampton. "Results of World's Largest Near Death Experiences Study Published." 7 October 2014. https://www.southampton.ac.uk/news/2014/10/07-worlds-largest-near-death-experiences-study.page.
-54. Wehrstein, KM. "Pam Reynolds (Near-Death Experience)." *Psi Encyclopedia*, Society for Psychical Research, 2017. https://psi-encyclopedia.spr.ac.uk/articles/pam-reynolds-near-death-experience/.
-55. Wehrstein, KM. "AWARE NDE Studies." *Psi Encyclopedia*, Society for Psychical Research, 2026. https://psi-encyclopedia.spr.ac.uk/articles/aware-nde-study/.
-56. Zigarelli, Michael. "Near-Death Experiences and the Emerging Implications for Christian Theology." *Christian Scholar's Review*, 3 March 2024. https://christianscholars.com/near-death-experiences-and-the-emerging-implications-for-christian-theology/.
+47. Egnor, Michael. "Neuroscience Can't Dismiss Near Death Experiences." *Mind Matters*, 28 May 2020. https://mindmatters.ai/2020/05/neuroscience-cant-dismiss-near-death-experiences/.
+48. Fan, Shelly. "A Mysterious Surge of Brain Activity During Death Probes the Edges of Consciousness." *Singularity Hub*, 9 May 2023. https://singularityhub.com/2023/05/09/a-surge-of-brain-activity-during-death-probes-the-edges-of-consciousness/.
+49. Michigan Medicine. "Evidence of Conscious-Like Activity in the Dying Brain." *Michigan Medicine Health Lab*, n.d. https://www.michiganmedicine.org/health-lab/evidence-conscious-activity-dying-brain.
+50. NHS Health Research Authority. "AWARE II." Research summary, n.d. https://www.hra.nhs.uk/planning-and-improving-research/application-summaries/research-summaries/aware-ii/.
+51. Novella, Steven. "AWARE-II Near Death Experience Study." *NeuroLogica Blog*, 7 November 2022. https://theness.com/neurologicablog/aware-ii-near-death-experience-study/.
+52. NYU Langone Health, Parnia Lab. "Consciousness, Awareness & Cognitive Experiences During Cardiac Arrest." n.d. https://med.nyu.edu/research/parnia-lab/consciousness/consciousness-awareness-cognitive-experiences-during-cardiac-arrest.
+53. NYU Langone News. "Patients Recall Death Experiences After Cardiac Arrest." 14 September 2023. https://nyulangone.org/news/patients-recall-death-experiences-after-cardiac-arrest.
+54. Rivas, Titus. "Near-Death Experiences – Paranormal Aspects." *Psi Encyclopedia*, Society for Psychical Research, 2021. https://psi-encyclopedia.spr.ac.uk/articles/near-death-experiences-paranormal-aspects/.
+55. University of Southampton. "Results of World's Largest Near Death Experiences Study Published." 7 October 2014. https://www.southampton.ac.uk/news/2014/10/07-worlds-largest-near-death-experiences-study.page.
+56. Wehrstein, KM. "Pam Reynolds (Near-Death Experience)." *Psi Encyclopedia*, Society for Psychical Research, 2017. https://psi-encyclopedia.spr.ac.uk/articles/pam-reynolds-near-death-experience/.
+57. Wehrstein, KM. "AWARE NDE Studies." *Psi Encyclopedia*, Society for Psychical Research, 2026. https://psi-encyclopedia.spr.ac.uk/articles/aware-nde-study/.
+58. Zigarelli, Michael. "Near-Death Experiences and the Emerging Implications for Christian Theology." *Christian Scholar's Review*, 3 March 2024. https://christianscholars.com/near-death-experiences-and-the-emerging-implications-for-christian-theology/.

@@ -206,7 +206,7 @@ The credibility of the Threefold Path rests on the comprehensive statistical ana
 
 Chi-square tests for independence reveal which features are universal (pathway-independent) and which are exceptional (pathway-dependent).
 
-* **Universal Features:** The Life Review, Being Encounter, and Transformation occur across *both* the Normative and Volunteer paths. This validates the core structure of the afterlife as stable and consistent.  
+* **Universal Features:** The Life Review, Being Encounter, and Transformation occur across *both* the Normative and Volunteer paths — universal across the paths, not present in every account: the life review occurs in 17.5% of all accounts (*The East-West NDE Dichotomy*). This validates the core structure of the afterlife as stable and consistent.  
 * **Exceptional Features:** The "Earthly Mission" return reason and the "Sent Back" mandate are statistically distinct and concentrated in the Volunteer path. Mission returners report commissioning in 94.2% of cases (a positive predictive value; κ = 0.49), and return agency separates volunteer-detected accounts from the rest (χ² = 696.5, p\<0.0001), confirming they are a distinct phenomenological group (*Mission-Based Returns*).
 
 ### **6.2 Resolution of the Linear vs. Cyclical Debate**
@@ -252,8 +252,9 @@ This framework moves beyond the simplistic binary of "reincarnation vs. heaven" 
 11. [The Being of Light: A Statistical Analysis of Near-Death Experience Phenomenology](../01_Consciousness_Studies/The%20Being%20of%20Light_%20A%20Statistical%20Analysis%20of%20Near-Death%20Experience%20Phenomenology.md). The presence, identification, judgment, communication and transformation figures of Part V.
 12. [The Neurocentric Limit: A Comprehensive Re-Evaluation of the Dying Brain Hypothesis as an Explanatory Model for Near-Death Phenomena](../01_Consciousness_Studies/The%20Neurocentric%20Limit_%20A%20Comprehensive%20Re-Evaluation%20of%20the%20Dying%20Brain%20Hypothesis%20as%20an%20Explanatory%20Model%20for%20Near-Death%20Phenomena.md). The veridical perceptions during clinical flatline that the Executive Summary and § 1.1 set against the materialist reading.
 13. [The Threefold Path of the Soul: A Synthesized Cosmology of Life, Death, and Purpose](The%20Threefold%20Path%20of%20the%20Soul_%20A%20Synthesized%20Cosmology%20of%20Life,%20Death,%20and%20Purpose.md). The qualitative statement of the three-path cosmology that this report tests.
+14. [The East-West NDE Dichotomy: Challenging Cultural Paradigms Through Empirical Analysis](../01_Consciousness_Studies/The%20East-West%20NDE%20Dichotomy_%20Challenging%20Cultural%20Paradigms%20Through%20Empirical%20Analysis.md). The prevalence of the life review (17.5%) and of the other core features across the 6,751 accounts.
 
 **Data Sources:**
 
-14. NDE Analysis Project. 2025. *Volunteer Soul Profile: Comprehensive Empirical Analysis*. 13 December 2025. 6,739 NDERF/IANDS accounts coded with the earlier questionnaire. structured-data-analysis, projects/nde/reports/archive/volunteer-soul-profile-report-analysis_iands_and_nand_2025.md.
-15. NDERF (Near Death Experience Research Foundation) and IANDS (International Association for Near-Death Studies) archives. 6,751 unique accounts (NDERF 5,659; IANDS 1,092), each coded field by field with the NDEAnalysisResponse schema. Analyzed in the structured-data-analysis project (projects/nde/structured/).
+15. NDE Analysis Project. 2025. *Volunteer Soul Profile: Comprehensive Empirical Analysis*. 13 December 2025. 6,739 NDERF/IANDS accounts coded with the earlier questionnaire. structured-data-analysis, projects/nde/reports/archive/volunteer-soul-profile-report-analysis_iands_and_nand_2025.md.
+16. NDERF (Near Death Experience Research Foundation) and IANDS (International Association for Near-Death Studies) archives. 6,751 unique accounts (NDERF 5,659; IANDS 1,092), each coded field by field with the NDEAnalysisResponse schema. Analyzed in the structured-data-analysis project (projects/nde/structured/).

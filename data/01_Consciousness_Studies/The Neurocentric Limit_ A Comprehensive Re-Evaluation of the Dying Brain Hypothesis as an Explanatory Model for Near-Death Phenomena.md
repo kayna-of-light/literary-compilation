@@ -35,7 +35,7 @@ To validate the DBH, it is not enough to show that the brain *can* hallucinate. 
 * **Hyper-Lucidity:** Mental clarity, speed, and logical structure exceeding normal waking states, occurring during physiological compromise (*Consciousness as a Selective Pressure*).  
 * **Veridical Perception:** The acquisition of accurate visual or auditory information from a vantage point outside the body (Fracasso and Friedman 2011).  
 * **Empathetic Life Review:** A panoramic re-experiencing of one's life, characterized by feeling the emotions of others (Zigarelli 2024).  
-* **Transcendental Consistency:** The cross-cultural stability of themes (light, tunnel, entities) despite varying expectations (Shushan 2024).
+* **Transcendental Consistency:** The cross-cultural stability of themes (light, tunnel, entities) despite varying expectations (Shushan 2025).
 
 ### **1.3 Methodology of Evaluation**
 
@@ -343,7 +343,7 @@ To continue to assert the Dying Brain Hypothesis as the *only* valid scientific 
 29. Shared Crossing Research Initiative (SCRI). "Shared Death Experiences: A Little-Known Type of End-of-Life Phenomena Reported by Caregivers and Loved Ones." *American Journal of Hospice & Palliative Medicine* 38, no. 12 (2021): 1479–1487.
 30. Shaw, Nigel A. "The Gamma-Band Activity Model of the Near-Death Experience: A Critique and a Reinterpretation." *F1000Research* 13 (2024): 674.
 31. Short, Asgeir. "Is There Neuroscientific Evidence of Burst of Lucidity in Dying People?" *Science Insights* 47, no. 3 (2025): 1951–1954.
-32. Shushan, Gregory. "Diversity and Similarity of Near-Death Experiences across Cultures and History: Implications for the Survival Hypothesis." *International Review of Psychiatry* (2024).
+32. Shushan, Gregory. "Diversity and Similarity of Near-Death Experiences across Cultures and History: Implications for the Survival Hypothesis." *International Review of Psychiatry* 37, no. 2 (2025): 95–101. https://doi.org/10.1080/09540261.2024.2402429.
 33. Smit, Rudolf H., and Titus Rivas. "Rejoinder to 'Response to "Corroboration of the Dentures Anecdote Involving Veridical Perception in a Near-Death Experience."'" *Journal of Near-Death Studies* 28, no. 4 (2010): 193–205.
 34. Strassman, Rick. *DMT: The Spirit Molecule.* Rochester, VT: Park Street Press, 2001.
 35. Tart, Charles T. "Commentary on 'Does Paranormal Perception Occur in Near-Death Experiences?'" *Journal of Near-Death Studies* 25, no. 4 (2007): 251–256.

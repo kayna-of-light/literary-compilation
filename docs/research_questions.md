@@ -2557,6 +2557,18 @@ In *Cosmic Cradle* (2013), do the authors or their informants describe pre-birth
 
 ---
 
+### [GDR] *The Evidence They Will Not Touch* §5.4 — who, in print, set Shimron et al. 2020 aside for its venue?
+
+**Related Documents**: `data/04_Early_Christian_History/The Evidence They Will Not Touch_ Twenty-Six Datapoints, Six Evidence Types, and the Methodological Disgrace of Historical Jesus Scholarship.md` (§1, §5.4 Steps 1–2)
+
+**Context**: The document's "circular rejection pattern" (§5.4) says scholars dismiss the Talpiot geochemistry because it appeared in an open-access SCIRP journal (*Archaeological Discovery* 8.1, 2020). The document also said the study went to SCIRP "because prestige journals would not review it"; no record of a submission history was found (searched 2026-12-09: two web searches, Tabor's 2019 *Bible and Interpretation* post and Kilty's comments under it, the paper itself), so that clause was removed and Step 1 now rests on what is documented — the 2015 findings were faulted for lacking peer review (Witherington, *The Bible and Culture*, 5 April 2015), and the study appeared in 2020 in an open-access journal. The remaining claim — that the study is dismissed *for its venue* — still names no one.
+
+**Research Question**: Identify published or posted statements (2020–2026) by scholars that discount Shimron et al. 2020 by reference to its journal or publisher (SCIRP, "open access", "predatory", "not a real journal"), with author, date, venue and the exact words. Also: did Shimron or his co-authors ever state where the paper was first submitted?
+
+**Status**: Open
+
+---
+
 ## AGENT HANDOFF RECOMMENDATIONS
 
 ### @source-tracer

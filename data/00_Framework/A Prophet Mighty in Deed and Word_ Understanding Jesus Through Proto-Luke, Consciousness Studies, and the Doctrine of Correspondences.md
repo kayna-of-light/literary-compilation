@@ -315,7 +315,7 @@ Against both strategies, the Proto-Luke Jesus is unsparing:
 - "Sell all that you have and give to the poor." — *You do the work.*
 - "The kingdom of God is within you." — *The problem and the solution are inside.*
 - "Why do you not judge for yourselves what is right?" — *You have the capacity. Use it.*
-- "Not everyone who says Lord, Lord..." — *Passive faith is not enough.*
+- "Why do you call me 'Lord, Lord,' and not do what I tell you?" — *Passive faith is not enough.*
 
 This Jesus is intolerable to the self. He puts everything back on the person. No externalization. No helplessness. No passive rescue. The kingdom is within. The work is yours. The transformation costs everything.
 

@@ -84,7 +84,7 @@ The suppression of the Jamesian movement was not confined to theological censors
 
 ## **The Confrontation with Pope Sylvester I (318 CE)**
 
-The historical record details a critical, final confrontation between the institutional Catholic Church and the biological heirs of the Jesus movement. In 318 CE, the leaders of the Desposyni traveled to Rome for an audience with Pope Sylvester I.10 Speaking explicitly on behalf of the bloodline of Jesus, the Desposyni presented three uncompromising demands to the Roman pontiff:
+Malachi Martin's *The Decline and Fall of the Roman Church* (1981) tells of a critical, final confrontation between the institutional Catholic Church and the biological heirs of the Jesus movement; he names no ancient source and writes that the interview "was not, so far as we know, recorded." In his account, in 318 CE, the leaders of the Desposyni traveled to Rome for an audience with Pope Sylvester I.10 Speaking explicitly on behalf of the bloodline of Jesus, the Desposyni presented three uncompromising demands to the Roman pontiff:
 
 1. That the Roman papacy officially recognize the dynastic bloodline of Jesus as the legitimate, supreme leadership of the Christian church.  
 2. That the city of Jerusalem be formally reinstated as the "mother church," and that the practice of sending financial tithes and support to Jerusalem be immediately resumed.  
@@ -92,7 +92,7 @@ The historical record details a critical, final confrontation between the instit
 
 Furthermore, these Jewish-Christian leaders demanded a return to the observance of the Mosaic Law, including the Sabbath and the biblical festival system.39 Pope Sylvester categorically rejected all demands. He decreed that the mother church was now irrevocably established in Rome and demanded that the Desposyni submit absolutely to the authority of the Greek bishops.39
 
-This 318 CE meeting constitutes the final recorded diplomatic dialogue between the institutional church and the biological descendants of Jesus. Following this rejection, the Desposyni, alongside the Ebionites and Nazarenes, were pushed entirely to the margins of the empire. Over the subsequent centuries (from the 4th through the 7th centuries), Byzantine emperors enacted increasingly draconian anti-heresy and anti-pagan laws, utilizing the state apparatus to aggressively persecute these Torah-observant communities until they were effectively erased from the Western historical landscape.40
+In Martin's telling, this 318 CE meeting was "the last known discussion" between the institutional church and the biological descendants of Jesus. Following this rejection, the Desposyni, alongside the Ebionites and Nazarenes, were pushed entirely to the margins of the empire. Over the subsequent centuries (from the 4th through the 7th centuries), Byzantine emperors enacted increasingly draconian anti-heresy and anti-pagan laws, utilizing the state apparatus to aggressively persecute these Torah-observant communities until they were effectively erased from the Western historical landscape.40
 
 ## **The Philological Deconstruction of Female Dynastic Authority: Mariamene e Mara**
 
@@ -260,3 +260,4 @@ A comprehensive historiographical and sociological mapping of the "Evidence-Then
 59. Feuerverger, Andrey. "The Tomb Next Door: An Update to 'Statistical Analysis of an Archeological Find.'" *Annals of Applied Statistics* 7, no. 4 (2013): 2081–2105. https://doi.org/10.1214/13-AOAS677.
 60. Feuerverger, Andrey. "Dear Statistical Colleagues." Version of 4 March 2007. University of Toronto, Department of Statistics. http://fisher.utstat.toronto.edu/andrey/OfficeHrs.txt. Archived at https://web.archive.org/web/20070307095421/http://fisher.utstat.toronto.edu/andrey/OfficeHrs.txt.
 61. Shanks, Hershel. "Verdict: Not Guilty." *Bible History Daily*, Biblical Archaeology Society, 14 March 2012. https://www.biblicalarchaeology.org/daily/news/verdict-not-guilty/.
+62. Martin, Malachi. *The Decline and Fall of the Roman Church*. New York: G. P. Putnam's Sons, 1981.

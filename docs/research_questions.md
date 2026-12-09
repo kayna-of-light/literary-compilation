@@ -2569,6 +2569,30 @@ In *Cosmic Cradle* (2013), do the authors or their informants describe pre-birth
 
 ---
 
+### [GDR] *The Carriers of Living Water* §2.2 — does the New Marcionite Paradigm argue from editorial fatigue in canonical Luke?
+
+**Related Documents**: `data/00_Master_Theses/The Carriers of Living Water_ A Forensic Reconstruction of the Jesus Movement from the Jamesian Community to the Three Surviving Witnesses.md` (§2.2); `data/04_Early_Christian_History/The Mistress Who Became a Sister_ A Forensic Deconstruction of the Martha-Mary Pericope and the Recovery of Mariamene Marta.md`
+
+**Context**: §2.2 says that "editorial fatigue analysis … consistently shows canonical Luke exhibiting fatigue when diverging from the Marcionite text, not the reverse", as part of the case made by Klinghardt (2021), BeDuhn (2013) and Vinzent (2014). No source is given. The library's own Proto-Luke drafts state the argument the other way round — the *absence* of editorial fatigue in the Marcionite witnesses shows the shorter text is not a mutilated Luke. Klinghardt's English edition (Peeters, 2021) is not in the author's Drive and was not reachable from the session.
+
+**Research Question**: Which of Klinghardt, BeDuhn or Vinzent argues from editorial fatigue, in which direction, and on which passages (author, volume, page)? Is "canonical Luke exhibits fatigue where it diverges from the Marcionite text" their claim, or a restatement of "the Marcionite text shows no fatigue"?
+
+**Status**: Open (requested from the author: Klinghardt 2021, vol. 1, the method chapter)
+
+---
+
+### [GDR] *The Mistress Who Became a Sister* §7 — the CMC "Greek index" and the apostrophes on non-Greek names
+
+**Related Documents**: `data/04_Early_Christian_History/The Mistress Who Became a Sister_ A Forensic Deconstruction of the Martha-Mary Pericope and the Recovery of Mariamene Marta.md` (§§3, 7.1–7.2)
+
+**Context**: The document credits Cameron and Dewey's edition (1979) with a Greek index that lists Μάρθα as a "proper name" at CMC 92, and says the codex scribes mark "names with apparent non-Greek endings" with apostrophes. Cameron and Dewey's introduction, sigla and text of pp. 1–99 were read in full on 2026-12-10: the edition has no index (it announces an *Index Verborum* for the later critical edition), and neither statement is in it. Its quotations "translated in Egypt from East Aramaic into Greek around the middle of the fourth century" and the editors' confession of "limited, collective reading knowledge of Syriac and Aramaic" were not in it either and have been replaced by what the edition says.
+
+**Research Question**: Do Koenen and Römer, *Der Kölner Mani-Kodex* (1988), or Henrichs and Koenen's *ZPE* edition (1975, 1978, 1981–82) contain the index entry and the apostrophe convention the document describes? Give the edition, page and the wording.
+
+**Status**: Open
+
+---
+
 ## AGENT HANDOFF RECOMMENDATIONS
 
 ### @source-tracer

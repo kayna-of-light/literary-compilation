@@ -149,7 +149,7 @@ In the final analysis, James the Just stands as the bridge between the Old Coven
 | **The Just (*Ha-Tzadik*)** | Hegesippus, Gospel of Thomas 12 | Denotes perfect adherence to the Law; a title of a "Pillar" of the world. |
 | **Oblias (Bulwark)** | Hegesippus (from people) | Protector of the People; intercessor whose prayers hold back wrath. |
 | **Brother of the Lord** | Paul, Josephus, Gospels | Defines his authority via dynastic kinship (*Desposyni*). |
-| **Bishop of Bishops** | Pseudo-Clementines (*Ep. Clem.* 1) | Supreme authority over the entire church (including Peter). |
+| **Bishop of Bishops** | Pseudo-Clementines (*Ep. Clem.*, title) | Supreme authority over the entire church (including Peter). |
 | **Camel Knees** | Hegesippus | Symbol of his ceaseless intercessory prayer in the Temple. |
 | **Opposition High Priest** | Epiphanius (wearing *petalon*, *Pan.* 29.4) | Rival to the Sadducean priesthood; legitimate spiritual leader. |
 

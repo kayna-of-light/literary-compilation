@@ -86,7 +86,7 @@ One of the most profound contradictions is the portrayal of Paul's Jewish observ
 
 In **Acts 21:20-26**, James confronts Paul with rumors that he teaches Jews to "forsake Moses." To disprove this, James commands Paul to sponsor four men taking a Nazarite vow and to purify himself in the Temple. Acts portrays Paul as meekly complying, paying for their sacrifices (which involved *animal sacrifice* for sin), and entering the Temple to prove he "walks orderly and keeps the law."
 
-It is historically implausible that the Paul who wrote **Galatians**—declaring that "if you accept circumcision, Christ will be of no advantage to you" (Gal 5:2) and that the Law is a "curse" (Gal 3:13)—would participate in a Temple ritual involving animal sacrifice to prove his Torah observance.18 This "Lukan Paul" is a devout, Law-abiding Pharisee who never truly breaks with Judaism. This creates a "safe" Paul for Jewish-Christian readers but obliterates the radical soteriology of the historical Paul.
+It is historically implausible that the Paul who wrote **Galatians**—declaring that "if you accept circumcision, Christ will be of no advantage to you" (Gal 5:2) and that Christ redeemed his followers from "the curse of the law" (Gal 3:13)—would participate in a Temple ritual involving animal sacrifice to prove his Torah observance.18 This "Lukan Paul" is a devout, Law-abiding Pharisee who never truly breaks with Judaism. This creates a "safe" Paul for Jewish-Christian readers but obliterates the radical soteriology of the historical Paul.
 
 ### **3.3 The "Bridge-Man" Peter and Structural Parallelism**
 

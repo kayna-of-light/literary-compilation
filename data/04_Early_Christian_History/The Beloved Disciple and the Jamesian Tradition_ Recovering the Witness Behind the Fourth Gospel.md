@@ -264,7 +264,7 @@ The identification of the BD with James has implications that extend beyond Gosp
 - **66-70 CE**: First Jewish Revolt. The Jerusalem community reportedly flees to Pella in the Transjordan before the siege (Eusebius, *HE* 3.5.3).
 - **c. 81-96 CE**: Domitian commands "that the descendants of David should be slain" (Eusebius, *HE* 3.19). Jude's grandchildren (Jude was Jesus's brother) are brought before the emperor. They admitted their Davidic lineage but showed their **calloused hands**, proving they were simple farmers. They owned only 39 plethra of land (approximately 9-10 acres), valued at 9,000 denarii, which they worked themselves to pay taxes. They testified that Christ's kingdom was "not a temporal nor an earthly kingdom, but a heavenly and angelic one, which would appear at the end of the world." Domitian, "despising them as of no account," let them go (Eusebius, *HE* 3.19-20). The scene is definitive: these are not political pretenders playing a strategic game. They are exactly what they say they are — farmers who understand that the Kingdom their grandfather announced operates at a different degree than the one Domitian governs.
 - **c. 107 CE**: Simeon son of Clopas martyred under Trajan, at age 120 according to tradition (Eusebius, *HE* 3.32).
-- **318 CE**: A delegation of Desposyni appears before Pope Sylvester I demanding restoration of their rights: appointment of bishops from the family line and financial support from church revenues. Sylvester refuses. The Desposyni disappear from the historical record (the account is Malachi Martin's, *The Decline and Fall of the Roman Church*, 1981; it names no ancient source).
+- **318 CE (unattested)**: A modern story, first told by Malachi Martin (*The Decline and Fall of the Roman Church*, 1981) with no ancient source, has a delegation of Desposyni appear before Pope Sylvester I demanding the appointment of bishops from the family line and financial support from church revenues, and Sylvester refuse. It is not part of the historical record, from which the family has already disappeared after the third century.
 
 ### 7.2 The Pattern
 
@@ -275,7 +275,7 @@ The consistent pattern is striking:
 - They were persecuted by those who perceived them as political threats
 - They were eventually suppressed by the institutional church that claimed to represent their brother
 
-The Desposyni before Domitian — "his kingdom is not of this world" — sound exactly like the Johannine community. The 318 CE delegation before Sylvester — asking for their legitimate place in the church their family founded — sounds like the Beloved Disciple showing his credentials. In both cases, the natural institution cannot perceive them as anything other than a power claim. And in both cases, the family is not making a power claim. They are simply stating what is true.
+The Desposyni before Domitian — "his kingdom is not of this world" — sound exactly like the Johannine community. Even the modern, unattested story of a 318 CE delegation before Sylvester — asking for their legitimate place in the church their family founded — is told in the same shape as the Beloved Disciple showing his credentials. In both cases, the natural institution cannot perceive them as anything other than a power claim. And in both cases, the family is not making a power claim. They are simply stating what is true.
 
 ---
 

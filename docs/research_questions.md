@@ -2569,6 +2569,30 @@ In *Cosmic Cradle* (2013), do the authors or their informants describe pre-birth
 
 ---
 
+### [GDR] *The Mistress Who Became a Sister* §7 — the apostrophes on non-Greek names in the Cologne Mani Codex
+
+**Related Documents**: `data/04_Early_Christian_History/The Mistress Who Became a Sister_ A Forensic Deconstruction of the Martha-Mary Pericope and the Recovery of Mariamene Marta.md` (§7.1, "Third")
+
+**Context**: The document says the codex scribes mark "names with apparent non-Greek endings" with apostrophes. Cameron and Dewey (1979), read in full on 2026-12-10, do not say so; their edition has no index and no such sigla note. The "Greek index" and the editors' "confession" claims in the same section were settled the same night (removed or restated). The editio princeps (Henrichs & Koenen, *ZPE* 5, 19, 32, 44, 48) is not served by the Cologne ZPE archive (403/503 for those volumes); Koenen & Römer, *Der Kölner Mani-Kodex* (1988) is not online.
+
+**Research Question**: Does the CMC's scribe mark non-Greek names with an apostrophe (apostrophus), and is that described in Henrichs & Koenen or Koenen & Römer? Give the edition, page and the wording.
+
+**Status**: Open
+---
+
+### [GDR] Where did Malachi Martin get the 318 Desposyni delegation to Pope Sylvester?
+
+**Priority**: MEDIUM
+**Related Documents**: `data/04_Early_Christian_History/Truth Does Not Force Its Way_ The Desposyni Between Perception and Providence.md` (§§4.3, 7.3, 8.2); `data/04_Early_Christian_History/The Architectural Suppression of the Jamesian Movement and the Engineering of Orthodox Christianity.md`; `data/04_Early_Christian_History/The Beloved Disciple and the Jamesian Tradition_ Recovering the Witness Behind the Fourth Gospel.md`; formerly `data/00_Master_Theses/The Carriers of Living Water…` (§8.1, removed)
+
+**Context**: Several library documents told of a delegation of Jesus's relatives (the *Desposyni*), led by one Joses, that sailed to Ostia in 318, was received by Bishop Sylvester at the Lateran, asked for Desposyni bishops in Jerusalem, Antioch, Ephesus and Alexandria and for the resumption of payments to the Jerusalem church, and was refused. The library variously credited it to the Liber Pontificalis, to "the early church historian Malchi as cited by Eutychius", and to Julius Africanus via Eusebius; none of these holds. Traced on 2026-12-10: the earliest teller found is Malachi Martin, *The Decline and Fall of the Roman Church* (New York: Putnam, 1981; London: Secker & Warburg, 1982), pp. 43–44, read in full — the book has no notes, names no source, and says "The vital interview was not, so far as we know, recorded." Laurence Gardner, *Bloodline of the Holy Grail* (1996), pp. 158–159, retells it and cites Martin; the web and Gemini copy Gardner. Richard Bauckham, *Jude and the Relatives of Jesus in the Early Church* (1990), the standard study, carries the family's attestations to Conon (c. 250) and does not mention it. An archive.org full-text search on "desposyni" with Silvester/Sylvester finds only Martin and books that copy him. "Malchi" in one library document looks like Martin's first name garbled into an ancient author. Until a source turns up, the library treats the story as an unattested modern claim, not as a fact.
+
+**Research Question**: Does any source earlier than Martin (1981) — ancient, medieval (e.g. the *Actus Silvestri*, Eutychius's *Annales*, Michael the Syrian, Bar Hebraeus, Syriac or Arabic chronicles), early-modern or modern — record a meeting between relatives of Jesus and Sylvester, or Jewish-Christian requests to Rome of this kind? Did Martin ever name a source for it — in his other books (e.g. *Jesus Now*, 1973; *The Final Conclave*, 1978), interviews, or his papers — or claim it from an unpublished archive? Report author, work, date, passage, and whether the details (318, Ostia, Joses, the four sees, the payments) match.
+
+**Status**: Open
+
+---
+
 ## AGENT HANDOFF RECOMMENDATIONS
 
 ### @source-tracer

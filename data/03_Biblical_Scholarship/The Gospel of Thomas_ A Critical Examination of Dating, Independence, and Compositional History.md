@@ -6,7 +6,7 @@ The discovery of the *Gospel of Thomas* (NHC II,2) in December 1945 was a waters
 
 The emergence of *Thomas* vindicated the nineteenth-century hypothesis of the "Q" source (*Quelle*), proving that early Christians did indeed compose and circulate "sayings gospels" distinct from the narrative biographical genre that eventually dominated the canon. However, the initial euphoria of discovery soon gave way to a protracted and often polarized scholarly conflict regarding the text's date, provenance, and relationship to the canonical traditions. This conflict has broadly bifurcated the academy into two "camps": the "Early Camp" (often associated with North American scholarship, particularly the Claremont School and the Jesus Seminar), which views *Thomas* as an independent, first-century witness potentially predating the Synoptics; and the "Late Camp" (often associated with British and European scholarship), which regards *Thomas* as a second-century derivative text dependent on the canonical Gospels and the *Diatessaron*.
 
-This report provides an exhaustive analysis of the *Gospel of Thomas*, synthesizing historical-critical scholarship, philological evidence, and recent compositional theories. It examines the "Rolling Corpus" model proposed by April DeConick, the evidence for Lukan redactional vocabulary identified by Simon Gathercole, and the structural parallels with the "Proto-Luke" hypothesis. Furthermore, it integrates specific insights regarding the architectural sequence of 26 sayings shared between *Thomas* and the Lukan Travel Narrative, shedding light on the "Jamesian" or Jerusalemite trajectory of early Christianity.
+This report provides an exhaustive analysis of the *Gospel of Thomas*, synthesizing historical-critical scholarship, philological evidence, and recent compositional theories. It examines the "Rolling Corpus" model proposed by April DeConick, the evidence for Lukan redactional vocabulary identified by Simon Gathercole, and the structural parallels with the "Proto-Luke" hypothesis. Furthermore, it examines the sayings material shared between *Thomas* and the Lukan Travel Narrative, shedding light on the "Jamesian" or Jerusalemite trajectory of early Christianity.
 
 **2\. Textual Witnesses and the Material Reality**
 
@@ -120,9 +120,9 @@ The binary debate between "Early/Independent" and "Late/Dependent" has increasin
 
 DeConick proposes that *Thomas* functions like the biblical book of *Proverbs* or the *Community Rule* at Qumran. It began as a small "kernel" of sayings and grew over time as the community ("The Thomasine Community") faced new theological crises. Scribes and elders added new sayings ("accretions") to update the "Living Jesus" for their present moment. This explains why the text contains both primitive, first-century apocalyptic sayings *and* later, second-century Gnostic/Encratite sayings.
 
-### **5.2 The Kernel (c. 50 CE): The Five Speeches**
+### **5.2 The Kernel (before 50 CE): The Five Speeches**
 
-DeConick reconstructs the "Kernel" of *Thomas* as a collection of sayings originating from the Jerusalem mission of the primitive church, roughly **50 CE**. Contrary to the view that *Thomas* is "Gnostic," the Kernel is thoroughly **Apocalyptic**. DeConick identifies five thematic "speeches" within this Kernel, structured to aid oral retention and missionary preaching:
+DeConick reconstructs the "Kernel" of *Thomas* as a collection of sayings originating from the Jerusalem mission of the primitive church **before 50 CE** (30–50 CE); the earliest accretion, Logion 12 on the leadership of James, followed between 50 and 60 CE (DeConick 2006, 8, 13). Contrary to the view that *Thomas* is "Gnostic," the Kernel is thoroughly **Apocalyptic**. DeConick identifies five thematic "speeches" within this Kernel, structured to aid oral retention and missionary preaching:
 
 | Speech | Theme | Logia (Approximate Cluster) | Content Focus |
 | :---- | :---- | :---- | :---- |
@@ -143,7 +143,7 @@ As the first century wore on and the apocalypse failed to materialize (the "Cris
 
 This model effectively synthesizes the evidence: *Thomas* is **both** early/independent (in its Kernel) **and** late/dependent (in its Accretions).
 
-**6\. The "Proto-Luke" Connection and the 26 Sayings Architecture**
+**6\. The "Proto-Luke" Connection**
 
 A highly specific and advanced area of research links the structure of *Thomas* to the "Proto-Luke" hypothesis. This connection suggests that the structural "spine" of *Thomas* shares a common architectural template with the non-Markan portions of Luke.
 
@@ -154,13 +154,13 @@ First proposed by B.H. Streeter, the Proto-Luke hypothesis posits that the Gospe
 * **The Jamesian/Ebionite Character:** This Proto-Lukan source is often associated with the Jerusalem Church (James the Just). It is characterized by "Poverty Theology" (e.g., "Woe to you who are rich," Luke 6:24), a rejection of the Temple cult, and a "pneumatic" rather than "physicalist" resurrection theology.  
 * **The Travel Narrative (Luke 9:51–19:27):** This section, also known as the "Central Section," is the heart of Proto-Luke. It depicts Jesus's journey to Jerusalem as a didactic procession teaching the "Way".
 
-### **6.2 The "26 Sayings" Sequence**
+### **6.2 Thomas and the Lukan Sayings Material**
 
-Recent analysis identified in the provided research material points to a "Gospel of Thomas sequence" consisting of **26 specific sayings** that structurally mirrors the architecture of the Proto-Lukan Travel Narrative.
+Every Thomas saying with a parallel in Q belongs to DeConick's Kernel — over half the sayings of the Gospel (DeConick 2006, 7–8). Much of that shared material stands in Luke's sermon and travel narrative, the non-Markan core of Proto-Luke.
 
-* **The Structural Parallel:** The sequence of sayings in *Thomas*—specifically a cluster within the range of Logia 31–65 (overlapping with DeConick’s Speeches 3 and 4)—follows a specific catechetical order found in Luke 9–19. This order moves from **Ethical Foundationalism** (poverty/renunciation) to **Spiritual Enlightenment**.  
+* **The Shared Material:** The sayings *Thomas* shares with the Lukan material cluster within the range of Logia 31–65 (overlapping with DeConick’s Speeches 3 and 4), and their themes run from poverty and renunciation to spiritual enlightenment.  
 * **Thomas 26:** The saying regarding the "speck in your brother's eye" (Thomas 26 / Luke 6:41-42) serves as a diagnostic anchor in this sequence. Its placement in *Thomas* aligns with the ethical instruction block found in the Proto-Lukan "Sermon on the Plain" material, which informs the Travel Narrative's theology.  
-* **Implications:** This structural link suggests that *Thomas* and *Proto-Luke* drew from a common "Jamesian" sayings collection or oral template—a "Word and Deed" pedagogical system used in the Syrian/Palestinian mission. It supports the view that the *Thomas* Kernel is not "Gnostic" but rooted in the ethical rigorism of the early Jerusalem church, parallel to the *Epistle of James*.
+* **Implications:** This shared material suggests that *Thomas* and *Proto-Luke* drew from a common "Jamesian" sayings collection or oral template—a "Word and Deed" pedagogical system used in the Syrian/Palestinian mission. It supports the view that the *Thomas* Kernel is not "Gnostic" but rooted in the ethical rigorism of the early Jerusalem church, parallel to the *Epistle of James*.
 
 **7\. Is Thomas Genuinely "Gnostic"?**
 

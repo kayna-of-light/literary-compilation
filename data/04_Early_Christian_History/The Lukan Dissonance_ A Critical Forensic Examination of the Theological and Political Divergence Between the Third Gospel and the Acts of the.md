@@ -44,7 +44,7 @@ While Luke is traditionally viewed as a Gentile writing for Gentiles, his Gospel
 
 **The Observant Jesus:** The infancy narratives (Luke 1-2) depict a family strictly observant of the Torah. Jesus is circumcised on the eighth day, and his parents offer the sacrifice of the poor (turtledoves) for Mary's purification "according to the Law of the Lord" (Luke 2:22-24). This emphasis on *Torah-observance* contradicts the Marcionite rejection of the "Creator's Law" and aligns with the Jamesian insistence that faith must be perfected by works (James 2:22).12
 
-**The Validity of the Law:** In Luke 16:17, immediately following a teaching on money, Jesus asserts, "It is easier for heaven and earth to pass away than for one stroke of a letter of the Law to fail." This high view of the Law's durability stands in tension with the Pauline "end of the law" (Rom 10:4) but sits comfortably within the Jacobite theology of the "perfect law of liberty" (James 1:25).14
+**The Validity of the Law:** In Luke 16:17, immediately following a teaching on money, Jesus asserts, "It is easier for heaven and earth to pass away than for one stroke of a letter in the law to be dropped" (NRSV). This high view of the Law's durability stands in tension with the Pauline "end of the law" (Rom 10:4) but sits comfortably within the Jacobite theology of the "perfect law of liberty" (James 1:25).14
 
 ### **2.4 Comparison of Ethical Themes: Luke vs. James**
 

@@ -2051,21 +2051,38 @@ Identify the publication behind each figure and cite it; if none states it, the 
 
 ---
 
+## Resolved 2026-12-10 (nightly source audit, author follow-up)
+
+### [GDR] *The Carriers of Living Water* §2.2 — does the New Marcionite Paradigm argue from editorial fatigue in canonical Luke?
+
+**Related Documents**: `data/00_Master_Theses/The Carriers of Living Water_ A Forensic Reconstruction of the Jesus Movement from the Jamesian Community to the Three Surviving Witnesses.md` (§2.2); `data/04_Early_Christian_History/The Mistress Who Became a Sister_ A Forensic Deconstruction of the Martha-Mary Pericope and the Recovery of Mariamene Marta.md`
+
+**Context**: §2.2 says that "editorial fatigue analysis … consistently shows canonical Luke exhibiting fatigue when diverging from the Marcionite text, not the reverse", as part of the case made by Klinghardt (2021), BeDuhn (2013) and Vinzent (2014). No source is given. The library's own Proto-Luke drafts state the argument the other way round — the *absence* of editorial fatigue in the Marcionite witnesses shows the shorter text is not a mutilated Luke. Klinghardt's English edition (Peeters, 2021) is not in the author's Drive and was not reachable from the session.
+
+**Research Question**: Which of Klinghardt, BeDuhn or Vinzent argues from editorial fatigue, in which direction, and on which passages (author, volume, page)? Is "canonical Luke exhibits fatigue where it diverges from the Marcionite text" their claim, or a restatement of "the Marcionite text shows no fatigue"?
+
+**Status**: ✅ RESOLVED (2026-12-10)
+
+**Resolution**: Traced the library's sentence to its source. *The Jamesian Protograph* (both Gemini reports) cites it to marker 15, "Tricky NT Textual Issues — Conclusions" (sites.google.com/site/inglisonmarcion), a self-published site by an independent writer ("This site grew out of … my attempt to write a book"). That page quotes Goodacre's definition of editorial fatigue and argues the **opposite** case: if Marcion had cut Luke, about two-thirds of his omissions would fall in Luke 1–4, a pattern "small errors of detail cannot begin to describe" — so it is not Marcion's fatigue. No statement that "canonical Luke exhibits fatigue when diverging from the Marcionite text" was found in Klinghardt (reviewed by Almanzar, *RBECS* 2022: his case is the editorial direction *Ev → Luke, "elementary for my entire analysis"), Smith (*ZAC* 2017) or Hays (*ZNW* 2008, abstract). The one documented seam is **Luke 4:23**: the canonical order puts Nazareth before Capernaum, yet Nazareth speaks of the Capernaum ministry; Tertullian's Marcionite text has Capernaum first (*Marc.* 4.7, then 4.8). Corrected in *Carriers* §2.2, *Mistress* (×2), *No Original Exists* (×4), both *Jamesian Protograph* reports, *Dancing with Fire*, *Asking the Skin* (×3), *The Bridge That Became the Path*: the generalized "editorial fatigue analysis consistently shows…" narrowed to the Luke 4:23 seam. Klinghardt no longer needed from the author for this.
+
+---
+
+
 ## Statistics
 
 | Category | Count |
 |----------|-------|
-| **Total Resolved** | 52 |
+| **Total Resolved** | 53 |
 | **NDE Domain** | 14 |
 | **BIBL Domain** | 6 |
 | **SWED Domain** | 3 |
 | **CROSS Domain** | 1 |
 | **EARLY Domain** | 2 |
 | **GNOS Domain** | 2 |
-| **GDR Domain** | 20 |
+| **GDR Domain** | 21 |
 | **Critical Priority** | 3 |
 | **High Priority** | 16 |
 | **Medium Priority** | 24 |
 | **Low Priority** | 9 |
 
-**Last Updated**: 2026-12-01
+**Last Updated**: 2026-12-10

@@ -2095,9 +2095,9 @@ Three outcomes must be kept strictly apart, since they are routinely conflated: 
 
 | Category | Count |
 |----------|-------|
-| **Total Open** | 56 |
+| **Total Open** | 57 |
 | **NDE Domain** | 9 |
-| **GDR Domain** | 12 |
+| **GDR Domain** | 13 |
 | **CROSS Domain** | 10 |
 | **EARLY Domain** | 6 |
 | **MYTH Domain** | 6 |
@@ -2576,6 +2576,19 @@ In *Cosmic Cradle* (2013), do the authors or their informants describe pre-birth
 **Context**: The document says the codex scribes mark "names with apparent non-Greek endings" with apostrophes. Cameron and Dewey (1979), read in full on 2026-12-10, do not say so; their edition has no index and no such sigla note. The "Greek index" and the editors' "confession" claims in the same section were settled the same night (removed or restated). The editio princeps (Henrichs & Koenen, *ZPE* 5, 19, 32, 44, 48) is not served by the Cologne ZPE archive (403/503 for those volumes); Koenen & Römer, *Der Kölner Mani-Kodex* (1988) is not online.
 
 **Research Question**: Does the CMC's scribe mark non-Greek names with an apostrophe (apostrophus), and is that described in Henrichs & Koenen or Koenen & Römer? Give the edition, page and the wording.
+
+**Update 2026-12-12**: Cameron and Dewey's Greek prints the names without apostrophes (Αδαμ, Σηθηλ, p. 38; Μάρθας, p. 74). The quoted phrase "names with apparent non-Greek endings" is in none of the texts read. Left unedited in §§1 and 7.1 pending the diplomatic text (Koenen & Römer 1985, *Abbildungen und diplomatischer Text*, PTA 35) — requested from the author. Note for whoever settles it: an apostrophe after a foreign name would be the copyist's mark in a late-4th/5th-century copy, not the translator's, so it could not by itself show translator competence.
+
+**Status**: Open
+---
+
+### [GDR] *The Mistress Who Became a Sister* §6.2 — what Pfann 2006 actually argues
+
+**Related Documents**: `data/04_Early_Christian_History/The Mistress Who Became a Sister_ A Forensic Deconstruction of the Martha-Mary Pericope and the Recovery of Mariamene Marta.md` (§6.2, "First" and "Second")
+
+**Context**: The document says Pfann read ΜΑΡΙΑΜΗ by one hand and ΚΑΙ ΜΑΡΑ by a second, reading ΚΑΙ "where other epigraphers read Η", and answers that the letter-form variation "does not exceed the normal range of intra-inscription variation in the ossuary corpus" (no source). Feuerverger 2008 (arXiv p. 4) describes the alternative reading differently: the stroke between the names taken as "only a scratch mark". Pfann, *NEA* 69.3–4 (2006): 130–131 (doi 10.1086/NEA25067664) is on JSTOR only; his longer online version (uhl.ac/MariameAndMartha/, archived 2012) is behind web.archive.org, which the session cannot reach (egress block, curl and WebFetch). Requested from the author.
+
+**Research Question**: What does Pfann 2006 read, letter by letter, and on what palaeographic grounds (one hand or two; ΚΑΙ, Η or a scratch)? Is there a published study of intra-inscription letter-form variation on ossuaries that supports or contradicts the document's reply?
 
 **Status**: Open
 ---

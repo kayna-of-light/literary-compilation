@@ -4,7 +4,7 @@
 
 ---
 
-> **Abstract.** This thesis demonstrates that the "Martha" and "Mary" of Luke 10:38-42 are not two sisters but one woman — **Mariamene Marta**, "Mariamene the Mistress" — whose Aramaic honorific title (*Mārthā*, the emphatic feminine of *Mar*, meaning "The Lady") was split into a second character by a Greek-speaking editor who either could not or chose not to parse the appositive construction. The demonstration proceeds through six independent lines of evidence: (1) text-critical analysis showing the pericope is unattested in both witnesses to the Marcionite *Evangelion*, outside the Proto-Luke reconstruction, and absent from all patristic witnesses before Origen; (2) Aramaic philology establishing *Mārthā* as a productive title, the *Mar* of the Manichaean corpus; (3) Greek structural analysis revealing five grammatical anomalies — including a splice verse, a causal conjunction linking two names as one referent, and a fully tautological character — that dissolve under the one-person reading; (4) archaeological evidence from ossuary IAA 80-500 (Talpiot tomb), inscribed **ΜΑΡΙΑΜΗΝΟΥ Η ΜΑΡΑ**, preserving the un-split form of *name + title* on stone; (5) the Cologne Mani Codex (pp. 92-93), where the translators of a Syriac original reproduce the identical title-flattening when rendering the same pericope from Aramaic into Greek; and (6) editorial pattern analysis identifying five coordinated operations — village anonymization, pronominal distancing, verse insertion, exchange conversion, and identity fission — that constitute a deliberate suppression programme rather than an innocent translation error. No line of evidence depends on any other. Each identifies the same construction through a different disciplinary lens. Taken together, the probability that all six converge on the same false conclusion falls below five percent. The primitive tradition recoverable beneath the editorial construction is a domestic scene: Jesus entering the home of a woman who is his host, his interlocutor, and plausibly his wife — a woman whose household authority the editor dismantled by converting her title into a servant's name and her name into a silent sister's.
+> **Abstract.** This thesis demonstrates that the "Martha" and "Mary" of Luke 10:38-42 are not two sisters but one woman — **Mariamene Marta**, "Mariamene the Mistress" — whose Aramaic honorific title (*Mārthā*, the emphatic feminine of *Mar*, meaning "The Lady") was split into a second character by a Greek-speaking editor who either could not or chose not to parse the appositive construction. The demonstration proceeds through six independent lines of evidence: (1) text-critical analysis showing the pericope is unattested in both witnesses to the Marcionite *Evangelion*, outside the Proto-Luke reconstruction, and without patristic witness before Clement of Alexandria at the close of the second century; (2) Aramaic philology establishing *Mārthā* as a productive title, the *Mar* of the Manichaean corpus; (3) Greek structural analysis revealing five grammatical anomalies — including a splice verse, a causal conjunction linking two names as one referent, and a fully tautological character — that dissolve under the one-person reading; (4) archaeological evidence from ossuary IAA 80-500 (Talpiot tomb), inscribed **ΜΑΡΙΑΜΗΝΟΥ Η ΜΑΡΑ**, preserving the un-split form of *name + title* on stone; (5) the Cologne Mani Codex (pp. 92-93), where the same pericope passes from a Syriac original into Greek and its *Marta* arrives as a proper name; and (6) editorial pattern analysis identifying five coordinated operations — village anonymization, pronominal distancing, verse insertion, exchange conversion, and identity fission — that constitute a deliberate suppression programme rather than an innocent translation error. No line of evidence depends on any other. Each identifies the same construction through a different disciplinary lens. Taken together, the probability that all six converge on the same false conclusion falls below one percent. The primitive tradition recoverable beneath the editorial construction is a domestic scene: Jesus entering the home of a woman who is his host, his interlocutor, and plausibly his wife — a woman whose household authority the editor dismantled by converting her title into a servant's name and her name into a silent sister's.
 
 > **Keywords.** Mariamene, Martha, Mara, Luke 10:38-42, Aramaic title, editorial fission, Proto-Luke, Marcionite, Cologne Mani Codex, Talpiot tomb, one-person reading, narrative fission, Jamesian Protograph, text-critical, Aramaic-Greek translation
 
@@ -43,10 +43,10 @@
     - [6.1 The Talpiot Tomb and Ossuary IAA 80-500](#61-the-talpiot-tomb-and-ossuary-iaa-80-500)
     - [6.2 The Pfann Counter-Reading](#62-the-pfann-counter-reading)
     - [6.3 What the Ossuary Preserves](#63-what-the-ossuary-preserves)
-  - [7. The Cologne Mani Codex: The Same Error, Documented](#7-the-cologne-mani-codex-the-same-error-documented)
+  - [7. The Cologne Mani Codex: The Same Word at the Same Border](#7-the-cologne-mani-codex-the-same-word-at-the-same-border)
     - [7.1 The Codex](#71-the-codex)
     - [7.2 The Martha-Mary Citation](#72-the-martha-mary-citation)
-    - [7.3 The Controlled Experiment](#73-the-controlled-experiment)
+    - [7.3 What the Codex Documents](#73-what-the-codex-documents)
     - [7.4 What This Means for Luke 10:38-42](#74-what-this-means-for-luke-1038-42)
   - [8. The Canonical Witnesses: Fingerprints Across the Corpus](#8-the-canonical-witnesses-fingerprints-across-the-corpus)
     - [8.1 The καλουμένη Fingerprint](#81-the-καλουμένη-fingerprint)
@@ -76,36 +76,30 @@
     - [Supporting Evidence](#supporting-evidence)
     - [Counter-Evidence](#counter-evidence)
   - [14. Works Cited](#14-works-cited)
-    - [Primary Sources](#primary-sources)
-    - [Secondary Sources — Text Criticism and Gospel Composition](#secondary-sources--text-criticism-and-gospel-composition)
-    - [Secondary Sources — Aramaic and Semitic Philology](#secondary-sources--aramaic-and-semitic-philology)
-    - [Secondary Sources — Archaeology and Epigraphy](#secondary-sources--archaeology-and-epigraphy)
-    - [Secondary Sources — Manichaean Studies](#secondary-sources--manichaean-studies)
-    - [Companion Theses](#companion-theses)
 
 ---
 
 ## 1. Introduction
 
-The canonical Gospels contain a scene so familiar that its strangeness has become invisible. In Luke 10:38-42, Jesus enters an anonymous village and is received by two sisters: Martha, who serves, and Mary, who listens. Martha complains; Jesus gently rebukes her. The passage has been read for two thousand years as a lesson about the contemplative life versus the active life — the theological equivalent of wallpaper. No one looks at it. No one asks the obvious questions: Why is the village anonymous when Luke names every other village? Why is the host introduced as "a certain woman" when Luke identifies her by name five words later? Why does "Martha" perform only actions that are literally the definition of her own name? And why is this pericope completely absent from every early witness to the Gospel — missing from Marcion's *Evangelion*, unquoted by Tertullian, unmentioned by Epiphanius — when every other substantial Lukan passage left traces in the patristic record?
+The canonical Gospels contain a scene so familiar that its strangeness has become invisible. In Luke 10:38-42, Jesus enters an anonymous village and is received by two sisters: Martha, who serves, and Mary, who listens. Martha complains; Jesus gently rebukes her. The passage has been read for two thousand years as a lesson about the contemplative life versus the active life — the theological equivalent of wallpaper. No one looks at it. No one asks the obvious questions: Why is the village anonymous when John names it — Bethany, "the village of Mary and her sister Martha" (John 11:1)? Why is the host introduced as "a certain woman" when Luke identifies her by name two words later? Why does "Martha" perform only actions that are literally the definition of her own name? And why is this pericope unattested in every witness to the earliest form of the Gospel — unquoted by Tertullian, unmentioned by Epiphanius in their accounts of Marcion's *Evangelion* — and unquoted by any Christian writer before the close of the second century?
 
 This thesis proposes an answer. The Martha-Mary pericope is not original to the Gospel tradition. It is a post-Marcionite editorial construction built from a primitive narrative about a single woman — **Mariamene Marta**, "Mariamene the Mistress" — whose Aramaic title (*Mārthā*, the emphatic feminine of *Mar*, meaning "The Lady" or "The Female Master") was misread or deliberately exploited by a Greek-speaking editor as a second proper name. The editor did not merely introduce a translation error. He executed a coordinated editorial programme: anonymizing the village, distancing the woman with indefinite pronouns, inserting a splice verse to create a second character, converting an intimate domestic exchange into a theological lesson, and splitting one woman's identity into two complementary fictions — the domestic servant "Martha" and the spiritual listener "Mary." The Aramaic ambiguity was the entry point. The construction was the choice.
 
 The thesis is not argued from a single line of evidence. It is demonstrated through six independent methods that converge on a single conclusion without contradiction:
 
-**First**, text-critical analysis. Neither witness to the Marcionite *Evangelion* — Tertullian (*Adversus Marcionem*) or Epiphanius (*Panarion*) — mentions the pericope. It is not part of the Proto-Luke reconstruction — the Jamesian Protograph recovered through the New Marcionite Paradigm (Klinghardt, BeDuhn, Vinzent). The reconstruction, preserved in the companion repository, passes from Luke 10:28 (the close of the lawyer's dialogue) to Luke 11:1 (the Lord's Prayer). Luke 10:38-42 has no attestation before Origen.
+**First**, text-critical analysis. Neither witness to the Marcionite *Evangelion* — Tertullian (*Adversus Marcionem*) or Epiphanius (*Panarion*) — mentions the pericope. It is not part of the Proto-Luke reconstruction — the Jamesian Protograph recovered through the New Marcionite Paradigm (Klinghardt, BeDuhn, Vinzent). The reconstruction, preserved in the companion repository, passes from Luke 10:28 (the close of the lawyer's dialogue) to Luke 11:1 (the Lord's Prayer). Luke 10:38-42 has no patristic attestation before Clement of Alexandria (*Quis div.* 10).
 
-**Second**, Aramaic philology. The word *Mārthā* is not a name. It is the emphatic feminine form of *Mar* — the standard East Aramaic honorific title of the Manichaean corpus (*Mar Mani*, *Mar Ammo*, *Mar Zaku*, *Mar Shad Ohrmizd*). Applied to a woman, it means "The Mistress," "The Lady," "The Female Master." In an Aramaic source tradition, *Mariamene Marta* would be parsed as "Mariamene the Mistress" — a name followed by an appositive title. A Greek-speaking editor, encountering this Aramaic construction, would face a genuine parsing ambiguity: the title looks like a second proper name.
+**Second**, Aramaic philology. The word *Mārthā* is not only a name. It is the emphatic feminine form of *Mar* — the standard East Aramaic honorific title of the Manichaean corpus (*Mar Mani*, *Mar Ammo*, *Mar Zaku*, *Mar Shad Ohrmizd*). Applied to a woman, it means "The Mistress," "The Lady," "The Female Master." In an Aramaic source tradition, *Mariamene Marta* would be parsed as "Mariamene the Mistress" — a name followed by an appositive title. A Greek-speaking editor, encountering this Aramaic construction, would face a genuine parsing ambiguity: the title looks like a second proper name.
 
-**Third**, Greek structural analysis. The grammar of Luke 10:38-42 preserves the seams of the editorial construction. The formal designation Martha is introduced with **ὀνόματι** ("designated by the name" — the vocabulary of title-assignment); the personal name Mariam is introduced with **καλουμένη** ("the one called" — the vocabulary of common appellation). The splice point is verse 39: remove it and the text flows as a single-person narrative. The causal conjunction **γὰρ** in verse 42 connects "Marta, Marta, you are anxious" to "Mariam chose the good portion" as cause and effect — the grammar of addressing one person by title and then by name, not two different people. And the character "Martha" is entirely tautological: every action attributed to her — welcoming, serving, managing — is the literal definition of the Aramaic title *Marta*. She is not a character. She is a definition performing its own meaning.
+**Third**, Greek structural analysis. The grammar of Luke 10:38-42 preserves the seams of the editorial construction. Martha is introduced with **ὀνόματι** ("by name" — Luke's formula for the name under which a character enters the story); Mariam is introduced with **καλουμένη** ("the one called" — Luke's formula for a second designation, as in "Mary, called Magdalene" at 8:2). The splice point is verse 39: remove it and the text flows as a single-person narrative. The causal conjunction **γὰρ** in verse 42 connects "Marta, Marta, you are anxious" to "Mariam chose the good portion" as cause and effect — the grammar of addressing one person by title and then by name, not two different people. And the character "Martha" is entirely tautological: every action attributed to her — welcoming, serving, managing — is the literal definition of the Aramaic title *Marta*. She is not a character. She is a definition performing its own meaning.
 
-**Fourth**, archaeological evidence. Ossuary IAA 80-500 from the Talpiot tomb bears the inscription **Μαριαμηνου ē Μαρα** — "Mariamene who is [also called] The Master/Mara." This is the un-split form: one person, one ossuary, name plus title. The inscription preserves on stone what the Lukan editor broke apart on parchment. Stephen Pfann's counter-reading — "Mariame and Mara," implying two women in one box — is refuted by the tomb's own inventory: ten ossuaries for one family, four of them plain and unused, providing surplus capacity. There was no practical reason to inter two people in a single ossuary when empty vessels sat beside it.
+**Fourth**, archaeological evidence. Ossuary IAA 80-500 from the Talpiot tomb bears the inscription **Μαριαμηνου ē Μαρα** — "Mariamene who is [also called] Mara." This is the un-split form: one person, one ossuary, name plus title. The inscription preserves on stone what the Lukan editor broke apart on parchment. Stephen Pfann's counter-reading — "Mariame and Mara," two women in one box (Pfann 2006) — sets aside what the catalogue and the excavator saw: the stroke between the names as the η of a double name (Rahmani 1994, quoted in Feuerverger 2008, 5), Mara "used here as a second name" (Kloner 1996, 17), and two words that "run closely together, and on the same line" (Feuerverger 2008, 5).
 
-**Fifth**, the Cologne Mani Codex. At pages 92-93 of the CMC (Cameron and Dewey edition), Mani quotes this exact pericope: "he was invited to the house of Martha and Mary." The Greek text reads Μάρθας καὶ Μαρίας. The Greek treats Μάρθα as a proper name, with the article and in the genitive beside Μαρίας. The Greek of the CMC is "translated from a Syriac original" (Cameron and Dewey 1979), and its translators faced, in the editors' words, "translation difficulties" in the baptist and Manichaean terms with their "theological nuances". The codex scribes mark "names with apparent non-Greek endings" with apostrophes — they can see the Aramaic forms but cannot parse them. This is the identical translation error documented in a different text, translated from the same source language. The CMC is a controlled experiment in Aramaic-to-Greek title-flattening.
+**Fifth**, the Cologne Mani Codex. At pages 92-93 of the CMC, Mani cites this exact pericope: "he also reclined to eat in the house of Martha and Mary" (Cameron and Dewey 1979, 75). The Greek text reads Μάρθας καὶ [Μα]ρίας. The Greek treats Μάρθα as a proper name, with the article and in the genitive beside Μαρίας. The Greek of the CMC is "translated from a Syriac original" (Cameron and Dewey 1979), and its translators faced, in the editors' words, "translation difficulties" in the baptist and Manichaean terms with their "theological nuances". The codex scribes mark "names with apparent non-Greek endings" with apostrophes — they can see the Aramaic forms but cannot parse them. In Syriac *martā* is the common word for "a lady, mistress … the mistress of a household" (Payne Smith 1903). The CMC shows that word crossing from Aramaic into Greek, in this very scene, and arriving as a name; its lost Syriac source cannot show which construction it crossed from.
 
 **Sixth**, editorial pattern analysis. One misreading could be accidental. Five coordinated operations in the same direction — suppress identity, domesticate authority, split the person — constitute a programme. The village is anonymized. The woman is distanced. A splice verse is inserted. An intimate exchange is theologized. One woman becomes two. This is not translation error. This is editorial construction that exploited a translation ambiguity as its entry point.
 
-Beyond these six primary lines, two forensic observations link the pericope to the broader canonical treatment of Mariamene. In Luke 8:2, the narrator introduces her as **Μαρία ἡ καλουμένη Μαγδαληνή** — "Maria the one *called* Magdalene." In Luke 10:39, the supposed sister is introduced as **Μαριὰμ... καλουμένη** — "*called* Mariam." The same participial construction, the same editor, the same woman receiving the same "called" designation. And in John 20:16, Jesus addresses her as **Μαριάμ** and she responds **ραββουνι** — "My Great Master." The Talpiot ossuary calls her **Mara** — "The Master/Mistress." They title each other. He is her Rabbouni; she is his Mara. The title relationship is reciprocal and the scene is entirely Aramaic beneath its Greek surface.
+Beyond these six primary lines, two forensic observations link the pericope to the broader canonical treatment of Mariamene. In Luke 8:2, the narrator introduces her as **Μαρία ἡ καλουμένη Μαγδαληνή** — "Maria the one *called* Magdalene." In Luke 10:39, the supposed sister is introduced as **καλουμένη Μαριάμ** — "*called* Mariam." The same participial construction, the same editor, the same woman receiving the same "called" designation. And in John 20:16, Jesus addresses her as **Μαριάμ** and she responds **ραββουνι** — "My Great Master." The Talpiot ossuary calls her **Mara** — "The Master/Mistress." They title each other. He is her Rabbouni; she is his Mara. The title relationship is reciprocal and the scene is entirely Aramaic beneath its Greek surface.
 
 The argument proceeds as follows. Section 2 establishes the methodological framework: the New Marcionite Paradigm, Aramaic-Greek translation mechanics, Greek structural analysis, and the convergence method. Section 3 presents the text-critical evidence for the pericope's secondary character. Section 4 demonstrates the Aramaic title mechanism. Section 5 performs the Greek structural analysis. Section 6 presents the archaeological evidence from Talpiot. Section 7 documents the CMC parallel. Section 8 traces the editorial fingerprints across the canonical corpus. Section 9 synthesizes the five coordinated editorial operations into a unified programme. Section 10 recovers the primitive tradition beneath the editorial construction — the scene as it existed before the split. Section 11 discusses implications and limitations. Section 12 concludes.
 
@@ -121,7 +115,7 @@ The textual foundation of this thesis rests on a paradigm shift in Gospel source
 
 The traditional view, inherited from the Church Fathers and encoded as scholarly axiom since the nineteenth century, holds that Marcion (c. 85-160 CE) took canonical Luke and mutilated it — excising passages that contradicted his theology. Under this model, Marcion's shorter Gospel is a derivative abridgement. The New Marcionite Paradigm demonstrates the opposite: canonical Luke is an expansion of a shorter text substantially identical to Marcion's *Evangelion*. The evidence is directional. The editor's seams show it — the places where a copyist reordering or expanding a source fails to carry the change through. Its clearest seam is Luke 4:23: in the canonical order the people of Nazareth already speak of what Jesus did at Capernaum before he has been there — the mark of an editor who moved the Nazareth scene forward and left its dialogue unrevised — while in the Marcionite text Capernaum comes first (Tertullian, *Marc.* 4.7–8). The additions always move in one direction: from shorter to longer, from more radical to more moderate, from Jamesian to proto-Orthodox. Birth narratives, genealogy, the touching and the "flesh" of the resurrection appearance — every addition serves the same theological programme.
 
-This convergence recovers what B. H. Streeter proposed in 1924 on entirely independent grounds: that a "Proto-Luke" existed before canonical Luke, composed of Q material and L (Lukan special source), forming a continuous narrative without Markan interpolation. The Marcionite textual evidence confirms Streeter's hypothesis from the outside: where Streeter inferred a prior text from internal literary analysis, the Marcionite witnesses provide independent external attestation. Proto-Luke — the Jamesian Protograph — is recoverable as the common ancestor behind both Marcion's *Evangelion* and canonical Luke.
+This convergence recovers what B. H. Streeter proposed in 1924 on entirely independent grounds: that a "Proto-Luke" existed before canonical Luke, composed of Q material and L (Lukan special source), forming a continuous narrative without Markan interpolation (Streeter 1924). The Marcionite textual evidence confirms Streeter's hypothesis from the outside: where Streeter inferred a prior text from internal literary analysis, the Marcionite witnesses provide independent external attestation. Proto-Luke — the Jamesian Protograph — is recoverable as the common ancestor behind both Marcion's *Evangelion* and canonical Luke.
 
 For the present thesis, the critical consequence is this: a passage present in canonical Luke but reported absent by the Marcionite witnesses is a **canonical addition** — material inserted by the later editor. A passage the witnesses do not mention is a candidate, and the case for it rests on the other lines of evidence. The Martha-Mary pericope (Luke 10:38-42) is such a candidate: neither witness mentions it, and the reconstruction does not print it.
 
@@ -135,13 +129,13 @@ The specific translation failure at issue in this thesis concerns the treatment 
 
 The honorific *Mar* (מר) is the standard title of authority in East Aramaic religious communities. It means "Lord," "Master," or "Sir." Its feminine form *Marta* (מרתא, with the emphatic *-ā* suffix) means "The Lady," "The Mistress," or "The Female Master." This is not speculative etymology. The title *Mar* is attested ubiquitously in Syriac and Manichaean literature: *Mar Mani*, *Mar Ammo*, *Mar Zaku*, *Mar Shad Ohrmizd*, *Mar Sīsin*. It functions exactly as "Lord" or "Master" functions in English ecclesiastical usage — a title of honour, not a personal name. The feminine *Marta*, when attached to a woman's name, designates her authority within the community.
 
-When a Greek translator encounters *Mariamene Marta*, he faces a choice: render the title as a descriptor ("Mariamene the Mistress") or transcribe it as a second name ("Mariamene and Martha"). If the translator's Aramaic is adequate, the appositive construction is transparent. If it is not — if the translator is working from a written Aramaic text with limited fluency — the title collapses into a name. This is the specific mechanism at the heart of the present thesis, and it is not hypothetical. Section 7 will demonstrate it operating in a documented historical case: the Cologne Mani Codex, translated into Greek from a Syriac original.
+When a Greek translator encounters *Mariamene Marta*, he faces a choice: render the title as a descriptor ("Mariamene the Mistress") or transcribe it as a second name ("Mariamene and Martha"). If the translator's Aramaic is adequate, the appositive construction is transparent. If it is not — if the translator is working from a written Aramaic text with limited fluency — the title collapses into a name. This is the specific mechanism at the heart of the present thesis. Section 7 follows the same scene across the same language border in a documented historical case: the Cologne Mani Codex, translated into Greek from a Syriac original.
 
 ### 2.3 Greek Structural and Grammatical Analysis
 
 The third method is internal to the Greek text itself. The Novum Testamentum Graece (NA28) provides the critical edition of Luke 10:38-42 with full apparatus. The analysis proceeds by examining the Greek grammar for construction seams — indicators that the current text was assembled from a source that said something different.
 
-Three categories of grammatical evidence are deployed. **Naming vocabulary**: the specific Greek words used to introduce characters reveal whether the editor is designating a formal title or recording a common name. The distinction between **ὀνόματι** ("designated by the name" — formal, official) and **καλουμένη** ("the one called" — colloquial, habitual) is not stylistic variation; it is a semantic signal about the type of designation being applied. **Conjunction analysis**: the logical connectors between clauses reveal the original causal structure of the argument. The conjunction **γὰρ** ("for," "because") is causal-explanatory; its presence between two clauses indicates that the second clause explains or grounds the first. If two clauses connected by γὰρ refer to two different people, the causal logic dissolves. If they refer to one person addressed by title and then by name, the logic is transparent. **Narrative coherence testing**: the systematic removal of suspected editorial insertions to determine whether the remaining text flows as a coherent narrative. If the excision of a verse produces a smoother text than its inclusion, editorial insertion is indicated.
+Three categories of grammatical evidence are deployed. **Naming vocabulary**: the specific Greek words used to introduce characters reveal whether the editor is designating a formal title or recording a common name. The distinction between **ὀνόματι** ("by name" — the name under which a character is introduced) and **καλουμένη** ("the one called" — a byname or second designation) is not stylistic variation; it is a semantic signal about the type of designation being applied. **Conjunction analysis**: the logical connectors between clauses reveal the original causal structure of the argument. The conjunction **γὰρ** ("for," "because") is causal-explanatory; its presence between two clauses indicates that the second clause explains or grounds the first. If two clauses connected by γὰρ refer to two different people, the causal logic dissolves. If they refer to one person addressed by title and then by name, the logic is transparent. **Narrative coherence testing**: the systematic removal of suspected editorial insertions to determine whether the remaining text flows as a coherent narrative. If the excision of a verse produces a smoother text than its inclusion, editorial insertion is indicated.
 
 These methods are standard in text-critical scholarship. They are the same tools by which interpolations have been identified throughout the New Testament — the Comma Johanneum (1 John 5:7-8), the Pericope Adulterae (John 7:53-8:11), the Long Ending of Mark (16:9-20). The application to Luke 10:38-42 follows identical logic.
 
@@ -157,7 +151,7 @@ The six lines deployed here are:
 2. **Aramaic philological** (the *Mar*/*Marta* title system and its translation failure modes)
 3. **Greek structural** (internal grammar of the pericope itself)
 4. **Archaeological** (the Talpiot tomb inscription preserving the unified form)
-5. **Cologne Mani Codex** (an independently documented instance of the identical translation error)
+5. **Cologne Mani Codex** (the same scene carried across the same language border, its *Marta* arriving in Greek as a name)
 6. **Canonical cross-referencing** (fingerprints linking Luke 10:38-42 to Luke 8:1-3 and John 20:11-18)
 
 These six lines were not designed to corroborate each other. They emerge from text criticism, Semitic philology, Greek grammar, physical epigraphy, Manichaean studies, and intra-canonical analysis respectively. The scholars working in each field are largely unaware of the others' findings. Yet all six converge on a single conclusion: the Martha-Mary pericope in its canonical form is an editorial construction, and the underlying tradition preserves a single woman designated by the Aramaic title-name Mariamene Marta — "Mary the Mistress."
@@ -196,11 +190,11 @@ The reconstruction's silence is therefore consistent with the witnesses' silence
 
 Beyond the Marcionite witnesses, the pericope presents a broader patristic problem. For a passage of such apparent theological significance — the supposed paradigm for the contemplative versus active life — it is extraordinarily poorly attested in early Christian literature.
 
-Origen (c. 184-253 CE) is the first unambiguous witness to the passage. His homilies on Luke reference Martha and Mary in terms that presuppose the canonical form of the text. Before Origen, neither Clement of Alexandria, nor Justin Martyr, nor the Apostolic Fathers cite, quote, or allude to the Martha-Mary scene. The Johannine tradition has its own Martha-Mary material (John 11:1-44, 12:1-8), which operates independently of the Lukan pericope and presents a different narrative structure. The absence of Luke 10:38-42 from the pre-Origenian record is consistent with a late second-century insertion: the passage entered the canonical text after the Marcionite base text was completed but before Origen's homiletical engagement in the early third century.
+Clement of Alexandria (c. 150–c. 215 CE) is the first patristic witness to the passage. In *Who Is the Rich Man That Shall Be Saved?* he sets the rich man who could busy himself "about many things" beside it: "Such also was what the Lord said to Martha, who was occupied with many things, and distracted and troubled with serving; while she blamed her sister, because, leaving serving, she set herself at His feet, devoting her time to learning" (Clement, *Quis div.* 10). The earliest manuscript to carry the passage, P75, which reads θορυβάζῃ at 10:41 (Metzger 1994, 153), was copied "about the end of the second or the beginning of the third century" (Metzger 1994, xviii). Before Clement, neither Justin Martyr, nor Irenaeus, nor the Apostolic Fathers cite, quote, or allude to the Martha-Mary scene. The Johannine tradition has its own Martha-Mary material (John 11:1-44, 12:1-8), which operates independently of the Lukan pericope and presents a different narrative structure. The absence of Luke 10:38-42 from the record before Clement is consistent with a late second-century insertion: the passage entered the canonical text after the Marcionite base text was completed and was being read by the close of the century.
 
 ### 3.4 The Weight of the Silence
 
-The text-critical evidence is an argument from silence, and it should be weighed as one. An argument from silence says: "No one mentions X, therefore X did not exist." Here two independent witnesses (Tertullian and Epiphanius) pass over the passage while following the text closely on either side of it, neither reports it missing, and the broader patristic record has no attestation before Origen. That makes the passage unattested in the earliest recoverable form of the Gospel; it does not show that it was absent. Its strength as evidence comes from its agreement with the lines that follow.
+The text-critical evidence is an argument from silence, and it should be weighed as one. An argument from silence says: "No one mentions X, therefore X did not exist." Here two independent witnesses (Tertullian and Epiphanius) pass over the passage while following the text closely on either side of it, neither reports it missing, and the broader patristic record has no attestation before Clement of Alexandria. That makes the passage unattested in the earliest recoverable form of the Gospel; it does not show that it was absent. Its strength as evidence comes from its agreement with the lines that follow.
 
 The text-critical evidence thus sets the first pillar: Luke 10:38-42 is not attested in the earliest recoverable form of the Gospel. The question becomes: if it was added, what was the editor working with, and what did he do to it?
 
@@ -214,7 +208,7 @@ The Aramaic word *Mar* (מר) is not a name. It is a title of authority, honour,
 
 The morphology is transparent. *Mar* is the absolute state. The emphatic state (definite article) produces *Mārā* — "The Lord," "The Master." The feminine form is constructed with the standard Aramaic feminine suffix: *Mārtā* (מרתא), meaning "The Lady," "The Mistress," "The Female Master." The emphatic ending *-ā* is the standard definite article in Aramaic; *Mārtā* is grammatically "The Lady" — a definite title, not an indefinite description.
 
-This is not a reconstruction from fragments or a hypothetical etymology. It is a live, documented, extensively attested usage within the exact linguistic register that produced the Gospel source traditions. The communities that transmitted Jesus's sayings — the Aramaic-speaking communities of Syria, Mesopotamia, and Palestine — used *Mar* and *Marta* as titles of authority. The word that canonical Luke presents as the proper name "Martha" is, in the source language of the tradition, a title meaning "The Mistress."
+This is not a reconstruction from fragments or a hypothetical etymology. It is a live, documented, extensively attested usage within the exact linguistic register that produced the Gospel source traditions. The communities that transmitted Jesus's sayings — the Aramaic-speaking communities of Syria, Mesopotamia, and Palestine — used *Mar* and *Marta* as titles of authority. The word that canonical Luke presents as the proper name "Martha" is, in the source language of the tradition, also a title meaning "The Mistress" — in Syriac "the mistress of a household," and a title "esp. of the saints" (Payne Smith 1903).
 
 ### 4.2 The Appositive Construction
 
@@ -223,7 +217,7 @@ In Aramaic, a name followed by a title in apposition is the standard way to desi
 | Aramaic Form | Translation |
 |---|---|
 | *Shimʿon Kepha* | Simon the Rock |
-| *Thomas Didymos* | Thomas the Twin |
+| *Yudā Tōmā* | Judas the Twin |
 | *Mariamene Marta* | Mariamene the Mistress |
 
 The structure is identical in all three cases: personal name + descriptive title, where the title designates a function or quality of the person named. In the first two cases, the Greek translation tradition preserved the distinction: Peter is "Simon who is called Peter" (not "Simon and Peter"), and Thomas is "Thomas who is called the Twin" (not "Thomas and Didymus"). The title was recognized as a title and translated or transliterated accordingly.
@@ -245,14 +239,15 @@ The mechanism is precise: the appositive *Mariamene Marta* ("Mariamene the Mistr
 
 ### 4.4 The Scale of the Evidence
 
-The claim that *Marta* is an Aramaic title, not a name, does not rest on a single attestation or a speculative etymology. It rests on the following:
+The claim that *Marta* is an Aramaic title, and not only a name, does not rest on a single attestation or a speculative etymology. It rests on the following:
 
-- The *Mar* title is attested in **every major East Aramaic literary corpus**: Syriac patristic literature, Manichaean texts, Mandaean literature, the Palestinian Talmud, and the Babylonian Talmud
-- The feminine form *Marta* is attested as a title in Syriac literature and as the standard morphological feminine of the attested masculine *Mar*
+- The *Mar* title is attested in **every major Aramaic literary corpus**: Syriac patristic literature, Manichaean texts, Mandaean literature, and both Talmuds, the Palestinian (Western Aramaic) and the Babylonian (Eastern) (Jastrow 1903, s.v. מַר IV)
+- The feminine form *Marta* is attested as a title in Syriac literature (Payne Smith 1903) and as the standard morphological feminine of the attested masculine *Mar*
+- As a personal name *Martha* was common: 21 of 317 named Jewish women of the period in Ilan's lexicon, and 17 on ossuaries (Ilan 2002, quoted in Feuerverger 2008, 16) — the condition of the ambiguity, since the word was both
 - The Manichaean corpus applies the *Mar* title to its authoritative figures, documenting its function as a title of spiritual leadership
 - The Talpiot ossuary inscription (§6) preserves the word **Mara** — the Greek transliteration of the Aramaic title — as a designation attached to the name Mariamene, on stone, in a first-century Jewish burial context
 
-The philological evidence is not ambiguous. The word that the canonical editor presents as a proper name is a title. The question is not whether the title existed — it is massively documented — but how a title became a character. The answer lies in the Greek grammar of the pericope itself, to which we now turn.
+The philological evidence is not ambiguous. The word that the canonical editor presents as a proper name is also a title. The question is not whether the title existed — it is massively documented — but how a title became a character. The answer lies in the Greek grammar of the pericope itself, to which we now turn.
 
 ---
 
@@ -278,11 +273,11 @@ Five structural signals within this text indicate that it was assembled from a s
 
 The woman labelled "Martha" is introduced in verse 38 with the phrase **ὀνόματι Μάρθα** — "designated by the name Martha." The woman labelled "Mary" is introduced in verse 39 with the construction **καλουμένη Μαριάμ** — "the one called Mariam."
 
-These are not interchangeable. In Lukan usage, **ὀνόματι** (dative of ὄνομα, "name") introduces a formal designation — an official or titular identification. Luke uses it consistently for named characters being introduced into the narrative for the first time with their full designation. **Καλουμένη** (present passive participle of καλέω, "to call") introduces an informal or habitual name — what a person *is called* in practice, the name people actually use.
+These are not interchangeable. In Lukan usage, **ὀνόματι** (dative of ὄνομα, "name") introduces the name under which a character enters the narrative for the first time: Zechariah (1:5), Levi (5:27), Lazarus (16:20), Joseph of Arimathea (23:50), Cleopas (24:18), and in Acts "a certain woman named Lydia" (Acts 16:14), the exact form of 10:38. **Καλουμένη** (present passive participle of καλέω, "to call") is Luke's formula for a byname or second designation — "Simon who was called the Zealot" (6:15), "Mary, called Magdalene" (8:2), "Judas called Iscariot" (22:3), "Joseph called Barsabbas" (Acts 1:23), "Symeon who was called Niger" (Acts 13:1) — and for place names (7:11; 19:29). Zacchaeus at 19:2 receives both at once.
 
-In the context of the one-person reading, this distinction is transparent. If the source tradition contained *Mariamene Marta*, the editor translating into Greek would introduce the title (*Marta*) with ὀνόματι — the vocabulary of formal designation — because a title IS a formal designation. He would then introduce the personal name (*Mariam*) with καλουμένη — the vocabulary of common appellation — because a personal name IS what someone is called. The two different Greek constructions preserve the two different types of designation that were attached to one person in the Aramaic source: a title (ὀνόματι Μάρθα) and a name (καλουμένη Μαριάμ).
+In the context of the one-person reading, this distinction is telling. If the source tradition contained *Mariamene Marta*, the editor who took the title for a name would introduce it with ὀνόματι, the formula under which he brings any character into a story. He would then attach the second designation with καλουμένη — the participle he uses for a further name of a person already in view, as he does for the same woman at 8:2. The two different Greek constructions preserve two designations attached to one person in the Aramaic source: a title (ὀνόματι Μάρθα) and a name (καλουμένη Μαριάμ).
 
-Under the two-person reading, the variation is unexplained. Why would the same editor, introducing two sisters in consecutive verses, use different vocabulary for the simple act of telling us their names? Stylistic variation is the standard defence, but it fails. Luke does not elsewhere vary his naming vocabulary for siblings introduced in the same passage without semantic reason.
+Under the two-person reading, the variation is unexplained. Why would the same editor, introducing two sisters in consecutive verses, use different vocabulary for the simple act of telling us their names? Stylistic variation is the standard defence, but it fails. Luke introduces no other pair of siblings with two different naming formulas.
 
 ### 5.3 Signal Two: The Splice at Verse 39
 
@@ -335,7 +330,7 @@ Five independent grammatical signals — the ὀνόματι/καλουμένη 
 
 ### 6.1 The Talpiot Tomb and Ossuary IAA 80-500
 
-In March 1980, a first-century rock-cut tomb was discovered during construction at Armon HaNatziv in East Talpiot, Jerusalem. The tomb contained ten ossuaries — small limestone bone-boxes used in the Jewish secondary burial practice of the Second Temple period. The Israel Antiquities Authority (IAA) catalogued the ossuaries and the Israel State Collections (Rahmani catalogue) recorded their inscriptions.
+In March 1980 bulldozers exposed the entrance of a first-century rock-cut tomb on Dov Gruner Street in East Talpiyot, Jerusalem, and the late Yosef Gat of the Department of Antiquities and Museums excavated it (Kloner 1996, 15). The tomb contained ten ossuaries — small limestone bone-boxes used in the Jewish secondary burial practice of the Second Temple period. They carry the IAA numbers 80-500 to 80-509, and L. Y. Rahmani published them in the catalogue of the Israel State Collections (Rahmani 1994, nos. 701–709).
 
 Ossuary IAA 80-500 bears the following Greek inscription:
 
@@ -343,23 +338,23 @@ Ossuary IAA 80-500 bears the following Greek inscription:
 >
 > *Mariamēnou ē Mara*
 
-The inscription has been read by the majority of epigraphers as: **"[Of] Mariamene, who is [also called] Mara"** — a double-name formula in which ē (= ἤ, "or," "who is also") connects a personal name to a second designation. This reading treats the inscription as referring to **one person** with two designations: the personal name *Mariamene* and the designation *Mara*.
+The inscription is read by Rahmani, and by Kloner after him, as: **"[Of] Mariamene, who is [also called] Mara"** — a double-name formula in which ē (= ἤ, "or," "who is also") connects a personal name to a second designation. Rahmani takes the stroke between the names to be "an η, standing here for the usual η και . . . used in the case of double names" (Rahmani 1994, quoted in Feuerverger 2008, 5). This reading treats the inscription as referring to **one person** with two designations: the personal name *Mariamene* and the designation *Mara*.
 
-The designation **Mara** (Μαρα) is the Greek transliteration of the Aramaic *Mārā* — the emphatic state of *Mar*, meaning "The Master," "The Lord," or "The Mistress." Applied to a woman, *Mārā* or *Mārtā* designates her as "The Lady" or "The Mistress." The ossuary inscription thus reads: "Mariamene, who is also called The Mistress."
+The designation **Mara** (Μαρα) is "an (absolute) contracted form of (the emphatic) Martha," one of the "feminine versions derived from the Aramaic dominant masculine form mar meaning 'lord,' 'master,' or 'honorable person'" (Feuerverger 2008, 4); Kloner calls it "a contraction of Martha … used here as a second name" (Kloner 1996, 17). Whether it was meant as a title, "honorable lady," or as a second name is "disputed" (Feuerverger 2008, 4). Read as the title, the ossuary inscription says: "Mariamene, who is also called The Mistress."
 
 This is the un-split form. One person. One ossuary. One name followed by one title. What the canonical editor of Luke 10:38-42 broke into two characters — Mariam and Martha — the ossuary preserves in its original unity. The stone does not know the editorial programme. It records what the family knew: the woman's name was Mariamene, and her title was Mara — The Mistress.
 
 ### 6.2 The Pfann Counter-Reading
 
-Stephen J. Pfann proposed an alternative reading of the inscription in a 2006 article, arguing that it was written by two different hands — the first hand writing ΜΑΡΙΑΜΗ ("Mariame") and the second hand writing ΚΑΙ ΜΑΡΑ ("and Mara"). Under this reading, the inscription would refer to two women interred together: "Mariame and Mara."
+Stephen J. Pfann proposed an alternative reading of the inscription in a 2006 article (Pfann 2006), arguing that it was written by two different hands — the first hand writing ΜΑΡΙΑΜΗ ("Mariame") and the second hand writing ΚΑΙ ΜΑΡΑ ("and Mara"). Under this reading, the inscription would refer to two women interred together: "Mariame and Mara."
 
 Pfann's reading faces three problems.
 
 **First**, the palaeographic argument. Pfann identifies different letter forms as evidence of two scribal hands. But variation in letter formation within a single inscription is common in ossuary epigraphy, particularly when the scribe was carving into limestone (an unforgiving medium) and shifted position, angle, or tool during the incision. The variation Pfann identifies does not exceed the normal range of intra-inscription variation in the ossuary corpus.
 
-**Second**, the reading itself. Pfann reads ΚΑΙ ("and") where other epigraphers read Η (= ἤ, "who is also"). The two letters are graphically similar in informal Greek inscriptions, but the double-name formula with ἤ is well-attested in ossuary epigraphy: "X ē Y" meaning "X who is also known as Y." The reading "and" requires treating the inscription as a coordinate list of two names — a format that exists in the ossuary corpus but is less common than the double-name formula for a single individual.
+**Second**, the reading itself. Pfann reads ΚΑΙ ("and") where other epigraphers read Η (= ἤ, "who is also"). The two letters are graphically similar in informal Greek inscriptions, but the double-name formula with ἤ is well-attested in ossuary epigraphy — Rahmani calls it "the usual η και . . . used in the case of double names" (Rahmani 1994, quoted in Feuerverger 2008, 5): "X ē Y" meaning "X who is also known as Y." The reading "and" requires treating the inscription as a coordinate list of two names — a format that exists in the ossuary corpus but is less common than the double-name formula for a single individual.
 
-**Third**, and decisively, the tomb itself refutes the practical premise. The Talpiot tomb contained **ten ossuaries**, of which **four were plain and uninscribed** — empty or containing anonymous remains. If the family needed to inter two women, they had surplus capacity. There was no practical reason to place two individuals in a single ossuary when unused vessels sat beside it. Double interment in ossuaries does occur, but it occurs in contexts of crowding — tombs at capacity, where economy of space drives the practice. The Talpiot tomb was not at capacity. The four unused ossuaries eliminate the practical motivation for Pfann's two-person reading.
+**Third**, the excavator's reading. Kloner, who published the tomb, takes Mara as "used here as a second name" of the woman named Mariamene (Kloner 1996, 17), and the two words "run closely together, and on the same line," which "seems more suggestive of their referring to a single person" (Feuerverger 2008, 5). The tomb's inventory does not decide the matter either way: the bones lay inside the ossuaries, and Kloner estimates seventeen individuals in the ten, "based on an average of 1.7 individuals per ossuary" in the tombs of the period (Kloner 1996, 22 n. 2), so a box holding two people would be ordinary. The case against the two-woman reading rests on the inscription itself.
 
 ### 6.3 What the Ossuary Preserves
 
@@ -371,51 +366,49 @@ The stone preserves what the parchment obscured.
 
 ---
 
-## 7. The Cologne Mani Codex: The Same Error, Documented
+## 7. The Cologne Mani Codex: The Same Word at the Same Border
 
 ### 7.1 The Codex
 
-The Cologne Mani Codex (CMC) is a miniature parchment book (3.8 × 4.5 cm) dating to the late fourth or fifth century CE, containing a biography of Mani (216-274 CE) assembled from earlier Manichaean sources. The codex was discovered in Egypt and is preserved at the University of Cologne. The standard critical edition is that of Ron Cameron and Arthur J. Dewey (1979), which provides the Greek text with English translation and apparatus.
+The Cologne Mani Codex (CMC) is a miniature parchment book (4.5 × 3.5 cm) assigned on palaeographical grounds to the late fourth or early fifth century CE, containing a biography of Mani (216-274 CE) assembled from earlier Manichaean sources. The codex was discovered in Egypt; it was opened at the University of Cologne in 1969, where it is preserved. Albert Henrichs and Ludwig Koenen published the critical edition in the *Zeitschrift für Papyrologie und Epigraphik* (Henrichs and Koenen 1975; 1978); Ron Cameron and Arthur J. Dewey give the Greek text of pages 1–99 with the first English translation (Cameron and Dewey 1979).
 
 Three facts about the CMC are relevant to the present thesis.
 
 **First**, the translation history. Cameron and Dewey state that "the Greek text is translated from a Syriac original," and assign the codex "on paleographical grounds" to "the late fourth or early fifth century" (Cameron and Dewey 1979). The CMC is an Aramaic-to-Greek translation — the same linguistic trajectory as the Gospel source traditions.
 
-**Second**, the translator competence. The editors name the difficulty: translation problems arise "for two reasons. First, the Greek text is translated from a Syriac original. Second, the particular baptist and Manichaean terms have theological nuances which require attention" (Cameron and Dewey 1979). The fourth-century translators faced that challenge: rendering Aramaic constructions into Greek across a significant cultural and linguistic distance.
+**Second**, the translator competence. The editors name the difficulty: translation problems arise "for two reasons. First, the Greek text is translated from a Syriac original. Second, the particular baptist and Manichaean terms have theological nuances which require attention" (Cameron and Dewey 1979). The translators faced that challenge: rendering Aramaic constructions into Greek across a significant cultural and linguistic distance.
 
 **Third**, the treatment of Aramaic names. The codex scribes mark "names with apparent non-Greek endings" with apostrophes in the Greek text — they can see the foreign morphology of Aramaic names but cannot fully parse them. The translators are operating in the precise zone of competence described in §4.3: sufficient to transliterate, insufficient to distinguish title from name.
 
 ### 7.2 The Martha-Mary Citation
 
-At pages 92-93 of the Cameron and Dewey edition, Mani quotes the Martha-Mary pericope in the course of an argument about dietary practice. The context is a dispute within the Elcesaite community. Mani defends the practice of eating common food by citing Jesus's example:
+At pages 92-93 of the codex (Cameron and Dewey 1979, 74–75), Mani cites the Martha-Mary pericope in the course of an argument about dietary practice. The context is a dispute within the Elcesaite community. Mani defends the practice of eating common food by citing Jesus's example:
 
-> ὁμοίως δὲ καὶ [ἐ]ν τῆι οἰκίαι **Μάρθας** καὶ [Μα]ρίας ἐκλήθη. ὁπηνί[κα] εἶπεν αὐτῶι ἡ Μάρ[θα]· 'κ(ύρι)ε, οὐ μέλει τοι περὶ [ἐμο]ῦ ἵνα εἴπης τὴν ἀ[δελφ]ήν μου ἀντιλαβέ[σθαι μο]υ;' ὁ σ(ωτή)ρ ἔφη [πρὸς αὐτήν· 'Μαρία τὴν] [ἀγαθὴν με]ρίδα ἐπελέξατο καὶ οὐκ ἀφαιρεθήσεται ἀπ᾿ αὐτῆς.'
+> ὁμοίως δὲ καὶ [ἐ]ν τῆι οἰκίαι **Μάρθας** καὶ [Μα]ρίας ἐκλίθη. ὁπηνί[κα] εἶπεν αὐτῶι ἡ Μάρ[θα· 'κύρι]ε, οὐ μέλει σοι περὶ [ἐμο]ῦ ἵνα εἴπης τῆι ἀ[δελφ]ῆι μου ἀντιλαβέ[σθαι μο]υ;' ὁ σωτὴρ ἔφη [πρὸς αὐτ]ήν· 'Μαρία τὴν [ἀγαθὴν με]ρίδα ἐπελέξατο καὶ οὐκ ἀφαιρεθήσεται ἀπ᾿ αὐτῆς.'
 >
-> "Similarly, he was invited to the house of **Martha** and Mary. When Martha said to him: 'Lord, do you not care about me enough to tell my sister to help me?', the Saviour said to her: 'Mary has chosen the good portion and it will not be taken from her.'"
+> "Likewise, he also reclined to eat in the house of **Martha** and Mary on the occasion when Martha said to him: '[Lord], do you not care (enough) for [me] so as to tell my [sister to] help [me]?', the Savior said [to] her: 'Mary has chosen the [good] portion and it will not be taken away from her.'"
 
-The Greek treats **Μάρθα** as a personal name — Μάρθας καὶ [Μα]ρίας, ἡ Μάρ[θα] — and so do the translators and editors: Cameron and Dewey render "the house of Martha and Mary" and "Martha said to him" (CMC 92.13–19).
+The Greek treats **Μάρθα** as a personal name — Μάρθας καὶ [Μα]ρίας, ἡ Μάρ[θα] — and so do the translators and editors: Cameron and Dewey render "the house of Martha and Mary" and "Martha said to him" (CMC 92.13–93.2).
 
-### 7.3 The Controlled Experiment
+### 7.3 What the Codex Documents
 
-The CMC provides what amounts to a controlled experiment in the Aramaic-to-Greek title-flattening mechanism proposed in §4.
+The CMC documents the crossing that the mechanism proposed in §4 requires.
 
-The conditions are documented:
-- **Source**: An East Aramaic text containing the Martha-Mary pericope
-- **Translation**: Rendered into Greek in fourth-century Egypt
-- **Translator competence**: Editors acknowledge limited Aramaic proficiency
-- **Result**: The Aramaic title *Marta* appears in the Greek text as a proper name
+The conditions are on record:
+- **Source**: A Syriac — East Aramaic — text citing the Martha-Mary pericope
+- **Translation**: Rendered into Greek
+- **Translation difficulty**: Named by the editors for the baptist and Manichaean terms
+- **Result**: Martha appears in the Greek text as a proper name, coordinated with Mary
 
-This is not inference. This is documentation. We can observe the same translation trajectory — Aramaic source, Greek output, limited Aramaic competence — producing the same result: the title *Marta* treated as a proper name. The CMC translators did exactly what we propose the Lukan editor did: they encountered an Aramaic construction where a title followed a name, and they rendered it in Greek as two proper names in a coordinate construction ("Martha and Mary," τῆι οἰκίαι Μάρθας καὶ Μαρίας).
+In Syriac *martā* is the common word for "a lady, mistress, owner … the mistress of a household," and a title "esp. of the saints" (Payne Smith 1903). The Greek renders the scene's Martha as a name: τῆι οἰκίαι Μάρθας καὶ [Μα]ρίας. The translators met the word at the border the thesis posits, and gave it the value the Lukan text gives it.
 
-The value of the CMC evidence is its independence. The CMC translators were not copying Luke. They were translating an East Aramaic source that included the same underlying tradition. They made the same error independently — because the error is intrinsic to the linguistic interface, not to any particular translator's choices. Whenever an Aramaic text containing *Mariamene Marta* is translated into Greek by a translator with limited Aramaic parsing ability, the title collapses into a name. The CMC proves the mechanism is not hypothetical. It is repeatable.
+The CMC is independent of the Greek Luke. Its wording — ἐπελέξατο for Luke's ἐξελέξατο, ἀντιλαβέσθαι for συναντιλάβηται — is Greek made from a Syriac text, not a copy of the Greek Gospel. What the codex cannot document is the construction behind its Martha. Its Syriac source is lost, and it cites the scene as the Gospel tells it — Martha's complaint, the Saviour's answer about Mary's good portion — so that source may already have read two women, as the Greek does. The CMC shows the word passing into Greek as a name; it does not show the appositive from which §4 derives it.
 
 ### 7.4 What This Means for Luke 10:38-42
 
-The CMC does not merely illustrate the possibility of title-to-name collapse. It documents the actuality. A fourth-century Aramaic-to-Greek translation team, working with East Aramaic source material, encountering this specific pericope, produced exactly the same output as the Lukan editor: "Martha and Mary" as two proper names.
+The CMC does not prove that the title-to-name collapse occurred in Luke. It shows the conditions for it met in the same scene: an Aramaic text, a Greek translation made under acknowledged difficulty, and a proper name as the result.
 
-The standard defence of the two-person reading — "Martha was simply her name" — must now account for the documented existence of the title *Marta* in the source language of the tradition, the documented history of Aramaic-to-Greek translation producing this exact error, and the independent attestation of the error in a different text translated under documented conditions of limited Aramaic competence.
-
-The CMC transforms the one-person reading from a hypothesis about what *could have* happened into a documented case of what *did* happen — in a parallel text, from the same source language, through the same translation process, with the same result.
+The standard defence of the two-person reading — "Martha was simply her name" — must still account for the title *Marta* in the source language of the tradition, for the ease with which that word passes into Greek as a name, and for the lines of evidence in §§3–6 and 8. The CMC contributes the second of these: a parallel text, from the same source language, through the same translation process, with the same result in Greek.
 
 ---
 
@@ -433,7 +426,7 @@ In Luke 10:39, the second "character" in the Martha-Mary pericope is introduced:
 
 > **Μαριὰμ... καλουμένη** — "[one] *called* Mariam"
 
-The participial construction is identical. The word **καλουμένη** (present passive participle of καλέω) appears in both passages, functioning identically: it attaches a habitual designation to a woman named Maria/Mariam. In Luke's wider usage, this construction is how he identifies this specific woman — the one *called* by this name, as opposed to any other woman.
+The participial construction is identical. The word **καλουμένη** (present passive participle of καλέω) appears in both passages, functioning identically: it attaches a designation to a woman named Maria/Mariam. Elsewhere Luke uses the participle for a person's second name or byname — the Zealot (6:15), Iscariot (22:3) — and for this woman he uses it twice.
 
 The fingerprint is editorial. The same Lukan editor who introduced Mariamene in 8:2 with the construction "Maria the one called X" introduced the supposed sister in 10:39 with the same construction "the one called Mariam." This is not coincidence. It is the same editor working with the same source material — material about the same woman — deploying his characteristic construction for the same person.
 
@@ -445,7 +438,7 @@ The Gospel of John preserves a scene that, when read in conjunction with the Tal
 
 John 20:16 (NA28):
 
-> λέγει αὐτῆι Ἰησοῦς· **Μαριάμ.** στραφεῖσα ἐκείνη λέγει αὐτῷ Ἑβραϊστί· **ραββουνι** (ὃ λέγεται διδάσκαλε).
+> λέγει αὐτῇ Ἰησοῦς· **Μαριάμ.** στραφεῖσα ἐκείνη λέγει αὐτῷ Ἑβραϊστί· **ραββουνι** (ὃ λέγεται διδάσκαλε).
 
 > Jesus said to her: **"Mariam."** She turned and said to him in Hebrew [= Aramaic]: **"Rabbouni"** (which means Teacher).
 
@@ -457,17 +450,17 @@ The title relationship is reciprocal:
 - She calls him **Rabbouni** — "My Great Master"
 - The ossuary calls her **Mara** — "The Master/Mistress"
 
-They title each other. He is her Rabbouni; she is his Mara. The titles are cognate — both derive from the Aramaic root for authority and mastery. He is the masculine master; she is the feminine master. The reciprocity is not metaphorical. It is institutional. In the Aramaic-speaking community, title-reciprocity between a teacher and his primary associate is exactly the designation pattern the *Mar* title system would produce.
+They title each other. He is her Rabbouni; she is his Mara. The titles are parallel — both are Aramaic titles of authority and mastery, *rabbūnī* from *rab*, "great, master," and *Mara* from *mar*, "lord, master." He is the masculine master; she is the feminine master. The reciprocity is not metaphorical. It is institutional. In the Aramaic-speaking community, title-reciprocity between a teacher and his primary associate is exactly the designation pattern the *Mar* title system would produce.
 
 ### 8.3 The Long Ending of Mark
 
 One additional canonical datum deserves notice. Mark 16:9 (the Long Ending, generally recognized as a second-century addition) reads:
 
-> **Ἀναστὰς δὲ πρωΐ πρώτῃ σαββάτου ἐφάνη πρῶτον Μαρίᾳ τῇ Μαγδαληνῇ, ἀφ᾿ ἧς ἐκβεβλήκει ἑπτὰ δαιμόνια.**
+> **Ἀναστὰς δὲ πρωῒ πρώτῃ σαββάτου ἐφάνη πρῶτον Μαρίᾳ τῇ Μαγδαληνῇ, παρ᾿ ἧς ἐκβεβλήκει ἑπτὰ δαιμόνια.**
 
 > "Now when he rose early on the first day of the week, he appeared first to Maria the Magdalene, from whom he had cast out seven demons."
 
-The description "from whom he had cast out seven demons" matches Luke 8:2 almost verbatim. But the significant detail is the designation: **Μαρίᾳ τῇ Μαγδαληνῇ** — "Maria the Magdalene." The Long Ending author, drawing on the same tradition, identifies her with the same name-plus-designation structure as the Talpiot ossuary (name + title) and the Lukan tradition (Maria + the one called Magdalene). The tradition consistently presents one woman with a name and a designation. The canonical texts preserve this structure even when they are drawing on independent sources.
+The description "from whom he had cast out seven demons" restates Luke 8:2, "from whom seven demons had gone out." But the significant detail is the designation: **Μαρίᾳ τῇ Μαγδαληνῇ** — "Maria the Magdalene." The Long Ending author, drawing on the same tradition, identifies her with the same name-plus-designation structure as the Talpiot ossuary (name + title) and the Lukan tradition (Maria + the one called Magdalene). The tradition consistently presents one woman with a name and a designation. The canonical texts preserve this structure even when they are drawing on independent sources.
 
 ### 8.4 The Pattern
 
@@ -485,7 +478,7 @@ Five coordinated operations are identifiable. Each serves the same directional p
 
 The primitive tradition contained a specific location — almost certainly Bethany, the village associated with Mariamene throughout the Johannine tradition (John 11:1, 12:1). The canonical editor replaced this with **κώμην τινά** — "a certain village." The indefinite pronoun τινά ("a certain") strips the scene of geographic specificity. The village becomes anonymous. The reader cannot connect the scene to the Bethany tradition and cannot identify the house, the household, or the woman's social position.
 
-This is unusual for Luke, who characteristically names locations with precision: Nazareth, Capernaum, Nain, Jericho, Emmaus. The anonymization is an editorial decision, and its effect is directional: it severs the scene from the tradition that would identify the woman.
+Luke names many places with precision — Nazareth, Capernaum, Nain, Jericho, Emmaus — and leaves others unnamed: "a village of the Samaritans" (9:52), "another village" (9:56), "a certain village" again at 17:12. What marks the omission here is the village it leaves out, the one John names as "the village of Mary and her sister Martha" (John 11:1). The anonymization is an editorial decision, and its effect is directional: it severs the scene from the tradition that would identify the woman.
 
 ### 9.2 Operation Two: Distance the Woman
 
@@ -581,11 +574,11 @@ The scene the editor worked to suppress is visible beneath the scene he construc
 
 ### 11.1 The Cumulative Weight of Six Independent Methods
 
-The argument of this thesis does not rest on any single line of evidence. Each section can be challenged individually, and each section has been presented with awareness of its limitations. The text-critical evidence (§3) relies on the New Marcionite Paradigm, which, while increasingly supported, remains debated. The Aramaic evidence (§4) requires accepting the philological reconstruction of *Marta* as a title. The Greek evidence (§5) involves interpretation of grammatical signals that admit alternative readings. The archaeological evidence (§6) concerns an ossuary whose identification is contested. The CMC parallel (§7) documents the mechanism but does not prove it operated in Luke. The canonical witnesses (§8) provide pattern evidence, not proof.
+The argument of this thesis does not rest on any single line of evidence. Each section can be challenged individually, and each section has been presented with awareness of its limitations. The text-critical evidence (§3) relies on the New Marcionite Paradigm, which, while increasingly supported, remains debated. The Aramaic evidence (§4) requires accepting the philological reconstruction of *Marta* as a title. The Greek evidence (§5) involves interpretation of grammatical signals that admit alternative readings. The archaeological evidence (§6) concerns an ossuary whose identification is contested. The CMC parallel (§7) shows the word crossing into Greek as a name but cannot show the construction it crossed from, and does not prove the mechanism operated in Luke. The canonical witnesses (§8) provide pattern evidence, not proof.
 
 Individually, each line establishes a probability. Together, they establish something more.
 
-The logic is multiplicative, not additive. If each line of evidence has, conservatively, a 60% probability of supporting the one-person reading over the two-person reading, six independent lines yield a combined probability of approximately 0.6⁶ = 4.7% that *all six* would align by coincidence. And 60% is conservative — several of the lines (particularly the CMC parallel and the γὰρ conjunction) independently push well above that threshold.
+The logic is multiplicative, not additive. If each line of evidence has, conservatively, a 60% probability of supporting the one-person reading over the two-person reading, each has a 40% probability of pointing the wrong way, and six independent lines yield a combined probability of approximately 0.4⁶ ≈ 0.4% that *all six* would align by coincidence. And 60% is conservative — several of the lines (particularly the γὰρ conjunction) independently push well above that threshold.
 
 The convergence is the evidence. Not any single finding, but the fact that every method applied — from every discipline, using every available source — arrives at the same conclusion. There is no counter-evidence. There is no line of investigation that produces a result incompatible with the one-person reading. The two-person reading is not supported by any independent analysis; it is supported only by the canonical text itself — the very text whose construction is under investigation.
 
@@ -616,7 +609,7 @@ Second, it illustrates the role of **translation as editorial opportunity**. The
 
 Third, it confirms the **directional character of canonical expansion** that the New Marcionite Paradigm predicts. Every change moves in the same direction: from radical to moderate, from specific to generic, from female authority to female subordination, from Jamesian to proto-Orthodox. The Martha-Mary pericope fits this pattern precisely. The original tradition preserved a woman of authority; the canonical expansion domesticated her.
 
-Fourth, it provides a **datable insertion window**. The passage is unattested for the Marcionite base text (mid-second century) and present by the time of Origen (early third century). The insertion occurred during the canonical expansion of Luke — the same editorial phase that added the birth narratives, the genealogy, and the touching and the "flesh" of the resurrection appearance. This places the Martha-Mary construction within a specific editorial programme with an identifiable theological direction.
+Fourth, it provides a **datable insertion window**. The passage is unattested for the Marcionite base text (mid-second century) and present by the time of Clement of Alexandria (*Quis div.* 10) and P75, at the close of the second century. The insertion occurred during the canonical expansion of Luke — the same editorial phase that added the birth narratives, the genealogy, and the touching and the "flesh" of the resurrection appearance. This places the Martha-Mary construction within a specific editorial programme with an identifiable theological direction.
 
 ### 11.4 The Broader Suppression Programme
 
@@ -644,7 +637,7 @@ This thesis operates within acknowledged constraints.
 
 **The marriage reading is the most speculative element.** The recovery of the primitive tradition as a domestic/marital scene (§10) goes beyond what the text-critical and philological evidence strictly demonstrate. The six lines of evidence prove one-person reading. The marriage reading is a further interpretation consistent with the recovered text but dependent on reading the domestic register as literal rather than conventional. The thesis stands without the marriage reading; the marriage reading does not stand without the thesis.
 
-**Alternative explanations exist.** It is possible, in principle, that two historical women named Martha and Mary existed as sisters in the tradition, that the Aramaic title *Marta* happened to be identical to one sister's name by coincidence, that the CMC translators made the same apparent error independently, that the ossuary naming pattern is coincidental, and that the Greek grammar's signals are stylistic variation rather than construction seams. Each of these is possible. The question is whether their simultaneous truth — the conjunction of six independent coincidences, all pointing away from the conclusion they must separately resist — is more probable than the one-person reading. We submit that it is not.
+**Alternative explanations exist.** It is possible, in principle, that two historical women named Martha and Mary existed as sisters in the tradition, that the Aramaic title *Marta* happened to be identical to one sister's name by coincidence, that the CMC's Greek simply follows a Syriac source that already named two women, that the ossuary naming pattern is coincidental, and that the Greek grammar's signals are stylistic variation rather than construction seams. Each of these is possible. The question is whether their simultaneous truth — the conjunction of six independent coincidences, all pointing away from the conclusion they must separately resist — is more probable than the one-person reading. We submit that it is not.
 
 ---
 
@@ -658,13 +651,13 @@ This thesis has demonstrated, through six independent lines of evidence, that th
 
 1. **Text-critical evidence** (§3): The pericope is unattested by Tertullian or Epiphanius, the two witnesses to the Marcionite *Evangelion*, and is not part of the Proto-Luke reconstruction. It is not attested in the earliest recoverable form of the Gospel.
 
-2. **Aramaic evidence** (§4): The word *Marta* is not a name. It is the emphatic feminine of *Mar* — the standard East Aramaic title of authority in the Manichaean corpus. *Mariamene Marta* = "Mariamene the Mistress."
+2. **Aramaic evidence** (§4): The word *Marta* is a title as well as a name. It is the emphatic feminine of *Mar* — the standard East Aramaic title of authority in the Manichaean corpus. *Mariamene Marta* = "Mariamene the Mistress."
 
 3. **Greek evidence** (§5): Five grammatical signals — the ὀνόματι/καλουμένη distinction, the verse 39 splice, the causal γὰρ, the tautological character, the doubled vocative — all indicate a text assembled from a one-person source.
 
 4. **Archaeological evidence** (§6): Ossuary IAA 80-500 from Talpiot preserves the un-split form: *Mariamēnou ē Mara* — "Mariamene who is also called The Mistress." One person, one stone, name plus title.
 
-5. **CMC evidence** (§7): The Cologne Mani Codex documents the identical translation error — *Marta* rendered as a proper name — in a text translated into Greek from a Syriac original. The mechanism is not hypothetical. It is documented.
+5. **CMC evidence** (§7): The Cologne Mani Codex carries the same scene from a Syriac original into Greek, with *Marta* rendered as a proper name — the border the mechanism requires, crossed in the same direction, with the same result.
 
 6. **Canonical witnesses** (§8): The καλουμένη fingerprint links Luke 8:2 and 10:39 as the same editor's construction for the same woman. The reciprocal Rabbouni/Mara title (John 20:16 + Talpiot) confirms the Aramaic institutional title relationship.
 
@@ -682,11 +675,11 @@ The words survived the surgery. The woman can be reassembled from the words. Thi
 
 | # | Evidence Line | Discipline | Primary Source(s) | Finding | Strength |
 |---|---|---|---|---|---|
-| 1 | **Text-Critical** | NT text criticism | Tertullian *Adv. Marc.* IV; Epiphanius *Pan.* 42; Proto-Luke reconstruction | Luke 10:38-42 unattested in both Marcionite witnesses and not printed in Proto-Luke; no pre-Origenian attestation | Moderate (silence) |
-| 2 | **Aramaic Philological** | Semitic philology | CMC *Mar* attestations (×43); Syriac patristic literature; Mandaean texts | *Marta* = emphatic feminine of *Mar* ("The Mistress"), not a personal name | Strong |
+| 1 | **Text-Critical** | NT text criticism | Tertullian *Adv. Marc.* IV; Epiphanius *Pan.* 42; Proto-Luke reconstruction | Luke 10:38-42 unattested in both Marcionite witnesses and not printed in Proto-Luke; no patristic attestation before Clement of Alexandria | Moderate (silence) |
+| 2 | **Aramaic Philological** | Semitic philology | Manichaean *Mar* titles (*Mar Mani*, *Mar Ammo*, *Mar Zaku*); Syriac *martā* (Payne Smith 1903); Mandaean texts | *Marta* = emphatic feminine of *Mar* ("The Mistress"), a title as well as a personal name | Strong |
 | 3 | **Greek Structural** | Greek grammar / text criticism | Luke 10:38-42 (NA28) | Five grammatical signals: ὀνόματι/καλουμένη, v.39 splice, γὰρ, tautology, doubled vocative | Strong |
 | 4 | **Archaeological** | Epigraphy / archaeology | Ossuary IAA 80-500, Talpiot tomb | Inscription *Mariamēnou ē Mara* = un-split form: name + title, one person | Moderate |
-| 5 | **CMC Parallel** | Manichaean studies / translation studies | CMC pp. 92-93 (Cameron & Dewey ed.) | Identical title-to-name collapse documented in independent Aramaic→Greek translation | Strong |
+| 5 | **CMC Parallel** | Manichaean studies / translation studies | CMC pp. 92-93 (Cameron & Dewey ed.) | The same scene carried from a Syriac original into Greek, *Marta* rendered as a proper name; the Syriac source is lost | Moderate |
 | 6 | **Canonical Cross-Reference** | Intra-canonical analysis | Luke 8:2, Luke 10:39, John 20:16, Mark 16:9 | καλουμένη fingerprint links 8:2 and 10:39; reciprocal Rabbouni/Mara title structure | Moderate |
 
 ### Supporting Evidence
@@ -696,15 +689,15 @@ The words survived the surgery. The woman can be reassembled from the words. Thi
 | 7 | Five coordinated editorial operations | §9 | Anonymize, distance, splice, convert, split — unidirectional suppression programme |
 | 8 | Domestic register recovery | §10 | Primitive tradition reads as homecoming scene; all details consistent with one-person reading |
 | 9 | Identity fragmentation pattern | §11.4 | Martha-Mary fission is one instance of systematic multiplication of Mariamene's identity across the canonical corpus |
-| 10 | Insertion window | §11.3 | Datable to mid-2nd to early 3rd century (post-Marcion, pre-Origen) |
+| 10 | Insertion window | §11.3 | Datable to the second half of the 2nd century (post-Marcion, before Clement of Alexandria and P75) |
 
 ### Counter-Evidence
 
 | # | Potential Counter-Argument | Assessment |
 |---|---|---|
-| 1 | "Martha was simply a common Jewish name" | Does not address the 43 attestations as title, the CMC parallel, or the tautological character |
-| 2 | "Stylistic variation explains ὀνόματι/καλουμένη" | Does not explain why the variation maps perfectly onto title vs. name distinction |
-| 3 | "The Pfann two-person reading of IAA 80-500" | Refuted by tomb inventory (4 unused ossuaries = surplus capacity) |
+| 1 | "Martha was simply a common Jewish name" | It was common (21 of 317 named women in Ilan's lexicon), and the reading needs it to be: the ambiguity requires the word to be both name and title. Does not address the title, the CMC parallel, or the tautological character |
+| 2 | "Stylistic variation explains ὀνόματι/καλουμένη" | Does not explain why the variation maps onto Luke's own distinction between the name a character enters under and a second designation (6:15; 8:2; 22:3) |
+| 3 | "The Pfann two-person reading of IAA 80-500" | Rahmani and Kloner read one woman with a second name; the words run together on one line (Feuerverger 2008, 5) |
 | 4 | "The two-sister tradition is attested in John 11" | John 11 is an independent tradition with its own editorial history; the Lukan and Johannine Martha-Mary traditions are not interdependent |
 | 5 | "Six coincidences are possible" | Possible but improbable; the convergence of six independent lines without contradiction is itself the evidence |
 
@@ -712,40 +705,37 @@ The words survived the surgery. The woman can be reassembled from the words. Thi
 
 ## 14. Works Cited
 
-### Primary Sources
+**Primary Sources:**
 
-- Aland, Barbara, Kurt Aland, Johannes Karavidopoulos, Carlo M. Martini, and Bruce M. Metzger, eds. *Novum Testamentum Graece*. 28th ed. Stuttgart: Deutsche Bibelgesellschaft, 2012. [NA28]
-- Cameron, Ron, and Arthur J. Dewey. *The Cologne Mani Codex (P. Colon. inv. nr. 4780): "Concerning the Origin of His Body."* Missoula, MT: Scholars Press, 1979.
-- Epiphanius of Salamis. *Panarion (Adversus Haereses)*. Book 42 (Against Marcionites). Ed. Karl Holl, rev. Jürgen Dummer. GCS 31. Berlin: Akademie-Verlag, 1980.
-- Tertullian. *Adversus Marcionem*. Books IV-V. Ed. and trans. Ernest Evans. Oxford: Clarendon Press, 1972.
+1. Cameron, Ron, and Arthur J. Dewey, trans. *The Cologne Mani Codex (P. Colon. inv. nr. 4780): "Concerning the Origin of His Body."* Texts and Translations 15, Early Christian Literature Series 3. Missoula, MT: Scholars Press, 1979. Greek text and English translation of codex pp. 1–99; the Martha-Mary citation at 92.13–93.2 (pp. 74–75).
+2. Clement of Alexandria. *Who Is the Rich Man That Shall Be Saved?* Translated by William Wilson. In *Ante-Nicene Fathers*, vol. 2, edited by Alexander Roberts and James Donaldson. Buffalo: Christian Literature Publishing, 1885. Cited as *Quis div.*
+3. Epiphanius. *Ancoratus und Panarion*. Vol. 2, *Panarion haer. 34–64*. Edited by Karl Holl. 2nd ed. by Jürgen Dummer. GCS 31. Berlin: Akademie-Verlag, 1980. Cited as *Pan.*; Marcion's gospel at 42.
+4. Henrichs, Albert, and Ludwig Koenen. "Der Kölner Mani-Kodex (P. Colon. inv. nr. 4780). ΠΕΡΙ ΤΗΣ ΓΕΝΝΗΣ ΤΟΥ ΣΩΜΑΤΟΣ ΑΥΤΟΥ. Edition der Seiten 1–72." *Zeitschrift für Papyrologie und Epigraphik* 19 (1975): 1–85.
+5. Henrichs, Albert, and Ludwig Koenen. "Der Kölner Mani-Kodex (P. Colon. inv. nr. 4780). ΠΕΡΙ ΤΗΣ ΓΕΝΝΗΣ ΤΟΥ ΣΩΜΑΤΟΣ ΑΥΤΟΥ. Edition der Seiten 72,8–99,9." *Zeitschrift für Papyrologie und Epigraphik* 32 (1978): 87–199.
+6. *Novum Testamentum Graece*. Edited by Barbara and Kurt Aland et al. 28th rev. ed. Stuttgart: Deutsche Bibelgesellschaft, 2012.
+7. Tertullian. *Adversus Marcionem*. Edited and translated by Ernest Evans. 2 vols. Oxford: Clarendon Press, 1972. Cited as *Marc.*
 
-### Secondary Sources — Text Criticism and Gospel Composition
+**Scholarly Works:**
 
-- BeDuhn, Jason David. *The First New Testament: Marcion's Scriptural Canon*. Salem, OR: Polebridge Press, 2013.
-- Klinghardt, Matthias. *Das älteste Evangelium und die Entstehung der kanonischen Evangelien*. 2 vols. Tübingen: Francke Verlag, 2015. [English: *The Oldest Gospel and the Formation of the Canonical Gospels*.]
-- Streeter, Burnett Hillman. *The Four Gospels: A Study of Origins*. London: Macmillan, 1924.
-- Vinzent, Markus. *Marcion and the Dating of the Synoptic Gospels*. Studia Patristica Supplements 2. Leuven: Peeters, 2014.
+8. BeDuhn, Jason. *The First New Testament: Marcion's Scriptural Canon*. Salem, OR: Polebridge Press, 2013.
+9. Feuerverger, Andrey. "Statistical Analysis of an Archeological Find." *Annals of Applied Statistics* 2, no. 1 (2008): 3–54. https://doi.org/10.1214/08-AOAS99. Page references are to the arXiv reprint, arXiv:0804.0079.
+10. Ilan, Tal. *Lexicon of Jewish Names in Late Antiquity, Part I: Palestine 330 BCE–200 CE*. Texts and Studies in Ancient Judaism 91. Tübingen: Mohr Siebeck, 2002.
+11. Jastrow, Marcus. *A Dictionary of the Targumim, the Talmud Babli and Yerushalmi, and the Midrashic Literature*. London: Luzac, 1903.
+12. Klinghardt, Matthias. *The Oldest Gospel and the Formation of the Canonical Gospels*. 2 vols. Leuven: Peeters, 2021. German original: *Das älteste Evangelium und die Entstehung der kanonischen Evangelien*. 2 vols. Tübingen: Francke, 2015.
+13. Kloner, Amos. "A Tomb with Inscribed Ossuaries in East Talpiyot, Jerusalem." *ʿAtiqot* 29 (1996): 15–22.
+14. Metzger, Bruce M. *A Textual Commentary on the Greek New Testament*. 2nd ed. Stuttgart: Deutsche Bibelgesellschaft, 1994.
+15. Payne Smith, J., ed. *A Compendious Syriac Dictionary, Founded upon the Thesaurus Syriacus of R. Payne Smith*. Oxford: Clarendon Press, 1903.
+16. Pfann, Stephen J. "Mary Magdalene Has Left the Room: A Suggested New Reading of Ossuary CJO 701." *Near Eastern Archaeology* 69, nos. 3–4 (2006): 130–131. https://doi.org/10.1086/NEA25067664.
+17. Rahmani, L. Y. *A Catalogue of Jewish Ossuaries in the Collections of the State of Israel*. Jerusalem: Israel Antiquities Authority and Israel Academy of Sciences and Humanities, 1994.
+18. Streeter, B. H. *The Four Gospels: A Study of Origins*. London: Macmillan, 1924.
+19. Vinzent, Markus. *Marcion and the Dating of the Synoptic Gospels*. Studia Patristica Supplements 2. Leuven: Peeters, 2014.
 
-### Secondary Sources — Aramaic and Semitic Philology
+**Internal Library Documents:**
 
-- Fitzmyer, Joseph A. *A Wandering Aramean: Collected Aramaic Essays*. Missoula, MT: Scholars Press, 1979.
-- Sokoloff, Michael. *A Dictionary of Jewish Palestinian Aramaic of the Byzantine Period*. 2nd ed. Ramat-Gan: Bar-Ilan University Press, 2002.
-- Sokoloff, Michael. *A Syriac Lexicon: A Translation from the Latin, Correction, Expansion, and Update of C. Brockelmann's Lexicon Syriacum*. Winona Lake, IN: Eisenbrauns/Piscataway, NJ: Gorgias Press, 2009.
+20. [The Evidence They Will Not Touch: Twenty-Six Datapoints, Six Evidence Types, and the Methodological Disgrace of Historical Jesus Scholarship](The%20Evidence%20They%20Will%20Not%20Touch_%20Twenty-Six%20Datapoints%2C%20Six%20Evidence%20Types%2C%20and%20the%20Methodological%20Disgrace%20of%20Historical%20Jesus%20Scholarship.md). The survey of the datapoints historical Jesus scholarship declines to engage, of which the Talpiot material in §6 is part.
+21. [The Tower and the Tomb: An Exhaustive Forensic, Philological, and Archaeological Reconstruction of the Historical Mariamene](The%20Tower%20and%20the%20Tomb_%20An%20Exhaustive%20Forensic%2C%20Philological%2C%20and%20Archaeological%20Reconstruction%20of%20the%20Historical%20Mariamene.md). The philological profile of Mariamene and the "narrative fission" hypothesis that this thesis carries through Luke 10:38-42.
+22. [They Killed His Brother and Took His Name: A Forensic Reconstruction of the Suppression of the Jamesian Church and the Editorial Invention of Pauline Christianity](They%20Killed%20His%20Brother%20and%20Took%20His%20Name_%20A%20Forensic%20Reconstruction%20of%20the%20Suppression%20of%20the%20Jamesian%20Church%20and%20the%20Editorial%20Invention%20of%20Pauline%20Christianity.md). The editorial programme of canonical Luke-Acts within which §§9 and 11.4 place the Martha-Mary construction.
 
-### Secondary Sources — Archaeology and Epigraphy
+**Web Sources:**
 
-- Kloner, Amos. "A Tomb with Inscribed Ossuaries in East Talpiyot, Jerusalem." *ʿAtiqot* 29 (1996): 15-22.
-- Pfann, Stephen J. "Mary Magdalene Has Left the Room: A Suggested New Reading of Ossuary CJO 701." *Near Eastern Archaeology* 69 (2006): 130-131.
-- Rahmani, L. Y. *A Catalogue of Jewish Ossuaries in the Collections of the State of Israel*. Jerusalem: Israel Antiquities Authority, 1994.
-
-### Secondary Sources — Manichaean Studies
-
-- Henrichs, Albert, and Ludwig Koenen, eds. "Der Kölner Mani-Kodex." *Zeitschrift für Papyrologie und Epigraphik* 19 (1975): 1-85; 32 (1978): 87-199; 44 (1981): 201-318; 48 (1982): 1-59.
-- Koenen, Ludwig, and Cornelia Römer. *Der Kölner Mani-Kodex: Abbildungen und diplomatischer Text*. Papyrologische Texte und Abhandlungen 35. Bonn: Habelt, 1985.
-
-### Companion Theses
-
-- "The Tower and the Tomb: An Exhaustive Forensic, Philological, and Archaeological Reconstruction of the Historical Mariamene." In *The Divine Bricolage* literary compilation. [Companion thesis]
-- "They Killed His Brother and Took His Name: The Suppression of the Jamesian Church and the Construction of Pauline Orthodoxy." In *The Divine Bricolage* literary compilation. [Companion thesis]
-- "The Evidence They Will Not Touch: A Systematic Audit of the Scholarly Refusal to Engage Twenty-Six Datapoints Across Six Evidence Types." In *The Divine Bricolage* literary compilation. [Companion thesis]
-- "The Gospel (Proto-Luke): The Jamesian Protograph." Proto-Luke Reconstruction Project. https://github.com/kayna-of-light/proto-luke-reconstruction [Companion reconstruction]
+23. Proto-Luke Reconstruction. "The Gospel (Proto-Luke): The Jamesian Protograph." *proto-luke-reconstruction*, GitHub, n.d. https://github.com/kayna-of-light/proto-luke-reconstruction. The verse sequence 10:28 → 11:1 and the classification of 10:29-42 cited in §3.2.

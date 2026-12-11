@@ -58,7 +58,7 @@ The *Gospel of Thomas*, discovered at Nag Hammadi, preserves sayings some of whi
 
 Jesus answers: "**Wherever you are, you are to go to James the righteous, for whose sake heaven and earth came into being**" (Gos. Thom. 12, NHC II 34,25–30; trans. Lambdin). The Coptic title is *pdikaios*, "the Just."
 
-This phrase implies a cosmic significance usually reserved for the Torah or the Messiah himself in Jewish mysticism. It unambiguously names James as the designated successor, bypassing Peter entirely. The *Pseudo-Clementine* literature further titles James "the lord, and the bishop of bishops, who rules Jerusalem, the holy church of the Hebrews" (*Ep. Clem.* 1).
+This is the language of what creation exists for: the Talmud says the world was created by the merit of the Messiah (b. Sanh. 98b), and 2 Baruch says it of the righteous — "as regards what thou didst say touching the righteous, that on account of them hath this world come" (2 Bar. 15:7). It unambiguously names James as the designated successor, bypassing Peter entirely. The *Pseudo-Clementine* literature further titles James "the lord, and the bishop of bishops, who rules Jerusalem, the holy church of the Hebrews" (*Ep. Clem.*, title).
 
 In this administrative structure, the governance was absolute:
 
@@ -72,7 +72,7 @@ One of the most scientifically and historically challenging attributes of James 
 
 Under strict Levitical law, James, being of the tribe of Judah (Davidic), was ineligible for the priesthood. His entry into the sanctuary would be a capital offense (Num 18:7), punishable in rabbinic law by death "at the hand of Heaven" (m. Sanh. 9:6). However, viewed through the lens of Second Temple sectarianism (specifically Essene and Qumranic ideologies), this behavior establishes a coherent profile of a "Melchizedekian" priesthood.
 
-The Sadducean priesthood controlling the Temple in the first century was widely viewed by rigorist groups as illegitimate. They were appointees of Herod's house and of Rome (Josephus, *Ant.* 20.247–251), courting the governors with gifts while their servants seized the priests' tithes (*Ant.* 20.205–207). To the Essenes and the Nazarenes, they were "Wicked Priests" who polluted the sanctuary (1QpHab 8.8–13; 12.7–9).
+The Sadducean priesthood controlling the Temple in the first century was widely viewed by rigorist groups as illegitimate. They were appointees of Herod's house and of Rome (Josephus, *Ant.* 20.247–251), courting the governors with gifts while their servants seized the priests' tithes (*Ant.* 20.205–207). To the Essenes they were of a piece with the Habakkuk Pesher's "Wicked Priest," who defiled the sanctuary, and its "last priests of Jerusalem" who amass wealth (1QpHab 8.8–13; 9.4–5; 12.7–9).
 
 * **The Melchizedekian Solution:** The expectation of a messianic figure who united the offices of King and Priest (following the Order of Melchizedek, Psalm 110\) allowed for a non-Levitical priesthood.  
 * **The *Oblias*:** The populace referred to James as *Oblias* ("Bulwark"), believing that *his* intercessory prayers, not the sacrifices of the corrupt temple, were the true shield protecting Jerusalem (Eusebius, *Hist. eccl.* 2.23.6–7).
@@ -235,34 +235,36 @@ The "Church of James" was the original trunk of the tree—Torah-observant, dual
 
 **Primary Sources:**
 
-1. *Clementine Homilies*, with the *Epistle of Clement to James*. Translated by Peter Peterson. In *Ante-Nicene Fathers*, vol. 8, edited by Alexander Roberts, James Donaldson, and A. Cleveland Coxe. Buffalo: Christian Literature, 1886. Cited as *Hom.* and *Ep. Clem.*
-2. *Clementine Recognitions*. Translated by Thomas Smith. In *Ante-Nicene Fathers*, vol. 8, edited by Alexander Roberts, James Donaldson, and A. Cleveland Coxe. Buffalo: Christian Literature, 1886. Cited as *Rec.*
-3. *Damascus Document* (CD), *Community Rule* (1QS), *Pesher on Habakkuk* (1QpHab) and *Pesher on Psalms* (4Q171). In *The Complete Dead Sea Scrolls in English*, translated by Geza Vermes. Rev. ed. London: Penguin, 2004. Cited by column and line.
-4. Epiphanius of Salamis. *The Panarion of Epiphanius of Salamis, Book I (Sects 1–46)*. Translated by Frank Williams. 2nd ed. Nag Hammadi and Manichaean Studies 63. Leiden: Brill, 2009. Cited as *Pan.*
-5. Eusebius. *The Church History*. Translated by Arthur Cushman McGiffert. Nicene and Post-Nicene Fathers, 2nd ser., vol. 1. New York: Christian Literature, 1890. Cited as *Hist. eccl.*; quotations of Hegesippus are from 2.23, 3.20 and 4.22.
-6. *The Gospel of Thomas* (NHC II,2). Translated by Thomas O. Lambdin. In *The Nag Hammadi Library in English*, edited by James M. Robinson. 3rd rev. ed. San Francisco: HarperSanFrancisco, 1990. Cited as Gos. Thom., by saying.
-7. Josephus. *Jewish Antiquities, Books XVIII–XX*. Translated by Louis H. Feldman. Loeb Classical Library 456. Cambridge, MA: Harvard University Press, 1965. Cited as *Ant.*; *The Jewish War* cited as *J.W.*
-8. *Mishnah Sanhedrin* 9:6. In *The William Davidson Talmud* (Koren Noé edition), English translation. Sefaria. Cited as m. Sanh.
-9. Origen. *Against Celsus*. Translated by Frederick Crombie. In *Ante-Nicene Fathers*, vol. 4. Buffalo: Christian Literature, 1885. Cited as *Cels.*
-10. Origen. *Commentary on Matthew*. Translated by John Patrick. In *Ante-Nicene Fathers*, vol. 9, edited by Allan Menzies. Buffalo: Christian Literature, 1896. Cited as *Comm. Matt.*
-11. *The Holy Bible, English Standard Version*. Wheaton, IL: Crossway, 2001. Scripture quotations.
+1. *2 Baruch* (*The Syriac Apocalypse of Baruch*). In *The Apocalypse of Baruch*, translated by R. H. Charles. Translations of Early Documents 1. London: SPCK, 1918. Cited as *2 Bar.*
+2. *The Babylonian Talmud*, tractate Sanhedrin. The William Davidson Edition, translated by Adin Steinsaltz. Sefaria. Cited as *b. Sanh.*
+3. *Clementine Homilies*, with the *Epistle of Clement to James*. Translated by Peter Peterson. In *Ante-Nicene Fathers*, vol. 8, edited by Alexander Roberts, James Donaldson, and A. Cleveland Coxe. Buffalo: Christian Literature, 1886. Cited as *Hom.* and *Ep. Clem.*
+4. *Clementine Recognitions*. Translated by Thomas Smith. In *Ante-Nicene Fathers*, vol. 8, edited by Alexander Roberts, James Donaldson, and A. Cleveland Coxe. Buffalo: Christian Literature, 1886. Cited as *Rec.*
+5. *Damascus Document* (CD), *Community Rule* (1QS), *Pesher on Habakkuk* (1QpHab) and *Pesher on Psalms* (4Q171). In *The Complete Dead Sea Scrolls in English*, translated by Geza Vermes. Rev. ed. London: Penguin, 2004. Cited by column and line.
+6. Epiphanius of Salamis. *The Panarion of Epiphanius of Salamis, Book I (Sects 1–46)*. Translated by Frank Williams. 2nd ed. Nag Hammadi and Manichaean Studies 63. Leiden: Brill, 2009. Cited as *Pan.*
+7. Eusebius. *The Church History*. Translated by Arthur Cushman McGiffert. Nicene and Post-Nicene Fathers, 2nd ser., vol. 1. New York: Christian Literature, 1890. Cited as *Hist. eccl.*; quotations of Hegesippus are from 2.23, 3.20 and 4.22.
+8. *The Gospel of Thomas* (NHC II,2). Translated by Thomas O. Lambdin. In *The Nag Hammadi Library in English*, edited by James M. Robinson. 3rd rev. ed. San Francisco: HarperSanFrancisco, 1990. Cited as Gos. Thom., by saying.
+9. Josephus. *Jewish Antiquities, Books XVIII–XX*. Translated by Louis H. Feldman. Loeb Classical Library 456. Cambridge, MA: Harvard University Press, 1965. Cited as *Ant.*; *The Jewish War* cited as *J.W.*
+10. *Mishnah Sanhedrin* 9:6. In *The William Davidson Talmud* (Koren Noé edition), English translation. Sefaria. Cited as m. Sanh.
+11. Origen. *Against Celsus*. Translated by Frederick Crombie. In *Ante-Nicene Fathers*, vol. 4. Buffalo: Christian Literature, 1885. Cited as *Cels.*
+12. Origen. *Commentary on Matthew*. Translated by John Patrick. In *Ante-Nicene Fathers*, vol. 9, edited by Allan Menzies. Buffalo: Christian Literature, 1896. Cited as *Comm. Matt.*
+13. *The Holy Bible, English Standard Version*. Wheaton, IL: Crossway, 2001. Scripture quotations.
 
 **Scholarly Works:**
 
-12. Feuerverger, Andrey. "Statistical Analysis of an Archeological Find." *Annals of Applied Statistics* 2, no. 1 (2008): 3–54. https://doi.org/10.1214/08-AOAS99. Page references are to the arXiv reprint, arXiv:0804.0079.
-13. Fuchs, Camil. "Demography, Literacy and Names Distribution in Ancient Jerusalem: How Many James/Jacob Son of Joseph Brother of Jesus Were There?" *Polish Journal of Biblical Research* 4, no. 1 (7) (December 2004): 3–30.
-14. Kloner, Amos. "A Tomb with Inscribed Ossuaries in East Talpiyot, Jerusalem." *'Atiqot* 29 (1996): 15–22.
-15. Krumbein, Wolfgang E. *Preliminary Report: External Expert Opinion on Three Stone Items*. Oldenburg: Carl von Ossietzky University of Oldenburg, September 2005. Expert report for the defense in the Golan trial.
-16. Lemaire, André. "Trois inscriptions araméennes sur ossuaire et leur intérêt historique." *Comptes rendus des séances de l'Académie des Inscriptions et Belles-Lettres* 147, no. 1 (2003): 301–319. https://doi.org/10.3406/crai.2003.22559.
-17. Schaff, Philip. *History of the Christian Church*. Vol. 1, *Apostolic Christianity, A.D. 1–100*. New York: Charles Scribner's Sons, 1882. §27, "James the Brother of the Lord."
-18. Shimron, Aryeh E., Moshe Shirav, Kevin T. Kilty, Ludwik Halicz, Rolf B. Pedersen, and Harald Furnes. "The Geochemistry of Intrusive Sediment Sampled from the 1st Century CE Inscribed Ossuaries of James and the Talpiot Tomb, Jerusalem." *Archaeological Discovery* 8, no. 1 (2020): 92–115. https://doi.org/10.4236/ad.2020.81006.
+14. Feuerverger, Andrey. "Statistical Analysis of an Archeological Find." *Annals of Applied Statistics* 2, no. 1 (2008): 3–54. https://doi.org/10.1214/08-AOAS99. Page references are to the arXiv reprint, arXiv:0804.0079.
+15. Fuchs, Camil. "Demography, Literacy and Names Distribution in Ancient Jerusalem: How Many James/Jacob Son of Joseph Brother of Jesus Were There?" *Polish Journal of Biblical Research* 4, no. 1 (7) (December 2004): 3–30.
+16. Kloner, Amos. "A Tomb with Inscribed Ossuaries in East Talpiyot, Jerusalem." *'Atiqot* 29 (1996): 15–22.
+17. Krumbein, Wolfgang E. *Preliminary Report: External Expert Opinion on Three Stone Items*. Oldenburg: Carl von Ossietzky University of Oldenburg, September 2005. Expert report for the defense in the Golan trial.
+18. Lemaire, André. "Trois inscriptions araméennes sur ossuaire et leur intérêt historique." *Comptes rendus des séances de l'Académie des Inscriptions et Belles-Lettres* 147, no. 1 (2003): 301–319. https://doi.org/10.3406/crai.2003.22559.
+19. Schaff, Philip. *History of the Christian Church*. Vol. 1, *Apostolic Christianity, A.D. 1–100*. New York: Charles Scribner's Sons, 1882. §27, "James the Brother of the Lord."
+20. Shimron, Aryeh E., Moshe Shirav, Kevin T. Kilty, Ludwik Halicz, Rolf B. Pedersen, and Harald Furnes. "The Geochemistry of Intrusive Sediment Sampled from the 1st Century CE Inscribed Ossuaries of James and the Talpiot Tomb, Jerusalem." *Archaeological Discovery* 8, no. 1 (2020): 92–115. https://doi.org/10.4236/ad.2020.81006.
 
 **Internal Library Documents:**
 
-19. [A Foundational Divergence: An Argument for the Incompatibility of the Ethos of Jesus and Paul](A%20Foundational%20Divergence_%20An%20Argument%20for%20the%20Incompatibility%20of%20the%20Ethos%20of%20Jesus%20and%20Paul.md). The contrast of ethos—internal purity, proactive reconciliation and gentleness against assertion of independence and inflammatory language—summarized in § 5 and Table 2.
-20. [The Bulwark of the People: An Exhaustive Historical and Theological Profile of James the Brother of Jesus](The%20Bulwark%20of%20the%20People_%20An%20Exhaustive%20Historical%20and%20Theological%20Profile%20of%20James%20the%20Brother%20of%20Jesus.md). The profile of James on which §§ 2–3 and 6–8 here build: kinship theories, the *Desposyni*, the Opposition High Priest and the martyrdom.
-21. [Forensic and Geochemical Investigation of the James Ossuary and the Talpiot Tomb: An Integrated Analysis of Provenance, Epigraphy, and Statistical Probability](Forensic%20and%20Geochemical%20Investigation%20of%20the%20James%20Ossuary%20and%20the%20Talpiot%20Tomb_%20An%20Integrated%20Analysis%20of%20Provenance%2C%20Epigraphy%2C%20and%20Statistical.md). The full evidence for the James Ossuary's authenticity and its Talpiot provenance, summarized in § 6 here.
+21. [A Foundational Divergence: An Argument for the Incompatibility of the Ethos of Jesus and Paul](A%20Foundational%20Divergence_%20An%20Argument%20for%20the%20Incompatibility%20of%20the%20Ethos%20of%20Jesus%20and%20Paul.md). The contrast of ethos—internal purity, proactive reconciliation and gentleness against assertion of independence and inflammatory language—summarized in § 5 and Table 2.
+22. [The Bulwark of the People: An Exhaustive Historical and Theological Profile of James the Brother of Jesus](The%20Bulwark%20of%20the%20People_%20An%20Exhaustive%20Historical%20and%20Theological%20Profile%20of%20James%20the%20Brother%20of%20Jesus.md). The profile of James on which §§ 2–3 and 6–8 here build: kinship theories, the *Desposyni*, the Opposition High Priest and the martyrdom.
+23. [Forensic and Geochemical Investigation of the James Ossuary and the Talpiot Tomb: An Integrated Analysis of Provenance, Epigraphy, and Statistical Probability](Forensic%20and%20Geochemical%20Investigation%20of%20the%20James%20Ossuary%20and%20the%20Talpiot%20Tomb_%20An%20Integrated%20Analysis%20of%20Provenance%2C%20Epigraphy%2C%20and%20Statistical.md). The full evidence for the James Ossuary's authenticity and its Talpiot provenance, summarized in § 6 here.
 
 **Web Sources:**
 
-22. Shanks, Hershel. "Verdict: Not Guilty." *Bible History Daily*, Biblical Archaeology Society, 14 March 2012. https://www.biblicalarchaeology.org/daily/news/verdict-not-guilty/.
+24. Shanks, Hershel. "Verdict: Not Guilty." *Bible History Daily*, Biblical Archaeology Society, 14 March 2012. https://www.biblicalarchaeology.org/daily/news/verdict-not-guilty/.

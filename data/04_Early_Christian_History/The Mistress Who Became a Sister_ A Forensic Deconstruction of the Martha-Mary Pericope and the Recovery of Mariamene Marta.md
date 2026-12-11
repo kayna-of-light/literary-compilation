@@ -708,7 +708,7 @@ The words survived the surgery. The woman can be reassembled from the words. Thi
 **Primary Sources:**
 
 1. Cameron, Ron, and Arthur J. Dewey, trans. *The Cologne Mani Codex (P. Colon. inv. nr. 4780): "Concerning the Origin of His Body."* Texts and Translations 15, Early Christian Literature Series 3. Missoula, MT: Scholars Press, 1979. Greek text and English translation of codex pp. 1–99; the Martha-Mary citation at 92.13–93.2 (pp. 74–75).
-2. Clement of Alexandria. *Who Is the Rich Man That Shall Be Saved?* Translated by William Wilson. In *Ante-Nicene Fathers*, vol. 2, edited by Alexander Roberts and James Donaldson. Buffalo: Christian Literature Publishing, 1885. Cited as *Quis div.*
+2. Clement of Alexandria. *Who Is the Rich Man That Shall Be Saved?* Translated by William Wilson. In *Ante-Nicene Fathers*, vol. 2, edited by Alexander Roberts and James Donaldson. Buffalo: Christian Literature, 1885. Cited as *Quis div.*
 3. Epiphanius. *Ancoratus und Panarion*. Vol. 2, *Panarion haer. 34–64*. Edited by Karl Holl. 2nd ed. by Jürgen Dummer. GCS 31. Berlin: Akademie-Verlag, 1980. Cited as *Pan.*; Marcion's gospel at 42.
 4. Henrichs, Albert, and Ludwig Koenen. "Der Kölner Mani-Kodex (P. Colon. inv. nr. 4780). ΠΕΡΙ ΤΗΣ ΓΕΝΝΗΣ ΤΟΥ ΣΩΜΑΤΟΣ ΑΥΤΟΥ. Edition der Seiten 1–72." *Zeitschrift für Papyrologie und Epigraphik* 19 (1975): 1–85.
 5. Henrichs, Albert, and Ludwig Koenen. "Der Kölner Mani-Kodex (P. Colon. inv. nr. 4780). ΠΕΡΙ ΤΗΣ ΓΕΝΝΗΣ ΤΟΥ ΣΩΜΑΤΟΣ ΑΥΤΟΥ. Edition der Seiten 72,8–99,9." *Zeitschrift für Papyrologie und Epigraphik* 32 (1978): 87–199.

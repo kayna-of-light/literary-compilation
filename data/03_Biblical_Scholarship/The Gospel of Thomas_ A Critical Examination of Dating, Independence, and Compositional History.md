@@ -4,9 +4,9 @@
 
 The discovery of the *Gospel of Thomas* (NHC II,2) in December 1945 was a watershed moment in the history of New Testament scholarship, perhaps second only to the discovery of the Dead Sea Scrolls. Buried in a sealed jar near the cliffs of the Jabal al-Tarif in Upper Egypt, the Nag Hammadi Library contained thirteen leather-bound papyrus codices (Pagels 1979; Robinson 1990). Among these, Codex II preserved the complete Coptic text of a "secret" gospel attributed to Didymos Judas Thomas. Unlike the canonical Gospels of Matthew, Mark, Luke, and John, this text contained no narrative of Jesus’s birth, ministry, miracles, passion, or resurrection. Instead, it comprised 114 *logia* (sayings)—aphorisms, parables, and dialogues—presented as the "secret words which the living Jesus spoke" (II 32,10–11).
 
-The emergence of *Thomas* lent support to the nineteenth-century hypothesis of the "Q" source (*Quelle*) by showing that early Christians did indeed compose and circulate "sayings gospels" distinct from the narrative biographical genre that eventually dominated the canon. However, the initial euphoria of discovery soon gave way to a protracted and often polarized scholarly conflict regarding the text's date, provenance, and relationship to the canonical traditions. This conflict has broadly bifurcated the academy into two "camps": the "Early Camp" (often associated with North American scholarship, particularly the Claremont School and the Jesus Seminar), which views *Thomas* as an independent, first-century witness potentially predating the Synoptics; and the "Late Camp" (often associated with British and European scholarship), which regards *Thomas* as a second-century derivative text dependent on the canonical Gospels and the *Diatessaron* (DeConick 2006, 7).
+The emergence of *Thomas* lent support to the nineteenth-century hypothesis of the "Q" source (*Quelle*) by showing that early Christians did indeed compose and circulate "sayings gospels" distinct from the narrative biographical genre that eventually dominated the canon. However, the initial euphoria of discovery soon gave way to a protracted and often polarized scholarly conflict regarding the text's date, provenance, and relationship to the canonical traditions. This conflict has broadly bifurcated the academy into two "camps": the "Early Camp" (often associated with North American scholarship, particularly the Claremont School and the Jesus Seminar), which views *Thomas* as an independent, first-century witness potentially predating the Synoptics; and the "Late Camp" (often associated with British and European scholarship), which regards *Thomas* as a second-century derivative text dependent on the canonical Gospels and the *Diatessaron* (DeConick 2005, 159 n. 1; DeConick 2006, 7).
 
-This report provides an exhaustive analysis of the *Gospel of Thomas*, synthesizing historical-critical scholarship, philological evidence, and recent compositional theories. It examines the "Rolling Corpus" model proposed by April DeConick, the evidence for Lukan redactional vocabulary identified by Simon Gathercole, and the structural parallels with the "Proto-Luke" hypothesis. Furthermore, it examines the sayings material shared between *Thomas* and the Lukan Travel Narrative, shedding light on the "Jamesian" or Jerusalemite trajectory of early Christianity.
+This report surveys the *Gospel of Thomas* through historical-critical scholarship and philological evidence: the manuscripts, the dispute over the text's date and its dependence on the Synoptic Gospels, the case for Lukan redactional vocabulary argued by Klyne Snodgrass, Simon Gathercole and Mark Goodacre, and the "Rolling Corpus" model of April DeConick, which places an apocalyptic Kernel from the Jerusalem mission beneath later accretions. It then follows the sayings *Thomas* shares with Luke into the library's reconstruction of Proto-Luke and the "Jamesian" or Jerusalemite trajectory of early Christianity, and asks whether *Thomas* is Gnostic. Section 9 turns to what this scholarship cannot see: read with the doctrine of correspondences, the sayings DeConick assigns to the late accretions may belong to the earliest teaching.
 
 **2\. Textual Witnesses and the Material Reality**
 
@@ -17,8 +17,8 @@ Any attempt to date or analyze the *Gospel of Thomas* must begin with the physic
 The primary witness to the *Gospel of Thomas* is the second tractate of Nag Hammadi Codex II.
 
 * **Physical Dating:** The leather covers of the codices were stiffened with scrap papyrus (cartonnage). The datable documents come from the cover of Codex VII and carry the years 341, 346, and 348 CE, so that cover was made no earlier than 348, "but perhaps as much as a generation after these dates" (Robinson 1990). Codex II has no dated cartonnage of its own; it belongs to the same fourth-century production (DeConick 2006, 9).  
-* **Language:** The text is written in Sahidic Coptic with Lycopolitan (Subakhmimic) features (Dilley n.d.), and it is a translation from a Greek original, as its Greek loanwords and the Greek fragments from Oxyrhynchus show (Koester 1990). The codex was likely produced in a monastic setting (possibly Pachomian) where the Nag Hammadi texts were preserved.  
-* **Scribal Character:** The Coptic text shows signs of harmonization and expansion. In a few instances the Coptic translator appears to have been influenced by knowledge of the canonical Gospels (Koester 1990), occasionally aligning the text with the familiar Sahidic version of the New Testament. This "canonical creep" complicates the task of reconstructing the original *Thomas*, as the only complete text we have reflects a fourth-century form of the tradition.
+* **Language:** The text is written in Sahidic Coptic with Lycopolitan (Subakhmimic) features (Dilley n.d.), and it is a translation from a Greek original, as its Greek loanwords and the Greek fragments from Oxyrhynchus show (Koester 1990). Where the codices were produced is debated: James Robinson called a Pachomian monastic origin "a tantalizing possibility" (Robinson 1990), and the monastic attribution has since been questioned (Denzey Lewis and Blount 2014).  
+* **Scribal Character:** The Coptic text shows signs of harmonization and expansion. In a few instances the Coptic translator appears to have been influenced by knowledge of the canonical Gospels (Koester 1990), occasionally aligning the text with the familiar Sahidic version of the New Testament: Wolfgang Schrage compared *Thomas* with the Coptic New Testament throughout, and the word for "acceptable" in Logion 31, ϣⲏⲡ, is the word of Sahidic Luke 4:24 (DeConick 2006, 60; Goodacre 2012, 85 n. 13). This "canonical creep" complicates the task of reconstructing the original *Thomas*, as the only complete text we have reflects a fourth-century form of the tradition.
 
 ### **2.2 The Greek Fragments (Oxyrhynchus)**
 
@@ -26,18 +26,18 @@ Decades prior to the Nag Hammadi discovery, archaeologists Bernard Grenfell and 
 
 | Fragment | Date (Paleographic) | Content (Logia) | Significance |
 | :---- | :---- | :---- | :---- |
-| **P.Oxy. 1** | c. **200 CE** | 26–30, 77, 31–33 | The earliest witness; shows variation in order compared to Coptic. |
+| **P.Oxy. 1** | c. **200 CE** | 26–30, 77, 31–33 | The earliest witness, dated by Grenfell and Hunt to no later than 200 (DeConick 2005, 48); shows variation in order compared to Coptic. |
 | **P.Oxy. 654** | Mid-to-late **3rd Cent.** | Prologue, 1–7 | Contains the Incipit; heavily reconstructed (Grenfell and Hunt 1904; DeConick 2006, 9). |
 | **P.Oxy. 655** | First half of **3rd Cent.** | 24, 36–39 | Fragmentary; confirms circulation of Thomas in Greek (Grenfell and Hunt 1904). |
 
-The existence of P.Oxy. 1 confirms that *Thomas* was circulating in Greek in Egypt by the end of the second century (Koester 1990), putting a *terminus ad quem* (latest possible date) for the composition of the Greek text at roughly 200 CE.
+The existence of P.Oxy. 1 confirms that *Thomas* was circulating in Greek in Egypt by the end of the second century (Koester 1990), putting a *terminus ad quem* (latest possible date) for the composition of the Greek text at roughly 200 CE. Grenfell and Hunt also argued from its contents that the collection was composed no later than about 140, the date DeConick defends against Perrin's later one (DeConick 2005, 48–49).
 
 ### **2.3 Textual Fluidity and "The Living Text"**
 
 A comparison of the Greek fragments with the Coptic text reveals significant fluidity, supporting the hypothesis that *Thomas* was a "rolling corpus" (discussed in Section 5).
 
-* **Logion 30/77:** In the Greek P.Oxy. 1, the saying about "three" and "one" (Logion 30\) is immediately followed by "Lift the stone … split the wood …" (Logion 77b). In the Coptic text, these sayings are separated by 46 logia, and the stone and the wood stand in reverse order (DeConick 2006, 239). This suggests that the order of the sayings was not fixed even as late as 200 CE.  
-* **The Prologue:** The Greek P.Oxy. 654 Prologue names "[Judas, who is] also Thomas," whereas the Coptic expands this to "Didymos Judas Thomas" (II 32,11–12), adding *Didymos*, the Greek translation of the Aramaic *Te'oma* ("Twin"), to the name Judas Thomas (DeConick 2006, 44). This expansion reflects the specific Syrian tradition (found in the *Acts of Thomas*) that identifies the apostle as the twin brother of Jesus.
+* **Logion 30/77:** In the Greek P.Oxy. 1, the saying about "three" and "one" (Logion 30\) is immediately followed by "Lift the stone … split the wood …" (Logion 77b). In the Coptic text, these sayings are separated by 46 logia, and the stone and the wood stand in reverse order (DeConick 2006, 239). This suggests that the order of the sayings was not fixed even as late as 200 CE; DeConick takes the shift to reflect the recitation of the text rather than a copyist's deletion or insertion (DeConick 2005, 59).  
+* **The Prologue:** The Greek P.Oxy. 654 Prologue names "[Judas, who is] also Thomas," whereas the Coptic expands this to "Didymos Judas Thomas" (II 32,11–12), adding *Didymos*, the Greek translation of the Aramaic *Te'oma* ("Twin"), to the name Judas Thomas (DeConick 2006, 44). This expansion reflects the Syrian tradition, known also from the *Acts of Thomas*, that the apostle was the twin brother of Jesus (Koester 1990).
 
 The physical evidence thus presents us not with a static book released by an author in a single year, but with a fluid tradition of "performative" texts that evolved as they moved from Syria (Greek/Aramaic) to Egypt (Greek) and finally into the Coptic monastic context.
 
@@ -45,16 +45,16 @@ The physical evidence thus presents us not with a static book released by an aut
 
 The dating of the *original* composition of *Thomas* remains one of the most intractable problems in New Testament studies. The consensus is fragile, defined more by the "camps" scholars inhabit than by a unified timeline.
 
-### **3.1 The Early Camp (c. 50–100 CE)**
+### **3.1 The Early Camp (first century)**
 
-Scholars such as Helmut Koester, John Dominic Crossan, Stephen Patterson, and Stevan Davies argue that the core material of *Thomas* dates to the first century, potentially **50–70 CE**, making it contemporaneous with or even earlier than the canonical Gospels (Koester 1990; Crossan 1991; Patterson 1993; Davies 2005).
+Scholars such as Helmut Koester, John Dominic Crossan, Stephen Patterson, and Stevan Davies argue that the core material of *Thomas* dates to the first century, contemporaneous with or even earlier than the canonical Gospels. Koester and his students held that many of its sayings were contemporary with Q and preserved in forms more primitive than the Synoptic ones (DeConick 2006, 13). Crossan dated a first layer to the 50s CE, possibly in Jerusalem, and a second layer, added in Edessa, possibly as early as the 60s or 70s (Crossan 1991, 427–428; DeConick 2005, 51). Patterson placed the text in the last decades of the first century, and later nearer its middle (Patterson 1993; Goodacre 2012, 157–159), and Davies judges that it "appears to be a very early text, perhaps one of the earliest pieces of Christian writing" (Davies 2005, xi; Goodacre 2012, 12 n. 44).
 
 #### **3.1.1 Arguments for an Early Date**
 
-1. **Genre:** As a sayings collection, *Thomas* resembles the Q source, whose composition is usually dated to the middle of the first century (Koester 1990). The evolution of Christian literature generally moved from sayings (Q, *Thomas*) to narrative (Mark, Matthew) to discourse (John). Therefore, *Thomas* represents a primitive genre.  
-2. **Lack of Christological Titles:** The Jesus of *Thomas* is rarely called "Christ," "Lord," or "Son of Man" in the titular sense common to the second century. He is primarily a wisdom teacher. This "low" Christology is seen as a marker of antiquity.  
+1. **Genre:** As a sayings collection, *Thomas* resembles the Q source, whose composition is usually dated to the middle of the first century (Koester 1990). For Koester, *Thomas* was an actual example of the "sayings gospel" genre that Q had been inferred to be (DeConick 2005, 45), and James Robinson placed such collections of the "sayings of the sages" at the beginning of a trajectory running from *Proverbs* through Q and *Thomas* to the *Pistis Sophia* (Robinson and Koester 1971; DeConick 2005, 53). On this view *Thomas* represents a primitive genre.  
+2. **Lack of Christological Titles:** Patterson, following Koester, notes that *Thomas* never gives Jesus the titles "Messiah," "Lord," or "Son of Man" (Goodacre 2012, 159). Koester read it as a wisdom gospel, in which Jesus is the teacher and the presence of heavenly Wisdom (DeConick 2005, 45–46). This "low" Christology is seen as a marker of antiquity.  
 3. **Primitive Parable Forms:** Many parables in *Thomas* (e.g., the Sower, the Net, the Vineyard) appear in a form that lacks the allegorical explanations and secondary recasting found in the Synoptics (DeConick 2006, 68, 72). For example, in the *Parable of the Vineyard* (Logion 65), the tenants seize the son and kill him (II 45,15); nothing is said of casting him out of the vineyard. Matthew (21:39) and Luke (20:15) have the son cast out *before* he is killed, aligning the parable with Jesus's crucifixion outside Jerusalem; in Mark (12:8) he is killed and then thrown out. Independence scholars argue *Thomas* preserves the pre-allegorical version.  
-4. **Absence of Passion Narrative:** *Thomas* contains no mention of the crucifixion or resurrection as saving events. Early proponents argued it is unlikely a second-century Gnostic would edit *out* the cross if using the canonical Gospels; it is more likely *Thomas* represents a trajectory that never adopted the Passion kerygma.
+4. **Absence of Passion Narrative:** *Thomas* has no passion narrative and does not present the crucifixion or resurrection as saving events. In the "trajectories" model of Robinson and Koester, *Thomas* and Q are two early witnesses to a sayings-based trajectory without the passion, set against the passion-centred, Pauline-influenced Gospels (Robinson and Koester 1971; Goodacre 2012, 2), and Koester took the purpose of the sayings gospel to be belief in Jesus' words rather than the passion kerygma (DeConick 2005, 45). *Thomas* does know the cross, however: the disciple must "carry his cross as I do" (Logion 55, II 42,27–28), a saying DeConick assigns to the Kernel and reads as presupposing Jesus' death (DeConick 2005, 246).
 
 ### **3.2 The Late Camp (c. 135–200 CE)**
 
@@ -64,11 +64,11 @@ Scholars such as Simon Gathercole, Mark Goodacre, and Nicholas Perrin argue for 
 
 1. **Dependence on the Synoptics:** As discussed in Section 4, the presence of redactional vocabulary specific to Matthew and Luke implies *Thomas* was written after the canonical Gospels were finalized and circulating.  
 2. **Syriac Diatessaronic Context:** Nicholas Perrin argues that *Thomas* was originally composed in Syriac (not Greek) and is dependent on Tatian’s *Diatessaron* (written 170–175 CE). He argues that the apparently "random" order of sayings in *Thomas* is explained by catchwords: he identifies 502 in a hypothetical Syriac reconstruction of the text, almost double the number found in a Greek reconstruction or in the Coptic, many of them puns (Perrin 2001; Perrin 2007). If true, *Thomas* cannot date earlier than c. 175 CE.  
-3. **Second-Century Theology:** Themes such as "Encratism" (radical asceticism) and the "divided" vs. "unified" soul fit the theological climate of Syrian Christianity in the time of Tatian and Bardaisan (mid-to-late 2nd century).
+3. **Second-Century Theology:** Gathercole finds the best fit for *Thomas* "some time after 135 and some time before 200ce" (Gathercole 2014, 124). Logion 53 on circumcision fits the early- to mid-second century, and Logia 50 and 61 stand close to Valentinian material (the Marcosian dialogues in Irenaeus, the *Tripartite Tractate*), so that *Thomas*, though not itself Gnostic, is influenced by ideas closely related to Gnostic and Valentinian ones (Gathercole 2014, 123). For a Syrian setting, the firmer evidence for Christianity at Edessa (Tatian's return, Bardaisan) dates from around 200 (Gathercole 2014, 108–109). Others have seen an acquaintance with Encratite tradition (Dehandschutter, cited in Gathercole 2014, 110), although *Thomas* "never mentions either marriage or sexual continence" (Gathercole 2014, 160–161).
 
 ### **3.3 The Current State of the Question**
 
-There is no singular "scholarly consensus." However, a mediating position has emerged (represented by DeConick) that accepts the **stratification** of the text. This view holds that while the *extant* text was completed only in the early second century (Late Camp), it contains a "Kernel" of material that is genuinely first-century and independent (Early Camp): "what started as an independent Kernel in the mid-first century may have become a dependent Gospel in the early second century by the time its composition was completed" (DeConick 2006, 21).
+There is no singular "scholarly consensus." However, a mediating position has emerged (represented by DeConick) that accepts the **stratification** of the text. This view holds that while the *extant* text was completed only in the early second century (Late Camp), it contains a "Kernel" of material that is genuinely first-century and independent (Early Camp): "what started as an independent Kernel in the mid-first century may have become a dependent Gospel in the early second century by the time its composition was completed" (DeConick 2006, 21). For the same reason DeConick holds that the case for the independence of the whole text must be tempered: the accretions may reflect knowledge of one or more of the Synoptic Gospels (DeConick 2005, 244).
 
 **4\. Literary Independence vs. Dependence**
 
@@ -114,38 +114,38 @@ A significant portion of *Thomas* overlaps with the Q source. Independence schol
 
 **5\. Compositional History: April DeConick’s "Rolling Corpus"**
 
-The binary debate between "Early/Independent" and "Late/Dependent" has increasingly been recognized as a false dichotomy. The *Gospel of Thomas* is likely not a single text written at a single moment, but a multi-layered accumulation of tradition. This view is best articulated by April DeConick’s "Rolling Corpus" model.
+The binary debate between "Early/Independent" and "Late/Dependent" has increasingly been recognized as a false dichotomy. The *Gospel of Thomas* is likely not a single text written at a single moment, but an accumulation of tradition. DeConick argues that neither a single author working from written sources nor a single, minimal redaction can explain its doublets, its contradictory sayings and the range of its traditions (DeConick 2005, 41–43, 54). Her alternative is the "Rolling Corpus" model.
 
 ### **5.1 The Concept of a Rolling Corpus**
 
-DeConick proposes that *Thomas* grew as a "rolling corpus," the model William McKane developed for Jeremiah, and sets it beside sentence collections such as *Proverbs* and the composite *Community Rule* at Qumran (DeConick 2002, 180–181; DeConick 2006, 18). It began as a small "kernel" of sayings and grew over time as the community ("The Thomasine Community") faced new theological crises. Scribes and elders added new sayings ("accretions") to update the "Living Jesus" for their present moment. This explains why the text contains both primitive, first-century apocalyptic sayings *and* later, second-century Gnostic/Encratite sayings.
+DeConick proposes that *Thomas* grew as a "rolling corpus," the model William McKane developed for Jeremiah, and sets it beside sentence collections such as *Proverbs* and the composite *Community Rule* at Qumran (DeConick 2002, 180–181; DeConick 2005, 61–62; DeConick 2006, 18). It began as a small written "Kernel" of Jesus' speeches, and further sayings ("accretions") gathered around it as the community ("the Thomasine community") met new crises and took in new members. This happened, DeConick insists, not mainly by a redactor with pen in hand but as the speeches were orally reperformed and the reperformances written down again (DeConick 2005, 57–59, 64). The accretions gave the old sayings new contexts and interpretations in Jesus' own voice, so that the community's questions could be answered by Jesus himself (DeConick 2005, 66, 161). This explains why the text contains both early apocalyptic sayings *and* sayings that accrued between 50 and 120 CE, with encratic, Jewish-mystical and Hermetic content (DeConick 2005, 97–98).
 
 ### **5.2 The Kernel (before 50 CE): The Five Speeches**
 
-DeConick reconstructs the "Kernel" of *Thomas* as a collection of sayings originating from the Jerusalem mission of the primitive church **before 50 CE** (30–50 CE); the earliest accretion, Logion 12 on the leadership of James, followed between 50 and 60 CE (DeConick 2006, 8, 13). Contrary to the view that *Thomas* is "Gnostic," the Kernel is thoroughly **Apocalyptic**. DeConick identifies five thematic "speeches" within this Kernel, meant for oral missionary settings in which the orator "stood in" for Jesus (DeConick 2006, 8, 25–31):
+DeConick reconstructs the "Kernel" of *Thomas* as a collection of sayings originating from the Jerusalem mission of the primitive church **before 50 CE** (30–50 CE); the earliest accretion, Logion 12 on the leadership of James, followed between 50 and 60 CE (DeConick 2005, 94–95, 97–98, 153; DeConick 2006, 8, 13). Contrary to the view that *Thomas* is "Gnostic," the Kernel is thoroughly **Apocalyptic** (DeConick 2005, 131, 154). DeConick identifies five thematic "speeches" within this Kernel. Each opens with a call to seek the truth or a promise to reveal it (Logia 2, 17, 38.1, 62.1, 92) and closes on the Eschaton or its demands (16.1–3, 36, 61.1, 91.2, 111.1). She reads the Kernel as an orator's handbook, from which the leader of a community would regularly reperform these speeches "in Jesus' stead" (DeConick 2005, 113–117; DeConick 2006, 8, 25–31):
 
-| Speech | Theme | Logia (Approximate Cluster) | Content Focus |
+| Speech | Theme | Logia | Content Focus |
 | :---- | :---- | :---- | :---- |
 | **Speech 1** | **Eschatological Urgency** | 2, 4.2–3, 5, 6.2–3, 8–10, 11.1, 14.4, 15, 16.1–3 | Seeking and finding; the first who will be last; the hidden revealed; the Net and the Sower; this heaven passing away; fire cast on the world; division in the household. |
 | **Speech 2** | **Eschatological Challenges** | 17, 20.2–4, 21.5, 21.10–11, 23.1, 24.2–3, 25, 26, 30–36 | The mustard seed; the thief and the harvest; love of the brother and the speck in his eye; the rejected prophet; the city on the mountain and the lamp; the blind guide; the strong man; freedom from anxiety. |
-| **Speech 3** | **Exclusive Commitment to Jesus** | 38.1, 39–42, 44.2–3, 45–48, 54, 55, 57, 58, 61.1 | Only Jesus speaks the truth; the keys of knowledge; impossibility of serving two masters; blessed are the poor; hating father and mother; the Weeds. |
-| **Speech 4** | **Selection of the Worthy Few** | 62–66, 68.1, 69.2, 71–74, 76, 78, 79, 81, 82, 86, 89, 90, 91.2 | Mysteries for the worthy; the rich man, the dinner and the tenants; blessed are the persecuted and the hungry; few workers for the harvest; the pearl. |
+| **Speech 3** | **Exclusive Commitment to Jesus** | 38.1, 39–42, 44.2–3, 45, 46.1–2a and c, 47, 48, 54, 55, 57, 58, 61.1 | Only Jesus speaks the truth; the keys of knowledge; impossibility of serving two masters; blessed are the poor; hating father and mother; the Weeds. |
+| **Speech 4** | **Selection of the Worthy Few** | 62, 63, 64.1–11, 65, 66, 68.1, 69.2, 71–74, 76, 78, 79, 81, 82, 86, 89, 90, 91.2 | Mysteries for the worthy; the rich man, the dinner and the tenants; blessed are the persecuted and the hungry; few workers for the harvest; the pearl. |
 | **Speech 5** | **The Imminent Kingdom of God** | 92–99, 100.1–3, 102–104, 107, 109, 111.1 | Seek and find; the leaven, the jar and the assassin; the true family; the lost sheep; the hidden treasure; the heavens rolling up. |
 
-*(Note: This reconstruction aligns Thomas closely with the Q source, suggesting both emerged from the same Aramaic-speaking, apocalyptic milieu in Syria/Palestine; DeConick 2006, 7–8, 21.)*
+*(Note: Just over half of the Kernel's sayings have parallels in Q, and not one of the accretions does. DeConick takes the Kernel and Q to draw independently on a very old, largely apocalyptic body of sayings from before 50 CE, and the Kernel to have been composed in Western Aramaic and then adapted in Syriac in Syria; DeConick 2005, 243–244; DeConick 2006, 7–8.)*
 
 ### **5.3 The Accretions (c. 50–120 CE): Adapting to Crisis**
 
-As the first century wore on and the apocalypse failed to materialize (the "Crisis of the Delay of the Parousia"), the community adapted the text. DeConick argues that later layers were added to "de-eschatologize" the gospel, shifting focus from a *future* kingdom to a *present, mystical* kingdom found within the self.
+As the first century wore on and the apocalypse failed to materialize (the "Crisis of the Delay of the Parousia"), the community adapted the text. DeConick calls the decisive experience the "Non-Event," when the Kingdom did not come: rather than abandon its gospel, the community reinterpreted Jesus' sayings, shifting the apocalypse from the imminent to the immanent, from a kingdom expected in the future to one present in the community and in the self (DeConick 2005, 163–166, 237; DeConick 2006, 8). Other accretions answer other crises—the death of the eyewitnesses, the influx of Gentile converts and a challenge to the leadership of James—but the Non-Event is the one that produced the mystical sayings (DeConick 2005, 85–95). She dates the accrual in three phases: 50–60 CE (relocation and leadership crisis), 60–100 CE (accommodation to Gentiles and the early eschatological crisis, "with shift to mystical dimension of apocalyptic thought"), and 80–120 CE (death of the eyewitnesses, Christological developments and continued eschatological crisis, "with incorporation of encratic and hermetic traditions") (DeConick 2005, 97–98; DeConick 2006, 10). These are not three stages of redaction: the accrual was gradual and took place mainly in oral performance (DeConick 2005, 97).
 
-* **Accretion Type 1: The Mystical/Hermetic Layer:** DeConick dates the accretions in three phases: 50–60 CE (relocation and leadership crisis), 60–100 CE (accommodation to Gentiles and the early eschatological crisis, "with shift to mystical dimension of apocalyptic thought"), and 80–120 CE (death of the eyewitnesses, Christological developments and continued eschatological crisis, "with incorporation of encratic and hermetic traditions") (DeConick 2006, 10). **Logion 3b** ("the kingdom is inside you") and **Logion 50** ("We have come from the light") belong to the second phase, in which "the mystical dominates the hermeneutic" and Hermetic concepts are "welded with old Jewish traditions"; **Logion 77** ("I am the All") to the third, as a Christological statement (DeConick 2006, 52, 180, 239). Together they redefine salvation as *gnosis* (knowledge) rather than apocalyptic rescue.  
-* **Accretion Type 2: The Synoptic Layer:** It is in these later stages (late 1st/early 2nd century) that the text absorbed vocabulary from the developing Synoptic Gospels, through what DeConick calls secondary orality (DeConick 2006, 21). This explains the presence of *dektos* and other Lukanisms—they are secondary harmonizations added to an originally independent text.
+* **Accretion Type 1: The Mystical and Hermetic Sayings:** **Logion 3b** ("the kingdom is inside you") and **Logion 50** ("We have come from the light") belong to the second phase, in which "the mystical dominates the hermeneutic" and Hermetic concepts are "welded with old Jewish traditions"; **Logion 77** ("I am the All") to the third, as a Christological statement (DeConick 2006, 52, 180, 239). Together they make salvation a matter of *gnosis* rather than apocalyptic rescue—a knowledge which, DeConick insists, is the direct mystical experience of God and of the self, not intellectual or philosophical knowledge (DeConick 2005, 223).  
+* **Accretion Type 2: The Synoptic Layer:** It is in these later stages (late 1st/early 2nd century) that the text absorbed vocabulary from the developing Synoptic Gospels, through what DeConick calls secondary orality (DeConick 2005, 244; DeConick 2006, 21). This explains the presence of *dektos* and other Lukanisms—they are secondary harmonizations added to an originally independent text.
 
 This model effectively synthesizes the evidence: *Thomas* is **both** early/independent (in its Kernel) **and** late/dependent (in its Accretions).
 
 **6\. The "Proto-Luke" Connection**
 
-A highly specific and advanced area of research links the structure of *Thomas* to the "Proto-Luke" hypothesis. This connection suggests that the structural "spine" of *Thomas* shares a common architectural template with the non-Markan portions of Luke.
+The library's reconstruction of Proto-Luke (*The Jamesian Protograph*) offers a further point of comparison. This section asks whether the sayings *Thomas* shares with Luke tie the *Thomas* Kernel to the non-Markan core of the Third Gospel.
 
 ### **6.1 The Proto-Luke Hypothesis**
 
@@ -156,11 +156,11 @@ Proposed by B. H. Streeter (1924), the Proto-Luke hypothesis posits that the Gos
 
 ### **6.2 Thomas and the Lukan Sayings Material**
 
-Every Thomas saying with a parallel in Q belongs to DeConick's Kernel — over half the sayings of the Gospel (DeConick 2006, 7–8). Much of that shared material stands in Luke's sermon and travel narrative, the non-Markan core of Proto-Luke.
+Every Thomas saying with a parallel in Q belongs to DeConick's Kernel, and those parallels make up just over half of the Kernel's sayings (DeConick 2005, 243; DeConick 2006, 7–8). Where Matthew's and Luke's versions of the Q material differ, the Kernel agrees with Luke's in eleven sayings or parts of sayings (among them Logia 5, 14.4, 16, 33, 39, 45, 47, 61.1, 78 and 89) and with Matthew's in one (Logion 34), which suggests to DeConick that Matthew and Luke used different versions of Q and that *Thomas* knew Luke's (DeConick 2006, 23). Much of that shared material stands in Luke's sermon and travel narrative, the non-Markan core of Proto-Luke.
 
 * **The Shared Material:** The sayings *Thomas* shares with this Lukan material run through all five of DeConick’s speeches — the blessings on the poor, the hungry and the persecuted (Logia 54, 68–69; Luke 6:20–22), the divided household (16; Luke 12:51–53), the speck and the beam (26; Luke 6:41–42), hating father and mother (55; Luke 14:26), the rich fool and the great dinner (63–64; Luke 12:16–21; 14:16–24), the lost sheep (107; Luke 15:4–7) — and their themes run from poverty and renunciation to spiritual enlightenment.  
 * **Thomas 26:** The saying regarding the "speck in your brother's eye" (Thomas 26 / Luke 6:41-42) stands in DeConick's second speech directly after "Love your brother like your soul" (Logion 25; DeConick 2006, 26). The pairing matches the ethical instruction of the Proto-Lukan "Sermon on the Plain," where the saying follows the commands to love and not to judge (Luke 6:27–42), material which informs the Travel Narrative's theology.  
-* **Implications:** This shared material suggests that *Thomas* and *Proto-Luke* drew from a common "Jamesian" sayings collection or oral template—a "Word and Deed" pedagogical system used in the Syrian/Palestinian mission. It supports the view that the *Thomas* Kernel is not "Gnostic" but rooted in the ethical rigorism of the early Jerusalem church, parallel to the *Epistle of James*.
+* **Implications:** DeConick herself traces the Kernel to the Jerusalem mission and its earliest accretion to the community's loyalty to the leadership of James (Logion 12) (DeConick 2005, 94–95, 153). In the library's reading, the shared material further suggests that *Thomas* and *Proto-Luke* drew from a common "Jamesian" sayings collection or oral template—a "Word and Deed" pedagogical system used in the Syrian/Palestinian mission. It supports the view that the *Thomas* Kernel is not "Gnostic" but rooted in the ethical rigorism of the early Jerusalem church, parallel to the *Epistle of James*.
 
 **7\. Is Thomas Genuinely "Gnostic"?**
 
@@ -168,20 +168,20 @@ The classification of *Thomas* as "Gnostic" is one of the most debated issues in
 
 ### **7.1 The Traditional View: Yes, Gnostic**
 
-Following the 1945 discovery, scholars like H.C. Puech and R.M. Grant immediately classified *Thomas* as Gnostic (Grant 1966; Denzey Lewis 2016).
+In the years after the discovery, scholars such as Robert Grant and Henri-Charles Puech read *Thomas* in a Gnostic frame (Denzey Lewis 2016). Grant and David Noel Freedman explained its departures from the canonical sayings by a freedom with sources they thought typical of second-century Gnostics, the Naassenes in particular, and took Logion 76 for a Gnostic revision of Matthew (Grant and Freedman 1960; DeConick 2005, 41; DeConick 2006, 235). Puech postulated two recensions of the gospel, an "orthodox" one and a late Gnostic or Manichaean one (Puech 1963, 305–306; DeConick 2005, 49–50). Koester and his students, too, held that the gospel in its present form is "gnosticized" (DeConick 2006, 13).
 
 * **Context:** It was found in a library (Nag Hammadi) dominated by Sethian and Valentinian Gnostic texts (e.g., *Apocryphon of John*, *Gospel of Philip*).  
 * **Content:** Logia like 1 ("He who finds the interpretation... will not taste death," II 32,12–14), 29 (flesh as "poverty"), and 114 (female becoming male) seem to reflect Gnostic dualism and the salvation of the divine spark (*pneuma*) from the material body.
 
 ### **7.2 The Revisionist View: Wisdom and Encratism**
 
-Most contemporary scholars, including DeConick, Davies, and Patterson, reject the "Gnostic" label for the *original* text, preferring **Sapiential** (Wisdom) or **Encratite** classifications (DeConick 2006, 7; Davies 2005; Patterson 1993; Denzey Lewis 2016).
+Many scholars now reject the "Gnostic" label for the *original* text, but they disagree about what replaces it (Denzey Lewis 2016). Davies reads *Thomas* as a **Sapiential** (Wisdom) gospel (Davies 2005). Patterson and William Arnal find a gnosticizing stratum laid over an earlier sapiential one (DeConick 2005, 52–54). DeConick rejects both the Gnostic and the sapiential readings: the Kernel is apocalyptic, and the accretions are **Encratite** and mystical, drawn from early Jewish esotericism that scholars have mistaken for Gnosticism (DeConick 2005, 46, 54, 154; DeConick 2006, 7).
 
-1. **Wisdom Gospel:** *Thomas* stands in the tradition of Jewish Wisdom literature (*Proverbs*, *Sirach*, *Wisdom of Solomon*). The search for "interpretation" and "finding" is a Wisdom motif, not necessarily a Gnostic one. The "Light" is the light of Wisdom, present in Creation, not a Gnostic divine spark trapped by a Demiurge.  
-2. **Syrian Encratism:** The rigorous asceticism of *Thomas* (Logion 37: treading on garments; Logion 55: hating father and mother) fits the context of **Syrian Christianity** (e.g., Tatian, *Acts of Thomas*). This "Encratism" (self-control) rejected marriage and wealth but did not necessarily view the Creator God as evil (a prerequisite for Gnosticism).  
-3. **De-Eschatologized Christianity:** The shift from "The Kingdom is coming" (Apocalyptic) to "The Kingdom is inside you" (Mystical) represents a theological evolution within orthodox Christianity, not a Gnostic rupture. It is "Realized Eschatology".
+1. **Wisdom Gospel:** On the sapiential reading, *Thomas* stands in the tradition of Jewish Wisdom literature (*Proverbs*, *Sirach*, *Wisdom of Solomon*). The search for "interpretation" and "finding" is a Wisdom motif, not necessarily a Gnostic one. The "Light" is the light of Wisdom, present in Creation, not a Gnostic divine spark trapped by a Demiurge.  
+2. **Syrian Encratism:** The asceticism of the accretions (Logion 37: treading on garments; Logia 49 and 75: the "solitary" ones, *monachos*) fits early **Syrian Christianity**, which required celibacy for baptism (cf. the *Acts of Thomas*). DeConick traces it to exchange with Alexandrian encratites such as Julius Cassianus and holds that Tatian developed this tradition rather than introduced it into *Thomas* (DeConick 2005, 190–194). This "Encratism" (self-control) rejected marriage and wealth but did not view the Creator God as evil (a prerequisite for Gnosticism).  
+3. **De-Eschatologized Christianity:** The shift from "The Kingdom is coming" (Apocalyptic) to "The Kingdom is inside you" (Mystical) represents a theological evolution within early Christianity, not a Gnostic rupture. It is "Realized Eschatology." DeConick places this theology inside early Syrian orthodoxy, as a forerunner of the mysticism of the Eastern Orthodox Church (DeConick 2005, 240–242).
 
-**Conclusion:** *Thomas* is likely a **Wisdom/Encratite** text. While it was later *read* by Gnostics (who deposited it at Nag Hammadi), its origins lie in the radical asceticism of the Jesus movement, not in the mythological Gnosticism of the second century.
+**Conclusion:** On none of these readings is *Thomas* a product of the mythological Gnosticism of the second century. In DeConick's model its Kernel is apocalyptic and its accretions are encratic and mystical, and its theology belongs to early Syrian Christianity. That Gnostics may later have read it does not make it Gnostic.
 
 **8\. Relationship to the Q Source**
 
@@ -189,7 +189,7 @@ The *Gospel of Thomas* has played a critical role in confirming and refining the
 
 ### **8.1 Validation of the Genre**
 
-Before 1945, Q was a hypothesis—a "sayings gospel" inferred from the material shared by Matthew and Luke but absent in Mark. Critics argued that no such genre existed in early Christianity. The discovery of *Thomas*—a gospel consisting entirely of sayings with no narrative—provided the "smoking gun" that such a genre *did* exist (Mellowes n.d.; Koester 1990). *Thomas* is effectively "Q made visible."
+Before 1945, Q was a hypothesis—a "sayings gospel" inferred from the material shared by Matthew and Luke but absent in Mark—one that, in Marilyn Mellowes's words, "lingered on the edges of scholarly research." The discovery of *Thomas*, a gospel consisting entirely of sayings with no narrative, provided evidence that such collections circulated among early Christians (Mellowes n.d.), and for Koester it was an actual example of the genre Q had been inferred to be (Koester 1990; DeConick 2005, 45). In this sense *Thomas* made the genre of Q visible.
 
 ### **8.2 Independence and Divergence**
 
@@ -197,7 +197,7 @@ While *Thomas* and Q share a substantial body of sayings (e.g., the Beatitudes, 
 
 * **Different Order:** *Thomas* does not follow the "Q sequence" reconstructed from Matthew/Luke.  
 * **Theological Divergence:** The canonical Q is heavily apocalyptic (focused on the Son of Man and Judgment); its sayings about the future coming of the Son of Man are completely missing from *Thomas* (Koester 1990). The extant *Thomas* is mystical (focused on the Image of God).  
-* **DeConick’s Synthesis:** However, DeConick’s "Kernel" reconstruction (Section 5.2) shows that the *original* *Thomas* was just as apocalyptic as Q. This suggests that Q and the *Thomas* Kernel represent two branches of the same primitive Aramaic sayings tradition (c. 50 CE) that split. Q was absorbed into the narrative Gospels (Matthew/Luke), while *Thomas* remained a "rolling corpus," evolving toward mysticism.
+* **DeConick’s Synthesis:** However, DeConick’s "Kernel" reconstruction (Section 5.2) shows that the *original* *Thomas* was just as apocalyptic as Q. This suggests that Q and the *Thomas* Kernel represent two branches of the same primitive sayings tradition (before 50 CE) that split; neither depends literarily on the other, and DeConick adds that the view of an early, non-apocalyptic stratum of Q may need to be reassessed (DeConick 2005, 243). Q was absorbed into the narrative Gospels (Matthew/Luke), while *Thomas* remained a "rolling corpus," evolving toward mysticism.
 
 ## **9\. The Missing Key: Scholarly Analysis Without the Correspondential Framework**
 
@@ -218,16 +218,18 @@ The problem is not with the observations. The problem is with the **interpretive
 
 ### **9.2 The Systematic Distortion**
 
-DeConick's classification rests on a foundational criterion: a saying is assigned to the accretions when it coheres with "a theme characteristic of the accretions," above all "the fully present Kingdom" (DeConick 2006, 52). Any "mystical," "Hermetic," or "realized eschatological" content is thereby dated to the community's response to the delay of the End, however much of it she herself traces to early Jewish mysticism (DeConick 2006, 180–181). This criterion generates a self-reinforcing cycle:
+DeConick identifies the accretions in stages. She first isolates them on formal grounds—question-and-answer units, dialogues and interpretative clauses that answer the concerns of a later community. She then extends the class to every saying that shares their characteristic vocabulary ("the Living One," the "single one," "will not taste death," "to know" as salvation) or their characteristic themes, among them "the Kingdom fully established on earth," and finally to sayings anachronistic to the first Christians (DeConick 2005, 65–77; DeConick 2006, 52). The thematic step dates any "mystical," "Hermetic," or "realized eschatological" content to the community's response to the delay of the End, however much of it she herself traces to early Jewish mysticism (DeConick 2006, 180–181). DeConick reconstructs the earliest written layer, not the words of Jesus themselves (DeConick 2006, 7), though she also holds that Jesus' own message centred on the imminent Judgment (DeConick 2005, 149). At the level of that earliest layer the thematic step generates a self-reinforcing cycle:
 
-1. Define the "authentic" Jesus as an apocalyptic prophet
-2. Classify any non-apocalyptic saying as "late accretion"
-3. Observe that the reconstructed "Kernel" is purely apocalyptic
-4. Conclude that the original Jesus was an apocalyptic prophet
+1. Take the mystical vocabulary and themes of the formally late units as marks of lateness
+2. Assign every saying that shares them to the accretions
+3. Observe that the reconstructed "Kernel" is apocalyptic
+4. Conclude that the earliest layer was apocalyptic, and the mystical register a later response to the delay
 
 The circularity is invisible to scholars because the alternative—that Jesus *also* taught in a correspondential register that sounds "mystical" to modern ears—is not available to them. They have no framework for recognizing correspondential speech as anything other than a later development.
 
-But consider: the Essene community at Qumran, contemporaneous with Jesus, operated within a dualistic framework of Light and Darkness, cosmic warfare, and hidden knowledge revealed to the elect. The *Community Rule* (1QS) and the *War Scroll* (1QM) contain precisely the kind of language scholars classify as "late" when they encounter it in *Thomas*. The Two Spirits doctrine of the *Yaḥad*—a pre-Christian Jewish community—is functionally identical to the "Light" language of Logion 50. If this register existed at Qumran in the second century BCE, it was available to Jesus in the first century CE.
+DeConick's own evidence leaves room for this. She finds the mystical dimension already in the Kernel—the faithful fall on their faces before the Father's throne (Logion 15) and expect a fiery theophany of Jesus (Logion 82)—and describes the later change as one of emphasis, in which the mystical dimension was isolated from the temporal (DeConick 2005, 133–138, 154–155).
+
+But consider: the Essene community at Qumran, contemporaneous with Jesus, operated within a dualistic framework of Light and Darkness, cosmic warfare, and hidden knowledge revealed to the elect. The *Community Rule* (1QS) and the *War Scroll* (1QM) contain precisely the kind of language scholars classify as "late" when they encounter it in *Thomas*. The Two Spirits doctrine of the *Yaḥad*—a pre-Christian Jewish community—is functionally identical to the "Light" language of Logion 50. If this register existed at Qumran in the second century BCE, it was available to Jesus in the first century CE. DeConick herself compares the first Christian communities with Qumran as communities that were at once eschatological and mystical (DeConick 2005, 135–136).
 
 ### **9.3 Specific Misclassified "Accretions"**
 
@@ -235,7 +237,7 @@ The correspondential framework decodes each of the major "accretions" as straigh
 
 **Logion 77: "Split a piece of wood: I am there. Lift up the stone, and you will find me there" (II 46,26–28).**
 
-DeConick classifies this as a late accretion (80–120 CE): a Christological statement identifying Jesus with the heavenly Anthropos, out of whose light creation came, with the wood and the stone read as the cross and the stone of the tomb (DeConick 2006, 239). Correspondentially, however, this is a precise statement about discrete degrees: the Divine is present in ultimates (natural forms) because the natural *is* the spiritual in its ultimate expression. Wood (organic growth) corresponds to natural good; stone (mineral fixity) corresponds to foundational truth. "Splitting" and "lifting"—acts of analysis and effort—reveal the influx that sustains every natural form. This is not pantheism. It is the doctrine that the natural world exists as the "theatre representative" of the spiritual world.
+DeConick classifies this as a late accretion (80–120 CE): a Christological statement identifying Jesus with the heavenly Anthropos, out of whose light creation came, with the wood and the stone read as the cross and the stone of the tomb (DeConick 2005, 77, 213; DeConick 2006, 239). Correspondentially, however, this is a precise statement about discrete degrees: the Divine is present in ultimates (natural forms) because the natural *is* the spiritual in its ultimate expression. Wood (organic growth) corresponds to natural good; stone (mineral fixity) corresponds to foundational truth. "Splitting" and "lifting"—acts of analysis and effort—reveal the influx that sustains every natural form. This is not pantheism. It is the doctrine that the natural world exists as the "theatre representative" of the spiritual world.
 
 **Logion 22: "When you make the two one, and make the inside like the outside and the outside like the inside, and the above like the below …" (II 37,25–28).**
 
@@ -265,11 +267,11 @@ The question is not whether the text evolved. The question is whether the criter
 
 ### **9.5 The False Problem of "De-Eschatologization"**
 
-DeConick's entire compositional model rests on a narrative of theological crisis: the apocalypse failed to arrive, the community adapted by shifting from future kingdom to present kingdom, and this shift produced the "mystical accretions."
+DeConick's account of the mystical accretions rests on a narrative of theological crisis: the apocalypse failed to arrive—the "Non-Event" that she calls the main experience behind the reconfiguration of the gospel—the community adapted by shifting from future kingdom to present kingdom, and this shift produced the "mystical accretions" (DeConick 2005, 163–166; DeConick 2006, 8).
 
 But what if there was no crisis of the Parousia within the *Thomas* tradition—because the *Thomas* tradition never literalized the eschatological imagery in the first place? What if "The Kingdom is within you" is not the *result* of failed expectations but the *original* teaching from which apocalyptic expectation *departed*?
 
-This reframing does not require special pleading. The Essene community produced *both* apocalyptic texts (War Scroll) *and* wisdom/mystical texts (Hodayot). The two registers coexisted in pre-Christian Judaism. There is no a priori reason to assume that a first-century Jewish teacher could not have operated in both registers simultaneously—especially one whose teaching consistently employs parabolic and metaphorical forms that require interpretation (a hallmark of correspondential speech).
+This reframing does not require special pleading. The Essene community produced *both* apocalyptic texts (the War Scroll) *and* hymns of participation in the heavenly world (the Hodayot), both of which DeConick cites (DeConick 2005, 133, 143). The two registers coexisted in pre-Christian Judaism. There is no a priori reason to assume that a first-century Jewish teacher could not have operated in both registers simultaneously—especially one whose teaching consistently employs parabolic and metaphorical forms that require interpretation (a hallmark of correspondential speech).
 
 ### **9.6 Implications for the Kernel Reconstruction**
 
@@ -282,11 +284,11 @@ If the correspondential key is applied, DeConick's Kernel reconstruction require
 
 ## **10\. Conclusion**
 
-The *Gospel of Thomas* is not a monolith. It is a stratified artifact that embodies the evolution of early Christianity itself. The scholarly consensus on its dating and composition can be synthesized as follows:
+The *Gospel of Thomas* is not a monolith. It is a stratified artifact that embodies the evolution of early Christianity itself. The state of scholarship on its dating and composition can be summarized as follows:
 
-1. **Dating is Stratified:** The **Coptic text** dates to the fourth century. The **Greek fragments** attest to a version by c. 200 CE. However, the **Compositional Kernel** dates to **before 50 CE** in DeConick's reconstruction, contemporaneous with the Q source and the earliest Pauline epistles.  
-2. **Independence applies to the Kernel:** The "Early Camp" arguments (genre, primitivism) successfully demonstrate that the core of *Thomas* derives from an independent oral tradition rooted in the Jerusalem/Syrian mission.  
-3. **Dependence applies to the Accretions:** The "Late Camp" arguments (redactional vocabulary like *dektos*) demonstrate that the *extant* text was harmonized with the Synoptic Gospels in the late first and early second centuries.  
+1. **Dating is Stratified:** The **Coptic text** dates to the fourth century. The **Greek fragments** attest to a version by c. 200 CE. However, the **Compositional Kernel** dates to **before 50 CE** in DeConick's reconstruction, contemporaneous with the Q source and most likely earlier than the Pauline epistles (DeConick 2005, 37, 153).  
+2. **Independence applies to the Kernel:** In DeConick's synthesis, the "Early Camp" arguments (genre, primitivism) hold for the core of *Thomas*, which derives from an independent oral tradition rooted in the Jerusalem/Syrian mission.  
+3. **Dependence applies to the Accretions:** The "Late Camp" arguments (redactional vocabulary like *dektos*) hold for the *extant* text, which was harmonized with the Synoptic Gospels in the late first and early second centuries.  
 4. **The "Rolling Corpus" explains the Contradictions:** DeConick's model of a Kernel (5 Apocalyptic Speeches) \+ Accretions (mystical, encratic and Hermetic updates) is the most robust framework *within existing scholarship* for explaining why the text looks both primitive and late.  
 5. **The "Jamesian" Connection:** The sayings *Thomas* shares with Luke's sermon and "Travel Narrative," the core of Proto-Luke, suggest a shared "Word and Deed" pedagogical origin, anchoring the *Thomas* tradition in the ethical rigorism of the early Jerusalem Church.
 6. **The Correspondential Caveat:** The criterion used to distinguish Kernel from Accretion—"apocalyptic = early, mystical = late"—is contaminated by the absence of the correspondential framework from mainstream scholarship. When the correspondential key is applied, the "mystical" sayings decode as straightforward first-century teaching, raising the possibility that the direction of textual evolution has been misidentified (Section 9).
@@ -317,7 +319,7 @@ The *Gospel of Thomas* is not merely a bridge but a diagnostic artifact. What sc
 15. Gathercole, Simon. *The Composition of the Gospel of Thomas: Original Language and Influences*. Society for New Testament Studies Monograph Series 151. Cambridge: Cambridge University Press, 2012.
 16. Gathercole, Simon. *The Gospel of Thomas: Introduction and Commentary*. Texts and Editions for New Testament Study 11. Leiden: Brill, 2014.
 17. Goodacre, Mark. *Thomas and the Gospels: The Case for Thomas's Familiarity with the Synoptics*. Grand Rapids: Eerdmans, 2012.
-18. Grant, Robert M. *Gnosticism and Early Christianity*. Rev. ed. New York: Columbia University Press, 1966.
+18. Grant, Robert M., with David Noel Freedman. *The Secret Sayings of Jesus*. New York: Doubleday, 1960.
 19. Grenfell, Bernard P., and Arthur S. Hunt, eds. *The Oxyrhynchus Papyri, Part IV.* London: Egypt Exploration Fund, 1904. Nos. 654 and 655, with their dates.
 20. Haygood, Lisa. "The Battle to Authenticate 'The Gospel of Thomas.'" *LUX: A Journal of Transdisciplinary Writing and Research from Claremont Graduate University* 3, no. 1 (2013): 1–31. https://doi.org/10.5642/lux.201303.06.
 21. Klinghardt, Matthias. *The Oldest Gospel and the Formation of the Canonical Gospels*. 2 vols. Leuven: Peeters, 2021.
@@ -326,23 +328,25 @@ The *Gospel of Thomas* is not merely a bridge but a diagnostic artifact. What sc
 24. Patterson, Stephen J. *The Gospel of Thomas and Jesus*. Sonoma, CA: Polebridge Press, 1993.
 25. Perrin, Nicholas. "Thomas and Tatian: The Relationship between the Gospel of Thomas and the Diatessaron." PhD diss., Marquette University, 2001.
 26. Perrin, Nicholas. *Thomas: The Other Gospel*. London: SPCK, 2007.
-27. Robinson, James M., ed. *The Nag Hammadi Library in English*. 3rd rev. ed. San Francisco: HarperSanFrancisco, 1990. Its introduction for the cartonnage dates and the discovery.
-28. Snodgrass, Klyne R. "The Gospel of Thomas: A Secondary Gospel." *The Second Century* 7 (1989–90): 19–38.
-29. Streeter, B. H. *The Four Gospels: A Study of Origins*. London: Macmillan, 1924.
-30. Vinzent, Markus. *Marcion and the Dating of the Synoptic Gospels*. Studia Patristica Supplements 2. Leuven: Peeters, 2014.
-31. Williams, H. H. Drake, III. Review of *The Composition of the Gospel of Thomas: Original Language and Influences*, by Simon Gathercole. *Themelios* 41, no. 2 (2016).
-32. Witetschek, Stephan. Review of *The Original Gospel of Thomas in Translation*, by April D. DeConick. *Review of Biblical Literature* 05/2008.
+27. Puech, Henri-Charles. "The Gospel of Thomas." In *New Testament Apocrypha*, vol. 1, edited by Edgar Hennecke and Wilhelm Schneemelcher, translated by R. McL. Wilson, 278–307. Philadelphia: Westminster Press, 1963.
+28. Robinson, James M., and Helmut Koester. *Trajectories through Early Christianity*. Philadelphia: Fortress Press, 1971.
+29. Robinson, James M., ed. *The Nag Hammadi Library in English*. 3rd rev. ed. San Francisco: HarperSanFrancisco, 1990. Its introduction for the cartonnage dates and the discovery.
+30. Snodgrass, Klyne R. "The Gospel of Thomas: A Secondary Gospel." *The Second Century* 7 (1989–90): 19–38.
+31. Streeter, B. H. *The Four Gospels: A Study of Origins*. London: Macmillan, 1924.
+32. Vinzent, Markus. *Marcion and the Dating of the Synoptic Gospels*. Studia Patristica Supplements 2. Leuven: Peeters, 2014.
+33. Williams, H. H. Drake, III. Review of *The Composition of the Gospel of Thomas: Original Language and Influences*, by Simon Gathercole. *Themelios* 41, no. 2 (2016).
+34. Witetschek, Stephan. Review of *The Original Gospel of Thomas in Translation*, by April D. DeConick. *Review of Biblical Literature* 05/2008.
 
 **Internal Library Documents:**
 
-33. [The Jamesian Protograph: A Forensic Reconstruction of Proto-Luke](../04_Early_Christian_History/The%20Jamesian%20Protograph_%20A%20Forensic%20Reconstruction%20of%20Proto-Luke.md). The library's reconstruction of Proto-Luke from Streeter's Q + L and the Marcionite witness, and its reading of that source as Jamesian.
+35. [The Jamesian Protograph: A Forensic Reconstruction of Proto-Luke](../04_Early_Christian_History/The%20Jamesian%20Protograph_%20A%20Forensic%20Reconstruction%20of%20Proto-Luke.md). The library's reconstruction of Proto-Luke from Streeter's Q + L and the Marcionite witness, and its reading of that source as Jamesian.
 
 **Web Sources:**
 
-34. Denzey Lewis, Nicola. "Was the Gospel of Thomas Gnostic?" *Bible Odyssey*, Society of Biblical Literature, 21 June 2016. https://www.bibleodyssey.org/articles/was-the-gospel-of-thomas-gnostic/
-35. Dilley, Paul C., ed. "Gospel of Thomas." *Coptic SCRIPTORIUM*, n.d. https://data.copticscriptorium.org/texts/thomasgospel/gospel-of-thomas/norm
-36. Ehrman, Bart D. "The Gospel of Thomas: An Overview." *The Bart Ehrman Blog*, 28 August 2018. https://ehrmanblog.org/the-gospel-of-thomas-an-overview/
-37. Ehrman, Bart D. "Thomas: The Most Important Gospel Outside the New Testament." *The Bart Ehrman Blog*, 29 August 2018. https://ehrmanblog.org/thomas-the-most-important-gospel-outside-the-new-testament/
-38. Martin, Dale B. "Lecture 8 – The Gospel of Thomas." *RLST 152: Introduction to the New Testament History and Literature*. Open Yale Courses, n.d. https://oyc.yale.edu/religious-studies/rlst-152/lecture-8
-39. Mellowes, Marilyn. "More About Q and the Gospel of Thomas." *From Jesus to Christ*, FRONTLINE, PBS, n.d. https://www.pbs.org/wgbh/pages/frontline/shows/religion/story/qthomas.html
-40. Skinner, Christopher W. "Gospel of Thomas." *e-Clavis: Christian Apocrypha*, North American Society for the Study of Christian Apocryphal Literature, 2019. https://www.nasscal.com/e-clavis-christian-apocrypha/gospel-of-thomas/
+36. Denzey Lewis, Nicola. "Was the Gospel of Thomas Gnostic?" *Bible Odyssey*, Society of Biblical Literature, 21 June 2016. https://www.bibleodyssey.org/articles/was-the-gospel-of-thomas-gnostic/
+37. Dilley, Paul C., ed. "Gospel of Thomas." *Coptic SCRIPTORIUM*, n.d. https://data.copticscriptorium.org/texts/thomasgospel/gospel-of-thomas/norm
+38. Ehrman, Bart D. "The Gospel of Thomas: An Overview." *The Bart Ehrman Blog*, 28 August 2018. https://ehrmanblog.org/the-gospel-of-thomas-an-overview/
+39. Ehrman, Bart D. "Thomas: The Most Important Gospel Outside the New Testament." *The Bart Ehrman Blog*, 29 August 2018. https://ehrmanblog.org/thomas-the-most-important-gospel-outside-the-new-testament/
+40. Martin, Dale B. "Lecture 8 – The Gospel of Thomas." *RLST 152: Introduction to the New Testament History and Literature*. Open Yale Courses, n.d. https://oyc.yale.edu/religious-studies/rlst-152/lecture-8
+41. Mellowes, Marilyn. "More About Q and the Gospel of Thomas." *From Jesus to Christ*, FRONTLINE, PBS, n.d. https://www.pbs.org/wgbh/pages/frontline/shows/religion/story/qthomas.html
+42. Skinner, Christopher W. "Gospel of Thomas." *e-Clavis: Christian Apocrypha*, North American Society for the Study of Christian Apocryphal Literature, 2019. https://www.nasscal.com/e-clavis-christian-apocrypha/gospel-of-thomas/

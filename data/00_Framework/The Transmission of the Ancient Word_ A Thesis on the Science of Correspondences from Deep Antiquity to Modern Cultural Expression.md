@@ -80,7 +80,7 @@
   - Teaching exclusively in correspondences (parables)
   - **The parallel transmission line: Babylonian Exile to Essenes**
     - Transmission to Jewish streams occurred 200+ years BEFORE Persepolis (586-332 BCE)
-    - The Book of Daniel: ~20 Persian loanwords, Magian terminology, proof of deep cultural osmosis
+    - The Book of Daniel: some nineteen Persian loanwords in its Aramaic chapters, Magian terminology, proof of deep cultural osmosis
     - The Essenes were not last Magi—they were a separate branch
     - When Persepolis fell (330 BCE), the Essene lineage was already self-sustaining
   - The transmission vector: Essene preservation of Enochic literature

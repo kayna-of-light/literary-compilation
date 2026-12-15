@@ -1308,9 +1308,9 @@ Each nightly run starts as a fresh session with no memory of the last one. This 
 | Metric | Count |
 |---|---|
 | Documents in `data/` | 254 |
-| Audited | 111 |
+| Audited | 112 |
 | In flight | 0 |
-| Remaining | 143 |
+| Remaining | 142 |
 
 Refresh the total with `find data -name "*.md" | wc -l`.
 

@@ -118,7 +118,7 @@ The binary debate between "Early/Independent" and "Late/Dependent" has increasin
 
 ### **5.1 The Concept of a Rolling Corpus**
 
-DeConick proposes that *Thomas* grew as a rolling corpus (DeConick 2006, 18). It began as a small "kernel" of sayings and grew over time as the community ("The Thomasine Community") faced new theological crises. Scribes and elders added new sayings ("accretions") to update the "Living Jesus" for their present moment. This explains why the text contains both primitive, first-century apocalyptic sayings *and* later, second-century Gnostic/Encratite sayings.
+DeConick proposes that *Thomas* grew as a "rolling corpus," the model William McKane developed for Jeremiah, and sets it beside sentence collections such as *Proverbs* and the composite *Community Rule* at Qumran (DeConick 2002, 180–181; DeConick 2006, 18). It began as a small "kernel" of sayings and grew over time as the community ("The Thomasine Community") faced new theological crises. Scribes and elders added new sayings ("accretions") to update the "Living Jesus" for their present moment. This explains why the text contains both primitive, first-century apocalyptic sayings *and* later, second-century Gnostic/Encratite sayings.
 
 ### **5.2 The Kernel (before 50 CE): The Five Speeches**
 
@@ -306,42 +306,43 @@ The *Gospel of Thomas* is not merely a bridge but a diagnostic artifact. What sc
 
 5. Annese, Andrea. "The Sources of the Gospel of Thomas: Methodological Issues and the Case of the Pauline Epistles (With a Focus on Th 17 // 1 Cor 2:9)." *Annali di Storia dell'Esegesi* 35, no. 2 (2018): 323–350.
 6. BeDuhn, Jason. *The First New Testament: Marcion's Scriptural Canon*. Salem, OR: Polebridge Press, 2013.
-7. Brown, Ian Phillip. "Erudition, Power, Secrecy, and Empire: The Rhetoric of Self-Authorization and Empowerment in The Gospel of Thomas." M.A. thesis, 2011. Library and Archives Canada, Theses Canada MR88559.
+7. Brown, Ian Phillip. "Erudition, Power, Secrecy, and Empire: The Rhetoric of Self-Authorization and Empowerment in The Gospel of Thomas." M.A. thesis, University of Regina, 2011.
 8. Crossan, John Dominic. *The Historical Jesus: The Life of a Mediterranean Jewish Peasant*. San Francisco: HarperSanFrancisco, 1991.
 9. Davies, Stevan. *The Gospel of Thomas and Christian Wisdom*. 2nd ed. Oregon House, CA: Bardic Press, 2005.
-10. DeConick, April D. *Recovering the Original Gospel of Thomas: A History of the Gospel and Its Growth*. Library of New Testament Studies 286. London: T&T Clark, 2005.
-11. DeConick, April D. *The Original Gospel of Thomas in Translation: With a Commentary and New English Translation of the Complete Gospel*. Library of New Testament Studies 287. London: T&T Clark, 2006.
-12. Denzey Lewis, Nicola, and Justine Ariel Blount. "Rethinking the Origins of the Nag Hammadi Codices." *Journal of Biblical Literature* 133, no. 2 (2014): 399–419.
-13. Gathercole, Simon. "Luke in the *Gospel of Thomas*." *New Testament Studies* 57, no. 1 (2010): 114–144.
-14. Gathercole, Simon. *The Composition of the Gospel of Thomas: Original Language and Influences*. Society for New Testament Studies Monograph Series 151. Cambridge: Cambridge University Press, 2012.
-15. Gathercole, Simon. *The Gospel of Thomas: Introduction and Commentary*. Texts and Editions for New Testament Study 11. Leiden: Brill, 2014.
-16. Goodacre, Mark. *Thomas and the Gospels: The Case for Thomas's Familiarity with the Synoptics*. Grand Rapids: Eerdmans, 2012.
-17. Grant, Robert M. *Gnosticism and Early Christianity*. Rev. ed. New York: Columbia University Press, 1966.
-18. Grenfell, Bernard P., and Arthur S. Hunt, eds. *The Oxyrhynchus Papyri, Part IV.* London: Egypt Exploration Fund, 1904. Nos. 654 and 655, with their dates.
-19. Haygood, Lisa. "The Battle to Authenticate 'The Gospel of Thomas.'" *LUX: A Journal of Transdisciplinary Writing and Research from Claremont Graduate University* 3, no. 1 (2013): 1–31. https://doi.org/10.5642/lux.201303.06.
-20. Klinghardt, Matthias. *The Oldest Gospel and the Formation of the Canonical Gospels*. 2 vols. Leuven: Peeters, 2021.
-21. Koester, Helmut. "The Gospel of Thomas (II,2): Introduction." In *The Nag Hammadi Library in English*, edited by James M. Robinson. 3rd rev. ed. San Francisco: HarperSanFrancisco, 1990.
-22. Pagels, Elaine. *The Gnostic Gospels*. New York: Random House, 1979.
-23. Patterson, Stephen J. *The Gospel of Thomas and Jesus*. Sonoma, CA: Polebridge Press, 1993.
-24. Perrin, Nicholas. "Thomas and Tatian: The Relationship between the Gospel of Thomas and the Diatessaron." PhD diss., Marquette University, 2001.
-25. Perrin, Nicholas. *Thomas: The Other Gospel*. London: SPCK, 2007.
-26. Robinson, James M., ed. *The Nag Hammadi Library in English*. 3rd rev. ed. San Francisco: HarperSanFrancisco, 1990. Its introduction for the cartonnage dates and the discovery.
-27. Snodgrass, Klyne R. "The Gospel of Thomas: A Secondary Gospel." *The Second Century* 7 (1989–90): 19–38.
-28. Streeter, B. H. *The Four Gospels: A Study of Origins*. London: Macmillan, 1924.
-29. Vinzent, Markus. *Marcion and the Dating of the Synoptic Gospels*. Studia Patristica Supplements 2. Leuven: Peeters, 2014.
-30. Williams, H. H. Drake, III. Review of *The Composition of the Gospel of Thomas: Original Language and Influences*, by Simon Gathercole. *Themelios* 41, no. 2 (2016).
-31. Witetschek, Stephan. Review of *The Original Gospel of Thomas in Translation*, by April D. DeConick. *Review of Biblical Literature* 05/2008.
+10. DeConick, April D. "The Original Gospel of Thomas." *Vigiliae Christianae* 56, no. 2 (2002): 167–199.
+11. DeConick, April D. *Recovering the Original Gospel of Thomas: A History of the Gospel and Its Growth*. Library of New Testament Studies 286. London: T&T Clark, 2005.
+12. DeConick, April D. *The Original Gospel of Thomas in Translation: With a Commentary and New English Translation of the Complete Gospel*. Library of New Testament Studies 287. London: T&T Clark, 2006.
+13. Denzey Lewis, Nicola, and Justine Ariel Blount. "Rethinking the Origins of the Nag Hammadi Codices." *Journal of Biblical Literature* 133, no. 2 (2014): 399–419.
+14. Gathercole, Simon. "Luke in the *Gospel of Thomas*." *New Testament Studies* 57, no. 1 (2010): 114–144.
+15. Gathercole, Simon. *The Composition of the Gospel of Thomas: Original Language and Influences*. Society for New Testament Studies Monograph Series 151. Cambridge: Cambridge University Press, 2012.
+16. Gathercole, Simon. *The Gospel of Thomas: Introduction and Commentary*. Texts and Editions for New Testament Study 11. Leiden: Brill, 2014.
+17. Goodacre, Mark. *Thomas and the Gospels: The Case for Thomas's Familiarity with the Synoptics*. Grand Rapids: Eerdmans, 2012.
+18. Grant, Robert M. *Gnosticism and Early Christianity*. Rev. ed. New York: Columbia University Press, 1966.
+19. Grenfell, Bernard P., and Arthur S. Hunt, eds. *The Oxyrhynchus Papyri, Part IV.* London: Egypt Exploration Fund, 1904. Nos. 654 and 655, with their dates.
+20. Haygood, Lisa. "The Battle to Authenticate 'The Gospel of Thomas.'" *LUX: A Journal of Transdisciplinary Writing and Research from Claremont Graduate University* 3, no. 1 (2013): 1–31. https://doi.org/10.5642/lux.201303.06.
+21. Klinghardt, Matthias. *The Oldest Gospel and the Formation of the Canonical Gospels*. 2 vols. Leuven: Peeters, 2021.
+22. Koester, Helmut. "The Gospel of Thomas (II,2): Introduction." In *The Nag Hammadi Library in English*, edited by James M. Robinson. 3rd rev. ed. San Francisco: HarperSanFrancisco, 1990.
+23. Pagels, Elaine. *The Gnostic Gospels*. New York: Random House, 1979.
+24. Patterson, Stephen J. *The Gospel of Thomas and Jesus*. Sonoma, CA: Polebridge Press, 1993.
+25. Perrin, Nicholas. "Thomas and Tatian: The Relationship between the Gospel of Thomas and the Diatessaron." PhD diss., Marquette University, 2001.
+26. Perrin, Nicholas. *Thomas: The Other Gospel*. London: SPCK, 2007.
+27. Robinson, James M., ed. *The Nag Hammadi Library in English*. 3rd rev. ed. San Francisco: HarperSanFrancisco, 1990. Its introduction for the cartonnage dates and the discovery.
+28. Snodgrass, Klyne R. "The Gospel of Thomas: A Secondary Gospel." *The Second Century* 7 (1989–90): 19–38.
+29. Streeter, B. H. *The Four Gospels: A Study of Origins*. London: Macmillan, 1924.
+30. Vinzent, Markus. *Marcion and the Dating of the Synoptic Gospels*. Studia Patristica Supplements 2. Leuven: Peeters, 2014.
+31. Williams, H. H. Drake, III. Review of *The Composition of the Gospel of Thomas: Original Language and Influences*, by Simon Gathercole. *Themelios* 41, no. 2 (2016).
+32. Witetschek, Stephan. Review of *The Original Gospel of Thomas in Translation*, by April D. DeConick. *Review of Biblical Literature* 05/2008.
 
 **Internal Library Documents:**
 
-32. [The Jamesian Protograph: A Forensic Reconstruction of Proto-Luke](../04_Early_Christian_History/The%20Jamesian%20Protograph_%20A%20Forensic%20Reconstruction%20of%20Proto-Luke.md). The library's reconstruction of Proto-Luke from Streeter's Q + L and the Marcionite witness, and its reading of that source as Jamesian.
+33. [The Jamesian Protograph: A Forensic Reconstruction of Proto-Luke](../04_Early_Christian_History/The%20Jamesian%20Protograph_%20A%20Forensic%20Reconstruction%20of%20Proto-Luke.md). The library's reconstruction of Proto-Luke from Streeter's Q + L and the Marcionite witness, and its reading of that source as Jamesian.
 
 **Web Sources:**
 
-33. Denzey Lewis, Nicola. "Was the Gospel of Thomas Gnostic?" *Bible Odyssey*, Society of Biblical Literature, 21 June 2016. https://www.bibleodyssey.org/articles/was-the-gospel-of-thomas-gnostic/
-34. Dilley, Paul C., ed. "Gospel of Thomas." *Coptic SCRIPTORIUM*, n.d. https://data.copticscriptorium.org/texts/thomasgospel/gospel-of-thomas/norm
-35. Ehrman, Bart D. "The Gospel of Thomas: An Overview." *The Bart Ehrman Blog*, 28 August 2018. https://ehrmanblog.org/the-gospel-of-thomas-an-overview/
-36. Ehrman, Bart D. "Thomas: The Most Important Gospel Outside the New Testament." *The Bart Ehrman Blog*, 29 August 2018. https://ehrmanblog.org/thomas-the-most-important-gospel-outside-the-new-testament/
-37. Martin, Dale B. "Lecture 8 – The Gospel of Thomas." *RLST 152: Introduction to the New Testament History and Literature*. Open Yale Courses, n.d. https://oyc.yale.edu/religious-studies/rlst-152/lecture-8
-38. Mellowes, Marilyn. "More About Q and the Gospel of Thomas." *From Jesus to Christ*, FRONTLINE, PBS, n.d. https://www.pbs.org/wgbh/pages/frontline/shows/religion/story/qthomas.html
-39. Skinner, Christopher W. "Gospel of Thomas." *e-Clavis: Christian Apocrypha*, North American Society for the Study of Christian Apocryphal Literature, 2019. https://www.nasscal.com/e-clavis-christian-apocrypha/gospel-of-thomas/
+34. Denzey Lewis, Nicola. "Was the Gospel of Thomas Gnostic?" *Bible Odyssey*, Society of Biblical Literature, 21 June 2016. https://www.bibleodyssey.org/articles/was-the-gospel-of-thomas-gnostic/
+35. Dilley, Paul C., ed. "Gospel of Thomas." *Coptic SCRIPTORIUM*, n.d. https://data.copticscriptorium.org/texts/thomasgospel/gospel-of-thomas/norm
+36. Ehrman, Bart D. "The Gospel of Thomas: An Overview." *The Bart Ehrman Blog*, 28 August 2018. https://ehrmanblog.org/the-gospel-of-thomas-an-overview/
+37. Ehrman, Bart D. "Thomas: The Most Important Gospel Outside the New Testament." *The Bart Ehrman Blog*, 29 August 2018. https://ehrmanblog.org/thomas-the-most-important-gospel-outside-the-new-testament/
+38. Martin, Dale B. "Lecture 8 – The Gospel of Thomas." *RLST 152: Introduction to the New Testament History and Literature*. Open Yale Courses, n.d. https://oyc.yale.edu/religious-studies/rlst-152/lecture-8
+39. Mellowes, Marilyn. "More About Q and the Gospel of Thomas." *From Jesus to Christ*, FRONTLINE, PBS, n.d. https://www.pbs.org/wgbh/pages/frontline/shows/religion/story/qthomas.html
+40. Skinner, Christopher W. "Gospel of Thomas." *e-Clavis: Christian Apocrypha*, North American Society for the Study of Christian Apocryphal Literature, 2019. https://www.nasscal.com/e-clavis-christian-apocrypha/gospel-of-thomas/

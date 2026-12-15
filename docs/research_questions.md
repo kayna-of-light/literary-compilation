@@ -2095,9 +2095,9 @@ Three outcomes must be kept strictly apart, since they are routinely conflated: 
 
 | Category | Count |
 |----------|-------|
-| **Total Open** | 57 |
+| **Total Open** | 56 |
 | **NDE Domain** | 9 |
-| **GDR Domain** | 13 |
+| **GDR Domain** | 12 |
 | **CROSS Domain** | 10 |
 | **EARLY Domain** | 6 |
 | **MYTH Domain** | 6 |
@@ -2567,19 +2567,6 @@ In *Cosmic Cradle* (2013), do the authors or their informants describe pre-birth
 
 **Status**: Open
 
----
-
-### [GDR] *The Mistress Who Became a Sister* §7 — the apostrophes on non-Greek names in the Cologne Mani Codex
-
-**Related Documents**: `data/04_Early_Christian_History/The Mistress Who Became a Sister_ A Forensic Deconstruction of the Martha-Mary Pericope and the Recovery of Mariamene Marta.md` (§7.1, "Third")
-
-**Context**: The document says the codex scribes mark "names with apparent non-Greek endings" with apostrophes. Cameron and Dewey (1979), read in full on 2026-12-10, do not say so; their edition has no index and no such sigla note. The "Greek index" and the editors' "confession" claims in the same section were settled the same night (removed or restated). The editio princeps (Henrichs & Koenen, *ZPE* 5, 19, 32, 44, 48) is not served by the Cologne ZPE archive (403/503 for those volumes); Koenen & Römer, *Der Kölner Mani-Kodex* (1988) is not online.
-
-**Research Question**: Does the CMC's scribe mark non-Greek names with an apostrophe (apostrophus), and is that described in Henrichs & Koenen or Koenen & Römer? Give the edition, page and the wording.
-
-**Update 2026-12-12**: Cameron and Dewey's Greek prints the names without apostrophes (Αδαμ, Σηθηλ, p. 38; Μάρθας, p. 74). The quoted phrase "names with apparent non-Greek endings" is in none of the texts read. Left unedited in §§1 and 7.1 pending the diplomatic text (Koenen & Römer 1985, *Abbildungen und diplomatischer Text*, PTA 35) — requested from the author. Note for whoever settles it: an apostrophe after a foreign name would be the copyist's mark in a late-4th/5th-century copy, not the translator's, so it could not by itself show translator competence.
-
-**Status**: Open
 ---
 
 ### [GDR] *The Mistress Who Became a Sister* §6.2 — what Pfann 2006 actually argues

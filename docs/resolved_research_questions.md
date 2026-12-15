@@ -2068,21 +2068,38 @@ Identify the publication behind each figure and cite it; if none states it, the 
 ---
 
 
+## Resolved 2026-12-15 (nightly source audit, author follow-up)
+
+### [GDR] *The Mistress Who Became a Sister* §7 — the apostrophes on non-Greek names in the Cologne Mani Codex
+
+**Related Documents**: `data/04_Early_Christian_History/The Mistress Who Became a Sister_ A Forensic Deconstruction of the Martha-Mary Pericope and the Recovery of Mariamene Marta.md` (§7.1, "Third")
+
+**Context**: The document says the codex scribes mark "names with apparent non-Greek endings" with apostrophes. Cameron and Dewey (1979), read in full on 2026-12-10, do not say so; their edition has no index and no such sigla note. The "Greek index" and the editors' "confession" claims in the same section were settled the same night (removed or restated). The editio princeps (Henrichs & Koenen, *ZPE* 5, 19, 32, 44, 48) is not served by the Cologne ZPE archive (403/503 for those volumes); Koenen & Römer, *Der Kölner Mani-Kodex* (1988) is not online.
+
+**Research Question**: Does the CMC's scribe mark non-Greek names with an apostrophe (apostrophus), and is that described in Henrichs & Koenen or Koenen & Römer? Give the edition, page and the wording.
+
+**Update 2026-12-12**: Cameron and Dewey's Greek prints the names without apostrophes (Αδαμ, Σηθηλ, p. 38; Μάρθας, p. 74). The quoted phrase "names with apparent non-Greek endings" is in none of the texts read. Left unedited in §§1 and 7.1 pending the diplomatic text (Koenen & Römer 1985, *Abbildungen und diplomatischer Text*, PTA 35) — requested from the author. Note for whoever settles it: an apostrophe after a foreign name would be the copyist's mark in a late-4th/5th-century copy, not the translator's, so it could not by itself show translator competence.
+
+**Status**: ✅ RESOLVED (2026-12-15)
+
+**Resolution**: Settled at the author's pointer from the critical edition, held in `manichaean-analysis` (`output/texts/Cologne_Mani_Codex.md`, OCR of `data/Cologne-Mani-Codex-25.9.24.pdf.json`) and on the Drive (`Cologne-Mani-Codex-25.9.24.pdf`): the Database of Manichaean Texts draft (Lieu, CFM Series Graeca I, 25 Sept. 2024), which reproduces Koenen & Römer's 1988 Greek text and Mark Vermes's translation of their Foreword. Foreword n. 6 (Lieu 2024, xii): "There it is stated on page XXI [of the diplomatic edition, 1985] that the apostrophe is regularly used after the final consonant of names with apparent non-Greek endings. The exception that confirms the rule is not mentioned: the apostrophe is missing at the end of the line of p. 48:16 (αδαμ). It is also noteworthy that Ενως (52:9), unlike Ενωχ' (58:6 and 9), does not have an apostrophe because the ending doesn't look un-Greek." The quoted phrase is verbatim; *Mistress* §§1, 7.1 now cite it. Cameron & Dewey (1979) do not reproduce scribal apostrophes, which is why the 2026-12-10 and 2026-12-12 runs could not find it. The same Foreword holds the other phrases those runs called absent: the codex "3.8 x 4.5 cm", "end of the fourth or the fifth century", "probably translated in Egypt from East Aramaic into Greek around the middle of the fourth century" (v), and the editors' statement about **themselves**, "The editors are aware that their limited, collective reading knowledge of Syriac and Aramaic is completely inadequate for their undertaking" (xiii) — Koenen and Römer on their own competence, not the ancient translators'. Lieu 2024 also adds a Greek index (Μάρθα "pr. name 92.15,17", p. 101), and its text prints the codex reading ἐκλήθη "he was invited" at 92.16 (apparatus: "εκληθη cod. : ἐκλίθη ed. pr.").
+---
+
 ## Statistics
 
 | Category | Count |
 |----------|-------|
-| **Total Resolved** | 53 |
+| **Total Resolved** | 54 |
 | **NDE Domain** | 14 |
 | **BIBL Domain** | 6 |
 | **SWED Domain** | 3 |
 | **CROSS Domain** | 1 |
 | **EARLY Domain** | 2 |
 | **GNOS Domain** | 2 |
-| **GDR Domain** | 21 |
+| **GDR Domain** | 22 |
 | **Critical Priority** | 3 |
 | **High Priority** | 16 |
 | **Medium Priority** | 24 |
 | **Low Priority** | 9 |
 
-**Last Updated**: 2026-12-10
+**Last Updated**: 2026-12-15

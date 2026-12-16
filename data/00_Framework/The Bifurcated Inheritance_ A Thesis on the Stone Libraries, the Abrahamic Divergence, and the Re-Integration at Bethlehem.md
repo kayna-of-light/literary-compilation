@@ -137,7 +137,7 @@ Modern archaeology has shattered this assumption. We now have evidence of:
 
 1. **32 geometric signs** recurring consistently across 370+ cave sites over 30,000 years (von Petzinger)
 2. **Monumental encoding** at Göbekli Tepe (9600 BCE)—systematic iconography created by pre-agricultural hunter-gatherers
-3. **Oral tradition durability** preserving accurate geographic memory for 7,000-14,000 years (Australian songlines, Klamath geology)
+3. **Oral tradition durability** preserving accurate geographic memory for 7,000-13,000 years (Australian songlines, Klamath geology)
 
 If pre-literate cultures could preserve encyclopedic knowledge across such spans, the "Ancient Word" is not impossible—it is expected.
 
@@ -359,7 +359,7 @@ The geometric signs function as **markers and modifiers**: indicating spatial re
 
 How was this system transmitted across 30,000 years without writing? Researcher Lynne Kelly has documented the answer: the "Memory Code."
 
-Pre-literate societies possess **encyclopedic knowledge**—detailed taxonomies of plants, animals, stars, seasons, and moral principles—encoded into physical landscapes and ritual objects through the "Method of Loci." Indigenous Australian songlines preserve accurate geographic memory of coastlines submerged 7,000-14,000 years ago. The Klamath preserve the eruption sequence of Mount Mazama (7,700 BP) with "striking agreement" to geological evidence.
+Pre-literate societies possess **encyclopedic knowledge**—detailed taxonomies of plants, animals, stars, seasons, and moral principles—encoded into physical landscapes and ritual objects through the "Method of Loci." Indigenous Australian songlines preserve accurate geographic memory of coastlines submerged 7,000-13,000 years ago. The Klamath preserve the eruption sequence of Mount Mazama (7,700 BP) with "striking agreement" to geological evidence.
 
 This is not primitive myth-making; it is **rigorous mnemonic engineering**. The landscape itself becomes the text:
 
@@ -920,7 +920,7 @@ These claims stand on their own evidentiary merit, verifiable independently of a
 | 32 geometric signs consistent for 30,000 years | Von Petzinger database (370+ sites) |
 | Göbekli Tepe pre-agricultural monumentalism | Radiocarbon dating (9600 BCE) |
 | Göbekli Tepe deliberate burial | Stratigraphic analysis |
-| Oral tradition preserves 7,000-14,000 year memories | Songlines (Australia), Klamath (geology) |
+| Oral tradition preserves 7,000-13,000 year memories | Songlines (Australia), Klamath (geology) |
 | "Shasu of Yahweh" in Egyptian texts | Soleb (1390 BCE), Amara West (1279 BCE) |
 | Southern origin of Yahwism | Epigraphic + biblical poetry convergence |
 | Midianite tent shrine at Timna | Archaeological (12th century BCE) |

@@ -82,8 +82,8 @@ A primary objection to the concept of an "Ancient Word" surviving from deep preh
 
 Compelling evidence for the durability of oral tradition comes from Australian Aboriginal cultures. For millennia, they have preserved "songlines"—complex oral traditions that function as living maps, encoding vast amounts of information about navigation, resource availability, law, and cosmology directly into the features of the landscape. This research has yielded two astonishing findings:
 
-* **Geological Memory:** Oral traditions from more than 30 locations around the Australian coast accurately describe coastal geographies and land bridges that were submerged by post-glacial sea-level rise between 7,000 and 12,000 years ago (Hamacher & Norris, 2011).  
-* **Astronomical Memory:** Palawa traditions from Tasmania preserve an account of the star Canopus being near the southern celestial pole, a position it last held approximately 14,000 years ago (Hamacher & Norris, 2011).
+* **Geological Memory:** Oral traditions from 21 locations around the Australian coast describe coastal geographies and land that were submerged by post-glacial sea-level rise, memories that appear to have endured since 7,250–13,070 years ago (Nunn & Reid, 2016).  
+* **Astronomical Memory:** Palawa traditions from Tasmania preserve an account of a "Great South Star," identified as Canopus, whose position fits the star's far southerly declination between 16,300 and 11,800 years ago, closest to the southern celestial pole approximately 14,000 years ago (Hamacher et al., 2023).
 
 The mechanism for this incredible fidelity is that memory is not stored solely in the brain but is distributed and encoded into the landscape itself. The stories, songs, and rituals are inextricably linked to physical places, creating a massive, resilient, and non-written repository of knowledge.
 
@@ -172,7 +172,9 @@ This entire synthesis is, itself, an act of modern intellectual *bricolage*, pie
 
 #### **References**
 
-Hamacher, D.W. & Norris, R.P. (2011). "Bridging the gap through Australian cultural astronomy." In *Archaeoastronomy and Ethnoastronomy: Building Bridges Between Cultures*, eds. C. Ruggles, pp. 282-290. Cambridge: Cambridge University Press.
+Hamacher, D.W., Nunn, P.D., Gantevoort, M., Taylor, R., Lehman, G., Law, K.H.A. & Miles, M. (2023). "The archaeology of orality: Dating Tasmanian Aboriginal oral traditions to the Late Pleistocene." *Journal of Archaeological Science*, 159, 105819. https://doi.org/10.1016/j.jas.2023.105819
+
+Nunn, P.D. & Reid, N.J. (2016). "Aboriginal memories of inundation of the Australian coast dating from more than 7000 years ago." *Australian Geographer*, 47(1), 11–47. https://doi.org/10.1080/00049182.2015.1077539
 
 von Petzinger, G. (2016). *The First Signs: Unlocking the Mysteries of the World's Oldest Symbols*. New York: Atria Books.
 

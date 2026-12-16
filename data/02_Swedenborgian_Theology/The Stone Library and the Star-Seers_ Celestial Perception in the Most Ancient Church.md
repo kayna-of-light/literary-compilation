@@ -72,7 +72,7 @@ Swedenborg describes the "Most Ancient Church" through functional characteristic
 
 **"Internal respiration"**: A mode of breathing that was "tacit" (silent), not coordinated with speech, enabling "profound ideas of thought." This was not controlled breathing as meditation technique; it was the baseline respiratory pattern of a humanity that had not yet developed articulate speech.
 
-**"Lip-speech"**: Communication achieved "not so much by words" but by "innumerable changes of the lips" and facial expression. Silent, gestural, immediate—bypassing the slow sequential encoding of articulate language.
+**"Lip-speech"**: Communication achieved "not so much by words" but "by innumerable changes of the looks and face, especially of the lips" (*AC* §607). Silent, gestural, immediate—bypassing the slow sequential encoding of articulate language.
 
 **"Representative language"**: Direct perception of spiritual meaning in natural objects. A mountain was immediately perceived as meaning "elevation toward the Divine." No codebook required.
 
@@ -146,9 +146,9 @@ A songline is not a map; it is a journey. The person walks the land, and each fe
 
 Research by Patrick Nunn, Lynne Kelly, and others has demonstrated that Aboriginal oral traditions preserve accurate information across extraordinary timescales:
 
-**Geological memory**: More than 30 locations around the Australian coast preserve traditions describing land bridges and coastal features that were submerged by post-glacial sea-level rise between 7,000 and 12,000 years ago. These are not vague flood myths; they are specific descriptions of now-underwater geography.
+**Geological memory**: Twenty-one locations around the Australian coast preserve traditions describing land and coastal features that were submerged by post-glacial sea-level rise, memories that appear to have endured since 7,250–13,070 years ago (Nunn and Reid 2016). These are not vague flood myths; they are specific descriptions of now-underwater geography.
 
-**Astronomical memory**: Palawa traditions from Tasmania describe the star Canopus being near the southern celestial pole—a position it last occupied approximately 14,000 years ago.
+**Astronomical memory**: Palawa traditions from Tasmania describe a "Great South Star," identified as Canopus, whose position fits the star's far southerly declination between 16,300 and 11,800 years ago, closest to the southern celestial pole approximately 14,000 years ago (Hamacher et al. 2023).
 
 **Geological event memory**: The Klamath people of North America preserve detailed accounts of the Mount Mazama eruption and Crater Lake formation—events dated geologically to 7,700 years ago. The oral tradition matches the geological sequence with "striking agreement."
 
@@ -536,3 +536,6 @@ And they express, ultimately, what endures: not the builders' intentions, which 
 - Sweatman, M. & Tsikritsis, D. — Göbekli Tepe archaeoastronomy research
 - Cauvin, J. — "Birth of the Gods" in the Neolithic
 - Barfield, O. — "Original Participation" concept
+- Nunn, Patrick D., and Nicholas J. Reid. "Aboriginal Memories of Inundation of the Australian Coast Dating from More than 7000 Years Ago." *Australian Geographer* 47, no. 1 (2016): 11–47. https://doi.org/10.1080/00049182.2015.1077539.
+- Hamacher, Duane W., Patrick D. Nunn, Michelle Gantevoort, Rebe Taylor, Greg Lehman, Ka Hei Andrew Law, and Mel Miles. "The Archaeology of Orality: Dating Tasmanian Aboriginal Oral Traditions to the Late Pleistocene." *Journal of Archaeological Science* 159 (2023): 105819. https://doi.org/10.1016/j.jas.2023.105819.
+- Swedenborg, Emanuel. *Arcana Coelestia*. Translated by John Clowes, revised and edited by John Faulkner Potts. Standard Edition. 12 vols. West Chester, PA: Swedenborg Foundation, 2009. Cited by section number (§).

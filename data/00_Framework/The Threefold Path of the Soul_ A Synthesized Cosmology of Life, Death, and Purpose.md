@@ -20,7 +20,7 @@ The foundational and most common pathway for the soul is a single, linear progre
 The transition from physical death to spiritual awakening is revealed by the data to be a structured, orderly, and psychologically buffered process.
 
 * **NDE Grounding:** Two-thirds of NDE accounts describe an Out-of-Body Experience (OBE), establishing the continuity of the conscious self, and about one in four describe movement through a "Tunnel" toward a brilliant light (4,639 and 1,602 of 6,751; NDERF/IANDS). This is understood as the *phenomenological signature* of consciousness withdrawing from the physical sensorium and recalibrating to a spiritual dimension.  
-* **Child Intermission Grounding:** This is corroborated by children's vaguer, but directionally identical, memories of the transition: in the Burmese intermission cases, the transitional stage often ends as the child is "directed by an elder or an old man dressed in white to a place where he or she then stays for the bulk of the intermission experience" (Sharma and Tucker 2004).  
+* **Child Intermission Grounding:** The guidance in this transition is corroborated by children's vaguer memories of it: in the Burmese intermission cases, the transitional stage often ends as the child is "directed by an elder or an old man dressed in white to a place where he or she then stays for the bulk of the intermission experience" (Sharma and Tucker 2004).  
 * **Swedenborgian Purpose:** The theological framework explains this as a gentle, structured, and *therapeutically managed* process, facilitated by attending angels to ensure the soul's entry into the next life is peaceful and buffered from trauma (*Heaven and Hell* §§449–450).
 
 ### **B. Stage 2: Arrival and Orientation (The Intermediate Realm)**
@@ -43,7 +43,7 @@ After orientation, the soul enters a profound stage of self-discovery, a process
 
 Once the soul's nature is revealed, it integrates into a permanent spiritual community. Again, NDE and child data converge to paint a picture of heaven that is not one of static rest, but of dynamic purpose.
 
-* **NDE Grounding:** NDErs report entering preternaturally beautiful landscapes and "Cities of Light." They often return with a powerful, durable shift in values, from ego-centred to other-centred, with love valued above material possessions (Greyson 2006).  
+* **NDE Grounding:** NDErs report entering preternaturally beautiful landscapes and "Cities of Light." They often return with a powerful, durable shift in values, prioritizing service and love while de-emphasizing materialism (Greyson 2006).  
 * **Child Intermission Grounding:** This is the second crucial point of equal grounding. The stable stage of the intermission is marked by "living in a particular location or having a schedule or duties to which they must attend," and it ends as the child chooses, or is directed to, the parents of the next life (Sharma and Tucker 2004).  
 * **Swedenborgian Purpose:** These phenomenological reports are direct evidence for Swedenborg's central principle of eternal, joyful use (*usus*) (*Heaven and Hell* §§387–394). The duties described by children and the value-shifts of NDErs both point to a heaven that is a state of eternal, active, and useful service, where each individual finds their deepest fulfillment in contributing to the common good. The "Cities of Light" are explained by the doctrine of "correspondences": the external environment in the spiritual world is a direct, fluid reflection of the internal, collective state of its inhabitants (*Heaven and Hell* §§170–176). A society of wise, loving souls dedicated to usus will spontaneously generate a corresponding environment of harmony and beauty.
 
@@ -73,7 +73,7 @@ Once the filter of Spirit Influence is applied, a distinct category of reincarna
 
 * **Definition:** The Restorative Incarnation is an exceptional path of *divine mercy*. It is not a karmic cycle of punishment, but a "second chance" for a soul whose foundational "seed-state" development was traumatically interrupted, preventing the complete formation of its character.  
 * **Evidentiary Grounding (The DOPS Data):** This path is grounded in specific, anomalous data from the DOPS corpus, which is defined by a consistent pattern of key evidentiary markers:  
-  1. **The Violent Death Correlation:** The most striking and significant anomaly is that in *70%* of the cases, the previous personality died by unnatural means (murder, accident, combat) (Tucker 2008). This strongly suggests that the trauma of a sudden, *unresolved* death is the primary driver for this path.  
+  1. **The Violent Death Correlation:** The most striking and significant anomaly is that in *70%* of the cases, the previous personality died by unnatural means (murder, suicide, accident, drowning) (Tucker 2005; Tucker 2008). This strongly suggests that the trauma of a sudden, *unresolved* death is the primary driver for this path.  
   2. **Physical and Behavioral Correlates:** Many children exhibit phobias related to the previous life's mode of death. Most critically, in *309 of 895 cases (35%)*, children are born with birthmarks or birth defects that the child or family attributes to wounds sustained by the deceased person. Where a medical document (usually a postmortem report) could be obtained — 49 cases — the correspondence between wound and birthmark was judged satisfactory or better in 43 of them (88%) (Stevenson 1993).
 
 This physical, objective birthmark data is the "smoking gun" of this path. It is "exceptionally difficult for conventional models to dismiss" (*The Threefold Path of the Soul: An Exhaustive … Analysis*). It provides empirical support for a "direct, non-genetic, informational transfer from a previous consciousness that is capable of influencing embryological development" (*Consciousness as a Selective Pressure*). This path is thus a compassionate, "self-correcting mechanism" within the cosmic system (*Consciousness as a Selective Pressure*), ensuring that souls caught in destructive cycles are given an opportunity for healing and completion.
@@ -106,7 +106,7 @@ Beyond the "snapshot" evidence of the choice and commission, the data points to 
 
 ### **D. The Lived Experience: Post-Awakening Transformation and Integration**
 
-The "call" results in a permanent psychological shift, defined by a new sense of meaning and a durable commitment to carry out the mission, often at "great emotional, as well as material, sacrifice" (Greyson 1998, xii). However, this transformation is not one of simple bliss. A substantial part of this path involves significant and predictable challenges of integration. These include:
+The "call" results in a permanent psychological shift, defined by a new sense of meaning and a durable commitment to carry out the mission, often at "great emotional as well as material sacrifice" (Greyson 2006, 410). However, this transformation is not one of simple bliss. A substantial part of this path involves significant and predictable challenges of integration. These include:
 
 * **Ineffability and Invalidation:** The experience is often ineffable, and individuals face a "valid concern that one could be pathologized or diagnosed with a mental illness," leading to invalidation from family and doctors (ACISTE n.d.).  
 * **Alienation and Upheaval:** This sense of isolation is common. The new, spiritually-oriented values are often "completely inconsistent with one's life prior to the experience," creating friction in which "divorce and career changes bring on stressful emotional and financial upheaval" (ACISTE n.d.).  
@@ -118,7 +118,7 @@ The "call" results in a permanent psychological shift, defined by a new sense of
 | :---- | :---- | :---- |
 | **Normative Linear Progression** | Individual spiritual development ("Regeneration") and eternal growth in a post-mortem spiritual world. | (The default path, inferred) The absence of verifiable past-life recall; a single life serving as a complete "seed-state." |
 | **Restorative Incarnation** | To complete a life's developmental arc that was traumatically interrupted, allowing for healing and spiritual completion. | Spontaneous childhood recall of a previous life that ended by unnatural means (70% of cases); phobias related to the mode of death; birthmarks corresponding to fatal wounds. |
-| **Volunteer Soul Incarnation** | To perform a specific, pre-determined mission of service, teaching, or influence for the benefit of humanity. | Childhood intermission memories of choosing parents and life circumstances; NDEs featuring a "commissioning" moment or revelation of a life plan; a profound, innate sense of purpose. |
+| **Volunteer Soul Incarnation** | To perform a specific, pre-determined mission of service, teaching, or influence for the benefit of humanity. | Childhood intermission memories of choosing parents, and of a reason for being born; NDEs featuring a "commissioning" moment or revelation of a life plan; a profound, innate sense of purpose. |
 
 ## **Conclusion: A Coherent Cosmology of Life's Three Paths**
 
@@ -141,11 +141,11 @@ This synthesized model successfully resolves the long-standing conflict between 
 
 2. Corneille, Jessica Sophie, and David Luke. "Spontaneous Spiritual Awakenings: Phenomenology, Altered States, Individual Differences, and Well-Being." *Frontiers in Psychology* 12 (2021): 720579.
 3. Facco, Enrico, and Christian Agrillo. "Near-Death-Like Experiences without Life-Threatening Conditions or Brain Disorders: A Hypothesis from a Case Report." *Frontiers in Psychology* 3 (2012): 490.
-4. Greyson, Bruce. "Foreword." In Kenneth Ring and Evelyn Elsaesser Valarino, *Lessons from the Light: What We Can Learn from the Near-Death Experience*. Reading, MA: Perseus Books, 1998.
-5. Greyson, Bruce. "Near-Death Experiences and Spirituality." *Zygon: Journal of Religion and Science* 41, no. 2 (2006): 393–414.
-6. Ohkado Masayuki, and Ikegawa Akira. "Children with Life-between-Life Memories." *Journal of Scientific Exploration* 28, no. 3 (2014): 477–490.
-7. Sharma, Poonam, and Jim B. Tucker. "Cases of the Reincarnation Type with Memories from the Intermission Between Lives." *Journal of Near-Death Studies* 23, no. 2 (2004): 101–118.
-8. Stevenson, Ian. "Birthmarks and Birth Defects Corresponding to Wounds on Deceased Persons." *Journal of Scientific Exploration* 7, no. 4 (1993): 403–410.
+4. Greyson, Bruce. "Near-Death Experiences and Spirituality." *Zygon: Journal of Religion and Science* 41, no. 2 (2006): 393–414.
+5. Ohkado Masayuki, and Ikegawa Akira. "Children with Life-between-Life Memories." *Journal of Scientific Exploration* 28, no. 3 (2014): 477–490.
+6. Sharma, Poonam, and Jim B. Tucker. "Cases of the Reincarnation Type with Memories from the Intermission Between Lives." *Journal of Near-Death Studies* 23, no. 2 (2004): 101–118.
+7. Stevenson, Ian. "Birthmarks and Birth Defects Corresponding to Wounds on Deceased Persons." *Journal of Scientific Exploration* 7, no. 4 (1993): 403–410.
+8. Tucker, Jim B. *Life Before Life: A Scientific Investigation of Children's Memories of Previous Lives*. With a foreword by Ian Stevenson. New York: St. Martin's Press, 2005.
 9. Tucker, Jim B. "Children's Reports of Past-Life Memories: A Review." *Explore* 4, no. 4 (2008): 244–248.
 
 **Internal Library Documents:**

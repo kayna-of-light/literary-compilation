@@ -89,7 +89,7 @@ The mechanism for this incredible fidelity is that memory is not stored solely i
 
 #### **Case Study 2: The Klamath Memory of Mount Mazama**
 
-A second powerful example comes from the Klamath people of North America. Their oral tradition preserves a precise and detailed account of the cataclysmic eruption of Mount Mazama and the subsequent formation of Crater Lake, an event geologists have dated to approximately 7,700 years ago. When the oral narrative is placed alongside the modern geological account, the sequence of events shows a "striking agreement": both describe a tall mountain prone to minor eruptions, followed by a titanic opening blast, the ejection of "red-hot rocks" and burning ash that devastated the landscape, the collapse of the mountain's summit, and the final filling of the resulting caldera with water. This demonstrates that memory of a singular, traumatic geological event can be preserved with remarkable accuracy for millennia.
+A second powerful example comes from the Klamath people of North America. Their oral tradition preserves a precise and detailed account of the cataclysmic eruption of Mount Mazama and the subsequent formation of Crater Lake, an event geologists have dated to approximately 7,700 years ago. When the oral narrative is placed alongside the modern geological account, the sequence of events agrees closely: both describe a tall mountain prone to minor eruptions, followed by a titanic opening blast, the ejection of "red-hot rocks" (Clark, 1953) and burning ash that devastated the landscape, the collapse of the mountain's summit, and the final filling of the resulting caldera with water. This demonstrates that memory of a singular, traumatic geological event can be preserved with remarkable accuracy for millennia.
 
 #### **The "Memory Code" Hypothesis**
 
@@ -173,6 +173,8 @@ This entire synthesis is, itself, an act of modern intellectual *bricolage*, pie
 #### **References**
 
 Hamacher, D.W., Nunn, P.D., Gantevoort, M., Taylor, R., Lehman, G., Law, K.H.A. & Miles, M. (2023). "The archaeology of orality: Dating Tasmanian Aboriginal oral traditions to the Late Pleistocene." *Journal of Archaeological Science*, 159, 105819. https://doi.org/10.1016/j.jas.2023.105819
+
+Clark, E.E. (1953). *Indian Legends of the Pacific Northwest*. Berkeley: University of California Press.
 
 Nunn, P.D. & Reid, N.J. (2016). "Aboriginal memories of inundation of the Australian coast dating from more than 7000 years ago." *Australian Geographer*, 47(1), 11–47. https://doi.org/10.1080/00049182.2015.1077539
 

@@ -150,7 +150,7 @@ Research by Patrick Nunn, Lynne Kelly, and others has demonstrated that Aborigin
 
 **Astronomical memory**: Palawa traditions from Tasmania describe a "Great South Star," identified as Canopus, whose position fits the star's far southerly declination between 16,300 and 11,800 years ago, closest to the southern celestial pole approximately 14,000 years ago (Hamacher et al. 2023).
 
-**Geological event memory**: The Klamath people of North America preserve detailed accounts of the Mount Mazama eruption and Crater Lake formation—events dated geologically to 7,700 years ago. The oral tradition matches the geological sequence with "striking agreement."
+**Geological event memory**: The Klamath people of North America preserve detailed accounts of the Mount Mazama eruption and Crater Lake formation—events dated geologically to 7,700 years ago. The oral tradition parallels the geological sequence (Nunn 2023).
 
 ### V.3 The Mechanism: Distributed Memory
 
@@ -536,6 +536,7 @@ And they express, ultimately, what endures: not the builders' intentions, which 
 - Sweatman, M. & Tsikritsis, D. — Göbekli Tepe archaeoastronomy research
 - Cauvin, J. — "Birth of the Gods" in the Neolithic
 - Barfield, O. — "Original Participation" concept
+- Nunn, Patrick. "Memories within Myth: The Stories of Oral Societies Are Scientific Records." *Aeon*, 6 April 2023. https://aeon.co/essays/the-stories-of-oral-societies-arent-myths-theyre-records.
 - Nunn, Patrick D., and Nicholas J. Reid. "Aboriginal Memories of Inundation of the Australian Coast Dating from More than 7000 Years Ago." *Australian Geographer* 47, no. 1 (2016): 11–47. https://doi.org/10.1080/00049182.2015.1077539.
 - Hamacher, Duane W., Patrick D. Nunn, Michelle Gantevoort, Rebe Taylor, Greg Lehman, Ka Hei Andrew Law, and Mel Miles. "The Archaeology of Orality: Dating Tasmanian Aboriginal Oral Traditions to the Late Pleistocene." *Journal of Archaeological Science* 159 (2023): 105819. https://doi.org/10.1016/j.jas.2023.105819.
 - Swedenborg, Emanuel. *Arcana Coelestia*. Translated by John Clowes, revised and edited by John Faulkner Potts. Standard Edition. 12 vols. West Chester, PA: Swedenborg Foundation, 2009. Cited by section number (§).

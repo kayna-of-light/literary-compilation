@@ -359,7 +359,7 @@ The geometric signs function as **markers and modifiers**: indicating spatial re
 
 How was this system transmitted across 30,000 years without writing? Researcher Lynne Kelly has documented the answer: the "Memory Code."
 
-Pre-literate societies possess **encyclopedic knowledge**—detailed taxonomies of plants, animals, stars, seasons, and moral principles—encoded into physical landscapes and ritual objects through the "Method of Loci." Indigenous Australian songlines preserve accurate geographic memory of coastlines submerged 7,000-13,000 years ago. The Klamath preserve the eruption sequence of Mount Mazama (7,700 BP) with "striking agreement" to geological evidence.
+Pre-literate societies possess **encyclopedic knowledge**—detailed taxonomies of plants, animals, stars, seasons, and moral principles—encoded into physical landscapes and ritual objects through the "Method of Loci." Indigenous Australian songlines preserve accurate geographic memory of coastlines submerged 7,000-13,000 years ago. The Klamath preserve an account of the eruption of Mount Mazama (7,700 BP) that parallels its geological sequence—hot rocks hurled through the sky, the mountain pulled down, the lake formed in its place (Clark 1953; Nunn 2023).
 
 This is not primitive myth-making; it is **rigorous mnemonic engineering**. The landscape itself becomes the text:
 
@@ -1098,7 +1098,7 @@ The *Wars of Jehovah* were spiritual conflicts—truth against falsity, good aga
 5. von Petzinger, Genevieve. *The First Signs: Unlocking the Mysteries of the World's Oldest Symbols*. New York: Atria Books, 2016.
 6. Kelly, Lynne. *The Memory Code: The Secrets of Stonehenge, Easter Island and Other Ancient Monuments*. New York: Pegasus Books, 2017.
 7. Nunn, Patrick D., and Nicholas J. Reid. "Aboriginal Memories of Inundation of the Australian Coast Dating from More than 7000 Years Ago." *Australian Geographer* 47, no. 1 (2016): 11–47.
-8. Bacon, Danielle, et al. "An Oral Tradition of Mount Mazama and Crater Lake." *Journal of Geology* 119 (2011): 475–489.
+8. Clark, Ella E. *Indian Legends of the Pacific Northwest*. Berkeley: University of California Press, 1953. "The Origin of Crater Lake" (Klamath).
 9. Boyce, Mary. *A History of Zoroastrianism*. Leiden: Brill, 1975–1991.
 10. Shaked, Shaul. *Dualism in Transformation: Varieties of Religion in Sasanian Iran*. London: SOAS, 1994.
 11. de Jong, Albert. *Traditions of the Magi: Zoroastrianism in Greek and Latin Literature*. Leiden: Brill, 1997.
@@ -1123,3 +1123,7 @@ The *Wars of Jehovah* were spiritual conflicts—truth against falsity, good aga
 24. [The Architecture of the Ancient Word: A Comparative Analysis of Enochic Literature, Zoroastrian Science, and Swedenborgian Hermeneutics](../06_Mythological_Studies/The%20Architecture%20of%20the%20Ancient%20Word_%20A%20Comparative%20Analysis%20of%20Enochic%20Literature,%20Zoroastrian%20Science,%20and%20Swedenborgian%20Hermeneutics.md)
 25. [The Lithic Archive and the Breath of Life: A Diachronic Re-Evaluation of Prehistoric Semiotics, Cognitive Evolution, and the Doctrine of Correspondences](../06_Mythological_Studies/The%20Lithic%20Archive%20and%20the%20Breath%20of%20Life_%20A%20Diachronic%20Re-Evaluation%20of%20Prehistoric%20Semiotics%2C%20Cognitive%20Evolution%2C%20and%20the%20Doctrine%20of.md)
 26. [The Transmission of the Ancient Word: A Thesis on the Science of Correspondences from Deep Antiquity to Modern Cultural Expression](The%20Transmission%20of%20the%20Ancient%20Word_%20A%20Thesis%20on%20the%20Science%20of%20Correspondences%20from%20Deep%20Antiquity%20to%20Modern%20Cultural%20Expression.md)
+
+### Web Sources
+
+27. Nunn, Patrick. "Memories within Myth: The Stories of Oral Societies Are Scientific Records." *Aeon*, 6 April 2023. https://aeon.co/essays/the-stories-of-oral-societies-arent-myths-theyre-records.

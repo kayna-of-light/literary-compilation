@@ -263,7 +263,7 @@ The Göbekli Tepe transition follows the same logic. The monumental architecture
 The claim that pre-literate humanity maintained accurate perception across deep time is independently supported by oral tradition durability studies:
 
 - Aboriginal Australian songlines preserve accurate descriptions of land bridges and coastlines submerged 7,000–12,000 years ago, verified against geological and bathymetric data
-- Klamath oral tradition preserves the eruption sequence of Mount Mazama (7,700 years ago) in "striking agreement" with geological evidence
+- Klamath oral tradition preserves the eruption sequence of Mount Mazama (7,700 years ago) in close agreement with geological evidence
 - Lynne Kelly's "Memory Code" research demonstrates that ancient monuments functioned as mnemonic devices anchoring encyclopedic oral knowledge
 
 These cases demonstrate that non-literate cultures can maintain accurate records across thousands of years — far longer than Western assumptions about oral tradition have allowed. The mechanism proposed here goes further: the accuracy persists not just because the mnemonic system is robust, but because the reality being described is stable. Song and landscape are both rooted in the same structure. The memory is durable because it describes what is, not just what was.

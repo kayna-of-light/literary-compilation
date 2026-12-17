@@ -119,7 +119,7 @@ Strip away the additions and what remains is not less. It is more demanding:
 
 **On family.** "My mother and my brothers are those who hear the word of God and do it" (Luke 8:21). Kinship redefined by action, not biology. This directly undermines the Davidic genealogies, which anchor Jesus's significance in *who he descended from*. Proto-Luke doesn't care about descent. It cares about doing.
 
-**On death.** "Father, into your hands I commend my spirit" (Luke 23:46). No cry of dereliction ("My God, why have you forsaken me?" — Mark). No reference to atonement. A conscious, deliberate handing over of the spirit to God. Combined with "Today you will be with me in Paradise" (Luke 23:43), the picture is of someone who understands death as immediate spiritual transition, not as cosmic sacrifice requiring physical reversal.
+**On death.** "Father, into your hands I commend my spirit" (Luke 23:46). No cry of dereliction ("My God, my God, why have you forsaken me?" — Mark). No reference to atonement. A conscious, deliberate handing over of the spirit to God. Combined with "Today you will be with me in Paradise" (Luke 23:43), the picture is of someone who understands death as immediate spiritual transition, not as cosmic sacrifice requiring physical reversal.
 
 **On the Kingdom.** "The kingdom of God is within you" (Luke 17:21, ἐντὸς ὑμῶν). Not a future apocalyptic event. Not an external political reality. Within. Interior. Accessible now. The Pharisees ask *when* the kingdom will come. Jesus says the question is wrong — it's already here, inside, and they can't see it.
 

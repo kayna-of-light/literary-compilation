@@ -255,7 +255,7 @@ Westcott and Hort identified this as a "Western Non-Interpolation," arguing that
 
 #### **5.5 The Death of Jesus (Luke 23:46)**
 
-**Rationale:** Unlike Mark, where Jesus cries out in dereliction ("My God, why have you forsaken me?"), Proto-Luke presents a Jesus in communion with the Father.
+**Rationale:** Unlike Mark, where Jesus cries out in dereliction ("My God, my God, why have you forsaken me?"), Proto-Luke presents a Jesus in communion with the Father.
 
 **Greek Text:**
 

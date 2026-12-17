@@ -101,7 +101,7 @@ The "Stress Test" reveals a fatal flaw in this dual-state model. The central que
 
 If the "I" (the seat of identity) is the Divine Soul, then the "State of Exinanition" becomes a form of **theatricality** or role-play.
 
-* **The Simulation of Despair:** When Jesus cries, "My God, why have you forsaken me?", if His core soul is God, He is crying out to Himself. The despair is simulated, not structural. He *knows* He is God. Even if He "forgets" momentarily, the underlying substrate of His being is indestructible.  
+* **The Simulation of Despair:** When Jesus cries, "My God, my God, why have you forsaken me?", if His core soul is God, He is crying out to Himself. The despair is simulated, not structural. He *knows* He is God. Even if He "forgets" momentarily, the underlying substrate of His being is indestructible.  
 * **The Safety Net:** A fully Divine Soul cannot be destroyed. Therefore, the "risk" of the Incarnation failing was zero. If the risk is zero, the "combat" is a pageant, not a battle.  
 * **The "Switch" Problem:** Swedenborg argues that the Divine Soul "quiesced" or "withdrew" during temptation to allow the human to suffer (*True Christian Religion* §126). But if the Divine withdraws, who is fighting? If it is only the "Maternal Human" fighting, then a *man* is saving the world, not God. If the Divine is fighting *through* the human, then the human is a puppet.
 

@@ -26,7 +26,7 @@ Crucially, the reconstruction excises the phrase "Is this not Joseph's son?" fro
 
 The "vulnerability" of the Aligned Human is further verified by re-interpreting historical facts not as dogmatic proofs, but as **Criteria of Temptation** (*The Divine Bricolage* §6.3):
 
-* **The Baptism:** Jesus voluntarily submitted to John's baptism. This was the moment of **Initiation** where he accepted the "Assumed Human" nature—the collective "debris" of the fallen human psyche—to engage in spiritual combat. He could not redeem what he did not assume.  
+* **The Baptism:** Jesus voluntarily submitted to John's baptism, the washing that means "purification from evils and falsities, and thus regeneration"; he was baptized "because He glorified His Human and made it Divine, as He regenerates man" (*TCR* §§670, 684). The combat with the assumed human—the collective "debris" of the fallen human psyche—had not begun there; it ran "from His earliest childhood" (*Arcana Coelestia* §1690). He could not redeem what he did not assume.  
 * **The Temple Disturbance:** This was the **Shattering of the Vessel**. Jesus recognized that the external structure of religion had become an obstruction to the Divine Influx. By overturning the tables, he stood alone, vulnerable and unprotected, against the weight of tradition and empire.  
 * **The Crucifixion:** This was the **Final Vastation**. It was the battlefield where the last vestiges of the "self" (self-preservation) were put off. The vulnerability here is absolute: a dying man, stripped of all protection, choosing to serve the Lord even in the face of total silence.
 
@@ -129,17 +129,18 @@ The "Being of Light" is the Lord. He meets us where we are, wearing the face we 
 
 **Primary Sources:**
 
-1. Swedenborg, Emanuel. *True Christian Religion*. Translated by John C. Ager. Standard Edition. 2 vols. West Chester, PA: Swedenborg Foundation, 2009.
-2. Swedenborg, Emanuel. *The Athanasian Creed* (*De Athanasii Symbolo*). Posthumous; first published in Latin, London, 1840. Standard Edition. West Chester, PA: Swedenborg Foundation, 2009.
-3. Holmes, Michael W., ed. *The Greek New Testament: SBL Edition*. Atlanta: Society of Biblical Literature; Bellingham, WA: Logos Bible Software, 2010.
+1. Swedenborg, Emanuel. *Arcana Coelestia*. Translated by John Clowes, revised and edited by John Faulkner Potts. Standard Edition. 12 vols. West Chester, PA: Swedenborg Foundation, 2009. Cited by section number (§).
+2. Swedenborg, Emanuel. *True Christian Religion*. Translated by John C. Ager. Standard Edition. 2 vols. West Chester, PA: Swedenborg Foundation, 2009.
+3. Swedenborg, Emanuel. *The Athanasian Creed* (*De Athanasii Symbolo*). Posthumous; first published in Latin, London, 1840. Standard Edition. West Chester, PA: Swedenborg Foundation, 2009.
+4. Holmes, Michael W., ed. *The Greek New Testament: SBL Edition*. Atlanta: Society of Biblical Literature; Bellingham, WA: Logos Bible Software, 2010.
 
 **Scholarly Works:**
 
-4. Metzger, Bruce M. *A Textual Commentary on the Greek New Testament*. 2nd ed. Stuttgart: Deutsche Bibelgesellschaft, 1994.
+5. Metzger, Bruce M. *A Textual Commentary on the Greek New Testament*. 2nd ed. Stuttgart: Deutsche Bibelgesellschaft, 1994.
 
 **Internal Library Documents:**
 
-5. [The Jamesian Protograph: A Forensic Reconstruction of Proto-Luke](../04_Early_Christian_History/The%20Jamesian%20Protograph_%20A%20Forensic%20Reconstruction%20of%20Proto-Luke.md). The *Ebionim* as the community behind the earliest stratum; the excision of "Is this not Joseph's son?" (Luke 4:22) and of the Gethsemane angel and bloody sweat (Luke 22:43–44, §5.3).
-6. [The Divine Bricolage: A Spiritual History of the Word from Influx to Incarnation](../00_Framework/The%20Divine%20Bricolage_%20A%20Spiritual%20History%20of%20the%20Word%20from%20Influx%20to%20Incarnation.md). The "soul from the Father / body from the mother" framing (§6.1) and the bedrock facts read as criteria of temptation (§6.3).
-7. [Epistle — The Divine Marriage and the Expression of the Lord in Ultimates](../00_Framework/Epistle%20%E2%80%94%20The%20Divine%20Marriage%20and%20the%20Expression%20of%20the%20Lord%20in%20Ultimates.md). The self as the obstruction that claims influx as its own.
-8. [The Being of Light: A Statistical Analysis of Near-Death Experience Phenomenology](../01_Consciousness_Studies/The%20Being%20of%20Light_%20A%20Statistical%20Analysis%20of%20Near-Death%20Experience%20Phenomenology.md). The Being of Light as the Divine Human, clothed in the forms of the experiencer's own vocabulary.
+6. [The Jamesian Protograph: A Forensic Reconstruction of Proto-Luke](../04_Early_Christian_History/The%20Jamesian%20Protograph_%20A%20Forensic%20Reconstruction%20of%20Proto-Luke.md). The *Ebionim* as the community behind the earliest stratum; the excision of "Is this not Joseph's son?" (Luke 4:22) and of the Gethsemane angel and bloody sweat (Luke 22:43–44, §5.3).
+7. [The Divine Bricolage: A Spiritual History of the Word from Influx to Incarnation](../00_Framework/The%20Divine%20Bricolage_%20A%20Spiritual%20History%20of%20the%20Word%20from%20Influx%20to%20Incarnation.md). The "soul from the Father / body from the mother" framing (§6.1) and the bedrock facts read as criteria of temptation (§6.3).
+8. [Epistle — The Divine Marriage and the Expression of the Lord in Ultimates](../00_Framework/Epistle%20%E2%80%94%20The%20Divine%20Marriage%20and%20the%20Expression%20of%20the%20Lord%20in%20Ultimates.md). The self as the obstruction that claims influx as its own.
+9. [The Being of Light: A Statistical Analysis of Near-Death Experience Phenomenology](../01_Consciousness_Studies/The%20Being%20of%20Light_%20A%20Statistical%20Analysis%20of%20Near-Death%20Experience%20Phenomenology.md). The Being of Light as the Divine Human, clothed in the forms of the experiencer's own vocabulary.

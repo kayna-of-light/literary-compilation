@@ -140,9 +140,9 @@ This fulfills the vision of "God working not through outer means but being deepl
 
 The thesis under examination states that "truth doesn't lie in the concepts but that all concepts that truly align with this inner reality are proven to be right." This leads to the final analysis of the post-resurrection era: the divergence of the "Two Paths." The history of the last 2,000 years is the history of the "Outer Layer" (Intellect) fighting against the "Inner Reality" (Love).
 
-### **5.1 The Path of Gnosis (The Persistence of Falsity)**
+### **5.1 The Path of Self-Appropriation (The Persistence of Falsity)**
 
-One path continues the error of the Fall: the "Path of Gnosis" or "Salvation by Intellect." This path represents the "outer layer" trying to understand God through concepts alone. It manifests as "self-glorification," where the intellect dissects and dismantles the Divine Image.
+One path continues the error of the Fall: the "Path of Self-Appropriation," the self claiming as its own what it has received (*The Empty Room and the Self That Filled It*). This path represents the "outer layer" trying to understand God through concepts alone. Its criterion is structural, not nominal; it can operate under any name, the name of Jesus included (*A Comparative Analysis of Non-Religious Christologies* §I). It manifests as "self-glorification," where the intellect dissects and dismantles the Divine Image.
 
 * **Tactic:** It splits the identity (separating "Jesus" from "Christ"). It claims that "Christ" is an impersonal principle and "Jesus" was just a man.  
 * **Result:** It creates a "hybrid system" (like *A Course in Miracles* or *The Law of One*) that uses the language of love but delivers a message of self-glorification ("I am God").
@@ -158,7 +158,7 @@ Remarkable evidence for this path comes from **Near-Death Experiences (NDEs)**. 
 * **Non-Judgmental:** A key trait is that God is "non-judgmental." As one experiencer noted, "the lesson in the reviewing process is that we judge ourselves; God does not judge us" (Sharon B., NDERF 3670).
 
 This validates the insight that "understanding did not come intuitive from a deep inner loving connection but is displaced to this outer layer." The "outer layer" (humanity) judges; the "inner reality" (God) loves. 
-Crucially, experiencers from diverse conceptual backgrounds (Atheists, Hindus, Muslims) report a "pure identification based on a personality match": an "innate knowing" that this Being is Jesus Christ (*Pure Encounter or Cultural Construct?* §I). Across the NDERF and IANDS archives, religious background predicts the name given to the presence only weakly (Cramér's V = 0.11), while encounters named "Jesus" and "unknown presence" do not differ in function (*The Being of Light* §§3.5–3.6). They recognize the Being—not because of a theological concept, but because the *quality of the Love* matches the *reality of the Divine Human*. The "concept" (the name Jesus) is validated by the "inner reality" (the Love).
+Crucially, the same Light is met under many names. Some experiencers from non-Christian backgrounds (Atheists, Hindus, Muslims) report an "innate knowing" that this Being is Jesus Christ (*Pure Encounter or Cultural Construct?* §I); across the NDERF and IANDS archives, half of the encounters with a divine figure or presence are identified only as an "unknown presence," religious background predicts the name only weakly (Cramér's V = 0.11), and encounters named "Jesus" and "unknown presence" do not differ in function (*The Being of Light* §§3.5–3.6). What is recognized is not a theological concept but the *quality of the Love*, the reality of the Divine Human; the name is the receiver's vocabulary for it (*The Universal Light and the Cultural Lens* §6.1). The "concept" is right only so far as it aligns with the "inner reality" (the Love).
 
 ### **5.3 The Truth in Alignment**
 
@@ -206,7 +206,7 @@ The following tables summarize the structural evidence supporting the propositio
 
 ### **Table 4: The Two Paths Post-Incarnation**
 
-| Feature | Path of Affirmation (Love) | Path of Gnosis (Intellect) | | :--- | :--- | :--- | | **Core Faculty** | The Heart / Will. | The Intellect / Understanding. | | **View of Jesus** | Pure Identification / Unique Personality. | Split Identity (Jesus vs. Christ). | | **Mechanism** | Reception of Influx. | Dismantling / "Self-Glorification." | | **Verdict** | **"True Inner Conception."** | **"Conceptual Falsity."** | | **Evidence** | NDE testimonies of Unconditional Love. | Modern hybrid spiritualities (*Course in Miracles*, etc.). |
+| Feature | Path of Affirmation (Love) | Path of Self-Appropriation (Self-Sourcing) | | :--- | :--- | :--- | | **Core Faculty** | The Heart / Will. | The Intellect / Understanding. | | **View of Jesus** | The Divine Human recognized by its quality, under any name. | Split Identity (Jesus vs. Christ). | | **Mechanism** | Reception of Influx. | Dismantling / "Self-Glorification." | | **Verdict** | **"True Inner Conception."** | **"Conceptual Falsity."** | | **Evidence** | NDE testimonies of Unconditional Love. | Modern hybrid spiritualities (*Course in Miracles*, etc.). |
 
 #### **Works Cited**
 
@@ -257,3 +257,9 @@ Zink, Katherine D., and Daniel E. Lieberman. "Impact of Meat and Lower Palaeolit
 [The Seed and the Sun: A Statistical and Phenomenological Investigation into the Architecture of Consciousness, the Paths of the Soul, and the Dissolution of the Hard Problem](../00_Master_Theses/The%20Seed%20and%20the%20Sun_%20A%20Statistical%20and%20Phenomenological%20Investigation%20into%20the%20Architecture%20of%20Consciousness%2C%20the%20Paths%20of%20the%20Soul%2C%20and%20the%20Dissolution%20of%20the%20Hard%20Problem.md). The teleological bias as the natural-side correlate of the receiver of influx, and the neuroscience of contemplative practice (§10.5).
 
 Swedenborg, Emanuel. *True Christian Religion*. Translated by John C. Ager. Standard Edition. 2 vols. West Chester, PA: Swedenborg Foundation, 2009. Cited by section number (§).
+
+[The Empty Room and the Self That Filled It](../05_The_Self/The%20Empty%20Room%20and%20the%20Self%20That%20Filled%20It_%20H.P.%20Blavatsky%2C%20the%20Ancient%20Word%2C%20and%20the%20Inversion%20from%20Reception%20to%20Self-Deification.md). Self-sourcing: the self claiming as its own what it has received.
+
+[A Comparative Analysis of Non-Religious Christologies: The Battle for the 'Lord in Ultimates'](../03_Biblical_Scholarship/A%20Comparative%20Analysis%20of%20Non-Religious%20Christologies_%20The%20Battle%20for%20the%20%27Lord%20in%20Ultimates%27.md). The structural criterion of the two paths.
+
+[The Universal Light and the Cultural Lens: A Comprehensive Re-Evaluation of the East-West NDE Dichotomy Through the Framework of Purposive Economy](The%20Universal%20Light%20and%20the%20Cultural%20Lens_%20A%20Comprehensive%20Re-Evaluation%20of%20the%20East-West%20NDE%20Dichotomy%20Through%20the%20Framework%20of%20Purposive%20Economy.md). The name as the receiver's vocabulary for a constant encounter.

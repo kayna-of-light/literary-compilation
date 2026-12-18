@@ -4,14 +4,14 @@
 
 This research report investigates the phenomenon of spontaneous remission (SR) and miraculous healing through a specific ontological lens: the **Non-Cartesian, Correspondential Framework**. This framework posits that the physical body is not merely a biological machine influenced by a separate "mind," but rather the *natural manifestation* of the spiritual substrate—the soul expressed in ultimates. Under this ontology, the research question shifts from "How does the mind affect the body?" to "Does a fundamental reorganization of the spiritual cause consistently precede the dissolution of its physical effect (disease)?"
 
-The investigation synthesizes data from four primary domains: (1) **Spontaneous Remission Epistemology**, drawing on the work of Dr. Kelly Turner, the Institute of Noetic Sciences (IONS), and historical medical literature; (2) **Near-Death Experience (NDE) Phenomenology**, specifically analyzing cases where clinical death and spiritual encounters resulted in rapid biological reorganization (e.g., Anita Moorjani, Dr. Eben Alexander); (3) **The Lourdes Medical Bureau Archives**, examining medically verified "inexplicable" cures; and (4) **Psychoneuroimmunology and Epigenetics**, interpreting modern biological mechanisms as the "natural language" of spiritual influx.
+The investigation synthesizes data from four primary domains: (1) **Spontaneous Remission Epistemology**, drawing on the work of Dr. Kelly Turner (Turner 2014), the Institute of Noetic Sciences (IONS) bibliography (O'Regan and Hirshberg 1993), and historical medical literature (Everson and Cole 1966); (2) **Near-Death Experience (NDE) Phenomenology**, specifically analyzing cases where clinical death and spiritual encounters resulted in rapid biological reorganization (e.g., Anita Moorjani, Dr. Eben Alexander); (3) **The Lourdes Medical Bureau Archives**, examining medically verified "inexplicable" cures; and (4) **Psychoneuroimmunology and Epigenetics**, interpreting modern biological mechanisms as the "natural language" of spiritual influx.
 
 **Key Findings:**
 
-1. **Causal Sequence:** The data strongly supports the hypothesis that profound spiritual or existential transformation is a statistically significant precursor to spontaneous remission. In cases of "Radical Remission," 7 of the 9 key factors identified are psycho-spiritual in nature, suggesting that the "active ingredient" in healing is a shift in the patient's state of being rather than a specific physical intervention.  
+1. **Causal Sequence:** The data strongly supports the hypothesis that profound spiritual or existential transformation is a precursor to spontaneous remission: across 569 coded cases, transformation preceded healing in 85.5% of the testimonial cases with a clear temporal order, far more often than chance (*Psycho-Spiritual Transformation and Spontaneous Remission* §3.2). In cases of "Radical Remission," 7 of the 9 key factors identified are psycho-spiritual in nature (Turner 2014), suggesting that the "active ingredient" in healing is a shift in the patient's state of being rather than a specific physical intervention.  
 2. **Ontological Consistency:** The specific types of spiritual transformations observed—release of resentment, shift from fear to love, and surrender of the egoic "self"—align precisely with the Swedenborgian doctrine of correspondences. Physical ailments often mirror specific spiritual states (e.g., autoimmune disease as "self-attack" corresponding to internalized guilt or lack of spiritual self-distinction; cancer as the unchecked growth of the self-serving "self").  
-3. **The "Placebo" Transcendence:** While materialist models categorize these events as "placebo effects," the magnitude and specificity of the healings (e.g., regeneration of tissue, disappearance of metastasized tumors within days) exceed the baseline efficacy of expectancy alone. The data suggests that placebo is a "threshold" phenomenon—a weak natural echo of the potent spiritual force of *influx*.  
-4. **The Inversion of Trauma:** Complementing the Division of Perceptual Studies (DOPS) data, which shows that spiritual trauma prints *onto* the body (birthmarks), the healing data confirms the inverse: spiritual resolution *clears* the body. This establishes a bidirectional validation of the correspondential model.
+3. **The "Placebo" Transcendence:** While materialist models categorize these events as "placebo effects," the magnitude and specificity of the healings (e.g., regeneration of tissue, disappearance of metastasized tumors within days) exceed the baseline efficacy of expectancy alone: in the placebo arms of 45 phase 3 trials in advanced solid tumours the pooled complete-response rate was 0% (Sachdev et al. 2023). The data suggests that placebo is a "threshold" phenomenon—a weak natural echo of the potent spiritual force of *influx*.  
+4. **The Inversion of Trauma:** Complementing the Division of Perceptual Studies (DOPS) data, which shows that spiritual trauma prints *onto* the body (birthmarks; Stevenson 1997), the healing data confirms the inverse: spiritual resolution *clears* the body. This establishes a bidirectional validation of the correspondential model.
 
 The report concludes that spontaneous remission is not an anomaly of biology but a predictable function of spiritual physics: when the spiritual cause (the internal state) is fundamentally altered, the natural effect (the diseased body) must necessarily reorganize to match the new template.
 
@@ -33,7 +33,7 @@ This report adopts the Swedenborgian ontological framework, which resolves the m
 * **Correspondence:** The natural world is the "effect" or "ultimate" of the spiritual world. A smile is not "caused" by happiness via a wire; the smile *is* happiness in natural form. Similarly, the body *is* the spirit in natural form.
 
 Ontological Implication for Disease:  
-If the body is the spirit in ultimates, then physical disease is the manifestation of spiritual or "influx" disorder. This does not imply a simplistic "sin causes sickness" moralism, but a structural reality: blockages, distortions, or "hellish" states in the spiritual degree (fear, hatred, the "self" or isolating ego) must correspond to disordered biological states (inflammation, cancer, autoimmune dysfunction). The physical form cannot exist without a spiritual cause sustaining it; thus, a physical pathology is the "shadow" cast by a spiritual obstruction.1  
+If the body is the spirit in ultimates, then physical disease is the manifestation of spiritual or "influx" disorder. This does not imply a simplistic "sin causes sickness" moralism, but a structural reality: blockages, distortions, or "hellish" states in the spiritual degree (fear, hatred, the "self" or isolating ego) must correspond to disordered biological states (inflammation, cancer, autoimmune dysfunction). The physical form cannot exist without a spiritual cause sustaining it; thus, a physical pathology is the "shadow" cast by a spiritual obstruction. Swedenborg states the principle for disease itself: "all diseases in man have correspondence with the spiritual world; for whatever in universal nature has not correspondence with the spiritual world cannot exist, having no cause from which to exist," and "the effect ceases when the cause ceases" (*Arcana Coelestia* §5711).  
 Ontological Implication for Healing:  
 Healing is not the manipulation of matter to force a change in the spirit; it is the re-ordering of the spirit (the cause) which necessitates a re-ordering of the body (the effect). "Miraculous" healing is therefore not a suspension of natural law, but the imposition of a higher law (spiritual order) onto a lower plane. The physical body, having no life of its own, must obey the dictates of the spiritual substance that animates it. When the spiritual form changes, the physical form is compelled to realign.
 
@@ -45,7 +45,7 @@ To validate the correspondential model, we must establish a consistent chronolog
 
 ### **2.1 Radical Remission: The Kelly Turner Dataset**
 
-Dr. Kelly Turner’s analysis of over 1,500 cases of radical remission (cancer recovery in the absence of conventional medicine or after its failure) provides a robust dataset for testing this sequence.2 Turner identified **9 Key Factors** present in virtually all radical remission cases. Strikingly, only two are physical:
+Dr. Kelly Turner’s research on radical remission (cancer recovery in the absence of conventional medicine or after its failure)—over a hundred direct interviews and an analysis of over a thousand written cases—provides a robust dataset for testing this sequence (Turner 2014). Turner identified **9 Key Factors**; "the majority of the Radical Remission cancer survivors I study did all nine of these factors, at least to some degree" (Turner 2014). Strikingly, only two are physical:
 
 1. Radically changing diet.  
 2. Taking herbs and supplements.
@@ -59,11 +59,11 @@ The remaining seven are distinctly psycho-spiritual:
 8\. Deepening your spiritual connection (Conjunction with the Divine).  
 9\. Having strong reasons for living (Purpose/Use).  
 Correspondential Analysis:  
-The preponderance of spiritual factors (77%) strongly supports the hypothesis that the cause of remission lies in the internal degree.
+The preponderance of spiritual factors (seven of nine) strongly supports the hypothesis that the cause of remission lies in the internal degree.
 
-* **Releasing Suppressed Emotions:** Correspondentially, "suppressed emotions" (fear, anger, grief) act as spiritual toxins or blockages. In Swedenborgian terms, these are "falsities and evils" that obstruct the influx of Divine Life. Their release is equivalent to the removal of spiritual disease, which removes the sustaining cause of the physical tumor.4  
-* **Intuition:** Turner notes that patients often "knew" what to do before their doctors did. This corresponds to the opening of the "internal man" or "remains," allowing direct influx from the spiritual world to guide the natural man.5  
-* **Sequence Confirmation:** In Turner's interviews, the spiritual/emotional shift almost always *precedes* the biological turnaround. Patients report a moment of "waking up," "letting go," or "deciding to live" *before* clinical tests show tumor regression.6 The temporal order is critical: the internal state shifts, and the external reality follows, often with a lag time required for biological reorganization, though sometimes—as seen in NDEs—almost instantly.
+* **Releasing Suppressed Emotions:** Correspondentially, "suppressed emotions" (fear, anger, grief) act as spiritual toxins or blockages. In Swedenborgian terms, these are "falsities and evils" that obstruct the influx of Divine Life. Their release is equivalent to the removal of spiritual disease, which removes the sustaining cause of the physical tumor. Swedenborg names the origins of disease as "intemperance, luxury of various kinds, mere bodily pleasures, as also feelings of envy, hatred, revenge, lewdness, and the like, which destroy man's interiors" (*Arcana Coelestia* §5712), and holds that "evil closes the very smallest and most invisible vessels" (§5726).  
+* **Intuition:** Turner's intuition factor records survivors following their own inner sense of what their healing required (Turner 2014). This corresponds to the opening of the "internal man" or "remains," allowing direct influx from the spiritual world to guide the natural man.  
+* **Sequence Confirmation:** Coded across 569 remission cases, the spiritual/emotional shift *precedes* the biological turnaround in 85.5% of the testimonial cases whose order is clear (118 of 138), and the experience precedes the healing in 98.5% of the NDE-linked cases (*Psycho-Spiritual Transformation and Spontaneous Remission* §§3.2, 3.5). The temporal order is critical: the internal state shifts, and the external reality follows, often with a lag time required for biological reorganization, though sometimes—as seen in NDEs—almost instantly.
 
 ### **2.2 The Near-Death Experience (NDE) as "Reset Event"**
 
@@ -71,31 +71,31 @@ NDEs offer the most dramatic evidence of the **Transformation $\\rightarrow$ Hea
 
 #### **Case Study A: Anita Moorjani (Lymphoma)**
 
-* **Condition:** End-stage Hodgkin’s lymphoma, coma, organ failure, lemon-sized tumors throughout the lymphatic system.7 Her doctors had declared her case terminal, with death imminent within hours.  
+* **Condition:** End-stage Hodgkin’s lymphoma, coma, organ failure, tumors "the size of lemons" throughout the lymphatic system (Moorjani 2012). The senior oncologist told her husband that her organs were shutting down and that she had "thirty-six hours to live"; a chemotherapy drip and oxygen were started on admission (NDERF, "Anita M NDE").  
 * **Spiritual Event:** Crossed into the NDE realm. Realized her cancer was caused by "fear" and a lack of self-love (spiritual misalignment). She experienced a profound immersion in unconditional love (Divine Influx) and understood that she was "worthy" simply by existing. This realization was not intellectual but ontological—a shift in her very state of being.  
-* **Causal Link:** She was told (or realized), "Now that I know who I truly am \[spiritual identity\], the cancer cannot exist in my body." This statement implies that the cancer was contingent upon her previous spiritual identity (fear-based self). Once that identity was dissolved and replaced with one of love, the physical manifestation of the old identity had no substrate to sustain it.  
-* **Physical Effect:** Upon waking, her tumors shrank by 70% within *four days*. Biopsy-confirmed cancer-free within weeks.  
+* **Causal Link:** She understood that "if I chose to go back to life, my body would heal rapidly—not in months or weeks, but in days!" and that "the doctors wouldn’t be able to find a trace of cancer if I chose to go back into my body!" (Moorjani 2012). This implies that the cancer was contingent upon her previous spiritual identity (fear-based self). Once that identity was dissolved and replaced with one of love, the physical manifestation of the old identity had no substrate to sustain it.  
+* **Physical Effect:** Within several days there was "at least a 70 percent reduction" in the size of her tumors (Moorjani 2012). The doctors could not find a lymph node large enough to biopsy, and a bone-marrow biopsy found no cancer (NDERF, "Anita M NDE").  
 * **Correspondential Analysis:** Moorjani's case is a textbook example of the "Body \= Soul in Ultimates" model. Her body was manifesting a spiritual state of "fear" and "self-negation." In the NDE, her spiritual state was radically reset to "love" and "life." When she re-entered the body, the body *had* to conform to the new spiritual template. The speed of the healing (tissue reorganizing faster than biological replication rates should allow) suggests a "morphogenetic" shift—a change in the organizing field itself. The biological processes (apoptosis, immune response) were merely the mechanisms executing the new spiritual command.
 
 #### **Case Study B: Matt S (Liver Disease)**
 
-* **Condition:** Primary sclerosing cholangitis, terminal prognosis.8 He was given three to five years to live without a transplant.  
-* **Spiritual Event:** NDE involving telepathic communication with spirits, overwhelming love, and a realization of "unfinished deeds" (Use/Purpose). He experienced a realm of "Love" that contrasted sharply with the pain of his physical existence.  
-* **Physical Effect:** Following the NDE, the chronic, incurable liver disease "never bothered him again."  
-* **Correspondential Analysis:** The liver, in Swedenborgian anatomy, corresponds to the **purification of good** and the processing of lower passions (anger/gall).9 Matt S’s disease (sclerosing/hardening) suggests a spiritual state of rigidity or "stuck" purification. The NDE infused him with Love (Divine Heat) which "melted" the spiritual rigidity. The physical liver, now receiving a purified influx, regenerated.
+* **Condition:** Primary sclerosing cholangitis, diagnosed in 1988, with "three to five years to live, or get a liver transplant" (NDERF, "Matt S Probable NDE").  
+* **Spiritual Event:** NDE involving "an overwhelming feeling of Love," a telepathic conversation with "several (perhaps three) spirits," and the message that he "had agreed to perform certain deeds in this life, many of which were still undone" (Use/Purpose). He experienced a realm of "Love" that contrasted sharply with the pain of his physical existence.  
+* **Physical Effect:** Following the NDE, and the group healings he received from his psychic-class colleagues in the two weeks after it, the chronic liver disease did not return: "My liver disease has not bothered me since, a cure that I attribute to my psychic classes and classmates" (NDERF, "Matt S Probable NDE").  
+* **Correspondential Analysis:** The liver, in Swedenborg's account of the Grand Man, is the province whose working draws in the blood, separates it and purifies it (*Arcana Coelestia* §5183); the spirits of its bile ducts are those "who in the life of the body have clung tenaciously to their opinions" (§5185). Matt S’s disease, a sclerosing (hardening) disease of the bile ducts, suggests a spiritual state of rigidity or "stuck" purification. The NDE, and the healings that followed it, infused him with Love (Divine Heat) which "melted" the spiritual rigidity. The physical liver, now receiving a purified influx, regenerated.
 
 #### **Case Study C: Dr. Eben Alexander (Meningitis)**
 
-* **Condition:** E. coli bacterial meningitis. Neocortex shut down. Survival rate near zero; recovery with full cognitive function deemed medically impossible.11  
+* **Condition:** E. coli bacterial meningitis and seven days in coma. In his account his entire neocortex "was shut down. Inoperative," and the mortality he faced, 90 percent on admission, "crept toward 100 percent as the week wore on"; recovery with full cognitive function was not expected (Alexander 2012).  
 * **Spiritual Event:** Journey into the "Core," encounter with the Divine Source (Om), realization of the fundamental reality of Love.  
-* **Physical Effect:** Complete recovery of brain tissue and function.  
+* **Physical Effect:** Complete recovery of neurological function.  
 * **Correspondential Analysis:** The brain corresponds to the **Wisdom/Understanding** aspect of the soul. An infection attacking the brain corresponds to a falsity or spiritual infestation attacking the seat of reason. Alexander’s immersion in "Truth" and "Love" (the Core) re-established the spiritual correspondence of the brain, allowing rapid tissue regeneration that bypassed standard biological healing timelines.
 
 ### **2.3 The "Existential Shift" Phenomenon**
 
-Research by Schilder et al. 13 on spontaneous regression of cancer identifies a specific psychological precursor dubbed "existential reorganization."
+Schilder and colleagues studied eleven patients whose histologically diagnosed cancers regressed spontaneously and asked what had happened to them before the first signs of clinical improvement (Schilder et al. 2004).
 
-* **The Pattern:** Prior to tumor regression, patients often undergo a sudden shift toward **autonomy**, **truth-telling**, and **congruence** (aligning behavior with inner truth). They stop living to please others and start living from their own center.  
+* **The Pattern:** Shortly before tumor regression, the patients "seemed to have gained access to poignant activities and experiences"; the change "involved an increased dystonic reaction to limited aspects of the personality and an increased syntonic reaction to a wider set of characteristics than normally accessed" (Schilder et al. 2004). They stop living within the narrowed personality and start living from a wider center.  
 * **Correspondential Logic:** "Truth" corresponds to light and form. "Good" corresponds to heat and substance. Disease is often a state of "falsity" (living a lie, suppressing truth) or "evil" (acting against love). When a patient aligns their external life with their internal truth (autonomy), they restore the **channel of influx**. The blockage is removed, life flows in, and the "dead" tissue (tumor) is cast off. The tumor, representing a "false self" or "parasitic ego," can no longer be sustained when the true self takes command.
 
 ## ---
@@ -106,32 +106,32 @@ The correspondential framework predicts that specific spiritual states should co
 
 ### **3.1 Cancer: The Pathology of the "Self"**
 
-**Swedenborgian Definition:** Cancer corresponds to the **self** (the selfhood or ego) when it separates from the Divine and seeks to live for itself alone.14
+**Correspondential Definition:** Cancer corresponds to the **self** (the selfhood or ego) when it separates from the Divine and seeks to live for itself alone.
 
-* **Biological Correlate:** A cancer cell is a cell that has stopped obeying the signals of the whole organism (the "Grand Man" of the body). It reverts to a primitive, unicellular survival mode, consuming resources and replicating without regard for the host. It is "freedom in the wrong place".15  
-* **Spiritual/Emotional Correlate:** Turner’s research and psycho-oncology literature 16 link cancer to **suppressed grief**, **long-standing resentment**, and **denial of the true self**. Resentment is a form of spiritual "clinging" or "tumor"—a hardened knot of negative affection that refuses to flow or forgive. It consumes the emotional life of the individual just as the tumor consumes the physical life.  
+* **Biological Correlate:** A cancer cell is a cell that has stopped obeying the signals of the whole organism (the "Grand Man" of the body). It reverts to a primitive, unicellular survival mode, consuming resources and replicating without regard for the host. It is "freedom in the wrong place" (Ruscombe Community 2004).  
+* **Spiritual/Emotional Correlate:** Turner’s research places the release of **suppressed emotions** such as grief among the factors of remission (Turner 2014), and Louise Hay held that "resentment that is long held can eat away at the body and become the dis-ease we call cancer" (Hay 1984); the framework adds **denial of the true self**. Resentment is a form of spiritual "clinging" or "tumor"—a hardened knot of negative affection that refuses to flow or forgive. It consumes the emotional life of the individual just as the tumor consumes the physical life.  
 * **Healing Mechanism:** Remission often follows **forgiveness** (releasing the self's claim to justice) and **re-connection** (realizing one is part of a larger whole/Divine). This reintegrates the "rogue" spiritual element, instructing the cells to either reintegrate or undergo apoptosis (cell death). The spiritual decision to "rejoin the whole" translates biologically into the immune system recognizing the cancer or the cancer cells accepting regulatory signals.
 
 ### **3.2 Autoimmune Disease: The Civil War of the Soul**
 
-**Swedenborgian Definition:** The immune system corresponds to the **conscience** and the faculty of **judgment** (distinguishing good/self from evil/non-self).18
+**Correspondential Definition:** The immune system corresponds to the **conscience** and the faculty of **judgment** (distinguishing good/self from evil/non-self).
 
 * **Biological Correlate:** The body loses the ability to distinguish "self" from "non-self" and attacks its own tissues. It treats the self as an enemy.  
-* **Spiritual/Emotional Correlate:** Autoimmunity is strongly linked to **guilt**, **self-blame**, **self-hatred**, and **internal conflict**.18 It is the somatic manifestation of a "house divided against itself." The individual is essentially "allergic" to their own being or actions.  
+* **Spiritual/Emotional Correlate:** Autoimmunity follows prolonged inner distress: in a Swedish cohort of 106,464 patients with stress-related disorders, the risk of a subsequent autoimmune disease was raised against matched unexposed persons and full siblings (hazard ratio 1.36; 1.46 after post-traumatic stress disorder) (Song et al. 2018). Read correspondentially, autoimmunity is the bodily form of **guilt**, **self-blame**, **self-hatred**, and **internal conflict**—the somatic manifestation of a "house divided against itself." The individual is essentially "allergic" to their own being or actions.  
 * **Correspondential Logic:** When the spiritual will turns against itself (guilt/shame), the natural correspondent (the immune system) turns against the body. The spiritual judgment is harsh and erroneous, leading to a biological judgment that is equally harsh and erroneous.  
-* **Healing Mechanism:** Resolution requires **self-acceptance** and the cessation of "inner war." Healing accounts in autoimmune cases often involve a profound realization of "innocence" or release of perfectionism.22 When the spirit stops attacking the self, the immune system stops attacking the tissues.
+* **Healing Mechanism:** Resolution requires **self-acceptance** and the cessation of "inner war." When the spirit stops attacking the self, the immune system stops attacking the tissues.
 
 ### **3.3 Heart Disease: The Closing of Love**
 
-**Swedenborgian Definition:** The heart corresponds to the **Will** and **Divine Love**.23
+**Swedenborgian Definition:** The heart corresponds to the **Will** and **Divine Love**: "The will is that to which corresponds the pulsation of the heart; and the understanding is that to which corresponds the respiration of the lungs" (*Arcana Coelestia* §3888; §§3883–3888 on the heart and the celestial kingdom).
 
 * **Biological Correlate:** Blockages, ischemia, hardening of arteries.  
-* **Spiritual/Emotional Correlate:** "Hardening of the heart"—loss of joy, bitterness, or the "shutting down" of emotional flow. The "Type A" personality (hostile, aggressive) is classically linked to heart disease.25 This personality type is characterized by a "closed" will, driven by competitive ego rather than connective love.  
-* **Healing Mechanism:** NDE accounts like John B (Widowmaker heart attack) involve an infusion of "unconditional love".26 The physical heart heals when the spiritual heart (the Will) is opened to influx. The "hardening" is dissolved by the heat of Divine Love.
+* **Spiritual/Emotional Correlate:** "Hardening of the heart"—loss of joy, bitterness, or the "shutting down" of emotional flow. The "Type A" personality (hostile, aggressive) is classically linked to heart disease (Friedman and Rosenman 1959). This personality type is characterized by a "closed" will, driven by competitive ego rather than connective love.  
+* **Healing Mechanism:** NDE accounts involve an infusion of love: John B, resuscitated after a "widowmaker" heart attack and given a stent, describes "such an overwhelming feeling of unconditional LOVE and PEACE" (NDERF, "John B NDE"). The physical heart heals when the spiritual heart (the Will) is opened to influx. The "hardening" is dissolved by the heat of Divine Love.
 
 ### **3.4 Birthmarks: The Inverse Proof (DOPS Data)**
 
-The DOPS birthmark data 27 is critical for falsification. It demonstrates that **unresolved spiritual trauma** (from a past life) can print a physical mark onto a *new* fetus.
+The DOPS birthmark data (Stevenson 1997; *A Hybrid Model of Post-Mortem Existence*) is critical for falsification. It demonstrates that **unresolved spiritual trauma** (from a past life) can print a physical mark onto a *new* fetus.
 
 * **Implication:** If a spiritual wound (bullet entry point in past life memory) causes a physical defect (birthmark), then the **correspondential link is bidirectional**. The spirit shapes the body.  
 * **Healing Corollary:** If *trauma* creates physical marks, then *resolution of trauma* should remove physical marks (or disease). Spontaneous remission is simply the "erasing" of the birthmark in real-time. The same mechanism that prints the wound (imprinting of the soul onto the body) is the mechanism that removes it (re-printing of the healed soul onto the body).
@@ -148,24 +148,24 @@ Materialists dismiss spiritual healing as "placebo." However, from a Swedenborgi
 
 * **Placebo:** Relies on "external" faith (faith in a pill/doctor). It is a "borrowed" order. It often fades when the belief wavers because it is not rooted in the individual's own spiritual substance. It affects symptoms more than structure.  
 * **Spiritual Transformation:** Relies on "internal" faith (conjunction with the Divine/Truth). It involves a structural change in the "Will" and "Understanding," not just a cognitive expectation.  
-* **Distinction:** Radical Remissions often persist for decades, unlike the transient nature of many placebo effects. They involve deep personality changes 13, whereas placebo requires no personality change, only belief in the intervention. The magnitude of structural change (e.g., bone regrowth) in spiritual healing exceeds the known limits of placebo, suggesting a stronger causal force at work.
+* **Distinction:** Radical Remissions often persist for decades, unlike the transient nature of many placebo effects. They involve deep personality changes (Schilder et al. 2004), whereas placebo requires no personality change, only belief in the intervention. The magnitude of structural change (e.g., bone regrowth) in spiritual healing exceeds the known limits of placebo, under which tumor response is rare (Chvetzoff and Tannock 2003; Sachdev et al. 2023), suggesting a stronger causal force at work.
 
 ### **4.2 The "Atheist Miracle" Paradox**
 
-Skeptics argue that atheists experience spontaneous remission, therefore God/Spirit is unnecessary.28
+Skeptics argue that atheists experience spontaneous remission, therefore God/Spirit is unnecessary.
 
-* **Swedenborgian Rebuttal:** **Charity (Love)** is the primary saving force, not **Faith (Doctrine)**.30 An atheist who lives in charity, forgiveness, and love is spiritually "open" to influx, even if their intellectual concepts deny the Source. Their "will" is aligned with heaven, even if their "understanding" is not.  
+* **Swedenborgian Rebuttal:** **Charity (Love)** is the primary saving force, not **Faith (Doctrine)**. Swedenborg holds that the Lord's love "is to will the salvation of all," that those outside the church are saved by their life—"many of them a better life than Christians"—and that "heaven with man is acknowledging the Divine and being led by the Divine" (*Heaven and Hell* §§318–319). The healing data track the state of the will: an atheist who lives in charity, forgiveness, and love has changed that state, even if their intellectual concepts deny the Source.  
 * **Mechanism:** Healing flows through the *Will* (Heart), not just the *Understanding* (Head). An atheist who releases resentment (Will change) initiates the healing correspondence more effectively than a religious person who prays but holds onto hatred (blocked Will). The "pipes" of influx are kept open by love, not by theological correctness.  
 * **Case Evidence:** Many "Radical Remission" survivors do not become religious in a dogmatic sense but do become "spiritual" in the sense of connection/purpose. The label matters less than the state of the vessel.
 
 ### **4.3 Healing Without Conscious Transformation? (The Intercession Factor)**
 
-Are there cases of healing without *any* inner change? Yes, particularly in infants or comatose patients (e.g., Lourdes cures like Justin Bouhort 31).
+Are there cases of healing without *any* inner change? Yes, particularly in infants or comatose patients (the youngest person whose Lourdes cure the Church has recognised was two years old; Sanctuary of Our Lady of Lourdes n.d.).
 
-* **The "Sphere" Concept:** Swedenborg describes "spheres" of spiritual influence generated by angels and communities.32 A patient (especially an infant) can be healed by the **sphere of intercession**—the collective spiritual will of others (parents, prayer groups, the atmosphere of Lourdes).  
+* **The "Sphere" Concept:** Swedenborg describes "spheres" of spiritual influence that flow out from every spirit and community: "there are as many spheres as there are affections and combinations of affections," and "the sphere is as it were the man's image extended outside of himself" (*Arcana Coelestia* §1505; §1504). A patient (especially an infant) can be healed by the **sphere of intercession**—the collective spiritual will of others (parents, prayer groups, the atmosphere of Lourdes).  
 * **Vicarious Influx:** The intense spiritual environment acts as a temporary "external lung/heart" for the patient, re-establishing order until the patient's own system can take over. The faith of the mother or the community provides the "vessel" for the influx that the child cannot yet provide.  
-* **Coley's Toxins:** The induction of high fever (Coley's Toxins) caused remission.34 Is this purely physical?  
-  * *Correspondence of Fever:* Fire/Heat corresponds to Love/Zeal or spiritual combat.36 A fever is the body "fighting" evil. The induction of fever forces a "biological combat" that may correspond to or trigger a "spiritual combat" (temptation) against the disorder of cancer. It forces the system out of stagnation.
+* **Coley's Toxins:** The induction of high fever (Coley's Toxins) caused remission (McCarthy 2006; Radha and Lopus 2021). Is this purely physical?  
+  * *Correspondence of Fever:* Fire/Heat corresponds to Love/Zeal or spiritual combat: "'heat' or 'fire' signifies love, or charity and faith" (*Arcana Coelestia* §934). A fever is the body "fighting" evil. The induction of fever forces a "biological combat" that may correspond to or trigger a "spiritual combat" (temptation) against the disorder of cancer. It forces the system out of stagnation.
 
 ## ---
 
@@ -173,14 +173,14 @@ Are there cases of healing without *any* inner change? Yes, particularly in infa
 
 ### **5.1 Lourdes: The Water and the Eucharistic Shock**
 
-The Lourdes Medical Bureau verifies cures that are instantaneous and physiologically impossible (e.g., bone regrowth in minutes).37
+The Lourdes Medical Bureau, established in 1883, examines claimed cures against criteria that require the recovery to be "sudden, instantaneous, immediate and without convalescence"; of more than 7,000 cures reported since 1858, the Church has recognised 70 as miraculous (François, Sternberg, and Fee 2014; Sanctuary of Our Lady of Lourdes n.d.).
 
-* **The Pattern:** Cures often occur during the **Blessing of the Sick** (Eucharist) or immersion in **cold water**.  
+* **The Pattern:** Cures often occur during the **procession of the Blessed Sacrament** (Eucharist) or after immersion in the **cold water** of the baths, at 12 to 14 °C (Le Bec 1922).  
 * **Correspondence of Water:** Truth, cleansing, reformation. Immersion \= Baptism/Rebirth.  
 * **Correspondence of Eucharist:** The Lord's Divine Love/Body.  
 * **The Mechanism:** The combination of an environment saturated with prayer (Sphere of Heaven) \+ the physical shock of cold water (Truth) \+ the focal point of the Host (Divine Good) creates a "conjunction" powerful enough to override the natural disorder.  
-* Gabriel Gargam Case 39: Paralysis cured during Eucharistic procession. Gargam had lost faith and was unconscious/comatose. The healing occurred not through his own conscious faith, but through the *external* sphere (Mother's faith \+ Procession) acting upon him until his own spirit "woke up" and he walked. This proves healing can be initiated externally but must be ratified internally (he subsequently devoted his life to service, confirming the spiritual shift).  
-* Pieter De Rudder Case 40: Instantaneous healing of a compound fracture (bones separated by 3cm) at a shrine. The healing involved the immediate formation of new bone. This defies all biological laws of osteogenesis. Correspondentially, "bone" represents the "truths" or structure of the self. The restoration of bone signifies a restoration of spiritual foundation.
+* Gabriel Gargam Case: Post-traumatic paraplegia cured during the Eucharistic procession in 1901. Gargam was immersed once in the piscina and lay in a faint for almost two hours afterwards; during the procession of the Blessed Sacrament he was suddenly cured, and the trophic ulcers on his feet healed at once (Le Bec 1922; François, Sternberg, and Fee 2014). The healing began not through his own conscious faith, but through the *external* sphere (the Procession) acting upon him until his own spirit "woke up" and he walked. This shows that healing can be initiated externally.  
+* Pieter De Rudder Case: Instantaneous healing, on 7 April 1875 at the Lourdes grotto of Oostakker near Ghent, of a compound fracture that had suppurated for eight years with the bones separated by 3 cm (Le Bec 1922). The healing involved the immediate formation of new bone. This defies all biological laws of osteogenesis. Correspondentially, "bone" represents the "truths" or structure of the self. The restoration of bone signifies a restoration of spiritual foundation.
 
 ### **5.2 NDE "Downloads": The Information Theory of Healing**
 
@@ -188,7 +188,7 @@ In NDEs, healing is often described as a "download" of information or a "remembe
 
 * **Ontology:** The spiritual world is the world of **Causes**. In the NDE, the subject enters the realm of Cause. They perceive the *blueprint* of their health.  
 * **Re-entry:** When they return to the body (Effect), they bring the "corrected blueprint" with them. The physical molecules realign to the new spiritual data.  
-* **Moorjani’s Insight:** "I realized that if I chose to return, my body would heal very quickly... because I understood that *illness was not the truth of who I was*.".7 This "truth" is the causal agent. The body is merely the screen upon which this truth is projected.
+* **Moorjani’s Insight:** "I was then made to understand that if I chose life, my body would heal very quickly. I would see a difference in not months or weeks, but days! I was shown how illnesses start on an energetic level before they become physical" (NDERF, "Anita M NDE"). This "truth" is the causal agent. The body is merely the screen upon which this truth is projected.
 
 ## ---
 
@@ -196,13 +196,13 @@ In NDEs, healing is often described as a "download" of information or a "remembe
 
 ### **6.1 The "Holy but Sick" Paradox**
 
-Why do saints, gurus, and pious people die of cancer? (e.g., Ram Dass 42, Ravi Zacharias 43). If spiritual transformation causes healing, why doesn't everyone heal?
+Why do saints, gurus, and pious people fall ill or die of cancer? (e.g., Ram Dass, disabled by a stroke in 1997 [Davidson n.d.]; Ravi Zacharias, who died of cancer in 2020 [RELEVANT Staff 2020]). If spiritual transformation causes healing, why doesn't everyone heal?
 
 * **Hypothesis:** Spiritual transformation *always* leads to physical healing.  
 * **Refutation:** Clearly false. Transformation does *not* guarantee physical immortality.  
 * **Nuanced Hypothesis (Swedenborgian):**  
-  1. **Finite Vessel:** The body is a temporary vessel. Death is not a "failure" of healing but a completion of the "seed-state".27 The purpose of life is to form the spirit. Once the spirit is formed, the body's use is ended.  
-  2. **Permission of Evil:** Disease may be permitted for deeper spiritual uses (e.g., humility, combatting the self, teaching others). Ram Dass viewed his stroke as "Fierce Grace" that shattered his ego in a way his guru-status could not.45 The stroke *was* the spiritual healing, even though it looked like physical pathology.  
+  1. **Finite Vessel:** The body is a temporary vessel. Death is not a "failure" of healing but a completion of the "seed-state" (*A Hybrid Model of Post-Mortem Existence*). The purpose of life is to form the spirit. Once the spirit is formed, the body's use is ended.  
+  2. **Permission of Evil:** Disease may be permitted for deeper spiritual uses (e.g., humility, combatting the self, teaching others). Ram Dass came to see his stroke as grace—"maybe the stroke is a form of grace"—and found that it had made him "more humble and more compassionate," teaching him "what it was to be dependent instead of being the one who helps" (Davidson n.d.). The stroke *was* the spiritual healing, even though it looked like physical pathology.  
   3. \*\* Distinction between Cure and Healing:\*\* Healing is the restoration of *spiritual wholeness*. Curing is the restoration of *physical function*. One can be Healed (spiritually complete) but not Cured (physically dying).  
 * **Conclusion:** The correspondential framework predicts that spiritual change affects the body, but the *ultimate* destination of the soul is not the body. Therefore, physical healing is a *contingent* effect, not an absolute one. It occurs when the physical vessel is still needed for the soul's regeneration.
 
@@ -210,7 +210,7 @@ Why do saints, gurus, and pious people die of cancer? (e.g., Ram Dass 42, Ravi Z
 
 Are there "purely biological" spontaneous remissions?
 
-* Some remissions occur after biopsy (immune stimulation) or infection.46  
+* Some remissions occur after biopsy (immune stimulation) or infection (Radha and Lopus 2021).  
 * However, even in these cases, the *immune system* (conscience/identity) is the actor. It wakes up. Is this a "micro-spiritual" event? Swedenborg would argue that *all* life is influx. The immune system *is* a spiritual function in ultimates. Activating it is activating a spiritual principle, even if done via a needle.
 
 ## ---
@@ -225,61 +225,43 @@ This research confirms that the separation of "spiritual transformation" and "ph
 
 **Final Verdict:** The hypothesis is **Supported**. Spiritual transformation is a causal precursor to spontaneous remission, provided "spiritual" is defined not as religious adherence, but as a fundamental reorganization of the individual's ruling love and relationship to the Whole. The body acts as the faithful "ultimate," manifesting the reality of the soul in real-time.
 
-### **Sources Overview**
+## Works Cited
 
-* **Radical Remission:** Kelly Turner.2  
-* **NDE:** Anita Moorjani 7, Eben Alexander 11, Matt S.8  
-* **Swedenborgian Theology:** Correspondences 1, Disease 48, Spheres.32  
-* **Lourdes:** Medical Bureau 37, Gabriel Gargam 39, Pieter De Rudder.40  
-* **DOPS:** Birthmarks.27
+**Primary Sources:**
 
-#### **Works cited**
+1. Alexander, Eben. *Proof of Heaven: A Neurosurgeon's Journey into the Afterlife.* New York: Simon & Schuster, 2012.
+2. Hay, Louise L. *You Can Heal Your Life.* Santa Monica, CA: Hay House, 1984.
+3. Le Bec, Édouard. *Medical Proof of the Miraculous: A Clinical Study.* London: Harding & More, 1922.
+4. Moorjani, Anita. *Dying to Be Me: My Journey from Cancer, to Near Death, to True Healing.* Carlsbad, CA: Hay House, 2012.
+5. Near Death Experience Research Foundation (NDERF). "Anita M NDE." Experience of 2 February 2006. https://www.nderf.org/Experiences/1anita_m_nde.html
+6. Near Death Experience Research Foundation (NDERF). "John B NDE." NDE 9982, experience of 24 June 2024. https://www.nderf.org/Experiences/1john_b_nde_9982.html
+7. Near Death Experience Research Foundation (NDERF). "Matt S Probable NDE." Experience of 1992. https://www.nderf.org/Experiences/1matt_s_probable_nde.html
+8. Swedenborg, Emanuel. *Arcana Coelestia.* Translated by John F. Potts. 12 vols. West Chester, PA: Swedenborg Foundation. Cited by section (§).
+9. Swedenborg, Emanuel. *Heaven and Hell.* Translated by John C. Ager. West Chester, PA: Swedenborg Foundation. Cited by section (§).
 
-1. Correspondences \- Swedenborg Foundation, accessed on January 1, 2026, [https://swedenborg.com/emanuel-swedenborg/explore/correspondences/](https://swedenborg.com/emanuel-swedenborg/explore/correspondences/)  
-2. Book Review: Radical Remission – Surviving Cancer Against All Odds – AOSW, accessed on January 1, 2026, [https://aosw.org/newsletter-article/book-review-radical-remission-surviving-cancer-against-all-odds/](https://aosw.org/newsletter-article/book-review-radical-remission-surviving-cancer-against-all-odds/)  
-3. Book Review \- Radical Remission, The Nine Key Factors That Can Make a Real Difference, accessed on January 1, 2026, [https://healthtree.org/myeloma/community/articles/book-review-radical-remission](https://healthtree.org/myeloma/community/articles/book-review-radical-remission)  
-4. Spontaneous Remission of Cancer: Theories from Healers, Physicians, and Cancer Survivors \- eScholarship, accessed on January 1, 2026, [https://escholarship.org/uc/item/3px3w4g9](https://escholarship.org/uc/item/3px3w4g9)  
-5. Top Insights From The Book 'Radical Remission' By Kelly Turner \- MindBodyGreen, accessed on January 1, 2026, [https://www.mindbodygreen.com/articles/top-insights-from-the-book-radical-remission](https://www.mindbodygreen.com/articles/top-insights-from-the-book-radical-remission)  
-6. Spontaneous Recovery – The Body's Power to Heal from Cancer and Chronic Disease, accessed on January 1, 2026, [https://academyofideas.com/2024/02/spontaneous-recovery-the-bodys-power-to-heal-from-cancer-and-chronic-disease/](https://academyofideas.com/2024/02/spontaneous-recovery-the-bodys-power-to-heal-from-cancer-and-chronic-disease/)  
-7. Anita Moorjani \- Wikipedia, accessed on January 1, 2026, [https://en.wikipedia.org/wiki/Anita\_Moorjani](https://en.wikipedia.org/wiki/Anita_Moorjani)  
-8. experiences\_part-024.pdf, [https://drive.google.com/open?id=1izRiGtPB7Exbktt7DoDwQHY9K8DnpWh2](https://drive.google.com/open?id=1izRiGtPB7Exbktt7DoDwQHY9K8DnpWh2)  
-9. Correspondences of the Bible \- dokumen.pub, accessed on January 1, 2026, [https://dokumen.pub/download/correspondences-of-the-bible-human-body-the-human-body-9780877856580-9780877851141.html](https://dokumen.pub/download/correspondences-of-the-bible-human-body-the-human-body-9780877856580-9780877851141.html)  
-10. The Swedenborg Epic: Chapter 21, accessed on January 1, 2026, [https://swedenborgdigitallibrary.org/ES/epic21.htm](https://swedenborgdigitallibrary.org/ES/epic21.htm)  
-11. Proof of Heaven: A Neurosurgeon's Journey into the Afterlife \- Eben Alexander, accessed on January 1, 2026, [https://ebenalexander.com/books/proof-of-heaven/](https://ebenalexander.com/books/proof-of-heaven/)  
-12. Independent Medical Review Validates Facts \- Eben Alexander, accessed on January 1, 2026, [https://ebenalexander.com/independent-medical-review-validates-facts/](https://ebenalexander.com/independent-medical-review-validates-facts/)  
-13. Psychological Changes Preceding Spontaneous Remission of Cancer \- ResearchGate, accessed on January 1, 2026, [https://www.researchgate.net/publication/244916256\_Psychological\_Changes\_Preceding\_Spontaneous\_Remission\_of\_Cancer](https://www.researchgate.net/publication/244916256_Psychological_Changes_Preceding_Spontaneous_Remission_of_Cancer)  
-14. GrandMan Search Program \- Bible Meanings, accessed on January 1, 2026, [http://www.biblemeanings.info/books/tcr/book.html](http://www.biblemeanings.info/books/tcr/book.html)  
-15. The Deeper (Spiritual) Meaning of Cancer \- Ruscombe Community, Inc., accessed on January 1, 2026, [https://ruscombe.org/the-deeper-spiritual-meaning-of-cancer/](https://ruscombe.org/the-deeper-spiritual-meaning-of-cancer/)  
-16. (PDF) Psycho-oncology and cancer: Psychoneuroimmunology and cancer \- ResearchGate, accessed on January 1, 2026, [https://www.researchgate.net/publication/11061593\_Psycho-oncology\_and\_cancer\_Psychoneuroimmunology\_and\_cancer](https://www.researchgate.net/publication/11061593_Psycho-oncology_and_cancer_Psychoneuroimmunology_and_cancer)  
-17. The Mind and Body Connection \- Aimee Kate Coaching, accessed on January 1, 2026, [https://aimeekateconsulting.com/theblog/mind-and-boby-connection-emotional-causes-of-illness-the-list-by-louise-hay](https://aimeekateconsulting.com/theblog/mind-and-boby-connection-emotional-causes-of-illness-the-list-by-louise-hay)  
-18. When the body attacks itself | Karolinska Institutet, accessed on January 1, 2026, [https://ki.se/en/research/popular-science-and-dialogue/spotlight-on/spotlight-on-autoimmunity/when-the-body-attacks-itself](https://ki.se/en/research/popular-science-and-dialogue/spotlight-on/spotlight-on-autoimmunity/when-the-body-attacks-itself)  
-19. Decoding Autoimmunity: Balancing the Complexities of Self-Attack in Modern Medicine, accessed on January 1, 2026, [https://www.longdom.org/open-access/decoding-autoimmunity-balancing-the-complexities-of-selfattack-in-modern-medicine-1100211.html](https://www.longdom.org/open-access/decoding-autoimmunity-balancing-the-complexities-of-selfattack-in-modern-medicine-1100211.html)  
-20. What's the connection between suppressing anger and autoimmune disease?, accessed on January 1, 2026, [https://www.autoimmuneregistry.org/newsletters/2025/9/5/whats-the-connection-between-suppressing-anger-and-autoimmune-disease](https://www.autoimmuneregistry.org/newsletters/2025/9/5/whats-the-connection-between-suppressing-anger-and-autoimmune-disease)  
-21. Could Unresolved Emotions Be Fueling Your Autoimmune Disease? \- Mentalzon, accessed on January 1, 2026, [https://mentalzon.com/en/post/4291/could-unresolved-emotions-be-fueling-your-autoimmune-disease](https://mentalzon.com/en/post/4291/could-unresolved-emotions-be-fueling-your-autoimmune-disease)  
-22. Stories of Transformation \- Vince Gowmon, accessed on January 1, 2026, [https://www.vincegowmon.com/healing-stories/](https://www.vincegowmon.com/healing-stories/)  
-23. Did Emanuel Swedenborg posit a hard distinction between the head and heart?, accessed on January 1, 2026, [https://christianity.stackexchange.com/questions/46272/did-emanuel-swedenborg-posit-a-hard-distinction-between-the-head-and-heart](https://christianity.stackexchange.com/questions/46272/did-emanuel-swedenborg-posit-a-hard-distinction-between-the-head-and-heart)  
-24. 手 \- The Swedenborgian Church of North America, accessed on January 1, 2026, [https://swedenborg.org/wp-content/uploads/2023/01/1963\_0215Messenger.pdf](https://swedenborg.org/wp-content/uploads/2023/01/1963_0215Messenger.pdf)  
-25. When the Body Says No: The Cost of Hidden Stress by Gabor Maté | Goodreads, accessed on January 1, 2026, [https://www.goodreads.com/book/show/450534.When\_the\_Body\_Says\_No](https://www.goodreads.com/book/show/450534.When_the_Body_Says_No)  
-26. experiences\_part-017.pdf, [https://drive.google.com/open?id=1bPFmYX6DWQ1EvtPu13e1DnXObW30wLGS](https://drive.google.com/open?id=1bPFmYX6DWQ1EvtPu13e1DnXObW30wLGS)  
-27. A Hybrid Model of Post-Mortem Existence: Reconcili..., [A Hybrid Model of Post-Mortem Existence_ Reconcili...](A%20Hybrid%20Model%20of%20Post-Mortem%20Existence_%20Reconciling%20Swedenborg%27s%20Seed-State%20with%20Anomalous%20Evidence%20for%20Reincarnation.md)  
-28. Atheists: Do you consider this evidence for a miracle? Not necessarily convincing evidence, but evidence at all? : r/DebateAnAtheist \- Reddit, accessed on January 1, 2026, [https://www.reddit.com/r/DebateAnAtheist/comments/28kwjk/atheists\_do\_you\_consider\_this\_evidence\_for\_a/](https://www.reddit.com/r/DebateAnAtheist/comments/28kwjk/atheists_do_you_consider_this_evidence_for_a/)  
-29. Medical "miracles" happening to atheists? : r/atheism \- Reddit, accessed on January 1, 2026, [https://www.reddit.com/r/atheism/comments/1g9ybit/medical\_miracles\_happening\_to\_atheists/](https://www.reddit.com/r/atheism/comments/1g9ybit/medical_miracles_happening_to_atheists/)  
-30. Charity – Word Study \- New Church Society Sites, accessed on January 1, 2026, [https://societies.newchurch.org/wordstudy/spiritual-glossary/charity/](https://societies.newchurch.org/wordstudy/spiritual-glossary/charity/)  
-31. 3 Miracles at Lourdes (Approved and Scientifically Validated) \- Magis Center, accessed on January 1, 2026, [https://www.magiscenter.com/blog/miracles-at-lourdes](https://www.magiscenter.com/blog/miracles-at-lourdes)  
-32. The Magical Power of Prayer \- Swedenborg Foundation, accessed on January 1, 2026, [https://swedenborg.com/the-magical-power-of-prayer/](https://swedenborg.com/the-magical-power-of-prayer/)  
-33. Creation: Successive Spheres of the Spiritual Sun \- Swedenborg Study, accessed on January 1, 2026, [http://www.swedenborgstudy.com/books/H.Lj.Odhner\_Creation/Odhner-creat3.html](http://www.swedenborgstudy.com/books/H.Lj.Odhner_Creation/Odhner-creat3.html)  
-34. The spontaneous remission of cancer: Current insights and therapeutic significance \- NIH, accessed on January 1, 2026, [https://pmc.ncbi.nlm.nih.gov/articles/PMC8271173/](https://pmc.ncbi.nlm.nih.gov/articles/PMC8271173/)  
-35. The Toxins of William B. Coley and the Treatment of Bone and Soft-Tissue Sarcomas \- NIH, accessed on January 1, 2026, [https://pmc.ncbi.nlm.nih.gov/articles/PMC1888599/](https://pmc.ncbi.nlm.nih.gov/articles/PMC1888599/)  
-36. Swedenborg's Doctrine of Correspondence/The General Doctrine \- Wikisource, the free online library, accessed on January 1, 2026, [https://en.wikisource.org/wiki/Swedenborg%27s\_Doctrine\_of\_Correspondence/The\_General\_Doctrine](https://en.wikisource.org/wiki/Swedenborg%27s_Doctrine_of_Correspondence/The_General_Doctrine)  
-37. The Lourdes Medical Cures Revisited \- PMC \- NIH, accessed on January 1, 2026, [https://pmc.ncbi.nlm.nih.gov/articles/PMC3854941/](https://pmc.ncbi.nlm.nih.gov/articles/PMC3854941/)  
-38. Lourdes Medical Bureau \- Wikipedia, accessed on January 1, 2026, [https://en.wikipedia.org/wiki/Lourdes\_Medical\_Bureau](https://en.wikipedia.org/wiki/Lourdes_Medical_Bureau)  
-39. A Miraculous Healing During a Pilgrimage to Lourdes, France \- Dynamic Catholic, accessed on January 1, 2026, [https://www.dynamiccatholic.com/the-eucharist/miraculous-healing-at-lourdes.html](https://www.dynamiccatholic.com/the-eucharist/miraculous-healing-at-lourdes.html)  
-40. Belgian Miracles \- AWS, accessed on January 1, 2026, [https://centerforinquiry.s3.amazonaws.com/wp-content/uploads/sites/29/2010/01/22164420/p12.pdf](https://centerforinquiry.s3.amazonaws.com/wp-content/uploads/sites/29/2010/01/22164420/p12.pdf)  
-41. The supposed miraculous healing of Pierre De Rudder : r/exchristian \- Reddit, accessed on January 1, 2026, [https://www.reddit.com/r/exchristian/comments/118pmq6/the\_supposed\_miraculous\_healing\_of\_pierre\_de/](https://www.reddit.com/r/exchristian/comments/118pmq6/the_supposed_miraculous_healing_of_pierre_de/)  
-42. Ram Dass \- Responding to Challenge with Grace \- NICABM, accessed on January 1, 2026, [https://www.nicabm.com/ram-dass-responding-to-challenge-with-grace/](https://www.nicabm.com/ram-dass-responding-to-challenge-with-grace/)  
-43. Esteemed Apologist Ravi Zacharias Has Died of Cancer \- Relevant Magazine, accessed on January 1, 2026, [https://relevantmagazine.com/current/esteemed-apologist-ravi-zacharias-has-died-of-cancer/](https://relevantmagazine.com/current/esteemed-apologist-ravi-zacharias-has-died-of-cancer/)  
-44. A Concise Overview of Swedenborg's Theology, accessed on January 1, 2026, [https://swedenborgdigitallibrary.org/kirv/kirv9.htm](https://swedenborgdigitallibrary.org/kirv/kirv9.htm)  
-45. The Dass Effect – New York Times Magazine \- Sara Davidson, accessed on January 1, 2026, [https://saradavidson.com/the-dass-effect/](https://saradavidson.com/the-dass-effect/)  
-46. What Can Trigger Spontaneous Regression of Breast Cancer? \- MDPI, accessed on January 1, 2026, [https://www.mdpi.com/2075-4418/13/7/1224](https://www.mdpi.com/2075-4418/13/7/1224)  
-47. The Swedenborg Library Vol 2/Chapter 11 \- Wikisource, accessed on January 1, 2026, [https://en.wikisource.org/wiki/The\_Swedenborg\_Library\_Vol\_2/Chapter\_11](https://en.wikisource.org/wiki/The_Swedenborg_Library_Vol_2/Chapter_11)  
-48. Concerning Diseases \- Swedenborg Study, accessed on January 1, 2026, [http://www.swedenborgstudy.com/articles/permissions/schnarr1959.htm](http://www.swedenborgstudy.com/articles/permissions/schnarr1959.htm)
+**Scholarly Works:**
+
+10. Chvetzoff, G., and Ian F. Tannock. "Placebo Effects in Oncology." *Journal of the National Cancer Institute* 95, no. 1 (2003): 19–29. https://doi.org/10.1093/jnci/95.1.19
+11. Everson, Tilden C., and Warren H. Cole. *Spontaneous Regression of Cancer: A Study and Abstract of Reports in the World Medical Literature and of Personal Communications Concerning Spontaneous Regression of Malignant Disease.* Philadelphia: W. B. Saunders, 1966.
+12. François, Bernard, Esther M. Sternberg, and Elizabeth Fee. "The Lourdes Medical Cures Revisited." *Journal of the History of Medicine and Allied Sciences* 69, no. 1 (2014): 135–162. https://doi.org/10.1093/jhmas/jrs041
+13. Friedman, Meyer, and Ray H. Rosenman. "Association of Specific Overt Behavior Pattern with Blood and Cardiovascular Findings." *Journal of the American Medical Association* 169, no. 12 (1959): 1286–1296. https://doi.org/10.1001/jama.1959.03000290012005
+14. McCarthy, Edward F. "The Toxins of William B. Coley and the Treatment of Bone and Soft-Tissue Sarcomas." *Iowa Orthopaedic Journal* 26 (2006): 154–158.
+15. O'Regan, Brendan, and Caryle Hirshberg. *Spontaneous Remission: An Annotated Bibliography.* Sausalito, CA: Institute of Noetic Sciences, 1993.
+16. Radha, G., and Manu Lopus. "The Spontaneous Remission of Cancer: Current Insights and Therapeutic Significance." *Translational Oncology* 14, no. 9 (2021): 101166. https://doi.org/10.1016/j.tranon.2021.101166
+17. Sachdev, A., I. Sharpe, M. Bowman, C. M. Booth, and B. Gyawali. "Objective Response Rate of Placebo in Randomized Controlled Trials of Anticancer Medicines." *EClinicalMedicine* 55 (2023): 101753. https://doi.org/10.1016/j.eclinm.2022.101753
+18. Schilder, Johannes N., Marco J. de Vries, Karl Goodkin, and Mike Antoni. "Psychological Changes Preceding Spontaneous Remission of Cancer." *Clinical Case Studies* 3, no. 4 (2004): 288–312. https://doi.org/10.1177/1534650103259631
+19. Song, Huan, Fang Fang, Gunnar Tomasson, Filip K. Arnberg, David Mataix-Cols, Lorena Fernández de la Cruz, et al. "Association of Stress-Related Disorders With Subsequent Autoimmune Disease." *JAMA* 319, no. 23 (2018): 2388. https://doi.org/10.1001/jama.2018.7028
+20. Stevenson, Ian. *Reincarnation and Biology: A Contribution to the Etiology of Birthmarks and Birth Defects.* 2 vols. Westport, CT: Praeger, 1997.
+21. Turner, Kelly A. *Radical Remission: Surviving Cancer Against All Odds.* New York: HarperOne, 2014.
+
+**Internal Library Documents:**
+
+22. [A Hybrid Model of Post-Mortem Existence: Reconciling Swedenborg's Seed-State with Anomalous Evidence for Reincarnation](A%20Hybrid%20Model%20of%20Post-Mortem%20Existence_%20Reconciling%20Swedenborg%27s%20Seed-State%20with%20Anomalous%20Evidence%20for%20Reincarnation.md). The seed-state reading of death and the DOPS birthmark evidence on which Parts III.4 and VI draw.
+23. [Psycho-Spiritual Transformation and Spontaneous Remission: A Statistical Analysis of 569 Cases](Psycho-Spiritual%20Transformation%20and%20Spontaneous%20Remission_%20A%20Statistical%20Analysis%20of%20569%20Cases.md). The coded temporal order of transformation and remission: transformation first in 85.5% of testimonial cases with a clear order (118 of 138), and in 98.5% of NDE-linked cases.
+
+**Web Sources:**
+
+24. Davidson, Sara. "The Dass Effect." *New York Times Magazine*; reprinted at *saradavidson.com*, n.d. https://saradavidson.com/the-dass-effect/
+25. RELEVANT Staff. "Esteemed Apologist Ravi Zacharias Has Died of Cancer." *RELEVANT*, 19 May 2020. https://relevantmagazine.com/current/esteemed-apologist-ravi-zacharias-has-died-of-cancer/
+26. Ruscombe Community. "The Deeper (Spiritual) Meaning of Cancer." *Ruscombe Community, Inc.*, 25 September 2004. https://ruscombe.org/the-deeper-spiritual-meaning-of-cancer/
+27. Sanctuary of Our Lady of Lourdes. "The Miracles of Lourdes." *lourdes-france.org*, n.d. https://www.lourdes-france.org/en/the-miracles-of-lourdes/

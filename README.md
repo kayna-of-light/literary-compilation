@@ -170,7 +170,7 @@ The corpus's own positions have moved over time. [`EVOLVING_CONCEPTUAL_STRAINS.m
 - the Hebrew Bible's third-millennium depth (#20);
 - eighteenth-century scientific forcing in Swedenborg (#21);
 - selfhood and self-sourcing (#22);
-- glorification as the completion of regeneration (#23);
+- glorification as regeneration, not a unique divine process (#23);
 - the body as the outermost expression of the spiritual state, not a filter (#25);
 - the Palaeolithic signs as a bounded inventory (#26).
 

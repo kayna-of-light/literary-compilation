@@ -13,12 +13,12 @@ To reconstruct a coherent spiritual history, one must first identify the baselin
 
 ### **1.1 The Physiology of Internal Influx: Respiration and the Vagus Nerve**
 
-Emanuel Swedenborg’s theological description of the "Most Ancient Church" centers on a specific physiological mechanism: "internal respiration." He describes a state where the internal mind and the natural mind acted in perfect harmony, facilitated by a "silent, profound mode of thought" that was inextricably linked to the rhythm of the breath. This state allowed for a direct perception of spiritual truths, unmediated by external language.  
-Remarkably, this theological insight finds a precise correlate in 21st-century paleoanthropology and neuroscience. The evolution of bipedalism in early hominins required a fundamental anatomical shift: the decoupling of breathing from locomotion. Unlike quadrupeds, whose breathing is forced by the stride, bipedal hominins gained voluntary control over their respiratory cycles. This adaptation was the biological prerequisite for the evolution of complex cognition and, eventually, speech.
+Emanuel Swedenborg’s theological description of the "Most Ancient Church" centers on a specific physiological mechanism: "internal respiration." The men of the Most Ancient Church "had internal respiration, and only tacit external respiration"; breathing as the angels breathe, "they were in profound ideas of thought" (*Arcana Coelestia* §607), and their respiration "varied with them, according to the state of their love and faith in the Lord" (*AC* §1119). This state allowed for a direct perception of spiritual truths, unmediated by external language.  
+Remarkably, this theological insight finds a precise correlate in 21st-century paleoanthropology and neuroscience. In running quadrupeds, breathing is locked to the stride, at one breath per stride at the trot and gallop; human runners use several ratios, because "the evolution of bipedal gait has reduced the mechanical constraints on respiration in man, thereby permitting greater flexibility in breathing pattern" (Bramble and Carrier 1983). Bipedalism frees the thorax of its support role in locomotion, which permits "the uncoupling of breathing and striding" that the later evolution of vocal virtuosity and speech required (Provine 2004).
 
 ### **1.2 Gestural Communication and the "Lip-Speech" Paradox**
 
-Theologically, the "Most Ancient" people are described as having no articulate words. Instead, they communicated through "innumerable changes of the... lips" and facial muscles, a "lip-speech" that was far more expressive and immediate than spoken language. Scientifically, this aligns with the "Gestural Theory" of language origins. As the hands of early hominins were liberated for tool use (Acheulean technology), the facial musculature was simultaneously freed from the rigid demands of tearing raw meat. This evolutionary relaxation allowed the face to be "co-opted" for complex visual communication.
+Theologically, the "Most Ancient" people are described as having no articulate words. They spoke "not so much by words ... but by ideas, as angels do," which "they could express by innumerable changes of the looks and face, especially of the lips" (*AC* §607), a "lip-speech" that was far more expressive and immediate than spoken language. Scientifically, this aligns with the "Gestural Theory" of language origins, which holds that language began in manual and facial gesture and moved only later into the voice (Hewes 1973; Corballis 2002). The same Lower Paleolithic toolmaking also relieved the face of part of its work: slicing meat with stone flakes and pounding food reduced the chewing effort and bite force that eating required (Zink and Lieberman 2016), leaving the face less bound to food processing and freer for expression.
 
 ## **Part II: The Two Tiers of Number Usage**
 
@@ -89,3 +89,15 @@ In contrast, the "bigger primes" (Tier 2\) represent a divergent trajectory. The
 #### **Geciteerd werk**
 
 1\. [Structural Resonance or Cognitive Echo? A Comparative Analysis of Swedenborgian Numerology and Prehistoric Mnemonic Systems](../02_Swedenborgian_Theology/Structural%20Resonance%20or%20Cognitive%20Echo%20A%20Comparative%20Analysis%20of%20Swedenborgian%20Numerology%20and%20Prehistoric%20Mnemonic%20Systems.md) 2\. Megalithic Site Analysis And Prime Numbers, [Megalithic Site Analysis And Prime Numbers](The%20Architecture%20of%20the%20Sacred_%20A%20Cognitive-Archaeological%20Analysis%20of%20Prime%20Number%20Evolution%20and%20Spiritual%20Correspondence.md)
+
+Swedenborg, Emanuel. *Arcana Coelestia*. Translated by John Clowes, revised and edited by John Faulkner Potts. Standard Edition. 12 vols. West Chester, PA: Swedenborg Foundation, 2009. Cited by section number (§).
+
+Bramble, Dennis M., and David R. Carrier. "Running and Breathing in Mammals." *Science* 219, no. 4582 (1983): 251–256. https://doi.org/10.1126/science.6849136.
+
+Corballis, Michael C. *From Hand to Mouth: The Origins of Language.* Princeton: Princeton University Press, 2002.
+
+Hewes, Gordon W. "Primate Communication and the Gestural Origin of Language." *Current Anthropology* 14, no. 1/2 (1973): 5–24.
+
+Provine, Robert R. "Walkie-Talkie Evolution: Bipedalism and Vocal Production." *Behavioral and Brain Sciences* 27, no. 4 (2004): 520–521. https://doi.org/10.1017/S0140525X04410115.
+
+Zink, Katherine D., and Daniel E. Lieberman. "Impact of Meat and Lower Palaeolithic Food Processing Techniques on Chewing in Humans." *Nature* 531, no. 7595 (2016): 500–503. https://doi.org/10.1038/nature16990.

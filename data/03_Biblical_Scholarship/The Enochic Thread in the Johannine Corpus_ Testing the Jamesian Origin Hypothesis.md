@@ -50,7 +50,7 @@ However, the Johannine Prologue does not end in the gloom of 1 Enoch 42. It prov
 
 The Johannine solution is not a return to the Torah (as in Sirach) nor a permanent retreat to heaven (as in Enoch), but the **Incarnation**. The Logos forces a dwelling place in the "flesh" of Jesus. This creates a "New Temple" (the body of Jesus, John 2:21) where the Glory (*Doxa*) that fled in Ezekiel and Enoch has finally returned.
 
-This aligns seamlessly with the **Jamesian emphasis on the "flesh."** The First Epistle of John makes the confession that "Jesus Christ has come in the flesh" the criterion for the Spirit of Truth (1 John 4:2). For a community founded by the brother of Jesus, this was not abstract dogma but personal witness: they knew the specific, tangible humanity of the "Wisdom" that had descended. James, who grew up with Jesus, possessed the unique epistemological vantage point to assert that the Word had taken residence in a biological human frame.
+This aligns seamlessly with the **Jamesian emphasis on the "flesh."** The First Epistle of John makes the confession that "Jesus Christ has come in the flesh" the criterion for the Spirit of God (1 John 4:2). For a community founded by the brother of Jesus, this was not abstract dogma but personal witness: they knew the specific, tangible humanity of the "Wisdom" that had descended. James, who grew up with Jesus, possessed the unique epistemological vantage point to assert that the Word had taken residence in a biological human frame.
 
 ### 2.3 The *Memra* and the Targumic Connection
 
@@ -221,7 +221,7 @@ A crucial piece of the Jamesian puzzle is the **"Reclassification Mechanism"** i
 - **The Mechanism:** The hypothesis proposes that distinct figures — specifically **Yehuda bar Yeshua** (attested in the Talpiot ossuary) — may have been "folded" into the identity of "Jude the Brother" through successive reclassification: son → "of James's house" → "brother of James" → cousin (Jerome).
 - **The Jamesian Link:** The author of the Epistle of Jude identifies himself as "brother of James" (Jude 1:1). This unusual self-designation (defining oneself by a brother rather than a father) signals that **James** was the supreme authority figure for the *Desposyni*.
 
-The *Desposyni*, led by James and later by Jude's line, preserved the "Heavenly Kingdom" theology. When Jude's grandsons were interrogated by Domitian, they described Christ's kingdom as "not of this world, nor earthly, but heavenly and angelic" (Eusebius, *HE* III.20.1–6). This is the *exact* political theology of the Johannine Jesus before Pilate: *"My kingdom is not of this world"* (John 18:36). The Johannine corpus preserves the specific political apologetic of the Jamesian family: a claim to Royal (Davidic) status that is spiritualised to avoid Roman sedition charges.
+The *Desposyni*, led by James and later by Jude's line, preserved the "Heavenly Kingdom" theology. When Jude's grandsons were interrogated by Domitian, they described Christ's kingdom as "not a temporal nor an earthly kingdom, but a heavenly and angelic one" (Eusebius, *HE* III.20.6, trans. McGiffert). This is the political theology of the Johannine Jesus before Pilate: *"My kingdom is not of this world"* (John 18:36). The Johannine corpus preserves the specific political apologetic of the Jamesian family: a claim to Royal (Davidic) status that is spiritualised to avoid Roman sedition charges.
 
 ### 6.3 The "Opposition Priesthood"
 

@@ -52,9 +52,9 @@ Streeter’s hypothesis effectively identifies "Q" as the backbone of a narrativ
 
 The most significant breakthrough in recent years comes from the work of Matthias Klinghardt, Jason BeDuhn, and Markus Vinzent, who have revived and scientifically fortified the "Marcion Priority" hypothesis (Klinghardt, 2021).8
 
-Church Fathers like Tertullian claimed that Marcion "mutilated" Luke to create his Evangelion. However, their analysis of "editorial fatigue" points to the opposite direction of dependence.1
+Church Fathers like Tertullian claimed that Marcion "mutilated" Luke to create his Evangelion. However, the seams of the canonical text point to the opposite direction of dependence.1
 
-* **Editorial Fatigue:** When a writer copies a source, they often make small changes at the beginning of a passage but lapse back into the wording of the source as they get tired or distracted. Comparisons of Luke and Marcion show that Canonical Luke exhibits fatigue when diverging from Marcion’s text, implying that the canonical author was expanding Marcion’s shorter text, not the other way around.15  
+* **Editorial Fatigue:** When a writer copies a source, they often make small changes at the beginning of a passage but lapse back into the wording of the source as they get tired or distracted. The clearest case between Luke and Marcion is Luke 4:23: in the canonical order the people of Nazareth already speak of what Jesus did at Capernaum before he has been there, while the Marcionite order has Capernaum first (Tertullian, *Marc.* 4.7–8) — implying that the canonical author was reordering and expanding the shorter text, not the other way around.15  
 * **The "Missing" Birth Narrative:** Marcion’s Gospel lacked the first two chapters of Luke (Birth of John, Birth of Jesus). Critical scholarship increasingly views Luke 1-2 as a later addition—a "Pastoral" prologue added to anchor Jesus in Old Testament history and biology, countering the "alien" Jesus of the Proto-Gospel.1  
 * **The Lineage Confirmed:** Klinghardt proposes that Marcion’s Gospel (which we can call Proto-Luke) was the first comprehensive gospel to combine the Markan narrative with the Q sayings. Canonical Matthew and Canonical Luke are then independent expansions of this Proto-Gospel.17
 

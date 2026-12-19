@@ -119,7 +119,7 @@ Strip away the additions and what remains is not less. It is more demanding:
 
 **On family.** "My mother and my brothers are those who hear the word of God and do it" (Luke 8:21). Kinship redefined by action, not biology. This directly undermines the Davidic genealogies, which anchor Jesus's significance in *who he descended from*. Proto-Luke doesn't care about descent. It cares about doing.
 
-**On death.** "Father, into your hands I commend my spirit" (Luke 23:46). No cry of dereliction ("My God, why have you forsaken me?" — Mark). No reference to atonement. A conscious, deliberate handing over of the spirit to God. Combined with "Today you will be with me in Paradise" (Luke 23:43), the picture is of someone who understands death as immediate spiritual transition, not as cosmic sacrifice requiring physical reversal.
+**On death.** "Father, into your hands I commend my spirit" (Luke 23:46). No cry of dereliction ("My God, my God, why have you forsaken me?" — Mark). No reference to atonement. A conscious, deliberate handing over of the spirit to God. Combined with "Today you will be with me in Paradise" (Luke 23:43), the picture is of someone who understands death as immediate spiritual transition, not as cosmic sacrifice requiring physical reversal.
 
 **On the Kingdom.** "The kingdom of God is within you" (Luke 17:21, ἐντὸς ὑμῶν). Not a future apocalyptic event. Not an external political reality. Within. Interior. Accessible now. The Pharisees ask *when* the kingdom will come. Jesus says the question is wrong — it's already here, inside, and they can't see it.
 
@@ -315,7 +315,7 @@ Against both strategies, the Proto-Luke Jesus is unsparing:
 - "Sell all that you have and give to the poor." — *You do the work.*
 - "The kingdom of God is within you." — *The problem and the solution are inside.*
 - "Why do you not judge for yourselves what is right?" — *You have the capacity. Use it.*
-- "Not everyone who says Lord, Lord..." — *Passive faith is not enough.*
+- "Why do you call me 'Lord, Lord,' and not do what I tell you?" — *Passive faith is not enough.*
 
 This Jesus is intolerable to the self. He puts everything back on the person. No externalization. No helplessness. No passive rescue. The kingdom is within. The work is yours. The transformation costs everything.
 

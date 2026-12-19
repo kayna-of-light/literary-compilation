@@ -166,7 +166,7 @@ The analysis of testimonial, cross-cultural, and theological data provides a nua
 21. Pornpattananangkul, Narun, and Joan Y. Chiao. "Comment: Affect Control Theory and Cultural Priming: A Perspective from Cultural Neuroscience." *Emotion Review* 6, no. 2 (2014): 136–137.
 22. San Filippo, David. "An Overview of the Near-Death Experience Phenomenon." Faculty Publications, National Louis University, 2006. https://digitalcommons.nl.edu/faculty_publications/27/.
 23. San Filippo, David. "Religious Interpretations of Death, Afterlife & NDEs." Faculty Publications, National Louis University, 2006. https://digitalcommons.nl.edu/faculty_publications/32/.
-24. Shushan, Gregory. "Diversity and Similarity of Near-Death Experiences across Cultures and History: Implications for the Survival Hypothesis." *International Review of Psychiatry* (2024).
+24. Shushan, Gregory. "Diversity and Similarity of Near-Death Experiences across Cultures and History: Implications for the Survival Hypothesis." *International Review of Psychiatry* 37, no. 2 (2025): 95–101. https://doi.org/10.1080/09540261.2024.2402429.
 25. van Lommel, Pim. "Getting Comfortable With Near-Death Experiences: Dutch Prospective Research on Near-Death Experiences During Cardiac Arrest." *Missouri Medicine* 111, no. 2 (2014): 126–131.
 26. van Lommel, Pim, Ruud van Wees, Vincent Meyers, and Ingrid Elfferich. "Near-Death Experience in Survivors of Cardiac Arrest: A Prospective Study in the Netherlands." *The Lancet* 358, no. 9298 (2001): 2039–2045.
 27. Vincent, Ken R. "The Near-Death Experience and Christian Universalism." *Journal of Near-Death Studies* 22, no. 1 (2003): 57–71.

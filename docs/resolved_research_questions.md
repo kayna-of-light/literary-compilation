@@ -2023,21 +2023,83 @@ Leads to verify (from general knowledge, unchecked — none is to be cited until
 
 ---
 
+## Resolved 2026-12-01 (nightly source audit)
+
+---
+
+### [GDR] *The Seed and the Sun* — inline scholarly attributions that are not in the Works Cited
+
+**Priority**: MEDIUM
+**Related Document**: `data/00_Master_Theses/The Seed and the Sun_ ...md`, §§ 3.6, 6.4
+
+**Context**:
+Narrowed 2026-09-24. Of the eight body attributions logged on 2026-09-22, six are now cited in the Works Cited after verification: Stevenson 1993 (*JSE* 7.4: 403–410); Matlock 2023 (*Explore* 19.2: 170–175 — 36 cases, 32 with birthmarks, 27 violent, exactly as § 6.3 states); Dean et al. 2019 (*Scientific Reports* 9: 9333 — the DMT paper, whose first author is Dean; the body's "Borjigin et al. (2019)" was corrected, Borjigin being senior author); Kerr et al. 2014 (*J Palliat Med* 17.3: 296–303); Moorjani 2012 (*Dying to Be Me*, Hay House — her first-person account of the tumour reduction); and the placebo meta-analysis. Tachibana needs no entry — the body names only Ohkado & Greyson's 22 interviews, which is already cited.
+
+One remains open (the Peters figure was resolved 2026-10-04):
+
+| Attribution in body | § | Status |
+|---|---|---|
+| William Peters / Shared Crossing Project: "over 60% of shared death experiences occur remotely" | 3.6 | **Resolved 2026-10-04**: 64% in SCRI's data, as Peters reports it ("Shared Death Experiences", *Death Is Not the End*, 7 Dec 2025); now cited in § 3.6. |
+| "Stevenson and Cook's cross-cultural analysis of 326 cases across eight cultures … (p < 0.01)" | 6.4 | The violent-death / shorter-intermission association is well attested (Stevenson's 616 cases from ten cultures, median 15 months), but no Stevenson–Cook publication with 326 cases and eight cultures was found. Needs the actual paper. |
+
+**Research Question**:
+Identify the publication behind each figure and cite it; if none states it, the figure needs correcting to what the found source reports.
+
+**Status**: ✅ RESOLVED (2026-12-01)
+
+**Resolution**: The paper is **N. K. Chadha and Ian Stevenson, "Two Correlates of Violent Death in Cases of the Reincarnation Type," *Journal of the Society for Psychical Research* 55 (1988): 71–79** — the DOPS file `STE26.pdf` that *The Restorative Return* cited, misattributed to "Stevenson and Cook". Matlock ("Past Life Memory Case Studies," *Advances in Parapsychological Research 6*, 1990, 184–267; author's PDF at jamesgmatlock.com) reports it: violent-death cases had a significantly (p < .01) shorter intermission, "although this finding held only overall for 326 cases from eight cultures and individually for 108 Indian cases"; in solved cases the mean intermission was 72.60 months after natural and 46.50 after violent deaths, and the mean age at first speaking 42.96 vs 32.14 months (p < .01); Matlock 1989a (56 published cases) did not confirm it. Sadeghi, Pehlivanova and Cozzolino 2026 (*Psychology of Consciousness*, doi 10.1037/cns0000493; 1,678 DOPS cases) confirm the association at scale (median intervals 40–45% shorter for the most unexpected deaths). *The Seed and the Sun* §6.4 and *The Restorative Return* §3 now cite Chadha and Stevenson via Matlock 1990, with Stevenson 2001 for the 15-month median and Matlock 2020 (Psi Encyclopedia) for the suicide cases (eleven solved, median about eight weeks — not "twelve, three months").
+
+---
+
+## Resolved 2026-12-10 (nightly source audit, author follow-up)
+
+### [GDR] *The Carriers of Living Water* §2.2 — does the New Marcionite Paradigm argue from editorial fatigue in canonical Luke?
+
+**Related Documents**: `data/00_Master_Theses/The Carriers of Living Water_ A Forensic Reconstruction of the Jesus Movement from the Jamesian Community to the Three Surviving Witnesses.md` (§2.2); `data/04_Early_Christian_History/The Mistress Who Became a Sister_ A Forensic Deconstruction of the Martha-Mary Pericope and the Recovery of Mariamene Marta.md`
+
+**Context**: §2.2 says that "editorial fatigue analysis … consistently shows canonical Luke exhibiting fatigue when diverging from the Marcionite text, not the reverse", as part of the case made by Klinghardt (2021), BeDuhn (2013) and Vinzent (2014). No source is given. The library's own Proto-Luke drafts state the argument the other way round — the *absence* of editorial fatigue in the Marcionite witnesses shows the shorter text is not a mutilated Luke. Klinghardt's English edition (Peeters, 2021) is not in the author's Drive and was not reachable from the session.
+
+**Research Question**: Which of Klinghardt, BeDuhn or Vinzent argues from editorial fatigue, in which direction, and on which passages (author, volume, page)? Is "canonical Luke exhibits fatigue where it diverges from the Marcionite text" their claim, or a restatement of "the Marcionite text shows no fatigue"?
+
+**Status**: ✅ RESOLVED (2026-12-10)
+
+**Resolution**: Traced the library's sentence to its source. *The Jamesian Protograph* (both Gemini reports) cites it to marker 15, "Tricky NT Textual Issues — Conclusions" (sites.google.com/site/inglisonmarcion), a self-published site by an independent writer ("This site grew out of … my attempt to write a book"). That page quotes Goodacre's definition of editorial fatigue and argues the **opposite** case: if Marcion had cut Luke, about two-thirds of his omissions would fall in Luke 1–4, a pattern "small errors of detail cannot begin to describe" — so it is not Marcion's fatigue. No statement that "canonical Luke exhibits fatigue when diverging from the Marcionite text" was found in Klinghardt (reviewed by Almanzar, *RBECS* 2022: his case is the editorial direction *Ev → Luke, "elementary for my entire analysis"), Smith (*ZAC* 2017) or Hays (*ZNW* 2008, abstract). The one documented seam is **Luke 4:23**: the canonical order puts Nazareth before Capernaum, yet Nazareth speaks of the Capernaum ministry; Tertullian's Marcionite text has Capernaum first (*Marc.* 4.7, then 4.8). Corrected in *Carriers* §2.2, *Mistress* (×2), *No Original Exists* (×4), both *Jamesian Protograph* reports, *Dancing with Fire*, *Asking the Skin* (×3), *The Bridge That Became the Path*: the generalized "editorial fatigue analysis consistently shows…" narrowed to the Luke 4:23 seam. Klinghardt no longer needed from the author for this.
+
+---
+
+
+## Resolved 2026-12-15 (nightly source audit, author follow-up)
+
+### [GDR] *The Mistress Who Became a Sister* §7 — the apostrophes on non-Greek names in the Cologne Mani Codex
+
+**Related Documents**: `data/04_Early_Christian_History/The Mistress Who Became a Sister_ A Forensic Deconstruction of the Martha-Mary Pericope and the Recovery of Mariamene Marta.md` (§7.1, "Third")
+
+**Context**: The document says the codex scribes mark "names with apparent non-Greek endings" with apostrophes. Cameron and Dewey (1979), read in full on 2026-12-10, do not say so; their edition has no index and no such sigla note. The "Greek index" and the editors' "confession" claims in the same section were settled the same night (removed or restated). The editio princeps (Henrichs & Koenen, *ZPE* 5, 19, 32, 44, 48) is not served by the Cologne ZPE archive (403/503 for those volumes); Koenen & Römer, *Der Kölner Mani-Kodex* (1988) is not online.
+
+**Research Question**: Does the CMC's scribe mark non-Greek names with an apostrophe (apostrophus), and is that described in Henrichs & Koenen or Koenen & Römer? Give the edition, page and the wording.
+
+**Update 2026-12-12**: Cameron and Dewey's Greek prints the names without apostrophes (Αδαμ, Σηθηλ, p. 38; Μάρθας, p. 74). The quoted phrase "names with apparent non-Greek endings" is in none of the texts read. Left unedited in §§1 and 7.1 pending the diplomatic text (Koenen & Römer 1985, *Abbildungen und diplomatischer Text*, PTA 35) — requested from the author. Note for whoever settles it: an apostrophe after a foreign name would be the copyist's mark in a late-4th/5th-century copy, not the translator's, so it could not by itself show translator competence.
+
+**Status**: ✅ RESOLVED (2026-12-15)
+
+**Resolution**: Settled at the author's pointer from the critical edition, held in `manichaean-analysis` (`output/texts/Cologne_Mani_Codex.md`, OCR of `data/Cologne-Mani-Codex-25.9.24.pdf.json`) and on the Drive (`Cologne-Mani-Codex-25.9.24.pdf`): the Database of Manichaean Texts draft (Lieu, CFM Series Graeca I, 25 Sept. 2024), which reproduces Koenen & Römer's 1988 Greek text and Mark Vermes's translation of their Foreword. Foreword n. 6 (Lieu 2024, xii): "There it is stated on page XXI [of the diplomatic edition, 1985] that the apostrophe is regularly used after the final consonant of names with apparent non-Greek endings. The exception that confirms the rule is not mentioned: the apostrophe is missing at the end of the line of p. 48:16 (αδαμ). It is also noteworthy that Ενως (52:9), unlike Ενωχ' (58:6 and 9), does not have an apostrophe because the ending doesn't look un-Greek." The quoted phrase is verbatim; *Mistress* §§1, 7.1 now cite it. Cameron & Dewey (1979) do not reproduce scribal apostrophes, which is why the 2026-12-10 and 2026-12-12 runs could not find it. The same Foreword holds the other phrases those runs called absent: the codex "3.8 x 4.5 cm", "end of the fourth or the fifth century", "probably translated in Egypt from East Aramaic into Greek around the middle of the fourth century" (v), and the editors' statement about **themselves**, "The editors are aware that their limited, collective reading knowledge of Syriac and Aramaic is completely inadequate for their undertaking" (xiii) — Koenen and Römer on their own competence, not the ancient translators'. Lieu 2024 also adds a Greek index (Μάρθα "pr. name 92.15,17", p. 101), and its text prints the codex reading ἐκλήθη "he was invited" at 92.16 (apparatus: "εκληθη cod. : ἐκλίθη ed. pr.").
+---
+
 ## Statistics
 
 | Category | Count |
 |----------|-------|
-| **Total Resolved** | 51 |
+| **Total Resolved** | 54 |
 | **NDE Domain** | 14 |
 | **BIBL Domain** | 6 |
 | **SWED Domain** | 3 |
 | **CROSS Domain** | 1 |
 | **EARLY Domain** | 2 |
 | **GNOS Domain** | 2 |
-| **GDR Domain** | 19 |
+| **GDR Domain** | 22 |
 | **Critical Priority** | 3 |
 | **High Priority** | 16 |
-| **Medium Priority** | 23 |
+| **Medium Priority** | 24 |
 | **Low Priority** | 9 |
 
-**Last Updated**: 2026-11-18
+**Last Updated**: 2026-12-15

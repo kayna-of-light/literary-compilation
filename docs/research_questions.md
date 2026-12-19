@@ -2323,27 +2323,6 @@ Confirm or remove "2nd ed. 2020" — and if it is real, note whether the 2020 te
 
 ---
 
-### [GDR] *The Seed and the Sun* — inline scholarly attributions that are not in the Works Cited
-
-**Priority**: MEDIUM
-**Related Document**: `data/00_Master_Theses/The Seed and the Sun_ ...md`, §§ 3.6, 6.4
-
-**Context**:
-Narrowed 2026-09-24. Of the eight body attributions logged on 2026-09-22, six are now cited in the Works Cited after verification: Stevenson 1993 (*JSE* 7.4: 403–410); Matlock 2023 (*Explore* 19.2: 170–175 — 36 cases, 32 with birthmarks, 27 violent, exactly as § 6.3 states); Dean et al. 2019 (*Scientific Reports* 9: 9333 — the DMT paper, whose first author is Dean; the body's "Borjigin et al. (2019)" was corrected, Borjigin being senior author); Kerr et al. 2014 (*J Palliat Med* 17.3: 296–303); Moorjani 2012 (*Dying to Be Me*, Hay House — her first-person account of the tumour reduction); and the placebo meta-analysis. Tachibana needs no entry — the body names only Ohkado & Greyson's 22 interviews, which is already cited.
-
-One remains open (the Peters figure was resolved 2026-10-04):
-
-| Attribution in body | § | Status |
-|---|---|---|
-| William Peters / Shared Crossing Project: "over 60% of shared death experiences occur remotely" | 3.6 | **Resolved 2026-10-04**: 64% in SCRI's data, as Peters reports it ("Shared Death Experiences", *Death Is Not the End*, 7 Dec 2025); now cited in § 3.6. |
-| "Stevenson and Cook's cross-cultural analysis of 326 cases across eight cultures … (p < 0.01)" | 6.4 | The violent-death / shorter-intermission association is well attested (Stevenson's 616 cases from ten cultures, median 15 months), but no Stevenson–Cook publication with 326 cases and eight cultures was found. Needs the actual paper. |
-
-**Research Question**:
-Identify the publication behind each figure and cite it; if none states it, the figure needs correcting to what the found source reports.
-
-**Status**: Open
----
-
 
 ## Logged by the nightly source audit, 2026-09-23
 
@@ -2575,6 +2554,42 @@ In *Cosmic Cradle* (2013), do the authors or their informants describe pre-birth
 **Research Question**: Does a Coptic-first reading of the whole list, with each name derived from both codices and each body part fixed from Crum, extend the convergence with Swedenborg's body-part correspondences, and does it produce any contradiction? (Pre-registered miss: a newly translatable name whose quality opposes Swedenborg's correspondence for its part.)
 
 **Status**: Partly resolved (2026-11-09) — see the full question file; the two misprinted names are settled, the grade-C names remain open
+
+---
+
+### [GDR] *The Evidence They Will Not Touch* §5.4 — who, in print, set Shimron et al. 2020 aside for its venue?
+
+**Related Documents**: `data/04_Early_Christian_History/The Evidence They Will Not Touch_ Twenty-Six Datapoints, Six Evidence Types, and the Methodological Disgrace of Historical Jesus Scholarship.md` (§1, §5.4 Steps 1–2)
+
+**Context**: The document's "circular rejection pattern" (§5.4) says scholars dismiss the Talpiot geochemistry because it appeared in an open-access SCIRP journal (*Archaeological Discovery* 8.1, 2020). The document also said the study went to SCIRP "because prestige journals would not review it"; no record of a submission history was found (searched 2026-12-09: two web searches, Tabor's 2019 *Bible and Interpretation* post and Kilty's comments under it, the paper itself), so that clause was removed and Step 1 now rests on what is documented — the 2015 findings were faulted for lacking peer review (Witherington, *The Bible and Culture*, 5 April 2015), and the study appeared in 2020 in an open-access journal. The remaining claim — that the study is dismissed *for its venue* — still names no one.
+
+**Research Question**: Identify published or posted statements (2020–2026) by scholars that discount Shimron et al. 2020 by reference to its journal or publisher (SCIRP, "open access", "predatory", "not a real journal"), with author, date, venue and the exact words. Also: did Shimron or his co-authors ever state where the paper was first submitted?
+
+**Status**: Open
+
+---
+
+### [GDR] *The Mistress Who Became a Sister* §6.2 — what Pfann 2006 actually argues
+
+**Related Documents**: `data/04_Early_Christian_History/The Mistress Who Became a Sister_ A Forensic Deconstruction of the Martha-Mary Pericope and the Recovery of Mariamene Marta.md` (§6.2, "First" and "Second")
+
+**Context**: The document says Pfann read ΜΑΡΙΑΜΗ by one hand and ΚΑΙ ΜΑΡΑ by a second, reading ΚΑΙ "where other epigraphers read Η", and answers that the letter-form variation "does not exceed the normal range of intra-inscription variation in the ossuary corpus" (no source). Feuerverger 2008 (arXiv p. 4) describes the alternative reading differently: the stroke between the names taken as "only a scratch mark". Pfann, *NEA* 69.3–4 (2006): 130–131 (doi 10.1086/NEA25067664) is on JSTOR only; his longer online version (uhl.ac/MariameAndMartha/, archived 2012) is behind web.archive.org, which the session cannot reach (egress block, curl and WebFetch). Requested from the author.
+
+**Research Question**: What does Pfann 2006 read, letter by letter, and on what palaeographic grounds (one hand or two; ΚΑΙ, Η or a scratch)? Is there a published study of intra-inscription letter-form variation on ossuaries that supports or contradicts the document's reply?
+
+**Status**: Open
+---
+
+### [GDR] Where did Malachi Martin get the 318 Desposyni delegation to Pope Sylvester?
+
+**Priority**: MEDIUM
+**Related Documents**: `data/04_Early_Christian_History/Truth Does Not Force Its Way_ The Desposyni Between Perception and Providence.md` (§§4.3, 7.3, 8.2); `data/04_Early_Christian_History/The Architectural Suppression of the Jamesian Movement and the Engineering of Orthodox Christianity.md`; `data/04_Early_Christian_History/The Beloved Disciple and the Jamesian Tradition_ Recovering the Witness Behind the Fourth Gospel.md`; formerly `data/00_Master_Theses/The Carriers of Living Water…` (§8.1, removed)
+
+**Context**: Several library documents told of a delegation of Jesus's relatives (the *Desposyni*), led by one Joses, that sailed to Ostia in 318, was received by Bishop Sylvester at the Lateran, asked for Desposyni bishops in Jerusalem, Antioch, Ephesus and Alexandria and for the resumption of payments to the Jerusalem church, and was refused. The library variously credited it to the Liber Pontificalis, to "the early church historian Malchi as cited by Eutychius", and to Julius Africanus via Eusebius; none of these holds. Traced on 2026-12-10: the earliest teller found is Malachi Martin, *The Decline and Fall of the Roman Church* (New York: Putnam, 1981; London: Secker & Warburg, 1982), pp. 43–44, read in full — the book has no notes, names no source, and says "The vital interview was not, so far as we know, recorded." Laurence Gardner, *Bloodline of the Holy Grail* (1996), pp. 158–159, retells it and cites Martin; the web and Gemini copy Gardner. Richard Bauckham, *Jude and the Relatives of Jesus in the Early Church* (1990), the standard study, carries the family's attestations to Conon (c. 250) and does not mention it. An archive.org full-text search on "desposyni" with Silvester/Sylvester finds only Martin and books that copy him. "Malchi" in one library document looks like Martin's first name garbled into an ancient author. Until a source turns up, the library treats the story as an unattested modern claim, not as a fact.
+
+**Research Question**: Does any source earlier than Martin (1981) — ancient, medieval (e.g. the *Actus Silvestri*, Eutychius's *Annales*, Michael the Syrian, Bar Hebraeus, Syriac or Arabic chronicles), early-modern or modern — record a meeting between relatives of Jesus and Sylvester, or Jewish-Christian requests to Rome of this kind? Did Martin ever name a source for it — in his other books (e.g. *Jesus Now*, 1973; *The Final Conclave*, 1978), interviews, or his papers — or claim it from an unpublished archive? Report author, work, date, passage, and whether the details (318, Ostia, Joses, the four sees, the payments) match.
+
+**Status**: Open
 
 ---
 

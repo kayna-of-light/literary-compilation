@@ -397,7 +397,7 @@ The 30,000-year evidence does not show "independent discovery by zero-contact cu
 
 **Shasu of Yhw (1200 BCE)**: Egyptian records from Amenhotep III and Ramesses II reference "Yhw in the land of the Shasu"—the earliest extra-biblical reference to YHWH. The Timna copper mining site shows a serpent standard among Midianite artifacts. In Hebrew, "serpent" (*nachash*) and "copper" (*nechoshet*) share the same root—a correspondence embedded in the language itself. This demonstrates that correspondential thinking among proto-Israelites predates any Magian institutional transmission. But this does not prove "independent discovery"—it proves that correspondential knowledge was carried by the *Bene Qedem* and related groups **before** the Magi institutionalized it.
 
-**Klamath Oral Tradition**: Preserves the eruption sequence of Mount Mazama **7,700 years ago** with "striking agreement" to geological evidence. This demonstrates that oral traditions can preserve precise information across millennia using **spatial correspondence** (memory palace techniques combined with sacred geography). The method shows consistent use of correspondence for knowledge preservation—transmitted faithfully across deep time.
+**Klamath Oral Tradition**: Preserves the eruption sequence of Mount Mazama **7,700 years ago** in close agreement with geological evidence. This demonstrates that oral traditions can preserve precise information across millennia using **spatial correspondence** (memory palace techniques combined with sacred geography). The method shows consistent use of correspondence for knowledge preservation—transmitted faithfully across deep time.
 
 **The Pattern**: Aboriginal Australians, proto-Israelites, and Native Americans all use correspondence-based systems. This is not "zero-contact independent discovery." The transmission chains extend back to before these populations separated—back to when intuitive correspondential perception was more widely accessible.
 
@@ -730,7 +730,7 @@ Beyond corrections, the framework has been **extended** where empirical data sup
 
 **Evidence Supporting the Extension**:
 
-1. **Kelly Turner's research**: In analyzing over 1,500 cases of radical remission, Turner (2014) identified nine common factors. **Seven of nine are psycho-spiritual**: radically changing diet, taking control of health, following intuition, using herbs/supplements, **releasing suppressed emotions**, **increasing positive emotions**, **embracing social support**, **deepening spiritual connection**, and **having strong reasons for living**. Only two (diet, supplements) are purely physical.
+1. **Kelly Turner's research**: From over a hundred interviews and over a thousand written cases of radical remission, Turner (2014) identified nine common factors. **Seven of nine are psycho-spiritual**: taking control of health, following intuition, **releasing suppressed emotions**, **increasing positive emotions**, **embracing social support**, **deepening spiritual connection**, and **having strong reasons for living**. Only two (diet, supplements) are purely physical.
 
 2. **Timeline compression**: In many radical remission cases, the spiritual shift precedes physical reorganization by days, not months. The sequence is: psychological/spiritual transformation → rapid biological change. This timeline is inconsistent with slow biological processes but consistent with correspondence-based influx.
 

@@ -44,7 +44,7 @@ While Luke is traditionally viewed as a Gentile writing for Gentiles, his Gospel
 
 **The Observant Jesus:** The infancy narratives (Luke 1-2) depict a family strictly observant of the Torah. Jesus is circumcised on the eighth day, and his parents offer the sacrifice of the poor (turtledoves) for Mary's purification "according to the Law of the Lord" (Luke 2:22-24). This emphasis on *Torah-observance* contradicts the Marcionite rejection of the "Creator's Law" and aligns with the Jamesian insistence that faith must be perfected by works (James 2:22).12
 
-**The Validity of the Law:** In Luke 16:17, immediately following a teaching on money, Jesus asserts, "It is easier for heaven and earth to pass away than for one stroke of a letter of the Law to fail." This high view of the Law's durability stands in tension with the Pauline "end of the law" (Rom 10:4) but sits comfortably within the Jacobite theology of the "perfect law of liberty" (James 1:25).14
+**The Validity of the Law:** In Luke 16:17, immediately following a teaching on money, Jesus asserts, "It is easier for heaven and earth to pass away than for one stroke of a letter in the law to be dropped" (NRSV). This high view of the Law's durability stands in tension with the Pauline "end of the law" (Rom 10:4) but sits comfortably within the Jacobite theology of the "perfect law of liberty" (James 1:25).14
 
 ### **2.4 Comparison of Ethical Themes: Luke vs. James**
 
@@ -86,7 +86,7 @@ One of the most profound contradictions is the portrayal of Paul's Jewish observ
 
 In **Acts 21:20-26**, James confronts Paul with rumors that he teaches Jews to "forsake Moses." To disprove this, James commands Paul to sponsor four men taking a Nazarite vow and to purify himself in the Temple. Acts portrays Paul as meekly complying, paying for their sacrifices (which involved *animal sacrifice* for sin), and entering the Temple to prove he "walks orderly and keeps the law."
 
-It is historically implausible that the Paul who wrote **Galatians**—declaring that "if you accept circumcision, Christ will be of no advantage to you" (Gal 5:2) and that the Law is a "curse" (Gal 3:13)—would participate in a Temple ritual involving animal sacrifice to prove his Torah observance.18 This "Lukan Paul" is a devout, Law-abiding Pharisee who never truly breaks with Judaism. This creates a "safe" Paul for Jewish-Christian readers but obliterates the radical soteriology of the historical Paul.
+It is historically implausible that the Paul who wrote **Galatians**—declaring that "if you accept circumcision, Christ will be of no advantage to you" (Gal 5:2) and that Christ redeemed his followers from "the curse of the law" (Gal 3:13)—would participate in a Temple ritual involving animal sacrifice to prove his Torah observance.18 This "Lukan Paul" is a devout, Law-abiding Pharisee who never truly breaks with Judaism. This creates a "safe" Paul for Jewish-Christian readers but obliterates the radical soteriology of the historical Paul.
 
 ### **3.3 The "Bridge-Man" Peter and Structural Parallelism**
 

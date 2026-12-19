@@ -730,7 +730,7 @@ Beyond corrections, the framework has been **extended** where empirical data sup
 
 **Evidence Supporting the Extension**:
 
-1. **Kelly Turner's research**: In analyzing over 1,500 cases of radical remission, Turner (2014) identified nine common factors. **Seven of nine are psycho-spiritual**: radically changing diet, taking control of health, following intuition, using herbs/supplements, **releasing suppressed emotions**, **increasing positive emotions**, **embracing social support**, **deepening spiritual connection**, and **having strong reasons for living**. Only two (diet, supplements) are purely physical.
+1. **Kelly Turner's research**: From over a hundred interviews and over a thousand written cases of radical remission, Turner (2014) identified nine common factors. **Seven of nine are psycho-spiritual**: taking control of health, following intuition, **releasing suppressed emotions**, **increasing positive emotions**, **embracing social support**, **deepening spiritual connection**, and **having strong reasons for living**. Only two (diet, supplements) are purely physical.
 
 2. **Timeline compression**: In many radical remission cases, the spiritual shift precedes physical reorganization by days, not months. The sequence is: psychological/spiritual transformation → rapid biological change. This timeline is inconsistent with slow biological processes but consistent with correspondence-based influx.
 

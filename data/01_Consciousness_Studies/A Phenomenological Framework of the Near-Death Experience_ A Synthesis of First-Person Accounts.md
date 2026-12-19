@@ -252,7 +252,7 @@ The utility of this framework for future research is significant. It provides a 
 
 **Data Sources:**
 
-53. NDERF and IANDS archives. 6,751 unique first-person accounts (NDERF 5,659; IANDS 1,092), coded field by field in the structured-data-analysis project (projects/nde/); the counts cited from the archives here were computed with that project's verified loader.
+53. NDERF and IANDS archives. 6,751 unique first-person accounts (NDERF 5,659; IANDS 1,092), coded field by field in the structured-data-analysis project (projects/nde/); the counts cited from the archives here were computed from that coding with the project's data loader (projects/nde/scripts/nde_dataset.py).
 
 **Web Sources:**
 

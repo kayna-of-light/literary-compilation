@@ -34,10 +34,10 @@ Each nightly run starts as a fresh session with no memory of the last one. This 
 > Near-Death Experience: How an *Esquire* Article Distorted the Facts." *Journal of Near-Death Studies* 35.2 (2016): 65–93** (UNT Digital
 > Library `ark:/67531/metadc1125118`, Altcha-walled to the session; the UNT record names Robert G. Mays, Nan Bush's blog both Mayses). It
 > would settle *Architecture of Anomaly* §4.2's rebuttal sentence (coma driven by the infection, "downward trajectory *before* sedation")
-> and the authorship of the entry; Dittrich's *Esquire* piece (Aug. 2013, "The Prophet") was also not read — its GCS figure is no longer cited. (4) **New 2026-12-20**: Gibson, Arvin S., *Fingerprints of God* (Horizon
-> Publishers, 1999), pp. ~128–31, and Eulitt, May, and Stephen Hoyer, *Fireweaver* (Xlibris, 2001) — the two group-NDE accounts in *Consensual Reality in
-> Extremis* and *Seed and the Sun* §5.5 are quoted from Kevin Williams's near-death.com transcriptions; the books would settle the wording and pages.
-> Heinbuch, Scarlett L., *We Met on the Other Side* (2023) — the copyright page (publisher not identified). (2) Koenen & Römer — **no longer needed**: the author pointed (2026-12-15)
+> and the authorship of the entry; Dittrich's *Esquire* piece (Aug. 2013, "The Prophet") was also not read — its GCS figure is no longer cited. (4) **Closed 2026-12-20 — not obtainable**: the author could not find Gibson, *Fingerprints of God* (1999), Eulitt & Hoyer,
+> *Fireweaver* (2001) or Heinbuch, *We Met on the Other Side* (2023) for download; they are off limits. The documents keep them cited indirectly (§ 5): the
+> Hernandez and Eulitt accounts "quoted in" Kevin Williams's near-death.com pages (2019, 2020), read verbatim; Heinbuch from the publisher's description.
+> Do not request them again; claim nothing from them beyond what those intermediaries carry. (2) Koenen & Römer — **no longer needed**: the author pointed (2026-12-15)
 > to the critical edition already in `manichaean-analysis` (`output/texts/Cologne_Mani_Codex.md`) and on the Drive
 > (`Cologne-Mani-Codex-25.9.24.pdf`, id `1S_TILj2nqNZmHuNGHX1ypvv69EJf4fIH`): the DbMT draft (Lieu 2024) with K&R's 1988 Greek text and
 > Foreword. The apostrophe [GDR] is resolved. **Check `manichaean-analysis/output/texts/` and the Drive before calling any

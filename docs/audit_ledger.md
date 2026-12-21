@@ -13,6 +13,13 @@ Each nightly run starts as a fresh session with no memory of the last one. This 
 
 > **Standing rules now live in the procedure** (promoted 2026-12-19 at the author's request): AI-generated documents and the library register (§ 0); correspondence independent of Swedenborg, never brought in or used as a grading standard, the three-way distinction, observations vs explanations (§ 0); read the library's position documents first, wrong citation = find the trail (§ 0); branch = Amsterdam date (§ 2.2); traced = read, tool provenance, NDERF Drive chunks, private Drive (§ 3.3); dates, NDE data standard (§ 3.4); never narrow unread, never align untested, argue what we know (§ 3.5); superseded positions and strain notes restated, not annotated (§§ 3.5, 3.7); **the mandatory second full read after correcting** (§ 3.8); FTS and Drive `Books` (§ 4.1); Coptic, selfhood, no "gnosis" category (§ 4.6); the effort standard, "Requested from the author", indirect citation (§ 5); PR sections "Requested from the author" and "Left unverified" (§ 6). The paragraphs below keep the detail and the current facts; where they and the procedure differ, the procedure governs.
 
+> **Standing rule from the author (2026-12-21, second), binding on every run**: "be careful not to dress everything in 'sleep-paralysis'. This
+> happens a lot, even when the subject doesn't really describe it but describes clear OBEs." Sleep paralysis has a known signature — awareness at sleep
+> onset or on waking, inability to move, usually a sensed presence, pressure or fear (Cheyne, Newby-Clark and Rueffer 1999). Apply the label only to an
+> account that reports it; an account that describes leaving the body and perceiving from outside it is an OBE and is reported as one. A lifetime-incidence
+> correlation (French et al. 2008: one question) does not show that a given experience was sleep paralysis. Detail and sources:
+> `research/encounters-with-nonhuman-beings/store/source_009.md` (branch `claude/zealous-einstein-64ywed`).
+>
 > **Standing rule from the author (2026-12-21), binding on every run** (restated after the author corrected the night's first reading of it): be wary
 > of the **NDE glory, join-the-club** world — experiencers shown off as "greats", the speaker, podcast and conference circuit, quotations valued for who said
 > them or how moving they sound. "We do hard science, not sentimental quotes that have no value at all. A quote is good, only if it matches our scientific

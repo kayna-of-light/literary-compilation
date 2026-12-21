@@ -141,6 +141,7 @@ else:
     v8 = "Underdetermined"
 print("H8 ->", v8)
 
+print("cases with any coded lasting aftereffect:", sum(1 for r in rows if r["apos"] or r["aneg"]), "of", len(rows))
 g = [r for r in rows if r["form"] == "humanoid" and r["end"] == "uc"]
 print(f"\nDescriptive, humanoid use/control (n={len(g)}): MOOD+ {sum(r['mood'] for r in g)}, AFTER+ {sum(r['apos'] for r in g)}, AFTER- {sum(r['aneg'] for r in g)}")
 both = sum(1 for r in g if r["mood"] and r["aneg"])

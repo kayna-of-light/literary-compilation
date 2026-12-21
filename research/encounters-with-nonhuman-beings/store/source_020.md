@@ -29,6 +29,6 @@
 - The aftereffect criterion ("by what remains") is the registrant's inference from EU §§72–74 and §174, not a sentence of the text (registration §2).
 
 ## Limits
-- Bullard codes what reports mention; aftereffects are recorded unevenly (mentioned in 63 of 130 cases).
+- Bullard codes what reports mention; aftereffects are recorded unevenly (a coded lasting positive or negative aftereffect in 58 of 130 cases).
 - OCR may put a marginal code in the neighbouring case; this is random with respect to END and weakens associations.
 - Codes and END both rest on the same published summaries.

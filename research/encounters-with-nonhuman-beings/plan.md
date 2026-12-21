@@ -41,6 +41,7 @@ The library already separates the **contact literature** (books, channelling, st
 | 19 | Registered test 2: appearance corresponds to quality (FREE per-type ratings) | Registered before data seen | H5 Hit; H6 Underdetermined (transcription by another agent, 2026-12-21) | `synthesis/preregistration_form_corresponds_to_quality.md`, 019 |
 | 20 | Registered test 3: mood during the encounter vs what it leaves (Bullard motif codes vs blind END) | Registered before extraction | H7 Hit; H8 Underdetermined (predicted direction) | `synthesis/preregistration_mood_vs_fruits.md`, 020 |
 | 21 | Registered test 4: replication on Mack 1994/1999; FREE Phase 2 aftereffects | Registered; Mack loans unavailable | Not run (Mack); FREE Phase 2 descriptive only, no per-type data | `synthesis/preregistration_mack_replication.md`, 021 |
+| 22 | FREE Phase 2 decks "Summary, Phase 2, Nature of the ETs" (35 slides) and "Phase 2, ETs, the Spirit World & Spirituality" (28 slides) | Yes/no check by another agent, 2026-12-21 | Closed: one per-type question only (Q139, slides 10–11, the being type believed to run a breeding programme: a belief item); no per-type aftereffects; not usable for the registered tests | — |
 | 17 | Registered test: quality vs form of the beings | Pre-registered; blind masked coding of 314 cases | H1, H2 Underdetermined; H3 Miss; H4 consistent | `synthesis/preregistration_quality_vs_form.md`, 017 |
 
 ## Rules for this project

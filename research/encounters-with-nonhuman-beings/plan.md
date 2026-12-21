@@ -30,11 +30,14 @@ The library already separates the **contact literature** (books, channelling, st
 | 8 | Project NDE archive: `earth_alienation` vs mission and home | Registered (nb 11, Hit); second-coded (nb 12, presence κ 0.85) | Done; prevalence open | 007 |
 | 9 | Steiger & Steiger 1981: experience claims vs literature claims | Full text | Done | 008 |
 | 10 | Bullard 2010 (structure of abduction reports; limits of the sleep-paralysis explanation) | archive.org FTS | Partial | 012 |
-| 10a | Bullard 1987, *UFO Abductions: The Measure of a Mystery*, vol. 1 (270 entries / 312 cases) | PDF supplied by the author | Vol. 1 read in full; vol. 2 (catalogue, 449 pp.) obtained 2026-12-21 from the AFU library scan, not yet read | 014 |
+| 10a | Bullard 1987, *UFO Abductions: The Measure of a Mystery*, vol. 1 (270 entries / 312 cases) | PDF supplied by the author | Vol. 1 read in full; vol. 2 (catalogue, 449 pp., AFU library scan) key cases read (015) | 014 |
 | 11 | Mack 1994 (hypnotic case series; aftereffects) | archive.org FTS | Partial (1999 and the Harvard inquiry not reached) | 011 |
 | 12 | Sleep paralysis: what was measured (Cheyne 1999; Cheyne & Girard 2009; French et al. 2008; Holden & French 2002) | Full text / abstracts | Done | 009 |
 | 13 | Context of the alien-form NDE encounters (sleep-paralysis signature?) | Own reading | Done | 010 |
 | 14 | Coded functions of the alien-form NDE encounters | Own computation (exploratory) | Done | 013 |
+| 15 | Bullard 1987 vol. 2, key cases (theophany, OBE, psychic abductions, Angelucci) | AFU scan, read | Done; rest of catalogue open | 015 |
+| 16 | Swedenborg, *Earths in the Universe* (1758) | Gutenberg #16044, read in full | Done | 016 |
+| 17 | Registered test: quality vs form of the beings | Pre-registered before coding | Registered | `synthesis/preregistration_quality_vs_form.md` |
 
 ## Rules for this project
 

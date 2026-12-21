@@ -86,4 +86,10 @@ Cases with FORM ∈ {humanoid, human, non_humanoid, light_or_formless} and END �
 - Analysis: `scripts/quality_vs_form.py`; results in `store/source_017.md`.
 
 ## Deviations
-(none)
+Recorded 2026-12-21, after the coders were started and before any code was seen. These settle how section 3 was carried out; none changes a hypothesis, test or verdict rule.
+1. **Coder B's sample** was drawn at the level of Bullard's entries: 68 of entries 1–270 (25%), with `random.Random(20261221).sample`, and every case under each sampled entry. The registration did not say entries or cases.
+2. **FORM and RECALL** were coded by three further independent coders from the unmasked text, not by coder A. Coder A codes only the quality codes, from masked text. FORM and quality are therefore coded blind to each other.
+3. **Bullard's marginal motif codes** (E…, B…, X… etc., which include his own codes for the beings' appearance and behaviour) were stripped from both the masked and the unmasked text before coding.
+4. **"Human"** is not on the masking list (the list was registered as written), so descriptions such as "attractive human men with golden skin and hair" stay partly visible in the masked text. Reported as a masking limitation.
+5. **Corpus B** coders received the whole masked narratives, with the principal being defined as the being the account calls alien, extraterrestrial, ET, a UFO occupant or a star being. The registration had said "the narrative passage about the being"; giving the whole account removes the registrant's hand from choosing the passage.
+6. The catalogue was split into five parts at entry boundaries (entries 1–96, 97–142, 143–179, 180–196, 197–270), each coded by one instance of coder A.

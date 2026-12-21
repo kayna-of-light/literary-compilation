@@ -63,3 +63,9 @@ Sources: 001–008; library context in `context.md`.
 - **Mercury's spirits are the nearest analogue to information-gathering visitors.** They come in troops, read the whole memory, give contrary or withheld answers "to inspire the desire of knowing", and some appear as crystal globes (§§11, 19, 35–36, 101). Like the moon-dwarfs' form (§111), this is a structural parallel only.
 - **One finding cuts against the project's extension.** The third earth's spirits "repent" of having believed the spirit existed before conception (§149). Swedenborg's text does not support pre-existence. The Volunteer Soul remains the project's extension, as the library already says.
 - **The text supplies the registration** (§6 of this file; `preregistration_quality_vs_form.md`).
+
+## 10. The registered quality-vs-form test (017)
+- **H3 Miss: in Bullard's catalogue, form goes with quality.** The standard humanoid is a user in 73 of 77 cases with a clear end; human-looking beings help in 9 of 26; beings of light or without form help in 4 of 4 (blind masked coding, END κ 0.92).
+- **The registration read *Earths in the Universe* one-sidedly.** It took "form follows the receiver" and left out "appearance corresponds to the being's state", which the same book states repeatedly (§§70, 72, 77, 83, 137, 149). The result is consistent with the second proposition. That is consistency after the fact; it needs its own registered test on new data.
+- **H1 and H2 are Underdetermined.** Bullard's summaries record what a being says about the divine in only 9 of 251 cases, and the 9 point the predicted way. The witness's later state is recorded too rarely to decide H2.
+- **Within-encounter contrasts occur in 11 cases**: a user-type principal and a helping secondary being.

@@ -41,3 +41,6 @@ Prompted by Bullard 1989 (018): hypnosis concentrates the humanoid type. FORM ×
 - Hypnosis only: humanoid use/control 29, help 2; human use/control 3, help 0.
 - Humanoid share of described beings: conscious 45 of 106; hypnosis 47 of 65.
 - **Reading**: hypnosis raises the share of humanoids, as Bullard found, but the humanoid–user association is the same in conscious recall. Recall mode does not explain the H3 result away. Post hoc; consistency only.
+
+## Addendum 2 (post hoc, not registered): the contactee section
+*From Planets to Constellations* §1.3 (*HH* §249) sets solicited contact apart. Bullard's contactee section (223–227) is solicited contact; four of its five cases are human-looking beings coded `help`. Without it: humanoid use/control 73, help 3; human use/control 17, help 6 (26%); light/formless help 4. The form–quality link holds without the contactees but is weaker for human-looking beings (help 35% → 26%).

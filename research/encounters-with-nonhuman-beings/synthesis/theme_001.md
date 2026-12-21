@@ -81,3 +81,9 @@ Sources: 001–008; library context in `context.md`.
 - **H8 Underdetermined, in the predicted direction**: users leave lasting harm in 43% of cases against 23% for helpers, and helpers leave lasting benefit in 23% against 11%.
 - **The greys**: a quarter of the grey users induce calm or kindness, and half of those also leave lasting harm. That is how an experiencer's rating can be favourable where conduct is not.
 - **For the thesis**: the encounter's own quality is not read off how it felt at the time. The text places that quality in the end served (EU §§72–74, 174), and the data are consistent with that.
+
+## 13. Where the library already stands (context.md §5)
+- **Swedenborg's own contact rules** (*SD* §§1622, 1776; *HH* §249) are the library's standing method for this subject (*From Planets to Constellations*). They discount the beings' statements about origin and the future, and the solicited contactee layer, and keep the quality and function of what is met. The tests here work on quality and function only, so they are inside that method.
+- **The form–quality result is the library's law of expression** (*The Surface That Withholds Nothing*) applied to beings met. It answers the open question of *The Being of Light* §4.3 for this material: form, including the perceptual form, is not free-floating with respect to quality.
+- **The abduction record extends *The Empty Room* §16's test of experience.** That test found genuine opposition in unasked NDEs. The abduction record reports it at scale, and Hopkins documents the starseed milieu's axiom being enforced against an experiencer.
+- **Contactee cases removed** (017 addendum 2): the form–quality link holds but weakens for human-looking beings.

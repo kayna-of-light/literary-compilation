@@ -41,4 +41,8 @@ The measure for each type is the share of respondents answering "mainly positive
 - A Miss on H5 would count against C as stated here.
 
 ## Deviations
-(none)
+Recorded 2026-12-21, when the transcription arrived (`assets/free_phase1/`, made by another agent from the FREE documents at the author's request) and before any test statistic was computed.
+1. **Energy beings were not rated.** The survey asks which types were seen (Q80, including "Energy Being") but has per-type rating questions only for Q83–Q92: short grey, tall grey, hybrid, insectoid, reptilian, human looking, spirit form (including ghost-like), small animal, large animal, other. Group L is therefore human-looking and spirit form.
+2. **Two snapshots of the same English survey exist.** The SlideShare "COMPLETE Phase 1" deck (n = 1,470 for Q80) is the later and larger; the two Scribd documents are identical to each other and earlier (n = 1,410). The SlideShare deck is primary; the Scribd snapshot is reported alongside. No other language version appears.
+3. **Animal types and "other"** are not in Group L or D and are reported descriptively, as for the greys and hybrids.
+4. **Independence**: respondents could rate several types, so the groups share respondents. The pooled CI in H5 is computed as if the groups were independent and is approximate; the H5 Hit rule's first condition (lowest L above highest D) does not depend on it.

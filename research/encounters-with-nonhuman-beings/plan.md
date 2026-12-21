@@ -29,9 +29,11 @@ The library already separates the **contact literature** (books, channelling, st
 | 7 | Project NDE archive: alien/UFO vocabulary, read by hand | Own script + reading | Done | 006 |
 | 8 | Project NDE archive: `earth_alienation` vs mission and home | Own computation (exploratory) | Done | 007 |
 | 9 | Steiger & Steiger 1981: experience claims vs literature claims | Full text | Done | 008 |
-| 10 | Bullard 1987 / 2010 (comparative structure of abduction reports) | Not reached | Open | — |
-| 11 | Mack 1994, 1999; the Harvard inquiry | Not reached | Open | — |
-| 12 | Sleep paralysis and the "intruder" (Cheyne; Holden & French 2002; French et al. 2008) | Not reached | Open | — |
+| 10 | Bullard 2010 (structure of abduction reports; limits of the sleep-paralysis explanation) | archive.org FTS | Partial (1987 study not reached) | 012 |
+| 11 | Mack 1994 (hypnotic case series; aftereffects) | archive.org FTS | Partial (1999 and the Harvard inquiry not reached) | 011 |
+| 12 | Sleep paralysis: what was measured (Cheyne 1999; Cheyne & Girard 2009; French et al. 2008; Holden & French 2002) | Full text / abstracts | Done | 009 |
+| 13 | Context of the alien-form NDE encounters (sleep-paralysis signature?) | Own reading | Done | 010 |
+| 14 | Coded functions of the alien-form NDE encounters | Own computation (exploratory) | Done | 013 |
 
 ## Rules for this project
 
@@ -39,8 +41,21 @@ The library already separates the **contact literature** (books, channelling, st
 - Keep the literature layer (books, channelling, hypnotic regression, promoters' theories) apart from the experience layer (spontaneous, non-hypnotic reports).
 - No figure from the project's archive goes into a `data/` document until it is reproduced in a `structured-data-analysis` notebook.
 - No personal experience of the author is used.
+- **Do not dress experiences in "sleep paralysis"** (author, 2026-12-21). Apply the label only to an account that reports its signature — awareness at sleep onset or on waking, inability to move, usually a sensed presence, pressure or fear. An account that describes a clear OBE is reported as an OBE. A lifetime-incidence correlation does not show that a given experience was sleep paralysis.
 
 ## Outputs
 
 - `context.md`; `store/source_NNN.md`; `synthesis/theme_001.md`; `scripts/` (reproducible archive passes).
 - A report to the author before any `data/` document is changed.
+
+## Proposed thesis (the author, 2026-12-21: "in the end this even deserves its own thesis")
+
+Working title: *The Being Behind the Form: Encounters with Non-Human Intelligences across NDE, OBE and Contact Experience*. To be written with the `thesis-writing` skill once threads 3, 10 and 11 are read in full and the exploratory tests (007, 013) are registered and run in `structured-data-analysis` notebooks.
+
+1. **Two layers** — literature (contact books, channelling, hypnotic regression, starseed genealogies) and experience (unasked reports); Swedenborg's own rules for sorting them (*SD* §§1622, 1776; *HH* §249).
+2. **The experiences** — what contact experiencers report (FREE), what NDE accounts contain (the archive pass), and the overlap with OBEs; where sleep paralysis applies and where it does not.
+3. **The experiencer** — the encounter-prone profile (Ring & Rosing; Ring 1992; Spanos; French), read against Steiger's two markers.
+4. **The function behind the form** — alien-form beings carry the Being-of-Light signature (teaching, telepathy); the grey in opposite senses; constant state, variable form.
+5. **The fruit** — planetary concern, purpose, the stranger-on-Earth cluster (`earth_alienation` × home × mission), and the volunteer path.
+6. **What is hype** — recovered memory, belief items, promoters' theories, physical markers, recruitment artefacts.
+7. **Swedenborg between the layers** — *Earths in the Universe* as observation of spiritual quality under planetary address (*From Planets to Constellations* §4).

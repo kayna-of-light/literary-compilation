@@ -17,8 +17,17 @@ Sources: 001–008; library context in `context.md`.
 ## 4. Constant state, variable form — including the shape of the being
 - The "grey" appears with opposite qualities: a giant grey being conveying overwhelming love; grey-like beings with empty black eyes rising from a cavern (006). Experiencers themselves waver between "angel" and "extraterrestrial" for the same presence (006). What identifies the being is its quality and function, as with the Being of Light (*From Planets to Constellations* §3.3).
 
+## 4a. What the alien-form beings do
+- In the 30 NDE accounts with alien-form beings, teaching (43%; length-adjusted OR 2.41, 1.11–5.23) and telepathy (63%; adj OR 2.16, 0.98–4.72) are more frequent than in the archive at large — the same size as the Being-of-Light contrast (013, exploratory; functions coded per account, not per being).
+
+## 4b. Sleep paralysis: where it applies and where it does not
+- Sleep paralysis is a real state with a known signature — awareness at sleep onset or on waking, inability to move, usually a sensed presence, pressure or fear — and OBE-like floating sensations occur *within* such episodes (009).
+- The alien-contact literature's link to it is mostly a lifetime-incidence correlation (French et al. 2008: one question, no test of whether the contact happened during an episode) and an argument that starts from the premise that the accounts are untrue (Holden and French 2002). The measured association is that *intense* UFO experiences are *more often* sleep-related (Spanos et al. 1993), and that abduction *belief without memories* often rests on remembered sleep paralysis (Clancy et al. 2002) (009).
+- It does not reach: contact reported as telepathic or OBE-like, often awake (003); OBEs during cardiac arrest; and the 30 alien-form NDE encounters, none of which shows the signature (010). A folklorist of abduction reports judges it to leave "much to be desired as an explanation" (012).
+- Rule: apply the label only where an account reports the signature. An account that describes leaving the body and perceiving from outside it is reported as an OBE.
+
 ## 5. Where the hype is — and how to tell
-1. **Hypnotic recovered memory.** The classic abduction narrative of the 1980s–90s was largely recovered under hypnosis. Measured: recovered-memory abductees show more false recall, and belief alone produces trauma-like physiology (005). This is the produced layer, and Swedenborg's rule on sought contact applies (*HH* §249; context §1). It does not reach non-hypnotic reports (003) or encounters inside NDEs (006).
+1. **Hypnotic recovered memory.** The classic abduction narrative of the 1980s–90s was largely recovered under hypnosis; Mack's case series rests on it and ranks hypnotic over conscious recall (011). Measured: recovered-memory abductees show more false recall, and belief alone produces trauma-like physiology (005). This is the produced layer, and Swedenborg's rule on sought contact applies (*HH* §249; context §1). It does not reach non-hypnotic reports (003) or encounters inside NDEs (006).
 2. **Belief items reported as findings.** "Part of an alien breeding program" (41%), "healed by a non-human intelligence" (50%) (003); "mission to spread God's love" endorsed nearly as often by interest-only controls as by NDErs (001). In this milieu a belief item does not separate experiencers from the people around them.
 3. **Promoters' theories.** FREE's "quantum hologram" (003), Ring's "Omega prototype" and evolutionary forecasts (001, 002), Steiger's DNA packets, Golden Age and Earth Changes (008), the starseed genealogies (context §2). None is a result.
 4. **Physical markers without measurement.** Lower body temperature, blood types, extra vertebrae, the lie-detector test (008).
@@ -27,4 +36,6 @@ Sources: 001–008; library context in `context.md`.
 ## 6. What would test it
 - Register and run the `earth_alienation` analysis in a `structured-data-analysis` notebook, with a second-coder check of the field (007).
 - Code the beings in the ~30 alien-form NDE encounters for function (guidance, teaching, telepathy, love) and compare with the Being of Light and other-being profiles (*The Being of Light* §3.4). The prediction: function tracks quality, not shape.
-- Read the full tables of Ring 1992 (002), and Bullard's comparative work on report structure; read Mack 1994/1999 for the experiencers' own aftereffects, keeping his hypnotic method in the produced layer.
+- Register the function test (013) with blind selection and per-being coding.
+- Compare image motifs across categories on unasked reports only: crystal buildings and cities (NDE accounts; Bullard's otherworldly journey, 012; Steiger's awakening images, 008), theophany within contact reports (012).
+- Read the full tables of Ring 1992 (002); Bullard 1987; Mack 1999 for aftereffects, keeping his hypnotic method in the produced layer.

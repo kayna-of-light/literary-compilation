@@ -13,6 +13,8 @@
 - Value shifts on planetary welfare and ecological concern (FTS, a table): Planetary Welfare — UFOE 1.44, NDE 1.21, UFOC 1.03, NDC 0.86. UFO experiencers show the *largest* shift toward planetary concern.
 - Ring's own interpretation: an "imaginal" realm (after Corbin), an "imaginal body" at home "in its corresponding imaginal world" (FTS) — his theory, not a finding.
 
+- Out-of-body experiences run through the UFO-experiencer accounts: "During my childhood, I had out-of-body experiences"; an encounter that begins with "a compelling paranormal event, such as an out-of-body experience, and then develop[s] into full-blown" contact (FTS). No hit for "sleep paralysis".
+
 ## Why it matters here
 - The only published study found tonight that puts NDErs and UFO experiencers through the same instruments. Its result is convergence: the same developmental profile and the same direction of aftereffects, with UFOErs leading on planetary concern — the "mission" of Steiger's profile in its secular form.
 

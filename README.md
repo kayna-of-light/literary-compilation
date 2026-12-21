@@ -83,7 +83,7 @@ Who held the science, where it travelled, and what became of it.
 - **Proto-Luke.** On the New Marcionite paradigm (Klinghardt, BeDuhn, Vinzent), Marcion's gospel preserves an earlier form of the Third Gospel. The verse-by-verse reconstruction from Tertullian, Epiphanius and the *Dialogue of Adamantius* is in [proto-luke-reconstruction](https://github.com/kayna-of-light/proto-luke-reconstruction).
 - **The Jamesian community and the Desposyni.** This covers James as the designated successor, the family as a lineage that transmitted a way of perceiving, his death in 62 CE, and the coalition his stoning exposed.
 - **The divergence.** Paul's theology is set against the Jamesian teaching. The Pastorals and the expansion of Luke–Acts are treated as editorial construction, and the resurrection narratives as having moved from "the Living One" toward physical proofs.
-- **Who Jesus was.** The library's position is that Jesus was a complete human soul, united with the Divine by the removal of obstruction. Glorification works by the same mechanics as regeneration and differs from it only in completeness (strains [#19](docs/EVOLVING_CONCEPTUAL_STRAINS.md#19-the-aligned-human-historical-jesus-and-the-divine-bricolage), [#23](docs/EVOLVING_CONCEPTUAL_STRAINS.md#23-glorification-as-unique-divine-process)).
+- **Who Jesus was.** A complete human soul through whom the Lord flowed without obstruction. What he walked is the path of love, open to everyone who follows it; what sets him apart is the moment in history where he walked it ([*The Human Who Showed the Way*](data/02_Swedenborgian_Theology/The%20Human%20Who%20Showed%20the%20Way_%20The%20Soul%20Whose%20Heart%20Belonged%20to%20the%20Lord.md), [*The Bridge That Became the Path*](data/02_Swedenborgian_Theology/The%20Bridge%20That%20Became%20the%20Path_%20The%20Lord's%20Operation%20Through%20the%20Vessel,%20and%20the%20Error%20of%20Making%20One%20Soul%20the%20Exception.md); strain [#19](docs/EVOLVING_CONCEPTUAL_STRAINS.md#19-the-aligned-human-historical-jesus-and-the-divine-bricolage)).
 
 ### 4. The self: receiving and claiming
 
@@ -170,7 +170,7 @@ The corpus's own positions have moved over time. [`EVOLVING_CONCEPTUAL_STRAINS.m
 - the Hebrew Bible's third-millennium depth (#20);
 - eighteenth-century scientific forcing in Swedenborg (#21);
 - selfhood and self-sourcing (#22);
-- glorification as the completion of regeneration (#23);
+- glorification as regeneration, not a unique divine process (#23);
 - the body as the outermost expression of the spiritual state, not a filter (#25);
 - the Palaeolithic signs as a bounded inventory (#26).
 

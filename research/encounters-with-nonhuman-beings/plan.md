@@ -68,3 +68,11 @@ Working title: *The Being Behind the Form: Encounters with Non-Human Intelligenc
 5. **The fruit** — planetary concern, purpose, the stranger-on-Earth cluster (`earth_alienation` × home × mission), and the volunteer path.
 6. **What is hype** — recovered memory, belief items, promoters' theories, physical markers, recruitment artefacts.
 7. **Swedenborg between the layers** — *Earths in the Universe* as observation of spiritual quality under planetary address (*From Planets to Constellations* §4).
+
+## Revision of the thesis (2026-12-21)
+
+The first version of *The Being Behind the Form* made Swedenborg its subject. Revised to the library's framework (README; *The Selfhood of the Prophet*): the subject is the correspondential law, tested in encounter reports, and *Earths in the Universe* is the key fixed in advance, read with its 18th-century forcing set aside.
+
+- New §3.4: the planetary addresses as the same "compulsion to anchor" as the limbus and 1757 (*Selfhood* §3.6; *From Planets to Constellations* §4.2); *EU* §149 (repented pre-existence) belongs with the corrected denial of reincarnation (*Selfhood* §4.2.2; strains #1, #21) and is no longer set against the volunteer reading.
+- New §3.5: the serpent/lion form paired with the self-claiming quality in Sethian compositions (*Ap. John* II 10–11; *Hyp. Arch.* II 87, 94; *The Literalized Fall* §1.2). Stated explicitly: these are compositions written in correspondence about states, **not encounter reports**; no test uses them; they attest only that the grammar of form is shared, not private to the key.
+- §7, §9.2, §10, abstract and introduction reframed accordingly. No registered test, number or verdict changed.

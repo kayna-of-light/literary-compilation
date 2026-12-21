@@ -12,13 +12,13 @@ Sources: 001–008; library context in `context.md`.
 
 ## 3. The same fruit: mission and planetary concern
 - After an NDE: values shift toward others, self-acceptance and appreciation of life (001). After UFO contact the shift toward planetary and ecological concern is the largest of the four groups (002); contact experiencers report increased purpose (83%) and ecological concern (80%) (003).
-- In the archive: not belonging on Earth goes with a home elsewhere (adj OR 6.0) and with mission (adj OR 1.6) (007, exploratory). The Star Seed cluster — stranger here, home elsewhere, sent with a task — is in spontaneous accounts that never mention starseeds. This supports the library's reading of the Star Seed profile as the volunteer path seen from inside, without its cosmology (*A Hybrid Model* §3.2; *The Seed and the Sun* §7).
+- In the archive: not belonging on Earth goes with a home elsewhere (adj OR 6.02, 4.91–7.38) and with mission (adj OR 1.66, 1.35–2.04) — **registered test H2, Hit** (notebook 11), robust where the point is stated either way (home 11.39; mission 2.10) and with explicit commissioning only (1.35, 1.04–1.76) (007). Same-source coding and the field's unmeasured reliability still limit it; second-coding `earth_alienation` is the next step. The Star Seed cluster — stranger here, home elsewhere, sent with a task — is in spontaneous accounts that never mention starseeds. This supports the library's reading of the Star Seed profile as the volunteer path seen from inside, without its cosmology (*A Hybrid Model* §3.2; *The Seed and the Sun* §7).
 
 ## 4. Constant state, variable form — including the shape of the being
 - The "grey" appears with opposite qualities: a giant grey being conveying overwhelming love; grey-like beings with empty black eyes rising from a cavern (006). Experiencers themselves waver between "angel" and "extraterrestrial" for the same presence (006). What identifies the being is its quality and function, as with the Being of Light (*From Planets to Constellations* §3.3).
 
 ## 4a. What the alien-form beings do
-- In the 30 NDE accounts with alien-form beings, teaching (43%; length-adjusted OR 2.41, 1.11–5.23) and telepathy (63%; adj OR 2.16, 0.98–4.72) are more frequent than in the archive at large — the same size as the Being-of-Light contrast (013, exploratory; functions coded per account, not per being).
+- An exploratory comparison suggested more teaching and telepathy in the alien-form accounts than in the archive at large. The registered test (notebook 11) selected them by the coder's own wording (n = 20) and compared them with other being encounters: teaching adj OR 0.56 (0.16–2.02), telepathy 0.46 (0.17–1.25) — **Miss**. The exploratory signal came from the comparison group. What stands is narrower: in these codes the alien-form beings function like the other beings met, with intervals too wide to say more (013). The quality reading of §4 (love vs empty black eyes) rests on the accounts themselves, not on this test.
 
 ## 4b. Sleep paralysis: where it applies and where it does not
 - Sleep paralysis is a real state with a known signature — awareness at sleep onset or on waking, inability to move, usually a sensed presence, pressure or fear — and OBE-like floating sensations occur *within* such episodes (009).
@@ -34,8 +34,8 @@ Sources: 001–008; library context in `context.md`.
 5. **Recruitment that builds in the overlap.** FREE recruited through NDE and OBE organizations (003); Steiger through the *Enquirer* (008); Ring through his own and IANDS's archives (001). Overlap in such samples is not prevalence.
 
 ## 6. What would test it
-- Register and run the `earth_alienation` analysis in a `structured-data-analysis` notebook, with a second-coder check of the field (007).
+- `earth_alienation`: registered and run (Hit, notebook 11); second-code the field on a random sample; test on accounts submitted after 2026-12-21 (P-new).
 - Code the beings in the ~30 alien-form NDE encounters for function (guidance, teaching, telepathy, love) and compare with the Being of Light and other-being profiles (*The Being of Light* §3.4). The prediction: function tracks quality, not shape.
-- Register the function test (013) with blind selection and per-being coding.
+- Function test: registered and run (Miss, 013). A fair retest needs functions coded per being.
 - Compare image motifs across categories on unasked reports only: crystal buildings and cities (NDE accounts; Bullard's otherworldly journey, 012; Steiger's awakening images, 008), theophany within contact reports (012).
 - Read the full tables of Ring 1992 (002); Bullard 1987; Mack 1999 for aftereffects, keeping his hypnotic method in the produced layer.

@@ -15,6 +15,9 @@
 
 - Out-of-body experiences run through the UFO-experiencer accounts: "During my childhood, I had out-of-body experiences"; an encounter that begins with "a compelling paranormal event, such as an out-of-body experience, and then develop[s] into full-blown" contact (FTS). No hit for "sleep paralysis".
 
+- Groups (FTS): NDE 74, NDE controls 54, UFO experiencers 97, UFO controls 39 (= 264). UFO encounters are classed by Ring into dreamlike, sleep-related and outdoor encounters (FTS; proportions not read).
+- Appendix II, Table 1 (Childhood Experience Inventory, means; order UFOE / NDE / UFOC / NDC): **Fantasy Proneness 6.46 / 5.79 / 6.46 / 5.71** — UFO experiencers no more fantasy-prone than people merely interested in UFOs, NDErs no more than NDE-interested controls; **Psychic Sensitivities 2.90 / 2.01 / 1.52 / 0.91**. The "Alternate Realities" row was not legible in the search window.
+
 ## Why it matters here
 - The only published study found tonight that puts NDErs and UFO experiencers through the same instruments. Its result is convergence: the same developmental profile and the same direction of aftereffects, with UFOErs leading on planetary concern — the "mission" of Steiger's profile in its secular form.
 

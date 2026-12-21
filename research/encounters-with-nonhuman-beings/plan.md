@@ -27,7 +27,7 @@ The library already separates the **contact literature** (books, channelling, st
 | 5 | Psychology of UFO experiencers: Spanos et al. 1993; Gow et al. 2001 | Abstracts | Partial | 004 |
 | 6 | Recovered-memory abductees: Clancy et al. 2002; McNally et al. 2004 | Abstracts | Partial | 005 |
 | 7 | Project NDE archive: alien/UFO vocabulary, read by hand | Own script + reading | Done | 006 |
-| 8 | Project NDE archive: `earth_alienation` vs mission and home | Own computation (exploratory) | Done | 007 |
+| 8 | Project NDE archive: `earth_alienation` vs mission and home | Registered (nb 11, Hit); second-coded (nb 12, presence κ 0.85) | Done; prevalence open | 007 |
 | 9 | Steiger & Steiger 1981: experience claims vs literature claims | Full text | Done | 008 |
 | 10 | Bullard 2010 (structure of abduction reports; limits of the sleep-paralysis explanation) | archive.org FTS | Partial (1987 study not reached) | 012 |
 | 11 | Mack 1994 (hypnotic case series; aftereffects) | archive.org FTS | Partial (1999 and the Harvard inquiry not reached) | 011 |

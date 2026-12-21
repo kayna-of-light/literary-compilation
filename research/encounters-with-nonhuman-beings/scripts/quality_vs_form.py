@@ -85,6 +85,10 @@ def cramers_v(rows):
 def main():
     A = load("quality_codes_A.jsonl")
     B = load("quality_codes_B.jsonl")
+    # coder B's registered sample is at entry level (Deviations 1); cases outside it are dropped
+    sample = set(map(int, open(ROOT / "B_sample.txt").read().split(",")))
+    dropped = sorted(k for k in B if entry(k) not in sample)
+    B = {k: v for k, v in B.items() if entry(k) in sample}
     F = load("form_codes.jsonl")
     N = load("quality_codes_N.jsonl") if (ROOT / "quality_codes_N.jsonl").exists() else {}
 
@@ -97,6 +101,7 @@ def main():
     # ---- agreement (coder A vs B on the overlap)
     print("\n== Agreement, coder A vs coder B (cases coded by both)")
     both = [k for k in B if k in A]
+    print("B cases outside the entry sample, dropped:", dropped)
     print("overlap cases:", len(both), "| B cases not in A:", [k for k in B if k not in A])
     kap = {}
     for code in ["being_present", "END", "CONDUCT", "PAIN", "STANCE", "AFTER"]:

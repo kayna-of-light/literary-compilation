@@ -11,3 +11,6 @@
 ## Why it matters
 - A scholar of narrative, not a promoter, finds a consistent episode order and judges the sleep-paralysis explanation insufficient on its own terms.
 - The convergence of images across categories: buildings of crystal and a theophany in abduction reports; a crystal city in NDE accounts (*Childhood Activation* §4.4); "a crystal city" among the images that awaken the Star People (Steiger and Steiger 1981). Influence through the literature is possible — Bullard's corpus is largely published and hypnotic — so the convergence needs testing on unasked reports.
+
+## Note (2026-12-21, from Bullard 1987, source 014)
+In the 1987 catalogue a crystalline otherworld appears in 3 cases (160, 192d, 192g), two of them Betty Andreasson; an otherworldly city in 11. "Buildings of crystal" is therefore a thin motif on the abduction side; do not present it as recurring across many reports.

@@ -9,3 +9,6 @@
 
 ## Reading
 - Mack documents the aftereffects (spiritual opening, ecological concern) and the overlap with OBEs that Ring and the FREE survey also find. But his material was gathered through hypnosis, and he explicitly ranks hypnotic over conscious recall — the produced layer, and the population in which false-memory susceptibility was measured (source 005). Use Mack for what experiencers say happened to them afterwards, not for the abduction narratives his sessions elicited.
+
+## Correction (2026-12-21, from Bullard 1987, source 014)
+Mack's material is hypnotic, but the abduction literature before him was not mostly so: in Bullard's 309 cases (published to 1985) hypnosis was used in 97 (31%), and hypnotic and non-hypnotic cases tell the same story in 36 of 50 tested respects. "Hypnosis-based" describes Mack's series, not the phenomenon.

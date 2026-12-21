@@ -29,7 +29,8 @@ The library already separates the **contact literature** (books, channelling, st
 | 7 | Project NDE archive: alien/UFO vocabulary, read by hand | Own script + reading | Done | 006 |
 | 8 | Project NDE archive: `earth_alienation` vs mission and home | Registered (nb 11, Hit); second-coded (nb 12, presence κ 0.85) | Done; prevalence open | 007 |
 | 9 | Steiger & Steiger 1981: experience claims vs literature claims | Full text | Done | 008 |
-| 10 | Bullard 2010 (structure of abduction reports; limits of the sleep-paralysis explanation) | archive.org FTS | Partial (1987 study not reached) | 012 |
+| 10 | Bullard 2010 (structure of abduction reports; limits of the sleep-paralysis explanation) | archive.org FTS | Partial | 012 |
+| 10a | Bullard 1987, *UFO Abductions: The Measure of a Mystery*, vol. 1 (270 entries / 312 cases) | PDF supplied by the author | Done (read in full; vol. 2 catalogue not in hand) | 014 |
 | 11 | Mack 1994 (hypnotic case series; aftereffects) | archive.org FTS | Partial (1999 and the Harvard inquiry not reached) | 011 |
 | 12 | Sleep paralysis: what was measured (Cheyne 1999; Cheyne & Girard 2009; French et al. 2008; Holden & French 2002) | Full text / abstracts | Done | 009 |
 | 13 | Context of the alien-form NDE encounters (sleep-paralysis signature?) | Own reading | Done | 010 |

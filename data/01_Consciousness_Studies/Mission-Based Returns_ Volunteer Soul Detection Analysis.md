@@ -35,7 +35,7 @@ A subset of near-death experiencers report returning not because of family oblig
 
 ### 1.2 Theoretical Framework
 
-The Swedenborgian framework distinguishes normative incarnation from incarnation undertaken for specific service. The "volunteer soul" hypothesis (cf. Newton, 1994) proposes that some individuals retain awareness of choosing their life for a purpose. Predictions: mission-returners should report commissioning during the NDE, elevated pre-birth awareness, and a coherent profile of related features.
+This project's framework distinguishes normative incarnation from incarnation undertaken for specific service — an extension of Swedenborg's framework, not his own teaching, since he rejected reincarnation. The "volunteer soul" hypothesis (cf. Newton, 1994) proposes that some individuals retain awareness of choosing their life for a purpose. Predictions: mission-returners should report commissioning during the NDE, elevated pre-birth awareness, and a coherent profile of related features.
 
 ### 1.3 Methodological Approach: Detection, Not Classification
 

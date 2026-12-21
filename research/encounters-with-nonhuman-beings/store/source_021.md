@@ -19,3 +19,8 @@
 - **Spiritual rises while religious falls.** The questionnaire separates "spiritual" from "religious" and "organized religion". It does not say what respondents meant by either word, so the result cannot be read as a rise or fall in acknowledging the Lord. Recorded, not interpreted.
 - Beliefs about the beings soften over time, toward "equal relationship"; this is the experiencers' interpretation changing, not a measure of the beings.
 - **Not transcribed and possibly relevant**: the uploader's "Summary, Phase 2, Nature of the ETs" (https://www.slideshare.net/slideshow/summary-phase-2-nature-of-the-ets/72300372) and "Phase 2, ETs, the Spirit World & Spirituality" (https://www.slideshare.net/slideshow/phase-2-ets-the-spirit-world-spirituality/72300341) may contain per-type questions.
+
+## Check of the two remaining Phase 2 decks (agent, 2026-12-21)
+- "Summary, Phase 2, Nature of the ETs" (35 slides, all seen): one per-type question, Q139 (slides 10–11), which type of being respondents believe took part in a "breeding program". No per-type ratings of quality and no per-type aftereffects.
+- "Phase 2, ETs, the Spirit World & Spirituality" (28 slides, all seen): no per-type questions.
+- **The FREE material is exhausted for the registered tests.** Q139 is a belief item about an interpretation (source 003 already flags the breeding-program figures as beliefs), not a measure of the beings' conduct, and is not transcribed.

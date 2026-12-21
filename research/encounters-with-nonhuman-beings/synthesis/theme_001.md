@@ -1,0 +1,30 @@
+# Theme 001 — One experiencer profile across encounter types; the hype sits elsewhere
+
+Sources: 001–008; library context in `context.md`.
+
+## 1. Encounters with "alien" beings are experienced, not only written about
+- In the project's own spontaneous NDE archive, about 30 accounts describe beings or places as alien, grey, star beings or a craft *inside* the experience, and about 19 more report contact or UFO experiences elsewhere in life (006). Rare against the archive's base (~0.5% and ~0.3% of files), but present, and in the same register as other beings: guiding and loving, occasionally distressing.
+- Outside the archive, people who identify as contact experiencers describe contact as mostly **non-physical** — telepathic, OBE-like — rather than as physical abduction; most report it as positive and purpose-giving (003).
+
+## 2. The same people: the "encounter-prone" profile
+- NDErs, compared with interested controls: not more fantasy-prone; more childhood awareness of non-physical beings; more reported childhood trauma and serious illness; more dissociation (001). Ring extends the comparison to UFO experiencers and finds the same profile — an "encounter-prone personality" — with no dysfunctional group (002). UFO reporters as a group are not more pathological, fantasy-prone or hypnotizable than comparison groups (004, Spanos).
+- This is the first independent data on Steiger's two markers (008): a childhood encounter with beings, and a crisis in childhood or early adolescence. Both have measured counterparts. Steiger's numbers do not, because his sample answered a newspaper feature and a questionnaire that described the profile.
+
+## 3. The same fruit: mission and planetary concern
+- After an NDE: values shift toward others, self-acceptance and appreciation of life (001). After UFO contact the shift toward planetary and ecological concern is the largest of the four groups (002); contact experiencers report increased purpose (83%) and ecological concern (80%) (003).
+- In the archive: not belonging on Earth goes with a home elsewhere (adj OR 6.0) and with mission (adj OR 1.6) (007, exploratory). The Star Seed cluster — stranger here, home elsewhere, sent with a task — is in spontaneous accounts that never mention starseeds. This supports the library's reading of the Star Seed profile as the volunteer path seen from inside, without its cosmology (*A Hybrid Model* §3.2; *The Seed and the Sun* §7).
+
+## 4. Constant state, variable form — including the shape of the being
+- The "grey" appears with opposite qualities: a giant grey being conveying overwhelming love; grey-like beings with empty black eyes rising from a cavern (006). Experiencers themselves waver between "angel" and "extraterrestrial" for the same presence (006). What identifies the being is its quality and function, as with the Being of Light (*From Planets to Constellations* §3.3).
+
+## 5. Where the hype is — and how to tell
+1. **Hypnotic recovered memory.** The classic abduction narrative of the 1980s–90s was largely recovered under hypnosis. Measured: recovered-memory abductees show more false recall, and belief alone produces trauma-like physiology (005). This is the produced layer, and Swedenborg's rule on sought contact applies (*HH* §249; context §1). It does not reach non-hypnotic reports (003) or encounters inside NDEs (006).
+2. **Belief items reported as findings.** "Part of an alien breeding program" (41%), "healed by a non-human intelligence" (50%) (003); "mission to spread God's love" endorsed nearly as often by interest-only controls as by NDErs (001). In this milieu a belief item does not separate experiencers from the people around them.
+3. **Promoters' theories.** FREE's "quantum hologram" (003), Ring's "Omega prototype" and evolutionary forecasts (001, 002), Steiger's DNA packets, Golden Age and Earth Changes (008), the starseed genealogies (context §2). None is a result.
+4. **Physical markers without measurement.** Lower body temperature, blood types, extra vertebrae, the lie-detector test (008).
+5. **Recruitment that builds in the overlap.** FREE recruited through NDE and OBE organizations (003); Steiger through the *Enquirer* (008); Ring through his own and IANDS's archives (001). Overlap in such samples is not prevalence.
+
+## 6. What would test it
+- Register and run the `earth_alienation` analysis in a `structured-data-analysis` notebook, with a second-coder check of the field (007).
+- Code the beings in the ~30 alien-form NDE encounters for function (guidance, teaching, telepathy, love) and compare with the Being of Light and other-being profiles (*The Being of Light* §3.4). The prediction: function tracks quality, not shape.
+- Read the full tables of Ring 1992 (002), and Bullard's comparative work on report structure; read Mack 1994/1999 for the experiencers' own aftereffects, keeping his hypnotic method in the produced layer.

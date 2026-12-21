@@ -75,3 +75,9 @@ Sources: 001–008; library context in `context.md`.
 - **H6 Underdetermined: every type has both kinds of rating, but not in the registered proportions.** Even reptilians are rated positive by one in six respondents, while the benevolent-looking types fall below 10% negative.
 - **The text's two propositions stand together on the data.** Form and quality are linked, and the link is not a rule without exceptions. Culture is not separated from correspondence here; the pre-1985 Bullard result is the stronger evidence on that point.
 - **Open: the greys.** In Bullard's blind coding of conduct they are users; in the FREE ratings experiencers call them positive more than twice as often as negative. The two results differ in measure, era and sample. The framework's own criterion is the effect on the one encountered (EU §50), which is closer to the FREE measure. Which measure tracks the being's quality is worth a registered test of its own: coded conduct and the experiencer's rating, taken from the same accounts.
+
+## 12. Mood against what remains (020)
+- **H7 Hit: the mood during an encounter does not tell helpers from users.** Bullard's own codes for pacification, a sense of kindness and rapture occur in 18% of helping cases and 24% of using cases.
+- **H8 Underdetermined, in the predicted direction**: users leave lasting harm in 43% of cases against 23% for helpers, and helpers leave lasting benefit in 23% against 11%.
+- **The greys**: a quarter of the grey users induce calm or kindness, and half of those also leave lasting harm. That is how an experiencer's rating can be favourable where conduct is not.
+- **For the thesis**: the encounter's own quality is not read off how it felt at the time. The text places that quality in the end served (EU §§72–74, 174), and the data are consistent with that.

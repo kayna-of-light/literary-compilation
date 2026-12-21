@@ -45,4 +45,4 @@ Analysis on experiencers with END ∈ {help, use, control}; `mixed` is reported 
 - Everything is self-report, one source per case (same-source caveat).
 
 ## Deviations
-(none)
+**2026-12-21: not run.** The transcribing agent could not obtain the Mack texts: *Abduction* showed "Borrow Unavailable" (print-disabled access only), and the *Passport to the Cosmos* loan was taken by another patron after a few chapters. It returned page references, not passages (`assets/mack_refs/`). No case was coded. The registration stands unchanged for a future run if the texts become available. The FREE Phase 2 aggregates are reported descriptively in store/source_021.md; they contain no breakdown by type of being.

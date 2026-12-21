@@ -40,6 +40,7 @@ The library already separates the **contact literature** (books, channelling, st
 | 18 | Bullard 1989 hypnosis comparison, with Strieber and Hopkins (*UFO* 4/2) | Black Vault scan, read in full | Done | 018 |
 | 19 | Registered test 2: appearance corresponds to quality (FREE per-type ratings) | Registered before data seen | H5 Hit; H6 Underdetermined (transcription by another agent, 2026-12-21) | `synthesis/preregistration_form_corresponds_to_quality.md`, 019 |
 | 20 | Registered test 3: mood during the encounter vs what it leaves (Bullard motif codes vs blind END) | Registered before extraction | H7 Hit; H8 Underdetermined (predicted direction) | `synthesis/preregistration_mood_vs_fruits.md`, 020 |
+| 21 | Registered test 4: replication on Mack 1994/1999; FREE Phase 2 aftereffects | Registered; Mack loans unavailable | Not run (Mack); FREE Phase 2 descriptive only, no per-type data | `synthesis/preregistration_mack_replication.md`, 021 |
 | 17 | Registered test: quality vs form of the beings | Pre-registered; blind masked coding of 314 cases | H1, H2 Underdetermined; H3 Miss; H4 consistent | `synthesis/preregistration_quality_vs_form.md`, 017 |
 
 ## Rules for this project

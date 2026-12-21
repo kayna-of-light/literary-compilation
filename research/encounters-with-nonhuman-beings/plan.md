@@ -37,6 +37,8 @@ The library already separates the **contact literature** (books, channelling, st
 | 14 | Coded functions of the alien-form NDE encounters | Own computation (exploratory) | Done | 013 |
 | 15 | Bullard 1987 vol. 2, key cases (theophany, OBE, psychic abductions, Angelucci) | AFU scan, read | Done; rest of catalogue open | 015 |
 | 16 | Swedenborg, *Earths in the Universe* (1758) | Gutenberg #16044, read in full | Done | 016 |
+| 18 | Bullard 1989 hypnosis comparison, with Strieber and Hopkins (*UFO* 4/2) | Black Vault scan, read in full | Done | 018 |
+| 19 | Registered test 2: appearance corresponds to quality (FREE per-type ratings) | Registered before data seen | Not run: FREE results behind bot walls (Scribd, SlideShare, Medium); data needed | `synthesis/preregistration_form_corresponds_to_quality.md` |
 | 17 | Registered test: quality vs form of the beings | Pre-registered; blind masked coding of 314 cases | H1, H2 Underdetermined; H3 Miss; H4 consistent | `synthesis/preregistration_quality_vs_form.md`, 017 |
 
 ## Rules for this project

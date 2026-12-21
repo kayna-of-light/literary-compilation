@@ -34,3 +34,10 @@
 - Codes rest on Bullard's summaries, not the witnesses' words; corpus A ends in 1985.
 - Masking does not hide the genre; "human" was not masked (registration deviation 4).
 - NDE corpus B: the coder found no alien being in N07 and coded END `unclear` in 11 of 19; H4 rests on 6 accounts.
+
+## Addendum (post hoc, not registered): does recall mode carry the form–quality link?
+Prompted by Bullard 1989 (018): hypnosis concentrates the humanoid type. FORM × END by RECALL, from the same codes (`scripts/quality_vs_form.py` inputs; computed 2026-12-21):
+- Conscious recall only: humanoid use/control 20, help 2; human use/control 9, help 6 (Fisher OR 6.7, p = .042, two-sided). Light/formless help 1.
+- Hypnosis only: humanoid use/control 29, help 2; human use/control 3, help 0.
+- Humanoid share of described beings: conscious 45 of 106; hypnosis 47 of 65.
+- **Reading**: hypnosis raises the share of humanoids, as Bullard found, but the humanoid–user association is the same in conscious recall. Recall mode does not explain the H3 result away. Post hoc; consistency only.

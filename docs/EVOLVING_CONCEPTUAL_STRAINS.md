@@ -101,6 +101,7 @@ For each strain marked "Needs review":
 - [x] 25. [Filter Model as Framework Position](#25-filter-model-as-framework-position) — Correction (Medium) — Four corpus documents present the James/Bergson/Huxley filter/transmission model as the framework's account of the brain–mind relation; the framework holds no such position: the body is the outermost expression of the spiritual state, not a channel — NEW (2026-06-15)
 - [ ] 26. [Paleolithic Geometric Signs: Bounded Inventory Is Not a Decoded Lexicon](#26-paleolithic-geometric-signs-bounded-inventory-is-not-a-decoded-lexicon) — Correction (**Critical**) — Recurrence and distribution establish a bounded, regionally structured mark inventory; they do not recover fixed meanings, syntax, a universal correspondential vocabulary, or a 30,000-year transmission chain — NEW (2026-08-20)
 - [x] 27. [The Unknowing Scribe](#27-the-unknowing-scribe) — Correction (**Critical**) — Sub-instance of #21: the claim that the writers of the Word did not know what they were composing; corrected view: composition in correspondence is the work of people who knew the system — NEW (2026-12-22)
+- [ ] 28. [Swedenborg on a Pedestal](#28-swedenborg-on-a-pedestal) — Correction (High) — His name used where evidence should stand, or his work distrusted wholesale; corrected view: a strong scientific source like any other — NEW (2026-12-22)
 
 ---
 
@@ -1296,6 +1297,7 @@ Use blockquote format at the relevant section:
 | 2026-06-13 | Added strain #23 (Glorification as Unique Divine Process)—**CRITICAL** correction distinct from #2 (biological origin) and #19 (aligned human synthesis). Targets the unique-process error: glorification framed as the Lord’s cosmic operation rather than the maximal instance of regeneration. Integrates Kephalaia “Jesus the Radiant” principle-vs-person distinction and NDE evidence. 2 primary documents annotated. |
 | 2026-06-15 | Added strain #25 (Filter Model as Framework Position)—CORRECTION (Medium). Four AI-generated corpus documents present the filter/transmission model as the framework's own position on brain–mind relation. Framework actual position established in *The Surface That Withholds Nothing* (data/01_Consciousness_Studies/). Annotation applies to: *The Seed and the Sun* (§3.5 + conclusion), *The Neurocentric Limit* (§7), *The Ontological Transition* (§2.3), *The Epistemic Architecture*. Anti-dying-brain arguments remain valid. |
 | 2026-12-22 | Added strain #27 (The Unknowing Scribe)—**CRITICAL** correction. Fourteen documents restated in the text itself; no annotations needed. |
+| 2026-12-22 | Added strain #28 (Swedenborg on a Pedestal)—flag list for passages where his name does the work of evidence. The rule itself is in `CLAUDE.md`. |
 
 ### 22. The Self and the Proprium: From "Gnostic Impulse" to Self-Sourcing
 
@@ -1774,3 +1776,52 @@ Also: one table cell in `04_Early_Christian_History/Theological Forensic Analysi
 #### Not Affected
 
 Statements that the *people*, or later observers of the law, kept forms without understanding them. Statements reporting Swedenborg's own view as his. Modern authors and film-makers who carry correspondences without intending to (`07_Cultural_Pneumatology`).
+
+---
+
+### 28. Swedenborg on a Pedestal
+
+**Evolution Type**: CORRECTION
+**Priority**: High
+**Status**: Open — flagged 2026-12-22, documents not yet corrected
+
+#### The Error
+
+His name is used where evidence should stand, or his writings are treated as uniformly true. The opposite error also occurs: one mistake of his is taken as a reason to distrust the rest, or the key itself.
+
+#### The Corrected Position
+
+He is a brilliant scientist and careful observer who made mistakes. He is quoted, checked where an argument depends on him, and corrected where the data require it, like any other source. The key is function and is tested on the text. The rule, both failure modes and the test are in `CLAUDE.md`, "Swedenborg Is a Scientific Source Like Any Other".
+
+#### Flagged Passages
+
+Found by a pattern search of `data/`, with each passage below read in context. The search does not catch every phrasing, and the documents were not reread in full for this.
+
+**A. What he decodes, used as evidence of who composed a text.** The premise is also wrong on the facts: measured in his published works, he decodes the Magi, the flight to Egypt and the Passion as fully as the parables, and leaves the conception literal (`research/gospel-composers-baseline/store/source_001.md`).
+- [ ] `02_Swedenborgian_Theology/Swedenborg's Key and the Proto-Lukan Hypothesis` — throughout
+- [ ] `02_Swedenborgian_Theology/The Selfhood of the Prophet` — instance 3, "uniform canonicity"
+- [ ] `05_The_Self/Dancing with Fire` — abstract and the "correspondential depth test"
+- [ ] `00_Master_Theses/The Carriers of Living Water` — §§2.4, 3.5
+- [ ] `03_Biblical_Scholarship/No Original Exists` — the depth test
+- [ ] This register, strain #21, "Uniform Canonicity"
+
+What stands without it: the later layers of Luke rest on the Marcionite text and the manuscripts; the unevenness of the Gospels rests on the library's own reading (*The Correspondential Architecture of the Four Gospels*).
+
+**B. His word as proof.**
+- [ ] `04_Early_Christian_History/Theological Forensic Analysis` — *Diary* reports about Paul called "categorical evidence" and a "verdict". They are his reports. The case against Paul's theology has to rest on the letters.
+- [ ] `02_Swedenborgian_Theology/The Cognitive Archaeology of Revelation` — "Swedenborg confirms this", said of what the Priestly redactors believed
+- [ ] `02_Swedenborgian_Theology/The Resonant Cosmos` — his exegesis "confirms and expands" the same claim
+- [ ] `02_Swedenborgian_Theology/The Five That Remain` — "Swedenborg confirms this understanding"; he agrees with it
+
+**C. His system tested with his own values.**
+- [ ] `02_Swedenborgian_Theology/The Semiotic Architecture of Revelation` — his canon tested with his significations
+- [ ] `02_Swedenborgian_Theology/The Semiotics of the Spirit` — the same; Judges 14 is called a "blind" case although he reads Samson himself (*AE* §619)
+
+The remedy is to read the passages by function, as in *Those Who Spoke in Parables* §7.7, or to state that the test shows consistency and not independence.
+
+**D. Standing overstated.**
+- [ ] `02_Swedenborgian_Theology/The Epistemic Architecture of Post-Materialist Inquiry` §3.4.3 — "predicted" the Documentary Hypothesis. He did observe that the name changes from God to Jehovah God at Genesis 2, and read it as a change of state (*AC* §89). He drew no conclusion about sources. Check also the claim that this came a century before the tools existed: Astruc published on the divine names in 1753.
+- [ ] `05_The_Self/The Empty Room and the Self That Filled It` and `05_The_Self/The Protective Garment` — "the one figure in this entire history whose geography the archaeology confirmed"
+- [ ] `00_Framework/The Ancient Word Recovered` §9.4 — "all six predictions are confirmed": check whether the six were fixed before the substrate was extracted, and say so either way
+
+**Not flagged**: *The Critic Transformed* takes his framework as an axiom, but as a declared thought experiment. *The Unhidden Man*, *The Seed and the Sun* and *The Book That Swedenborg Could Not Finish* state his fallibility well and can serve as models.

@@ -1854,6 +1854,11 @@ Recurring defect classes and how to handle them. **This is what makes the job co
 
 Add an entry when a problem looks like it will recur. Update the existing entry rather than adding a near-duplicate.
 
+### Swedenborg's name in place of evidence, or his work distrusted wholesale (author, 2026-12-22)
+
+Agents drift both ways. Search the document for "Swedenborg confirms / proves / establishes", "only where Swedenborg", "verdict", "axiom", and for claims about what he does *not* say. Restate to what
+the evidence shows. Quote him where nothing hangs on it. Rule: `CLAUDE.md`, "Swedenborg Is a Scientific Source Like Any Other". Known cases to pick from: strain #28.
+
 | Pattern | What it looks like | Handling | Seen in |
 |---|---|---|---|
 | Composite, narration and questionnaire wording quoted as experiencers' words (2026-12-20; revised in the follow-up) | Gemini NDE syntheses put quotation marks round Moody's composite summary ("loud ringing or buzzing", "panoramic … playback", "joy, love and peace") — which summarises what his interviewees reported, so the *content* is theirs —, round an info sheet's paraphrase of it (AIPR, Hough 9/92), round researchers' narration of a case (Bush & Greyson's "panic-stricken by the bizarre scenario", "floating at treetop height"), round NDERF questionnaire answer categories ("More consciousness and alertness than normal", "point of no return") and round a medieval vision (Drythelm, Bede *HE* 5.12), all introduced as "accounts describe" | Run every quoted phrase through the local NDERF/IANDS archive (handoff "Quote tracing"), then Moody's djvu, then the papers in the raw list; cite the experiencers' own words for a phenomenon (the archive holds them, across countries) rather than crediting a researcher with the wording of what people report; attribute narration to its authors; replace words that exist nowhere with what a source says on the point. **Never turn a widely reported phenomenon into one author's formulation** — that demotes the observation (the author's correction, 12-20) | *A Phenomenological Framework of the NDE* (12-20); likely the other `01` Gemini syntheses with one-line `Geciteerd werk` lists |

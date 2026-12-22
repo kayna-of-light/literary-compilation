@@ -35,3 +35,16 @@ A summary may group parts for the reader's convenience. An upward order would be
 
 ## Deviations
 (none)
+
+## Result (2026-12-22; `scripts/examination_order_test.py`)
+Agreement: κ 0.94 on the parts, 59 of 59 shared pairs in the same order (second coder a different model, 40 cases).
+
+| Test | Cases with an order | Mean share upward | Up / down / even | Verdict |
+|---|---|---|---|---|
+| O1, body parts only | 36 | 0.49 | 16 / 17 / 3 | **Miss** |
+| O2, with the mind | 50 | 0.53 | 27 / 19 / 4 | Underdetermined |
+
+- The parts of the body are examined in no fixed direction. The rival, head to toe, is not supported either (one-sided p = .46).
+- What misses is the inference named in §1, that the search climbs from the outermost part to the mind. The sources state the order of the body and that the search goes through the whole of it; they do not state a direction, and this result does not bear on them.
+- Bullard's order of examination *types* (reproductive, neurological, behavioural) does not carry over into an order of body parts, and adding the mind gives only a weak lean.
+- Descriptive: the body as a whole is attended to in 72 of the 122 cases, more than any single part; the mind in 36, the head or brain in 30, arms and hands in 24.

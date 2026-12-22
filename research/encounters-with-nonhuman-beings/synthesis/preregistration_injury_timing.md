@@ -21,3 +21,11 @@ Timing does not tell a recovered memory from a constructed one. Both arrive late
 
 ## Deviations
 (none)
+
+## Result (2026-12-22; `scripts/injury_timing_test.py`)
+**No verdict on J1, J2 or J3.** The coders agreed on when harm was noticed (κ 0.89), but not well enough on whether its cause was known from the start (κ 0.38) or on what the cause was (κ 0.53). The figures, for the record: cause known from the start in 15 of 52 cases (29%, 18–42%); first told under hypnosis in 11 of 22; beings, light or craft given as the cause in 22 of 35 cases with hypnosis and 11 of 19 in conscious recall (p = .47). The last two do not point toward hypnosis supplying the cause.
+J4 (check): in 30 of 35 cases with hypnosis the harm was noticed on the body or felt afterwards.
+
+**The fault is in the rule.** A case counted as "known from the start" if that held for any harm, including sensations that existed only inside the experience, such as paralysis. Most of the seven split cases turn on such sensations.
+
+**Exploratory, after the result** (`scripts/injury_recall_and_route_posthoc.py`): of 94 harms found on the body or felt afterwards, 69 (73%) have no cause told at all; in the double-coded cases the two coders give 82% and 85%. By case, no cause is told for any such harm in 10 of 18 conscious and 20 of 30 hypnosis cases; it was first told under hypnosis in 6 of 30. A summary may leave out what the witness knew.

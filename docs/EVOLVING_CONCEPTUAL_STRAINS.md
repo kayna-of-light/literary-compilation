@@ -1729,15 +1729,18 @@ Several documents held that the scribes, prophets and evangelists composed the W
 
 #### The Corrected Position
 
-Composition in correspondence is the work of people who knew the system. **Divine bricolage** is the knowing assembly and re-expression of inherited materials by people who saw what those materials carried and who received influx in a language they understood. Three groups are kept apart:
+Composition in correspondence is the work of people who knew the system. This is claimed for passages and series that carry an ordered sense, not for every hand behind a canonical book. **Divine bricolage** is the knowing assembly and re-expression of inherited materials by people who saw what those materials carried and who received influx in a language they understood. Three groups are kept apart:
 
 - **Writers** knew the correspondences. Their work carries a continuous series.
 - **Readers**, the nation, kept the forms without knowing what they signified. Swedenborg's statements of loss concern them (*Sacred Scripture* §22; *AC* §10252:6).
-- **Rewriters** without the key broke or framed what they received: the Chronicler with Kings, the compiler of the Song, the editors of the Gospel narrative.
+- **Rewriters** without the key broke or framed what they received: the Chronicler with Kings, the compiler of the Song.
+
+**The evangelists are not among the knowers.** The movements around Jesus and James, the Nag Hammadi writers and, in its own way, Qumran show a connection to this way of speaking. Matthew, Mark and Luke make no claim to it, and in places make an image literal or historical (Matt 21:2–7; 22:7; Luke 3:22). They appropriated material from those movements. John's narrator, who explains images (2:21; 7:39), is a partial exception. The movements' own books are uneven too, and were themselves adapted. Baseline and evidence: `research/gospel-composers-baseline/synthesis/theme_001.md`.
 
 #### Key Evidence
 
-- The key opens the parables, composed by people who knew the system, and yields only doctrine on editorial narrative (*Swedenborg's Key and the Proto-Lukan Hypothesis*).
+- Texts that carry the fullest sense announce that they have one (*The Living Library* §3).
+- **Not evidence**: which passages Swedenborg decodes. Measured in his published works, his decoding follows his canon and his Christology (the Magi, the Passion and John 21 are decoded as fully as parables; the conception is not). *Swedenborg's Key and the Proto-Lukan Hypothesis* and strain #21 state the opposite and need correction.
 - Adaptation by those who see only the form breaks correspondential content (*Reversing the Arrow* §2.3).
 - Chronicles retells Kings and loses the series (*Those Who Spoke in Parables* §9).
 - Swedenborg's own report that the man of the Ancient Church "knew but did not perceive" what the representatives involved (*AC* §2897), and his map of where the science was cultivated (*Sacred Scripture* §21).
@@ -1748,7 +1751,6 @@ Composition in correspondence is the work of people who knew the system. **Divin
 #### Documents with Established Correction
 
 - [x] `data/03_Biblical_Scholarship/Those Who Spoke in Parables_ The Books of Kings, the Circle That Wrote Them, and the State They Saw.md` — **PRIMARY**, §§5.4, 9
-- [x] `data/02_Swedenborgian_Theology/Swedenborg's Key and the Proto-Lukan Hypothesis_ How Correspondential Exegesis Reveals Compositional Strata in the Canonical Gospels.md`
 
 #### Documents Restated (2026-12-22)
 

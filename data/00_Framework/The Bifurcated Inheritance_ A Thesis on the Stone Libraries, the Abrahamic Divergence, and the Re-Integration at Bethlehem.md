@@ -723,7 +723,7 @@ The Timna evidence confirms:
 
 Zooarchaeological surveys of Iron Age I sites in the Israelite highlands reveal a striking pattern: pig bones constitute **less than 1%** of faunal assemblages at sites like Mount Ebal, Shiloh, and 'Izbet Sartah.
 
-In contrast, Philistine coastal cities (Ekron, Ashdod) show pig remains at **10-20%** of assemblages. The Philistines even imported European pigs.
+In contrast, Philistine coastal cities (Ekron, Ashdod) show pig remains at **10-20%** of assemblages. Ancient DNA suggests that the Philistines even brought European pigs with them.
 
 This sharp dichotomy was not merely economic; it was **correspondential**:
 

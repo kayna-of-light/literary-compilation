@@ -1,0 +1,123 @@
+{
+ "note": "One reader, 2026-12-22. The reason first told for knowing it was not one's own.",
+ "harmful": {
+  "44": {
+   "sign": "known at once",
+   "does": "nothing told",
+   "follows": "not told"
+  },
+  "128": {
+   "sign": "known at once",
+   "does": "nothing told",
+   "follows": "not told"
+  }
+ },
+ "kind": {
+  "6": {
+   "sign": "known at once"
+  },
+  "19": {
+   "sign": "known at once"
+  },
+  "26": {
+   "sign": "manner"
+  },
+  "29": {
+   "sign": "place"
+  },
+  "31": {
+   "sign": "mismatch"
+  },
+  "36": {
+   "sign": "known at once"
+  },
+  "45": {
+   "sign": "manner"
+  },
+  "51": {
+   "sign": "mismatch"
+  },
+  "56": {
+   "sign": "knowledge"
+  },
+  "79": {
+   "sign": "mismatch"
+  },
+  "122": {
+   "sign": "mismatch"
+  },
+  "123": {
+   "sign": "place"
+  },
+  "134": {
+   "sign": "mismatch"
+  },
+  "147": {
+   "sign": "known at once"
+  },
+  "156": {
+   "sign": "place"
+  },
+  "168": {
+   "sign": "manner"
+  },
+  "174": {
+   "sign": "manner"
+  },
+  "182": {
+   "sign": "known at once"
+  },
+  "186": {
+   "sign": "place"
+  },
+  "192": {
+   "sign": "known at once"
+  },
+  "198": {
+   "sign": "manner"
+  },
+  "200": {
+   "sign": "place"
+  },
+  "207": {
+   "sign": "known at once"
+  }
+ },
+ "unclear": {
+  "55": {
+   "sign": "known at once"
+  },
+  "75": {
+   "sign": "known at once"
+  },
+  "92": {
+   "sign": "known at once"
+  },
+  "95": {
+   "sign": "mismatch"
+  },
+  "109": {
+   "sign": "known at once"
+  },
+  "172": {
+   "sign": "known at once"
+  }
+ },
+ "same_account": {
+  "20": "same account and kind of voice as 19"
+ },
+ "mismatch_found_only_by_mismatch_words": [
+  "51",
+  "79"
+ ],
+ "quotes": {
+  "31": "in stark contrast to the panic I was feeling",
+  "51": "This is so out of character for me",
+  "79": "It's not like me to even get involved",
+  "95": "in a calm tone, where I was anything but calm",
+  "122": "Those thoughts seemed not to be my own",
+  "134": "literally words from God and not my own",
+  "156": "I perceived it as coming from outside my conscience",
+  "128": "they put thoughts of earth into my mind"
+ }
+}

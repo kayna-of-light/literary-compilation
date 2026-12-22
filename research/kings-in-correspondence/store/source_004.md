@@ -34,6 +34,11 @@
 - The periods of vastation, "up to the time when nothing celestial remains", were "represented by the several captivities of the Jews, and by the last or Babylonish captivity" (*AC* §395).
 - "Vastation was represented by the years of captivity; the beginning of a new church by the liberation and the rebuilding of the temple" (*AC* §728:4).
 
+**7. The consummation of the representative church** (*AC* §4333):
+- Swedenborg counts three ends of churches. The third is "when the representative of a church among the posterity of Jacob was destroyed, which took place when the ten tribes were carried away into perpetual captivity and dispersed among the nations; and finally when Jerusalem was destroyed, and the Jews also were dispersed."
+- The first stage is the end of Israel narrated in 2 Kgs 17.
+- "Finally" refers to the destruction after the Lord's coming ("there was then a consummation of the age after the Lord's coming"), not to 586 BCE. Kings narrates the first stage and the Babylonian forerunner of the second (2 Kgs 25), which Swedenborg reads as vastation followed by a new beginning (*AC* §728:4).
+
 ## Why it matters
 
 1. **Swedenborg gives the internal sense of the whole arc of Kings**, not only of single images:

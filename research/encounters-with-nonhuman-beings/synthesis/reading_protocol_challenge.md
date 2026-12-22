@@ -35,3 +35,6 @@ Fewer than ten encounters for C1 or C2, or fewer than ten on either side for C3 
 
 ## Limits known in advance
 One reader, who knows the idea. People who resisted and were freed may be likelier to tell it than those who were not. The baseline does not remove that.
+
+## Addition, 2026-12-22, after reading the first 60 baseline accounts
+They hold 8 encounters or fewer with a harmful being towards whom the person does not act, under the ten the rule asks for. Exactly 60 more are drawn from the same pool with the same generator (`challenge_baseline.py --second`), and no further. All of both draws count. The outcomes of the first draw were known when this was decided.

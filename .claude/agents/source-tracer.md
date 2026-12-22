@@ -43,6 +43,8 @@ Every claim must trace back as far as possible:
    - Find exact section numbers: `Divine Love and Wisdom §§ 83-85`
    - Use standard abbreviations: AC (Arcana Coelestia), HH (Heaven and Hell), DLW (Divine Love and Wisdom), TCR (True Christian Religion)
    - Verify the claim matches the cited passage
+   - Separate what he observed from how he explains it, and flag "Swedenborg confirms …" where his word is the only evidence (`CLAUDE.md`, "Swedenborg Is a Scientific Source Like Any Other")
+   - Never state that he does *not* say something without searching his works
 
 2. **Gemini Deep Research Citations**
    - When Gemini cites internal documents, CHECK if the claim actually originates from an external source

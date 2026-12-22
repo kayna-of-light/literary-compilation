@@ -168,7 +168,7 @@ The "CDE Model" 18 posits that myths evolve along trajectories determined by the
 * **Trajectory B (Selfhood):** Myths evolve towards chaos and power (e.g., *Enuma Elish*, where creation is violence).  
 * **Trajectory A (Influx):** Myths are "purified" by a consciousness open to Divine Influx.
 
-The Jewish scribes of *1 Enoch* were operating on **Trajectory A**. They accessed the "neutral proto-myth" (Persian science) and, guided by influx, "purified" it. They did not invent the data; they "re-consecrated" it. This "unconscious guidance" (or super-conscious inspiration) acted as a selective pressure, forcing the exclusion of polytheistic elements.18
+The Jewish scribes of *1 Enoch* were operating on **Trajectory A**. They accessed the "neutral proto-myth" (Persian science) and, guided by influx, "purified" it. They did not invent the data; they "re-consecrated" it. This was done with understanding: the consistency of the correction, and the ordered use of the solar calendar and the animal series (§§4.1, 4.3), show scribes who knew the language in which they wrote. Their openness to influx acted as a selective pressure towards the exclusion of polytheistic elements.18
 
 ### **5.2 NDEs and the "Divine Human" Validation**
 

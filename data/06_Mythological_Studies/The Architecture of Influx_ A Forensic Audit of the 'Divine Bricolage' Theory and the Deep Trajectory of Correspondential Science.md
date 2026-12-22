@@ -84,7 +84,7 @@ The core of the question under examination concerns "Divine Bricolage." How did 
 
 ### **5.1 The Redactor as Spiritual Engineer**
 
-The research argues that the Redactors (R) were guided by "Influx." They did not view their task as preserving "historical facts" but as assembling a "Mirror of the Divine".4
+The research argues that the Redactors (R) received "Influx" and worked with understanding of what their materials carried. They did not view their task as preserving "historical facts" but as assembling a "Mirror of the Divine".4
 
 **The Bricolage Technique:**
 

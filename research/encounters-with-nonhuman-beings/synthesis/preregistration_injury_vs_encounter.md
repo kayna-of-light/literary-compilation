@@ -41,4 +41,14 @@ The registrant knew the totals of each code, the text of about forty cases, and 
 - A link between injury and disturbed engines shows that the two are reported together. It does not identify a cause, and it does not name an agent.
 
 ## Deviations
-(none)
+- 2026-12-22, after the first run: the segment of case 270, the last in the catalogue, had run on into the book's index. Corrected in `scripts/bullard_cases.py` and all dependent scripts re-run. No verdict changed.
+
+## Result (2026-12-22, re-run after the correction above; `scripts/injury_vs_encounter.py`)
+| Test | Result | Verdict |
+|---|---|---|
+| I1, exposure injury with outer effects | OR 1.07 (0.51–2.24) | Underdetermined |
+| I2, inner aftermath with a deep encounter | OR 1.29 (0.66–2.53) | Underdetermined |
+| I3, double dissociation | D = −0.14 (−1.36 to 1.06) | **Miss** |
+
+Injury is more frequent where there is an examination (39 of 113 against 19 of 138), but the longer reports carry both, and with length controlled the link is not established (OR 1.64, 0.81–3.33, p = .17). The first run had given 2.09, p = .037; that figure came from the faulty segment and is withdrawn. The catalogue shows neither that the injury belongs to the encounter nor that it stands beside it.
+

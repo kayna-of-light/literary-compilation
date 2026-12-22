@@ -58,7 +58,7 @@ def segments(t):
         pos[k] = p
         ids.append(k)
         cur = p + 5
-    end = t.find("NaMe Case", cur)
+    end = re.compile(r"NaMe\s+Case").search(t, cur).start()      # the index follows case 270
     return {k: t[pos[k]: pos[ids[i + 1]] if i + 1 < len(ids) else end] for i, k in enumerate(ids)}
 
 

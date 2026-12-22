@@ -36,4 +36,4 @@ is not included. **Measure**: share of citations followed within 700 characters 
 2. His decoding follows his canon (*Acts* is left out) and his Christology (the conception stays literal, because he needs a physical divine birth). It does
    not follow composition: the appendix John 21 is decoded as fully as any parable.
 3. So his performance cannot show which passages were composed by people who knew. Neither his decoding a passage nor his leaving one is evidence of that.
-   The same holds for his readings of Kings.
+   This concerns his choice of passages. It says nothing against the key, which is tested on a text by what each thing does in it.

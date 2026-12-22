@@ -12,8 +12,10 @@
 
 **For strain #27**: "the writers knew" holds for passages composed in correspondence. It is no description of every hand that wrote a canonical book.
 
-**Consequence for *Those Who Spoke in Parables***: the match in §8 and the comparison in §9 use Swedenborg's readings of Kings. Those readings follow his canon.
-They show that a coherent series can be read in Kings; they do not by themselves prove that Kings was composed as one. The thesis now says so.
+**Consequence for *Those Who Spoke in Parables*** (corrected the same day after the author's objection): none for the key. A first version said that Swedenborg's
+canon-bound choice of passages weakened the Kings thesis. That again used his name as the authority. His science and doctrine colour *where* he looks and what he
+needs from the letter. The key is function, and is tested on the text. Read that way (thesis §7.7; 1 Kgs 3–12 and 2 Kgs 22–25), Kings runs as one sequence, and the
+same chapters in Chronicles do not. What was weak was the thesis's method, which quoted him where it should have read.
 
 **Open: library documents that rest on "Swedenborg's key opens the parables only"**: *Swedenborg's Key* (throughout); *The Selfhood of the Prophet* (instance 3);
 *Dancing with Fire* (the depth test); *Carriers* §§2.4, 3.5; *No Original Exists*; strain #21. Where they rest on the library's own element-by-element reading, that

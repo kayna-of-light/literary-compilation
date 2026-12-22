@@ -63,7 +63,7 @@ Both mainstream scientific materialism and traditional religious orthodoxy filte
 When we apply Swedenborg's correspondential hypothesis to messy empirical data, **the noise vanishes**. Patterns emerge:
 - NDE imagery varies culturally, but functional outcomes converge (constant states, variable forms)
 - Past-life memory cases cluster around violent death (70%+)—the Restorative Incarnation hypothesis organizes this
-- Return reasons discriminate mission from non-mission with 94.6% accuracy
+- Mission returns form a distinct category: when an earthly mission is the reason for return, 94.2% of those accounts also report being commissioned (positive predictive value; sensitivity 39.7%, κ = 0.49)
 
 Things don't fall into place by accident. When a hypothesis from 1758 organizes 21st-century data better than materialist models, that's a signal worth following.
 

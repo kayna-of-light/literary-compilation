@@ -1,0 +1,352 @@
+{
+ "note": "One reader, 2026-12-22. Outcome: what is told next after the act (for harmful beings, after the refusal, command or call on God). For kind beings 'unchanged or worse' means only that it stayed as it was without answering.",
+ "harmful": {
+  "2": {
+   "act": "commands",
+   "next": "gives way"
+  },
+  "3": {
+   "act": "prays",
+   "next": "ends"
+  },
+  "9": {
+   "act": "prays",
+   "next": "rescue"
+  },
+  "15": {
+   "act": "prays",
+   "next": "gives way"
+  },
+  "36": {
+   "act": "prays",
+   "next": "rescue"
+  },
+  "42": {
+   "act": "prays",
+   "next": "unchanged or worse"
+  },
+  "52": {
+   "act": "prays",
+   "next": "rescue"
+  },
+  "72": {
+   "act": "prays",
+   "next": "gives way"
+  },
+  "92": {
+   "act": "refuses",
+   "next": "gives way"
+  },
+  "93": {
+   "act": "prays",
+   "next": "gives way"
+  },
+  "124": {
+   "act": "prays",
+   "next": "ends"
+  },
+  "126": {
+   "act": "prays",
+   "next": "rescue"
+  },
+  "146": {
+   "act": "prays",
+   "next": "rescue"
+  },
+  "154": {
+   "act": "prays",
+   "next": "unchanged or worse"
+  },
+  "170": {
+   "act": "prays",
+   "next": "rescue"
+  },
+  "177": {
+   "act": "prays",
+   "next": "gives way"
+  },
+  "203": {
+   "act": "prays",
+   "next": "ends"
+  },
+  "223": {
+   "act": "prays",
+   "next": "gives way"
+  },
+  "225": {
+   "act": "refuses",
+   "next": "unchanged or worse"
+  }
+ },
+ "harmful_from_baseline": {
+  "B25": {
+   "act": "commands",
+   "next": "gives way"
+  },
+  "B82": {
+   "act": "prays",
+   "next": "gives way"
+  },
+  "B117": {
+   "act": "refuses",
+   "next": "unchanged or worse"
+  }
+ },
+ "kind": {
+  "1": {
+   "act": "asks",
+   "next": "answers"
+  },
+  "11": {
+   "act": "refuses",
+   "next": "ends"
+  },
+  "16": {
+   "act": "asks",
+   "next": "answers"
+  },
+  "17": {
+   "act": "asks",
+   "next": "answers"
+  },
+  "19": {
+   "act": "asks",
+   "next": "answers"
+  },
+  "24": {
+   "act": "asks",
+   "next": "answers"
+  },
+  "26": {
+   "act": "asks",
+   "next": "answers"
+  },
+  "34": {
+   "act": "asks",
+   "next": "answers"
+  },
+  "49": {
+   "act": "asks",
+   "next": "answers"
+  },
+  "53": {
+   "act": "asks",
+   "next": "answers"
+  },
+  "62": {
+   "act": "asks",
+   "next": "unchanged or worse"
+  },
+  "64": {
+   "act": "asks",
+   "next": "answers"
+  },
+  "66": {
+   "act": "refuses",
+   "next": "unchanged or worse"
+  },
+  "70": {
+   "act": "asks",
+   "next": "answers"
+  },
+  "71": {
+   "act": "asks",
+   "next": "answers"
+  },
+  "75": {
+   "act": "asks",
+   "next": "answers"
+  },
+  "76": {
+   "act": "refuses",
+   "next": "unchanged or worse"
+  },
+  "85": {
+   "act": "asks",
+   "next": "answers"
+  },
+  "86": {
+   "act": "asks",
+   "next": "answers"
+  },
+  "89": {
+   "act": "asks",
+   "next": "answers"
+  },
+  "90": {
+   "act": "asks",
+   "next": "answers"
+  },
+  "96": {
+   "act": "asks",
+   "next": "answers"
+  },
+  "100": {
+   "act": "asks",
+   "next": "answers"
+  },
+  "104": {
+   "act": "asks",
+   "next": "answers"
+  },
+  "112": {
+   "act": "asks",
+   "next": "answers"
+  },
+  "113": {
+   "act": "asks",
+   "next": "ends"
+  },
+  "115": {
+   "act": "asks",
+   "next": "answers"
+  },
+  "116": {
+   "act": "asks",
+   "next": "ends"
+  },
+  "118": {
+   "act": "asks, then refuses",
+   "next": "gives way"
+  },
+  "120": {
+   "act": "refuses",
+   "next": "unchanged or worse"
+  },
+  "125": {
+   "act": "asks",
+   "next": "answers"
+  },
+  "142": {
+   "act": "asks",
+   "next": "answers"
+  },
+  "144": {
+   "act": "asks",
+   "next": "answers"
+  },
+  "148": {
+   "act": "asks",
+   "next": "answers"
+  },
+  "160": {
+   "act": "asks",
+   "next": "unchanged or worse"
+  },
+  "161": {
+   "act": "asks",
+   "next": "answers"
+  },
+  "168": {
+   "act": "asks",
+   "next": "answers"
+  },
+  "172": {
+   "act": "asks",
+   "next": "unchanged or worse"
+  },
+  "185": {
+   "act": "refuses",
+   "next": "unchanged or worse"
+  },
+  "190": {
+   "act": "asks",
+   "next": "gives way"
+  },
+  "194": {
+   "act": "asks",
+   "next": "answers"
+  },
+  "202": {
+   "act": "asks",
+   "next": "unchanged or worse"
+  },
+  "209": {
+   "act": "asks",
+   "next": "answers"
+  },
+  "211": {
+   "act": "asks",
+   "next": "answers"
+  },
+  "214": {
+   "act": "asks",
+   "next": "answers"
+  },
+  "215": {
+   "act": "asks",
+   "next": "answers"
+  },
+  "216": {
+   "act": "asks",
+   "next": "answers"
+  },
+  "227": {
+   "act": "asks",
+   "next": "answers"
+  }
+ },
+ "unclear": {
+  "117": "a figure known as Death, refused; what it did is not told",
+  "143": "a woman who asks three times for a denial; refused; then paradise",
+  "147": "two groups; the person wakes on asking",
+  "193": "a tomb keeper, answers",
+  "208": "figure with a syringe, does not answer, goes on"
+ },
+ "false_form": {
+  "64": "says it comes as the person wants to see it",
+  "190": "puts on a familiar voice openly"
+ },
+ "dropped_on_reading": {
+  "51": "no act towards the presence is told",
+  "59": "the command is spoken by others",
+  "67": "no being",
+  "101": "no being present",
+  "196": "no act towards it",
+  "204": "no being present before the prayer"
+ },
+ "baseline_no_act": {
+  "B2": "ends",
+  "B10": "ends",
+  "B11": "rescue",
+  "B26": "ends",
+  "B28": "gives way",
+  "B42": "ends",
+  "B58": "ends",
+  "B62": "gives way",
+  "B65": "ends",
+  "B73": "ends",
+  "B79": "ends",
+  "B88": "rescue",
+  "B90": "ends",
+  "B95": "rescue",
+  "B98": "ends"
+ },
+ "baseline_doubtful": {
+  "B65": "the whole place fades when the person sees and regrets how they lived; counted as giving way in the check"
+ },
+ "baseline_not_counted": {
+  "B14": "another telling of Kiko M 2865, read before",
+  "B66": "another telling of Arnulfo G 8900, read before",
+  "B20": "dark beings present, not hostile",
+  "B37": "spirits that never approach",
+  "B45": "not recognised as harmful at the time",
+  "B49": "figures that turn out to be trees",
+  "B102": "men who send the person back",
+  "B107": "not harmful on a closer look",
+  "B116": "the encounter is withheld",
+  "B120": "no being acts on the person"
+ },
+ "quotes": {
+  "2": "The creatures left suddenly upon the third yell",
+  "15": "The dark entities of evil slink away into the darkness",
+  "42": "the more I cried out God's name, the more they tried to hurt me",
+  "92": "The demon left my side after I mentioned Jesus' name",
+  "93": "Instantly everything around me went scurrying off in every direction",
+  "16": "If you like. Yes.",
+  "64": "I come to you the way you want to see me",
+  "B25": "But this was not my thought! I don't think that way. When I disowned that thought, it materialized outside myself",
+  "B82": "it was like he slipped up somehow",
+  "B65": "this place - Hell - began to fade away"
+ }
+}

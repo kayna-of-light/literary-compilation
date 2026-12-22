@@ -33,4 +33,4 @@ Bullard's eight-episode order and its frequencies (vol. 1, pp. 48–52); in the 
 - Shared structure in reports does not show where the experiences take place.
 
 ## Deviations
-(none)
+- 2026-12-22, after the run: Q4 printed as a hit by the script, but whether a message concerns the person reached only κ 0.41 between coders, below the floor of 0.60 set in §4. Q4 carries no verdict. It is tested again with a simpler code in registration 8.

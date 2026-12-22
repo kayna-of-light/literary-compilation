@@ -22,4 +22,4 @@ Agreement: a code with κ < 0.60 carries no verdict.
 Reception, examination, instruction and discharge also describe a hospital admission. The test separates these records from dreams. It does not separate them from every institution people know, and a reader may hold that memory of such institutions supplies the form.
 
 ## Deviations
-(none)
+- 2026-12-22, before any coding: 60 dreams were drawn, not 90. The 6,000 dreams fetched come from 30 series, and the cap of two per series leaves 60. The cap was kept because it protects the control from a few prolific dreamers.

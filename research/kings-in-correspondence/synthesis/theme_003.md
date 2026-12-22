@@ -30,3 +30,13 @@ Only Swedenborg's own readings of Kings' series are used (store 004; *AE* §§39
 - Swedenborg reads the series as universal (*AC* §4842). He does not say the internal sense of Kings is *about* the writers' time. The correspondence found here is between the state the book represents and the state of the people who wrote it. It is a finding of this research, not a claim he makes.
 - The Isaiah verses are prophetic contemporaries, cited as historical witnesses to Judah's reliance on Egypt. They are not readings of Kings.
 - The Kings Solomon himself is a composite. His grandeur is drawn from the Omride north and the later Judahite state (store 007). That does not weaken the finding: the series was written from the vantage of its end.
+
+---
+
+## Revision 2026-12-22 (the author's correction: writers are not readers)
+
+The record set against the series is the record of the **people**: households, shrines, the court's policy. It shows the state the writers *saw*, not their own state.
+- The figurines "within private dwelling compounds" after the reform are the readers' worship. Swedenborg describes the same mechanism: images once kept in houses "to call to remembrance", worshipped once the knowledge was "blotted out" (*SS* §23).
+- The writers stand on the other side. They found the book of the law (2 Kgs 22), cited the older Word at the dedication (3 Kgdms 8:53a), and knew what the cloud was while the nation saw a cloud (*AC* §10574:14).
+
+The finding is restated in the thesis (*Those Who Spoke in Parables* §8). Kings is the history of the kingdom's end, composed by a circle that could write in correspondence, about and for a people who could no longer read it. The first version's phrase, "the state of the people who wrote it", is withdrawn.

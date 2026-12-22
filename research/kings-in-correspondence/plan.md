@@ -1,5 +1,14 @@
 # Kings Written in Correspondence: research plan
 
+> **Revision 2026-12-22.** After the author's corrections, the thesis was rebuilt as *Those Who Spoke in Parables: The Books of Kings, the Circle That Wrote Them, and the State They Saw* (`data/03_Biblical_Scholarship/`). It replaces *Written at the End*. The governing points:
+> 1. Writers, readers and rewriters are kept apart.
+> 2. Swedenborg's historical placements ("lost in Israel", the Word "dictated") are tested, not assumed. The data support knowing composition.
+> 3. The format of access is *mashal* and *ḥîdâ*, set across the documented international channels.
+> 4. Chronicles is the demonstration of what happens when the key is lost.
+>
+> See synthesis/theme_002 (revised), theme_004, and store/source_008–013.
+
+
 **Started**: 2026-12-22, at the author's request, after *The Solomonic Enigma* (`03`) was retired from the library (PR #119). That document stacked four surveys on Solomon and fitted correspondences onto literal details. The author's judgment: correspondence is not window shopping (standing rule, `docs/audit_ledger.md`, 2026-12-22).
 
 ## The question

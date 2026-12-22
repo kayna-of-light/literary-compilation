@@ -25,7 +25,7 @@ Internal findings, organized by topic. Each claim traces to a `data/` document a
   - *The Scientist and the Seer* (§IV) sets Swedenborg's vertical reading beside the horizontal composite-memory model without merging them.
   - The standing rule of the procedure (§0): Swedenborg was right in his observations but not always in his explanations of the physical world; the library follows science on physical facts.
 - **Divine bricolage** (*The Children of the East* §§2.3, 9.1–9.4): the scribes "did not need to know they were creating a correspondential text"; influx guided their selection of materials "whose natural properties already carried the right correspondences", working through their own political and literary motives. The literal sense "must be what it is": real memories, real geography, because "only real natural forms carry genuine correspondential content" (§9.3). *The Cognitive Archaeology of Revelation* (§1) calls the scribes "unconscious bricoleurs".
-  - **Tension with the author's question 2**: the author asks how the writers were connected to a substrate "for them to learn how to write this". The bricolage model says they did not need to learn it. *The Children of the East* §7.4 says the prophets composed in correspondence "because they received influx", not because they had studied the *Bene Qedem* tradition. The thesis must test which holds for Kings, or how both do.
+  - **Tension with the author's question 2**: the author asks how the writers were connected to a substrate "for them to learn how to write this". The bricolage model of this document says they did not need to learn it. *The Children of the East* §7.4 says the prophets composed in correspondence "because they received influx", not because they had studied the *Bene Qedem* tradition. **Resolved 2026-12-22 (author's correction; §§8–10 below)**: the library's model elsewhere is knowing composition, and the author confirms it. The unknowing-scribe wording is the minority position in the library.
 
 ## 3. When Kings was written: the library's dating
 
@@ -75,6 +75,52 @@ Internal findings, organized by topic. Each claim traces to a `data/` document a
 - The law of the king (Deut 17), read as "truth shall not rule over good, as is done when the natural man rules over the spiritual"; "because Solomon … procured for himself horses from Egypt, … multiplied wives, and heaped up silver and gold, he became an idolater, and after his death the kingdom was divided" (*AE* §654:47).
 - The three houses (*AE* §654:33): the temple for the spiritual, the house of the forest of Lebanon for the rational ("a 'cedar' and thence 'Lebanon' signifies the rational"), the house of Pharaoh's daughter for the natural.
 - The person (experiential): *WE* §3117; *SD* §§2699–2700; *SD* §9 lost. Kept apart from the representative sense.
+
+## 8. The library's model of composition: knowers compose, non-knowers display or literalize (read 2026-12-22, after the author's correction)
+
+- **Strain #12** (`docs/EVOLVING_CONCEPTUAL_STRAINS.md`): Swedenborg's *observational framework* is kept: correspondence, influx, discrete degrees, the ruling love. His *interpretive overlay* (18th-century assumptions) is corrected.
+- **Strain #21**: his perceptions are "forced into the categories of his 18th-century scientific training". Two of the four instances:
+  - "Uniform Canonicity": the Gospel writers as "simpletons" guided by the Spirit.
+  - The "guided simpleton" theory "should have been his warning … The Spirit doesn't guide in patches".
+
+  His frank treatment of the Israelites and of Genesis 1–11 is praised. His placement of events in history is where the forcing operates.
+- ***Swedenborg's Key and the Proto-Lukan Hypothesis*** (`02`, §§1–8):
+  - "The key works on material composed by people who knew the correspondential system. It fails on material composed by editors serving institutional programs."
+  - The parables were "composed in correspondences by people who knew the system"; the Acts editor's narrative does not decode.
+  - The test of the Word "is whether the text carries internal sense at all degrees simultaneously", not canonical inclusion.
+- ***Reversing the Arrow*** (`08`, §§2.3, 6, 10.1):
+  - "People do not invent correspondential architecture … These structures emerge only from traditions that have received or inherited correspondential knowledge."
+  - Re-expression versus adaptation: "Adaptation would break the architecture … This is the diagnostic signature of correspondential literacy."
+  - Literalization is "what happens when correspondential texts pass through communities that do not possess the key".
+- ***A Garden Enclosed*** (`03`, §§2.1–2.2, 3, 6.2, 10.2–10.3):
+  - Swedenborg's criterion for the Word is a book containing "heavenly and Divine things in a series" (*AC* §9942:5). The test is *narration versus display*, and the decisive check is rearrangement.
+  - Three strata:
+    - perception, which composes in a series;
+    - knowledge, "vocabulary without grammar": the catalogues of a compiler who "possessed a genuine correspondential lexicon … whose grammar he could no longer speak";
+    - literary craft, the court poetry and bridges.
+  - "He was a *keeper* of correspondential knowledge, not a *perceiver*."
+- ***The Living Book*** (`00_Framework`, §§1.2, 2.3):
+  - "The moment it is merely copied — form transmitted without interior perception — it begins to literalize."
+  - Composition in correspondence (the Animal Apocalypse) is "the diagnostic signature of correspondential literacy": the author "perceives the spiritual quality … and writes the animal whose function corresponds to that quality."
+- **Consequence for this project**: the library's settled model is *knowing composition*. A text with a continuous series was composed by people with the key. Texts without it come from compilers (display) or adapters (literalization). Swedenborg's "lost in Israel" and "dictated through prophets" belong to the placement layer and must be tested, not used as an answer.
+
+## 9. "The scribes did not need to know": a superseded claim in two library documents
+
+- *The Children of the East* §§2.3, 7.4, 9 ("The scribes did not need to know they were creating correspondential text") and *The Divine Bricolage* (`00_Framework`) §§3.2, 4 ("unconscious bricoleurs"; the scribes "*consciously* thought they were writing a political polemic") take the unknowing-scribe position.
+- *Swedenborg's Key*, *Reversing the Arrow*, *A Garden Enclosed* and *The Living Book* (§8 above) take the knowing-composer position.
+- The author (2026-12-22): "divine bricolage doesn't mean they didn't understand at all … those writing in correspondence knew perfectly well … The only question is in what form and format it was accessible."
+- **For this project**: this is not a tension between two positions. The unknowing-scribe claim is Swedenborg's placement (the "guided simpleton" epicycle), and his own observations, the library's evidence and the Kings/Chronicles comparison overturn it (thesis §5.4). *The Children of the East* and *The Divine Bricolage* should be annotated to point to *Those Who Spoke in Parables* §5.4.
+
+## 10. Writers are not readers (the author's correction, 2026-12-22)
+
+- Swedenborg's statements of loss concern "the Israelitish and Jewish people" and "the worship of that nation" (*SS* §22; *AC* §10252:6). They do not concern the composers (source_008).
+- The archaeology of figurines in private houses records the state of the people: the readers and worshippers, the state the writers *saw*. It is not evidence of what the writers knew.
+- The Arad literacy measures the administration's ability to write. That is not correspondential literacy.
+- Kings itself distinguishes the two groups:
+  - prophets who see (Ahijah, the man of God, Elijah, Elisha, Huldah, Isaiah) set against kings and people;
+  - "the sons of the prophets" at Bethel, Jericho and Gilgal (2 Kgs 2:3, 5; 4:38; 6:1);
+  - Huldah consulted by Hilkiah, Shaphan, Ahikam and Achbor (2 Kgs 22:14).
+- The exilic prophet's hearers complain "Doth he not speak parables?" (Ezek 21:5 Heb. / 20:49 KJV; source_009).
 
 ## 7. Errors noticed in library documents while reading (for the ledger, not this project)
 

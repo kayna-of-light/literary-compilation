@@ -24,8 +24,8 @@ Internal findings, organized by topic. Each claim traces to a `data/` document a
 - **The corpus's position on archaeology versus "true history"** (*A Coherent Framework* §3.3, audited 2026-12-17): the Exodus is a "Providentially Guided Composite", a charter narrative forged from authentic memory fragments, "true" "not because it is a videotape of a single event, but because it perfectly corresponds to the spiritual process of regeneration." Influx acted as the "gravitational core".
   - *The Scientist and the Seer* (§IV) sets Swedenborg's vertical reading beside the horizontal composite-memory model without merging them.
   - The standing rule of the procedure (§0): Swedenborg was right in his observations but not always in his explanations of the physical world; the library follows science on physical facts.
-- **Divine bricolage** (*The Children of the East* §§2.3, 9.1–9.4): the scribes "did not need to know they were creating a correspondential text"; influx guided their selection of materials "whose natural properties already carried the right correspondences", working through their own political and literary motives. The literal sense "must be what it is": real memories, real geography, because "only real natural forms carry genuine correspondential content" (§9.3). *The Cognitive Archaeology of Revelation* (§1) calls the scribes "unconscious bricoleurs".
-  - **Tension with the author's question 2**: the author asks how the writers were connected to a substrate "for them to learn how to write this". The bricolage model of this document says they did not need to learn it. *The Children of the East* §7.4 says the prophets composed in correspondence "because they received influx", not because they had studied the *Bene Qedem* tradition. **Resolved 2026-12-22 (author's correction; §§8–10 below)**: the library's model elsewhere is knowing composition, and the author confirms it. The unknowing-scribe wording is the minority position in the library.
+- **Divine bricolage, as the document stood when read; since corrected (§9)** (*The Children of the East* §§2.3, 9.1–9.4): the scribes "did not need to know they were creating a correspondential text"; influx guided their selection of materials "whose natural properties already carried the right correspondences", working through their own political and literary motives. The literal sense "must be what it is": real memories, real geography, because "only real natural forms carry genuine correspondential content" (§9.3). *The Cognitive Archaeology of Revelation* (§1) calls the scribes "unconscious bricoleurs".
+  - This was first recorded here as a tension with the author's question 2. It is not one: the claim was wrong, and the document has been corrected (§9).
 
 ## 3. When Kings was written: the library's dating
 
@@ -104,12 +104,12 @@ Internal findings, organized by topic. Each claim traces to a `data/` document a
   - Composition in correspondence (the Animal Apocalypse) is "the diagnostic signature of correspondential literacy": the author "perceives the spiritual quality … and writes the animal whose function corresponds to that quality."
 - **Consequence for this project**: the library's settled model is *knowing composition*. A text with a continuous series was composed by people with the key. Texts without it come from compilers (display) or adapters (literalization). Swedenborg's "lost in Israel" and "dictated through prophets" belong to the placement layer and must be tested, not used as an answer.
 
-## 9. "The scribes did not need to know": a superseded claim in two library documents
+## 9. "The scribes did not need to know": a claim corrected across the library (2026-12-22)
 
 - *The Children of the East* §§2.3, 7.4, 9 ("The scribes did not need to know they were creating correspondential text") and *The Divine Bricolage* (`00_Framework`) §§3.2, 4 ("unconscious bricoleurs"; the scribes "*consciously* thought they were writing a political polemic") take the unknowing-scribe position.
 - *Swedenborg's Key*, *Reversing the Arrow*, *A Garden Enclosed* and *The Living Book* (§8 above) take the knowing-composer position.
 - The author (2026-12-22): "divine bricolage doesn't mean they didn't understand at all … those writing in correspondence knew perfectly well … The only question is in what form and format it was accessible."
-- **For this project**: this is not a tension between two positions. The unknowing-scribe claim is Swedenborg's placement (the "guided simpleton" epicycle), and his own observations, the library's evidence and the Kings/Chronicles comparison overturn it (thesis §5.4). *The Children of the East* and *The Divine Bricolage* should be annotated to point to *Those Who Spoke in Parables* §5.4.
+- **For this project**: this is not a tension between two positions. The unknowing-scribe claim is Swedenborg's placement (the "guided simpleton" epicycle), and his own observations, the library's evidence and the Kings/Chronicles comparison overturn it (thesis §5.4). The library documents that carried the claim were rewritten on 2026-12-22 (strain #27 in `docs/EVOLVING_CONCEPTUAL_STRAINS.md` lists them).
 
 ## 10. Writers are not readers (the author's correction, 2026-12-22)
 
@@ -124,4 +124,4 @@ Internal findings, organized by topic. Each claim traces to a `data/` document a
 
 ## 7. Errors noticed in library documents while reading (for the ledger, not this project)
 
-- *The Children of the East* §7.4: "the later prophets speak of a time when 'the word of the LORD was rare'" quotes 1 Sam 3:1, which describes Samuel's youth, not the later prophets.
+- *The Children of the East* §7.4: "the later prophets speak of a time when 'the word of the LORD was rare'" quotes 1 Sam 3:1, which describes Samuel's youth, not the later prophets. **Corrected 2026-12-22.**

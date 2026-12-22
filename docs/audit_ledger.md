@@ -15,6 +15,12 @@ Each nightly run starts as a fresh session with no memory of the last one. This 
 
 > **Standing rule from the author (2026-12-22), binding on every run**: correspondence is **not window shopping**. Never take one detail of a story literally and fit a correspondence to it, never override a meaning Swedenborg gives (120 = remains of faith, *AC* §575) with one that suits the story, never read correspondence into a book that is not in the Word (Chronicles, *AC* §10325), and never turn what a person represents into a diagnosis of the person (representation concerns the thing, not the person: Solomon represented the Lord's kingdom while he set up idolatry, *DP* §245). The internal sense runs through the whole series of a text, inside → outside. Correspondence also reaches the moment of writing: a text written in correspondence says something about when, where and from what substrate its scribes wrote, and the spiritual state they saw corresponds to the physical reality of their time. Checking every citation does not make a document's method sound — read the reasoning, not only the sources. The night of 2026-12-22 failed this on *The Solomonic Enigma*, which the author then retired.
 >
+> **Standing rule from the author (2026-12-22, second), binding on every run**: the writers of the Word **knew** what they were composing. "Every claim that
+> the scribes didn't need to know is sort of proven to be unlogical and invalid in the first place and also not what the data shows." Never write
+> "unconscious *bricoleurs*", "receptive instruments" or "guided without knowing it" into a document, and never set the claim up as one side of a debate.
+> Keep three groups apart: the writers (knew), the readers (the people, who lost it) and rewriters without the key (who broke it). Swedenborg's view that the
+> writers did not understand is his interpretation, not data. Strain #27 lists the documents restated; established in *Those Who Spoke in Parables* §5.4.
+>
 > **Standing rule from the author (2026-12-21, second), binding on every run**: "be careful not to dress everything in 'sleep-paralysis'. This
 > happens a lot, even when the subject doesn't really describe it but describes clear OBEs." Sleep paralysis has a known signature — awareness at sleep
 > onset or on waking, inability to move, usually a sensed presence, pressure or fear (Cheyne, Newby-Clark and Rueffer 1999). Apply the label only to an

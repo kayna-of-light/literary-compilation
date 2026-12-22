@@ -66,4 +66,4 @@ The format of the knowledge has a Hebrew name, *mashal* and *ḥîdâ*. It was t
 
 - Levine's *COS* translation of Deir 'Alla, Shiloh 1987 on the South Arabian inscriptions, and Livingstone's *MMEW* were not read.
 - Römer: most prophetic narratives entered Kings in the Persian period. If so, the knowing circle extends in time.
-- Editorial follow-up: *The Children of the East* §§2.3, 9 and *The Divine Bricolage* §3.2 carry the superseded "did not need to know". They should be annotated, pointing to the thesis *Those Who Spoke in Parables* §5.4.
+- Editorial follow-up: done 2026-12-22. The library documents that carried the unknowing-scribe claim were rewritten; see strain #27.

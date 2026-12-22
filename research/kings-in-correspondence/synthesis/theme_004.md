@@ -15,7 +15,7 @@
 
 **Scholarly corroboration of the omissions** (source_013 §5): Shearing quoting Japhet; Miller and Hayes: Chronicles "omits or recasts any item that might be taken to suggest less than ideal circumstances."
 
-**Result: hit for the library's prediction.** Every departure falls at a hinge. Understanding makes the difference between series and display. This is the strongest single argument against "the writers did not need to know": a rewriter who did not know broke what the writers made.
+**Result: hit for the library's prediction.** Each departure examined falls at a hinge. The selection was made with the hinges in view, and Chronicles departs from Kings in many other places (genealogies, Levites, battles), so this shows that the series cannot be read out of Chronicles, not that Chronicles departs only at the hinges. Understanding makes the difference between series and display. This is the strongest single argument against "the writers did not need to know": a rewriter who did not know broke what the writers made.
 
 **The readers' side**: Ezek 21:5 and Matt 13:10–11 state the asymmetry between those who speak in *mashal* and those who hear it. "When one of the hearers takes the pen, the result is Chronicles."
 

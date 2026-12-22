@@ -24,3 +24,5 @@
 
 ## Why it matters
 - Encounters with beings experienced as alien occur inside NDEs, rarely (about 0.5% of files), and in the same register as the other beings: guiding, loving, or — rarely — distressing. Separate contact experiences recur in the life histories of a further group, and the "alien on Earth" idiom carries Steiger's central feeling.
+
+> **Corrected 2026-12-22.** The thirty were read whole for `synthesis/reading_surroundings_findings.md`. In 24 a being, place or craft called alien (or grey, star being) is inside the experience; 2 are doubtful (Beverly B 2945, Suzanne B 239); 4 do not fit (the anonymous freeway account, Ron A 916, Claudine 8798, Sam K 9347). "About 30" should read "about two dozen".

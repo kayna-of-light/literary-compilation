@@ -20,3 +20,5 @@ Most frequent are not scenery but conditions of the person: speech in the mind 1
 
 ## The first thing to establish
 Within single first-person accounts: do the surroundings change when the person's state changes, and in keeping with it? Everything else in the hypothesis rests on this. It is read, not counted, and it can fail: surroundings that change with no change of state, or against it.
+
+> **Corrected 2026-12-22.** The thirty were read whole for `synthesis/reading_surroundings_findings.md`. In 24 a being, place or craft called alien (or grey, star being) is inside the experience; 2 are doubtful (Beverly B 2945, Suzanne B 239); 4 do not fit (the anonymous freeway account, Ron A 916, Claudine 8798, Sam K 9347). "About 30" should read "about two dozen".

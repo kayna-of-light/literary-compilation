@@ -26,3 +26,5 @@
 
 ## What stands
 - No evidence that alien-form beings carry a *stronger* teaching/telepathy signature than other beings, and none that they carry a weaker one: the intervals are wide (n = 20). They function, as far as these codes can tell, like the other beings met. The claim "same signature as the Being of Light" is withdrawn.
+
+> **Corrected 2026-12-22.** The thirty were read whole for `synthesis/reading_surroundings_findings.md`. In 24 a being, place or craft called alien (or grey, star being) is inside the experience; 2 are doubtful (Beverly B 2945, Suzanne B 239); 4 do not fit (the anonymous freeway account, Ron A 916, Claudine 8798, Sam K 9347). "About 30" should read "about two dozen".

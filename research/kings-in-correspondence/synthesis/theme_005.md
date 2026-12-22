@@ -13,4 +13,4 @@
 
 **Limits**: 14 of 47 chapters; reader knew Swedenborg's readings; officers' list, base measures, Hiram's cities and most numbers not read; Masoretic order.
 
-**Next**: 1 Kgs 13 – 2 Kgs 21 by the same method. A blind reading by someone who does not know his readings would be the stronger test.
+**Status**: sufficient as an independent check where the argument turns. Swedenborg's readings stand for the rest; there is no need to redo them (author, 2026-12-22).

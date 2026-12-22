@@ -22,8 +22,9 @@ Each nightly run starts as a fresh session with no memory of the last one. This 
 > writers did not understand is his interpretation, not data. Strain #27 lists the documents restated; established in *Those Who Spoke in Parables* §5.4.
 > **Limit, also from the author**: this is not said of the evangelists. The movements (Jesus and James, Nag Hammadi, the Essenes) show the connection; Matthew,
 > Mark and Luke appropriate their material. Not every part of the movements' books is in correspondence either. Never use what Swedenborg decodes as evidence of who
-> composed a passage, and never use his name as the authority for a reading: the key is function, tested on the text itself. His divergences come from the science and
-> doctrine of his time and do not weaken the key. Baseline: `research/gospel-composers-baseline/synthesis/theme_001.md`.
+> composed a passage, and treat him as you would any good scientific source: a skilled observer who may be
+> quoted, not an authority whose word settles a question. Check independently where an argument hangs on him, and do not redo his work where it does not (the author:
+> "that's madness too, the other way around"). His divergences come from the science and doctrine of his time and do not weaken the key, which is function. Baseline: `research/gospel-composers-baseline/synthesis/theme_001.md`.
 >
 > **Standing rule from the author (2026-12-21, second), binding on every run**: "be careful not to dress everything in 'sleep-paralysis'. This
 > happens a lot, even when the subject doesn't really describe it but describes clear OBEs." Sleep paralysis has a known signature — awareness at sleep

@@ -356,13 +356,13 @@ When the hagiographic and Pauline-Marcionite editorial layers are removed, what 
 
 The extracted substrate opens not with a creation narrative but with a diagnostic exercise. Jesus's parable of the two trees (Luke 6:43–44) is taken as a structural map of how consciousness organises at every level. Each tree has five limbs, each corresponding to a degree of reception.
 
-The good tree's five limbs are: *consideration* (the lowest, where purified elements first gather), *counsel* (the Pillar of Glory — the axis of ascent), *insight* (the First Man, dwelling in the ship of living waters), *thought* (the Third Ambassador, in the ship of living fire), and *mind* (the Father, in the aeons of light). The text describes the ascent:
+The good tree's five limbs are: *consideration* (the lowest, where purified elements first gather), *counsel* (the Pillar of Glory — the axis of ascent), *teaching* (the First Man, dwelling in the ship of living waters), *thought* (the Third Ambassador, in the ship of living fire), and *mind* (the Father, in the aeons of light). The text describes the ascent:
 
-> They shall be raised up… is counsel; they shall be raised up to insight, which is the First Man who dwells in the ship of the night; from insight they shall rise up to thought, which is the Ambassador who dwells in the ship of the day. And he too, great glorious thought, shall bring them in to mind; which is the Father, the God of truth, the great Mind of all the aeons of glory. (K.20.21–31)
+> They shall be raised up… is counsel; they shall be raised up to teaching, which is the First Man who dwells in the ship of the night; from teaching they shall rise up to thought, which is the Ambassador who dwells in the ship of the day. And he too, great glorious thought, shall bring them in to mind; which is the Father, the God of truth, the great Mind of all the aeons of glory. (K.20.21–31)
 
 This is a complete ascending chain through five discrete degrees. No degree is skipped. Each is identified with an intellectual quality, a cosmic station, and a vessel (ship). The chain is pedagogical — it teaches the student *how consciousness ascends* by showing the architecture it must traverse.
 
-The bad tree has the same five limbs — consideration, counsel, insight, thought, mind — directed toward their opposite: the law of death, transmigration, the furnaces of fire, a lacuna, and "the lump, the last bond." This is opposite sense: the identical structure, operating in the direction of destruction rather than restoration. The chapter concludes: "Blessed is every one who… separates them one from another. He understands that they did not arise out of one another, nor did they come from one another" (K.23.1–5).
+The bad tree has the same five limbs — consideration, counsel, teaching, thought, mind — directed toward their opposite: the law of death, transmigration, the furnaces of fire, a lacuna, and "the lump, the last bond." This is opposite sense: the identical structure, operating in the direction of destruction rather than restoration. The chapter concludes: "Blessed is every one who… separates them one from another. He understands that they did not arise out of one another, nor did they come from one another" (K.23.1–5).
 
 ### 6.2 Three Principles at Five Degrees (Chapter 3)
 
@@ -396,7 +396,7 @@ Chapter 38 is the longest and richest chapter in the Kephalaia. Stripped of its 
 
 Each organ corresponds to a class of being based on functional analogy: the heart (sovereign centre) = mankind; the liver (metabolic processing) = quadrupeds; the lungs (air-breathing flight) = birds; the spleen (filtering the blood-waters) = fish; the kidneys (waste-processing at the lowest level) = reptiles. The correspondences are grounded in the function of the organ, not in arbitrary assignment.
 
-**The five watch-stations.** Five gods are stationed in the cosmic body as its "soul and life," each identified with an intellectual quality and an anatomical region: Mind (the world above), Thought (the seventh firmament), Insight (the middle region), Counsel (authority over the three wheels), and Consideration (the foundation below). This maps identically to the five limbs of the good tree in Chapter 2 — the same five qualities appear here as the soul of the cosmic body.
+**The five watch-stations.** Five gods are stationed in the cosmic body as its "soul and life," each identified with an intellectual quality and an anatomical region: Mind (the world above), Thought (the seventh firmament), Teaching (the middle region), Counsel (authority over the three wheels), and Consideration (the foundation below). This maps identically to the five limbs of the good tree in Chapter 2 — the same five qualities appear here as the soul of the cosmic body.
 
 ### 6.5 The Soul-Body Tissue Correspondence (Chapter 38)
 
@@ -406,11 +406,11 @@ Within the cosmic body teaching, the text presents what may be the most precise 
 |---------------------|--------|
 | Mind | Bone |
 | Thought | Sinew |
-| Insight | Vein |
+| Teaching | Vein |
 | Counsel | Flesh |
 | Consideration | Skin |
 
-> Sin bound the mind in bone; the thought in sinew; the insight in vein; the counsel in flesh; the consideration in skin. (K.95.17–19)
+> Sin bound the mind in bone; the thought in sinew; the teaching in vein; the counsel in flesh; the consideration in skin. (K.95.17–19)
 
 The mapping follows a principle of decreasing density and increasing exposure: bone (the structural core, buried deepest, most rigid) holds mind (the highest quality, most interior, most fundamental); skin (the outermost surface, most exposed) holds consideration (the lowest quality, most in contact with the natural world). The correspondential logic is: interior qualities are bound in interior tissues; exterior qualities in exterior tissues.
 
@@ -428,15 +428,15 @@ Five new qualities replace the five that were imprisoned:
 |-----------------|-------------------|
 | Mind | Love |
 | Thought | Faith |
-| Insight | Perfection |
+| Teaching | Perfection |
 | Counsel | Patience |
 | Consideration | Wisdom |
 
-> He shall place his mind, which is love, in the mind of the new man. Also, the thought, which is faith, he shall place in the thought of the new man. His insight, which is perfection, he shall place in the insight of the new man. His counsel, which is patience, he shall place in his counsel. Also, wisdom, which is his consideration, in the consideration of the new man. (K.96.30–97.4)
+> He shall place his mind, which is love, in the mind of the new man. Also, the thought, which is faith, he shall place in the thought of the new man. His teaching, which is perfection, he shall place in the teaching of the new man. His counsel, which is patience, he shall place in his counsel. Also, wisdom, which is his consideration, in the consideration of the new man. (K.96.30–97.4)
 
 This is a complete regeneration sequence: five dark qualities → five intellectual qualities liberated → five spiritual qualities installed. The "new man" is a structural term — the five-fold architecture rebuilt from love downward.
 
-The chapter then describes the progressive fall — how sin can reclaim the person degree by degree, ascending from consideration (wisdom and understanding clouded) through counsel (patience lost), insight (lust, vanity, and pride — "wanting to walk alone"), thought (faith and truth leave), to mind (love itself disrupted: "all his brethren become hateful before him" and "the Mind, who was in him, shall disperse from him," K.99.3–14). The fall is sequential and irreversible once it reaches the mind.
+The chapter then describes the progressive fall — how sin can reclaim the person degree by degree, ascending from consideration (wisdom and understanding clouded) through counsel (patience lost), teaching (lust, vanity, and pride — "wanting to walk alone"), thought (faith and truth leave), to mind (love itself disrupted: "all his brethren become hateful before him" and "the Mind, who was in him, shall disperse from him," K.99.3–14). The fall is sequential and irreversible once it reaches the mind.
 
 ### 6.7 The Eschatological Degrees (Chapters 39–40)
 
@@ -705,7 +705,7 @@ The substrate speaks for itself. When the editorial frame is lifted, the teachin
 **Primary Sources:**
 
 1. Anklesaria, Behramgore Tehmuras, trans. *Zand-Ākāsīh: Iranian or Greater Bundahišn.* Bombay: Rahnumae Mazdayasnan Sabha, 1956. Cited as GBd by chapter and section; the body as an illustration of the material world at 28.4, the five genera of animals at 13.9–10, Alexander at 33.14.
-2. Gardner, Iain, trans. *The Kephalaia of the Teacher: The Edited Coptic Manichaean Texts in Translation with Commentary.* Nag Hammadi and Manichaean Studies 37. Leiden: Brill, 1995. Cited by page and line of the Coptic as K.; the introduction by page.
+2. Gardner, Iain, trans. *The Kephalaia of the Teacher: The Edited Coptic Manichaean Texts in Translation with Commentary.* Nag Hammadi and Manichaean Studies 37. Leiden: Brill, 1995. Cited by page and line of the Coptic as K.; the introduction by page. The third of the five faculties is given as "teaching" (ⲧⲥⲃⲱ), where Gardner, and the lexicon entries quoted from him, have "insight".
 3. Hoshangji Jamaspji Asa, Martin Haug, and E. W. West, eds. and trans. *The Book of Arda Viraf.* Bombay and London, 1872. Cited as AWN; the Avesta and Zand on cow-skins in gold ink at 1.7.
 4. Linssen, Martijn A. T. *Nag Hammadi Library Complete Transcription.* Thomas Miscellaneous, Part X. 2024. The Coptic of the Apocryphon of John (II,1; IV,1) and of the Zostrianos colophon (VIII,1), quoted in this document's own translation by codex page and line.
 5. Pliny the Elder. *The Natural History.* Translated by John Bostock and H. T. Riley. London: Henry G. Bohn, 1855–1857. Hermippus on Zoroaster at 30.2.

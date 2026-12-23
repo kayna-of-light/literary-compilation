@@ -18,10 +18,10 @@
   - [2.3 Reading a Seven as a Whole](#23-reading-a-seven-as-a-whole)
   - [2.4 The Opposite-Sense Diagnostic](#24-the-opposite-sense-diagnostic)
 - [3. The Four Elements of a Whole](#3-the-four-elements-of-a-whole)
-  - [3.1 Source](#31-source)
-  - [3.2 Unfolding](#32-unfolding)
-  - [3.3 Ultimate](#33-ultimate)
-  - [3.4 Indwelling](#34-indwelling)
+  - [3.1 Source](#31-the-source)
+  - [3.2 Unfolding](#32-the-unfolding)
+  - [3.3 Ultimate](#33-the-ultimate)
+  - [3.4 Indwelling](#34-the-indwelling)
   - [3.5 Why Seven and Not Six or Eight](#35-why-seven-and-not-six-or-eight)
 - [4. The Spatial Witnesses: Seven as the Whole Displayed Simultaneously](#4-the-spatial-witnesses-seven-as-the-whole-displayed-simultaneously)
   - [4.1 The Seven-Branched Menorah](#41-the-seven-branched-menorah)
@@ -31,7 +31,7 @@
   - [4.5 The Seven Horns and Seven Eyes of the Lamb](#45-the-seven-horns-and-seven-eyes-of-the-lamb)
   - [4.6 The Seven-Sealed Scroll](#46-the-seven-sealed-scroll)
 - [5. The Temporal Witnesses: Seven as the Whole Unfolded Through Time](#5-the-temporal-witnesses-seven-as-the-whole-unfolded-through-time)
-  - [5.1 Genesis 1:1–2:3 as a Descent Crowned by Rest](#51-genesis-112-3-as-a-descent-crowned-by-rest)
+  - [5.1 Genesis 1:1–2:3 as a Descent Crowned by Rest](#51-genesis-1123-as-a-descent-crowned-by-rest)
   - [5.2 The Operative and Experiential Arcs of the Kephalaia](#52-the-operative-and-experiential-arcs-of-the-kephalaia)
   - [5.3 The Three Sevens of Revelation at Three Degrees](#53-the-three-sevens-of-revelation-at-three-degrees)
   - [5.4 Sevenfold Ritual Practice: Jericho and Naaman](#54-sevenfold-ritual-practice-jericho-and-naaman)
@@ -388,13 +388,13 @@ First, the thesis has operated within a specific interpretive tradition — the 
 
 Second, the treatment has been selective. The Scriptural corpus contains many sevens that this thesis has not examined in detail: the seven years of plenty and famine in Joseph's dreams, the seven years of Solomon's temple construction, the seven loaves feeding the four thousand, the seven baskets remaining, the seven parables of Matthew 13, the seven woes of Matthew 23, the seven "I am" sayings of John, the seven deacons of Acts 6, the seven gifts of the Spirit in 1 Corinthians 12, the seven beatitudes of the Sermon on the Mount (depending on how counted), and many more. The witnesses examined here have been chosen for their architectural clarity, not their completeness. A full treatment would require independent monographs for each of these further sevens, and it is likely that some of them would display the architecture with greater precision than the thesis has demonstrated and others with less.
 
-Third, the treatment of the *Kephalaia* has been limited. The *Kephalaia* contains many seven-fold and five-fold structures beyond the chapters cited, and its full architecture deserves its own monograph. The present thesis has used the *Kephalaia* as an independent witness to the architecture, but it has not attempted a systematic treatment of the *Kephalaia* as a whole.
+Third, the treatment of the *Kephalaia* has been limited. The *Kephalaia* contains many seven-fold and five-fold structures beyond the chapters cited, and its full architecture deserves its own monograph. The present thesis has used the *Kephalaia* as a witness to the architecture in its full didactic form, but it has not attempted a systematic treatment of the *Kephalaia* as a whole.
 
 Fourth, the relation between the four-element architecture and the broader numerical architecture of the correspondential corpus — particularly the architectures named by three, five, ten, twelve, and forty — has been touched upon only in passing. A full theory of the correspondential numbers would require relating the seven to these others in a unified account, and the present thesis has not attempted that larger task.
 
 Fifth, the treatment has focused on the *display* of the architecture in Scripture and the correspondential corpus, not on the *phenomenology* of the architecture in lived experience. Whether and how the four elements appear in spiritual experience — in prayer, in meditation, in near-death experience, in regeneration — is a question that bears on the adequacy of the architecture as a description of spiritual reality rather than of texts. This would require engagement with empirical and phenomenological literature that lies beyond the scope of the present work. The thesis offers the architecture as a reading key for the correspondential corpus; whether it is also the shape of spiritual experience more broadly is a question for further inquiry.
 
-These limitations notwithstanding, the consistency with which the four-element architecture appears across independent witnesses — canonical Scripture, the correspondential doctrinal tradition, the *Apocryphon of John*, the *Kephalaia*, and the narrative and ritual material of the historical books — supports the conclusion that seven is the correspondential number of a whole in the specific sense that this thesis has attempted to articulate.
+These limitations notwithstanding, the consistency with which the four-element architecture appears across witnesses of different kinds — canonical Scripture, the correspondential doctrinal tradition, the *Apocryphon of John*, the *Kephalaia*, and the narrative and ritual material of the historical books — supports the conclusion that seven is the correspondential number of a whole in the specific sense that this thesis has attempted to articulate.
 
 ---
 

@@ -7,7 +7,7 @@
 > - **#11** [Correspondence as Ontology (Not Invented, But Transmitted)](../02_Swedenborgian_Theology/The%20Epistemic%20Architecture%20of%20Post-Materialist%20Inquiry_%20A%20Methodological%20Thesis%20on%20Hypothesis-Testing%20with%20the%20Swedenborgian%20Framework.md) — This document frames correspondence as "transmitted" through Enoch→Noah→Magi lineage, which is **correct**. Correspondence is ontological law (the Magi did not invent it), but transmission still occurred. The 30,000-year Paleolithic consistency demonstrates fidelity in transmission chains, not independent discovery.
 > - **#18** [Bene Qedem as True Carriers](../04_Early_Christian_History/The%20Bifurcated%20Gnosis_%20The%20Bene%20Qedem,%20the%20Magian%20Institution,%20and%20the%20Isaac-Ishmael%20Dialectic%20in%20the%20Transmission%20of%20the%20Ancient%20Word.md) — Section II.2-II.3 treat Magi as primary custodians; current position distinguishes the *Bene Qedem* as primary carriers, with Magi as later gatekeepers/institutionalizers.
 > 
-> **Summary**: The correction concerns WHO originated (Bene Qedem / deep antiquity, not Magi) vs WHO institutionalized (Magi). Transmission is real; the question is lineage structure.
+> **Summary**: The correction concerns WHO carried the knowledge from deep antiquity (Bene Qedem, not Magi) vs WHO institutionalized it (Magi). Transmission is real; the question is lineage structure.
 > ---
 
 ## **Executive Summary**

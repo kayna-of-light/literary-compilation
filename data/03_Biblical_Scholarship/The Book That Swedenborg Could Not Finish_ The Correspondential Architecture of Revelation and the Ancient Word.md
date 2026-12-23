@@ -290,7 +290,7 @@ The Gospel of Philip identifies the coordinate system of this bilateral plane. "
 | 3 | Black horse: truth commodified | Third night: thickening darkness | Third hunter: truth commodified | Third demon: material | Water (hope) inverted |
 | 4 | Pale horse: life destroyed | Fourth night: total darkness | Fourth hunter: life itself | Fourth demon: grossest | Earth (faith) destroyed |
 
-Five independent traditions — Revelation, Genesis (the four rivers of Eden in their inverse), the Kephalaia substrate, the Apocryphon of John, and the Gospel of Philip — attest a four-fold bilateral architecture of destruction. The correspondential objects at each position are functionally identical across traditions. The four horsemen of Revelation are the Ancient Word's bilateral architecture of understanding's destruction dramatized as apocalyptic cavalry.
+Five texts — Revelation, the Kephalaia substrate, Genesis as its Hebrew compression (the four rivers of Eden in their inverse), the Apocryphon of John, and the Gospel of Philip — attest a four-fold bilateral architecture of destruction. The correspondential objects at each position are functionally identical across them. The four horsemen of Revelation are the Ancient Word's bilateral architecture of understanding's destruction dramatized as apocalyptic cavalry.
 
 ---
 

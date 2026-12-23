@@ -545,7 +545,7 @@ Modern English speakers have no knowledge of Domuztepe, no training in correspon
 - The "bacon culture" of recent decades celebrates excess as identity
 - Nobody hides that pork is about self-indulgence—that IS the appeal
 
-The correspondence Swedenborg articulated—pig = self-love, bodily indulgence, wallowing in natural pleasure—is precisely what modern culture celebrates about pork. The ancient intuition that excluded pigs from sacred space and the modern celebration that makes bacon the icon of indulgence express the same recognition from opposite orientations.
+Swedenborg found that "the life of swine corresponds to avarice", the greed that finds its delight in filth (*AC* §1742). Appetite that delights in itself is precisely what modern culture celebrates about pork. The ancient intuition that excluded pigs from sacred space and the modern celebration that makes bacon the icon of indulgence express the same recognition from opposite orientations.
 
 The Domuztepe person felt: "not this animal, not in sacred space."
 The modern person feels: "THIS animal, for my most indulgent moments."

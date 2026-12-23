@@ -7,7 +7,7 @@
 > - **#11** [Correspondence as Ontology (Not Invented, But Transmitted)](../02_Swedenborgian_Theology/The%20Epistemic%20Architecture%20of%20Post-Materialist%20Inquiry_%20A%20Methodological%20Thesis%20on%20Hypothesis-Testing%20with%20the%20Swedenborgian%20Framework.md) — This document frames the "Science of Correspondences" as Magian archival knowledge that was transmitted/destroyed, which is **largely correct**. Correspondence is ontological law (the Magi did not invent it), but transmission still occurred. The archives contained institutional codification of pre-existing knowledge.
 > - **#18** [Bene Qedem as True Carriers](../04_Early_Christian_History/The%20Bifurcated%20Gnosis_%20The%20Bene%20Qedem,%20the%20Magian%20Institution,%20and%20the%20Isaac-Ishmael%20Dialectic%20in%20the%20Transmission%20of%20the%20Ancient%20Word.md) — Where Magi are treated as possessors/originators, current position distinguishes the *Bene Qedem* as primary carriers with Magi as later institutional codifiers.
 > 
-> **Summary**: The correction concerns WHO originated (Bene Qedem / deep antiquity) vs WHO institutionalized (Magi). The archival destruction WAS epistemologically significant—it destroyed institutional codifications, even if correspondence itself cannot be "destroyed."
+> **Summary**: The correction concerns WHO carried the knowledge from deep antiquity (Bene Qedem) vs WHO institutionalized it (Magi). The archival destruction WAS epistemologically significant—it destroyed institutional codifications, even if correspondence itself cannot be "destroyed."
 > ---
 
 ## **I. Introduction: The Epistemological Fracture and the Targeted Archive**
@@ -19,7 +19,7 @@ The investigation that follows traces the intellectual lineage of this destructi
 
 ## **II. The Magian Episteme: The Structure of the Target**
 
-> **[CORRECTION #18]**: This section frames the "Magian intellectual tradition" as the primary epistemic system of correspondence. Current synthesis distinguishes the *Bene Qedem* ("Children of the East"—Ishmaelites, Midianites, Edomites, Ketureans) as the primary carriers of living correspondential "nature wisdom," with the Magian priesthood functioning as a later institutional layer that codified and (in places) appropriated that prior wisdom into imperial science. The Magi preserved *texts*; the Bene Qedem preserved *perception*.
+> **[CORRECTION #18]**: This section frames the "Magian intellectual tradition" as the primary epistemic system of correspondence. Current synthesis distinguishes the *Bene Qedem* ("Children of the East"—Ishmaelites, Midianites, Edomites, Ketureans) as the primary carriers of living correspondential "nature wisdom," with the Magian priesthood functioning as a later institutional layer that codified and (in places) appropriated that prior wisdom into imperial science. The Magi preserved *texts*; the Bene Qedem preserved the *living knowledge*.
 
 To understand why the *Dāmdād Nask* was a target for both translation and destruction, one must first comprehend the unique epistemological framework it represented. The Magian intellectual tradition was not a monolithic superstition but a highly structured system of knowledge management that categorized reality through the lens of "Universal Correspondence." This system posited a universe that was morally legible, where the physical characteristics of an object were direct signatures of its spiritual allegiance and function.
 

@@ -37,7 +37,7 @@ The report notes that Paul "rejects the interiors of the Word, because they are 
 | **Origin** | Divine Dictation | Self-Derived Intelligence | \[4824\] |
 | **Structure** | Contains Internal Sense (Correspondence) | No Internal Sense; Doctrinal | \[4824\] |
 | **Angelic Perception** | Every letter perceived by celestial angels | Not perceived via correspondence | \[5620\], \[5621\] |
-| **Author's State** | Instrument of the Divine | Seeking Worldly Glory/Merit | \[4561m\] |
+| **Author's State** | Receives from the Divine | Seeking Worldly Glory/Merit | \[4561m\] |
 | **Function** | Connection with Heaven | Protective/Permissive Buffer | \[4824\] |
 
 ## **3\. Inter-Apostolic Conflict: The Spiritual Geopolitics of Peter and Paul**

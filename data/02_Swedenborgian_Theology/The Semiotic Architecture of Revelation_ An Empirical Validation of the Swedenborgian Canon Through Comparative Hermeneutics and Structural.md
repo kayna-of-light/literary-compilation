@@ -24,10 +24,12 @@ To validate the distinction without presupposing Swedenborg’s authority, we em
 
 ### **2.1 The Theory of Vertical Causality vs. Horizontal Metaphor**
 
-Standard literary analysis views biblical symbolism as **horizontal metaphor**—a rhetorical device invented by the author to illustrate a point (e.g., "The Lord is my shepherd"). Swedenborgian hermeneutics posits **vertical causality**—the symbol exists in the text because the spiritual reality *caused* the natural event or object to exist in the narrative, often bypassing the conscious intent of the human writer.
+Standard literary analysis views biblical symbolism as **horizontal metaphor**—a rhetorical device invented by the author to illustrate a point (e.g., "The Lord is my shepherd"). Swedenborgian hermeneutics posits **vertical causality**—the natural object already expresses a spiritual reality, and the symbol stands in the text because of what it expresses. The writer does not invent the relation. He knows it, and composes with it.
 
-* **Immediate Inspiration (The Word):** The writer is an instrument; the specific words, numbers, and names are dictated to form a continuous vessel for the internal sense.  
+* **Immediate Inspiration (The Word):** In Swedenborg's account the words, numbers, and names are dictated, and form a continuous vessel for the internal sense.  
 * **Mediate Inspiration (The Writings):** The writer is illuminated; the text reflects their own intellect, doctrinal understanding, and rhetorical choices (*SE* §6062).
+
+What the tests below can detect is the result: whether a text carries a continuous series or does not. How the series got there is a further question. Swedenborg explains it by dictation to writers who did not understand what they wrote. The evidence favours a different explanation of the same boundary. A series appears where the composers knew the science of correspondences, and it is absent or broken where a writer without it worked (*Reversing the Arrow* §§2.3, 10.1; *Those Who Spoke in Parables* §§5.4, 9). In this report "immediate" and "mediate" name Swedenborg's two classes. They are not used as an account of what the writers knew. The boundary he drew runs between whole books. Within a book, and in the Gospels above all, material of different origin stands side by side, and each passage has to be tested on its own.
 
 ### **2.2 The Historical Doublet Stress Test**
 
@@ -106,7 +108,7 @@ We now apply the **Historical Doublet Stress Test**. If Swedenborg’s exclusion
 * **Samuel (800k / 500k):** As established, these numbers map to the **Spiritual** (8/Combat) and **Celestial** (5/Fullness) degrees. They possess a "spiritual harmonic" essential for the series.  
 * **Chronicles (1.1M / 470k):**  
   * **1,100,000:** The number 11 in Swedenborgian hermeneutics signifies **incompleteness**: "a state not yet full, and yet a receptive state," short of twelve, which signifies "truths and goods in their fullness" (*AE* §194). It represents a state where the truths of faith are not yet conjoined with charity. While 1.1 million might be historically "accurate" (including standing armies), semiotically it introduces "noise" that disrupts the regenerative sequence.  
-  * **470,000:** The number 47 is a prime number with no established correspondence in the Writings. It resolves to 47 x 10,000. Unlike 500 (Fullness), 470 suggests a mere historical tally. The drop from the resonant "500" to the precise but spiritually opaque "470" indicates that the author was recording census data (history) rather than receiving a dictation of spiritual states (revelation).
+  * **470,000:** The number 47 is a prime number with no established correspondence in the Writings. It resolves to 47 x 10,000. Unlike 500 (Fullness), 470 suggests a mere historical tally. The drop from the resonant "500" to the precise but spiritually opaque "470" indicates that the author was recording census data (history) rather than composing a series of spiritual states (revelation).
 
 **Finding:** The numbers in Chronicles exhibit **Historical Particularity** rather than **Correspondential Universality**. They represent data, not spiritual states.
 
@@ -125,7 +127,7 @@ The description of Solomon's Temple provides the most visually striking evidence
 3. **Semiotic Deformity:** If the Temple corresponds to the Human Form, an entrance (Porch) that is four times the height of the "Body" (Temple) represents a monstrous spiritual condition. It signifies a state where the *external appearance* (height/glory) vastly outstrips the *internal reality* (the actual house).  
 4. **The Number 120:** While 120 has significance (remains of faith; *AC* §575), its application here creates a **structural deformity** in the correspondence. The Kings account, by omitting the hyperbolic height, preserves the harmonic proportions necessary to represent the "Grand Man."
 
-**Finding:** The Chronicles account fails the **Structural Isomorphism** test. The inclusion of the 120-cubit height transforms the Temple from a correspondential image of the Divine Human into a historical or rhetorical exaggeration, validating its classification as "Writings" (human impression) rather than "Word" (Divine dictation).
+**Finding:** The Chronicles account fails the **Structural Isomorphism** test. The inclusion of the 120-cubit height transforms the Temple from a correspondential image of the Divine Human into a historical or rhetorical exaggeration, validating its classification as "Writings" (written without the series) rather than "Word" (composed in correspondence).
 
 ## **5\. Analysis II: The Epistolary Divergence (Gospels vs. Epistles)**
 
@@ -208,7 +210,7 @@ The investigation demonstrates that Swedenborg’s canon is not a product of arb
 
 1. **Translatable Perception in "The Word":** Books classified as "The Word" demonstrate a latent, coherent structure where historical details—even the "weird" ones like 42 boys and bears—translate into a consistent theology of regeneration when the correspondence key is applied. The obscurity of the literal text is a feature, not a bug; it forces the mind to the internal sense.  
 2. **Hermeneutic Failure in "The Writings":** When the same keys are applied to Chronicles or the Epistles, the system generates "noise." The 120-cubit porch creates a monstrous spiritual form; the introduction of Satan in Chronicles disrupts the monistic flow of Divine Providence; the "Cloud" in Hebrews dissolves into a crowd rather than the Word.  
-3. **The Definition of Inspiration:** The distinction is not between "True" and "False" or "Divine" and "Human," but between **Immediate Inspiration** (Dictation/The Word) and **Mediate Inspiration** (Illumination/The Writings).
+3. **The Definition of Inspiration:** The distinction is not between "True" and "False" or "Divine" and "Human," but between **Immediate Inspiration** (The Word) and **Mediate Inspiration** (The Writings). What distinguishes them in the texts is the presence of a continuous series, and with it the knowledge of the people who composed one.
 
 The "Writings" (Epistles, Chronicles) are confirmed as essential *doctrinal* supports for the Church—they explain the faith clearly to the rational mind. However, they are structurally incapable of bearing the infinite internal sense. Swedenborg’s exclusion of them is thus an act of **semiotic precision**, preserving the specific function of the "Word" as a conduit of conjunction with the Divine Human, distinct from the "Writings" which serve to instruct the church. The evidence suggests that the "Internal Sense" is an objective property of the specific texts Swedenborg identified, a property that cannot be forced onto the rest of the canon without breaking the code.
 
@@ -231,8 +233,10 @@ The "Writings" (Epistles, Chronicles) are confirmed as essential *doctrinal* sup
 
 11. [The Cognitive Archaeology of Revelation: A Scientific and Hermeneutic Reclassification of Emanuel Swedenborg’s The Word](The%20Cognitive%20Archaeology%20of%20Revelation_%20A%20Scientific%20and%20Hermeneutic%20Reclassification%20of%20Emanuel%20Swedenborg%E2%80%99s%20The%20Word.md). The same canon read as a lost cognitive architecture, with the cloud of Hebrews 12:1 as its test case.
 12. [The Semiotics of the Spirit: An Empirical and Hermeneutic Validation of Swedenborg’s Doctrine of Correspondences Against the Canon of the New Church](The%20Semiotics%20of%20the%20Spirit_%20An%20Empirical%20and%20Hermeneutic%20Validation%20of%20Swedenborg%E2%80%99s%20Doctrine%20of%20Correspondences%20Against%20the%20Canon%20of%20the%20New%20Church.md). The companion stress test, run on Judges 14, Acts 9 and Romans.
+13. [Reversing the Arrow: "Gnosticism" as the Downstream Literalization of Correspondential Composition](../08_Correspondential_Texts/Reversing%20the%20Arrow_%20%27Gnosticism%27%20as%20the%20Downstream%20Literalization%20of%20Correspondential%20Composition.md). Re-expression by those who perceive a form's content, against adaptation that breaks it (§2.3).
+14. [Those Who Spoke in Parables: The Books of Kings, the Circle That Wrote Them, and the State They Saw](../03_Biblical_Scholarship/Those%20Who%20Spoke%20in%20Parables_%20The%20Books%20of%20Kings,%20the%20Circle%20That%20Wrote%20Them,%20and%20the%20State%20They%20Saw.md). Identifies the circle that composed Kings, sets aside the claim that the Word's writers did not know its interior (§5.4), and shows what a rewriting without the key lost (§9).
 
 **Web Sources:**
 
-13. Barnes, Albert. Note on 2 Chronicles 3:4. *Barnes' Notes on the Bible*. Bible Hub, n.d. https://biblehub.com/commentaries/2_chronicles/3-4.htm.
-14. Lacey, Troy. "Contradiction: Who Incited David to Count the Fighting Men of Israel—God or Satan?" Answers in Genesis, March 31, 2015. https://answersingenesis.org/contradictions-in-the-bible/contradiction-who-incited-david-to-count-the-fighting-men-of-israel/.
+15. Barnes, Albert. Note on 2 Chronicles 3:4. *Barnes' Notes on the Bible*. Bible Hub, n.d. https://biblehub.com/commentaries/2_chronicles/3-4.htm.
+16. Lacey, Troy. "Contradiction: Who Incited David to Count the Fighting Men of Israel—God or Satan?" Answers in Genesis, March 31, 2015. https://answersingenesis.org/contradictions-in-the-bible/contradiction-who-incited-david-to-count-the-fighting-men-of-israel/.

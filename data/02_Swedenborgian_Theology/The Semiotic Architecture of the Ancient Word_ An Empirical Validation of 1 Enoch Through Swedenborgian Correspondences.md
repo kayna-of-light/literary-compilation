@@ -8,7 +8,7 @@ Swedenborg explicitly claimed that this Ancient Word was preserved in "Great Tar
 
 For nearly two centuries, this claim remained a matter of faith for the New Church and a curiosity for secular scholars. The "Book of Enoch" was assumed lost to the West, known only through patristic fragments. However, the rediscovery of the Ethiopic *1 Enoch* by James Bruce in 1773, and the subsequent discovery of Aramaic fragments among the Dead Sea Scrolls at Qumran in 1947, provided a material text upon which Swedenborg’s hermeneutic hypotheses could be tested.6
 
-Traditional biblical criticism has largely disqualified *1 Enoch* from the canon based on two primary filters: **Dating** (classifying it as a pseudepigraphal work from the Hellenistic period, c. 300 BC–100 AD) and **Literacy** (viewing its wild imagery as the product of apocalyptic sectarianism rather than divine inspiration). However, Swedenborg’s "Science of Correspondences" offers a different metric for canonization. It ignores the historical date of the penman and focuses on the **Internal Sense**. If a text is truly part of the Ancient Word lineage, it must exhibit **Vertical Causality**—a structural property where every detail (number, animal, color, calendar day) is dictated not by the author’s literary preference, but by the immutable laws of spiritual influx.2
+Traditional biblical criticism has largely disqualified *1 Enoch* from the canon based on two primary filters: **Dating** (classifying it as a pseudepigraphal work from the Hellenistic period, c. 300 BC–100 AD) and **Literacy** (viewing its wild imagery as the product of apocalyptic sectarianism rather than divine inspiration). However, Swedenborg’s "Science of Correspondences" offers a different metric for canonization. It ignores the historical date of the penman and focuses on the **Internal Sense**. If a text is truly part of the Ancient Word lineage, it must exhibit **Vertical Causality**—a structural property where every detail (number, animal, color, calendar day) is governed not by the author’s literary preference, but by the fixed relation of natural forms to spiritual realities, which the author knew and wrote by.2
 
 This research report undertakes a rigorous, unbiased "stress test" of *1 Enoch* by removing the disqualifiers of dating and authorship. We accept the text as a given data set and apply Swedenborg’s correspondential keys directly to its most granular details. The objective is to determine if *1 Enoch* functions as a "Representative" text—a vessel of the Ancient Word’s internal sense—or if it fails the test of spiritual uniformity.
 
@@ -202,11 +202,11 @@ The text categorizes humanity into three distinct animal types:
 
 ### **4.3 The Compilation Result**
 
-Despite being a "compilation" of traditions, the *Animal Apocalypse* exhibits a **Unified Internal Sense**. The redactor who stitched these visions together did not break the semiotic chain. The symbols (Bull $\\to$ Sheep $\\to$ Bull) follow a rigid spiritual logic that transcends the historical or political intent of the human author (who likely supported Judas Maccabeus).
+Despite being a "compilation" of traditions, the *Animal Apocalypse* exhibits a **Unified Internal Sense**. The redactor who stitched these visions together did not break the semiotic chain. The symbols (Bull $\\to$ Sheep $\\to$ Bull) follow a rigid spiritual logic that the political occasion does not explain (the author likely supported Judas Maccabeus). An author who only wanted a victory had no reason to keep it. One who knew what the animals signify did.
 
 * **Comparison to Canon:** Just as the "Redactor" of Genesis preserved the distinct styles of J (Jehovah/Love) and P (Elohim/Truth) because they corresponded to Celestial and Spiritual states 39, the "Redactor" of *1 Enoch* preserved the animal sequence because it corresponded to the Dispensational History of the Church.
 
-**Verdict of the Compilation Test:** *1 Enoch* passes. The "Internal Sense" survives the editing process, suggesting that the underlying visions were derived from a genuine perceptive tradition (the Ancient Word) that imposed its own structure on the text.
+**Verdict of the Compilation Test:** *1 Enoch* passes. The "Internal Sense" survives the editing process, suggesting that the visions were composed and compiled within a living tradition of correspondential knowledge (the Ancient Word), by people who understood its structure and kept it.
 
 ## ---
 

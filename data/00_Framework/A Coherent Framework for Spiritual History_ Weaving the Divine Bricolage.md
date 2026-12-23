@@ -123,13 +123,13 @@ The solution lies in understanding the Exodus as a **"Providentially Guided Comp
 2. **The Memory of Deliverance:** The "parting of the sea" preserves the memory of a recurring natural phenomenon, a "wind setdown," in the shallow lagoons of the eastern Nile Delta (Drews and Han 2010).
 3. **The Memory of Liberation:** The core theme of slavery is grounded in the authentic experience of Canaanite populations under Egyptian imperial rule. The "Merneptah Stele" (c. 1207 BCE) confirms the existence of a people named "Israel" in Canaan (Pritchard 1969), likely a coalition of indigenous Canaanites, former *'Apiru* and settling *Shasu* clans who threw off the Egyptian yoke during the LBA Collapse (Redford 1992; Rainey 2008; *Forging a Foundation* Part I).
 
-The Divine Influx acted as the "gravitational core," drawing these historically separate elements into a single narrative orbit. The resulting story is "true" not because it is a videotape of a single event, but because it perfectly corresponds to the spiritual process of regeneration.
+The theme of liberation was the "gravitational core" that drew these historically separate elements into a single narrative orbit, and scribes who received influx and knew what such memories carry gave them their order. The resulting story is "true" not because it is a videotape of a single event, but because it perfectly corresponds to the spiritual process of regeneration.
 
 * **Egypt** corresponds to memory-knowledge (*scientia*) (*AC* §1462).
 * **Pharaoh**, the "new king over Egypt," corresponds to "separated memory-knowledges which are opposed to the truths of the church" (*AC* §6651).
 * **The Exodus** corresponds to liberation: the "house of servants" is spiritual captivity, and bringing forth out of it is "liberation by Him from hell" (*AC* §8866).
 
-Thus, the scribes were "bricoleurs" of the Divine, assembling the "body" of history from the debris of the past to create a perfect vessel for the "soul" of the Word (*Revelation and Bricolage*).
+Thus, the scribes were knowing "bricoleurs" of the Divine, assembling the "body" of history from the debris of the past to create a vessel for the "soul" of the Word (*Revelation and Bricolage* §4.2; *Those Who Spoke in Parables* §5.4).
 
 ---
 
@@ -388,9 +388,10 @@ The directive for future inquiry is clear. We must abandon the horizontal confli
 **Data Sources:**
 
 71. NDERF (Near Death Experience Research Foundation) and IANDS (International Association for Near-Death Studies) archives. 6,751 unique accounts (NDERF 5,659; IANDS 1,092), each coded field by field with the NDEAnalysisResponse schema. Analyzed in the structured-data-analysis project (projects/nde/structured/).
+72. [Those Who Spoke in Parables: The Books of Kings, the Circle That Wrote Them, and the State They Saw](../03_Biblical_Scholarship/Those%20Who%20Spoke%20in%20Parables_%20The%20Books%20of%20Kings,%20the%20Circle%20That%20Wrote%20Them,%20and%20the%20State%20They%20Saw.md). Identifies the circle that composed Kings, sets aside the claim that the Word's writers did not know its interior (§5.4), and shows what a rewriting without the key lost (§9).
 
 **Web Sources:**
 
-72. Center for A Course in Miracles. "Jesus as the Author of the Course." Question and answer, n.d. https://centerforacourseinmiracles.org/jesus-as-the-author-of-the-course.
-73. English Heritage. "Description of Stonehenge." *English Heritage*, n.d. https://www.english-heritage.org.uk/visit/places/stonehenge/history-and-stories/history/description/.
-74. Nunn, Patrick. "Memories within Myth: The Stories of Oral Societies Are Scientific Records." *Aeon*, 6 April 2023. https://aeon.co/essays/the-stories-of-oral-societies-arent-myths-theyre-records.
+73. Center for A Course in Miracles. "Jesus as the Author of the Course." Question and answer, n.d. https://centerforacourseinmiracles.org/jesus-as-the-author-of-the-course.
+74. English Heritage. "Description of Stonehenge." *English Heritage*, n.d. https://www.english-heritage.org.uk/visit/places/stonehenge/history-and-stories/history/description/.
+75. Nunn, Patrick. "Memories within Myth: The Stories of Oral Societies Are Scientific Records." *Aeon*, 6 April 2023. https://aeon.co/essays/the-stories-of-oral-societies-arent-myths-theyre-records.

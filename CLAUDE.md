@@ -24,6 +24,31 @@ This project operates from a specific epistemological position that agents must 
 
 Swedenborg's theological writings are treated as **hypothesis to be tested**, not dogma to be defended. He proposed a systematic framework (correspondences, influx, regeneration) in 1758—before modern empirical tools existed. Now we have NDE databases, past-life memory research, statistical analysis tools, and historical-critical scholarship. We apply his hypothesis to this data and observe what happens.
 
+### Swedenborg Is a Scientific Source Like Any Other
+
+He was a brilliant scientist and a careful observer who also made mistakes. Treat him exactly as you would treat any other strong source. Agents drift from this in both directions, so check your own text for each.
+
+**The pedestal** — his name does the work that evidence should do:
+- "Swedenborg confirms this", used as proof of what an ancient author meant or what happened in history.
+- Reporting a meaning only where he gives one, or treating his silence as evidence.
+- Treating his writings as uniformly true. His observations are often right. His explanations are often coloured by the science and doctrine of his time: the limbus, the biology of the Incarnation, the 1757 dating, Israel's history taken as literal, one author per Gospel (strain #21).
+- Using what he chose to decode as evidence of who composed a text. His choice follows his canon and his Christology.
+- Testing his system with his own values and calling the result independent.
+- Taking a report from his *Diary* as a verdict on a historical person.
+
+**The over-correction** — finding one mistake and distrusting the rest:
+- Calling a result weak only because he is the one who observed it.
+- Redoing all his work before using any of it.
+- Confusing him with the key. The key is function: what a thing does. His errors do not weaken it, and it is tested on the text or the data.
+
+**The practice**:
+1. Quote him, with work and section, for what he observed. Say when it is his explanation and not his observation.
+2. Where an argument depends on him, check that point independently, on the text or the data. Where nothing depends on it, quote him and move on.
+3. Where the data contradict him, say so plainly and correct it, as you would for Darwin or Wellhausen.
+4. Read what he wrote before saying what he does or does not say.
+
+**The test**: replace his name with that of another good scientist. If the sentence now claims too much, or dismisses too much, rewrite it. Worked example: *Those Who Spoke in Parables* §§7.1–7.7. Known cases still to be corrected: strain #28 in `docs/EVOLVING_CONCEPTUAL_STRAINS.md`.
+
 ### Following Data, Not Ideology
 
 Both mainstream scientific materialism and traditional religious orthodoxy filter data to confirm pre-existing beliefs:
@@ -38,7 +63,7 @@ Both mainstream scientific materialism and traditional religious orthodoxy filte
 When we apply Swedenborg's correspondential hypothesis to messy empirical data, **the noise vanishes**. Patterns emerge:
 - NDE imagery varies culturally, but functional outcomes converge (constant states, variable forms)
 - Past-life memory cases cluster around violent death (70%+)—the Restorative Incarnation hypothesis organizes this
-- Return reasons discriminate mission from non-mission with 94.6% accuracy
+- Mission returns form a distinct category: when an earthly mission is the reason for return, 94.2% of those accounts also report being commissioned (positive predictive value; sensitivity 39.7%, κ = 0.49)
 
 Things don't fall into place by accident. When a hypothesis from 1758 organizes 21st-century data better than materialist models, that's a signal worth following.
 

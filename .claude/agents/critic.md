@@ -133,7 +133,8 @@ For each claim examined, ask:
 - Is the reincarnation evidence as strong as claimed?
 
 ### Swedenborgian Theology
-- Are we treating Swedenborg as infallible?
+- Are we treating Swedenborg as infallible? Does his name stand where evidence should?
+- Are we over-correcting: discounting a result only because he observed it, or confusing his errors with the key? (`CLAUDE.md`, "Swedenborg Is a Scientific Source Like Any Other")
 - Is the correspondence system applied consistently or ad hoc?
 - Are we retrofitting correspondences to fit desired conclusions?
 - How do we handle Swedenborg's claims that haven't aged well?

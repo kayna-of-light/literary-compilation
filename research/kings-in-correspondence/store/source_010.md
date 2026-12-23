@@ -27,8 +27,20 @@
 - **Ehrlich 2018** (*TheTorah.com*, body read): found 1967 under H. J. Franken; red and black ink on plaster from a collapsed wall; destruction level c. 800 BCE; Pethor "has been identified with the Mesopotamian city of Pitru". Alternatives: Ammon (Samaritan Pentateuch at Num 22:5) or Gilead.
 - **The animal lines.** Rendsburg 1992, 151 (page images read): "The context at this point in the inscription is the reversal of natural happenings … 'the *ssʿgr*-bird reproaches the eagle'." Hoftijzer and van der Kooij 1976, 201, as quoted in C. Stavleu's *nešer* entry (*SAHD*, 2026, work in progress): "mention made by means of animal symbols of a disobedience of mortal men to the central goddess (or the gods) and contempt for her (them)". Translators divide the lines differently (Levine; McCarter's reading on Wikipedia).
 - **Animals as signs in the Balaam traditions**: Way 2009, 50, as reported in Noegel, *JANES* 34 (2020): 133 (read).
-- **Names shared with Leviticus 11** (Hebrew checked on Sefaria): *nšr* / *nešer* (11:13), *ḥsd* / *ḥăsîdâ* and *ʾnph* / *ʾănāpâ* (11:19), *ʾrnbn* / *ʾarnebet* (11:6); probably also *rḥmn* / *rāḥām* (11:18).
+- **Names shared with Leviticus 11** (Hebrew checked on Sefaria): *nšr* / *nešer* (11:13), *ʾnph* / *ʾănāpâ* (11:19), *ʾrnbn* / *ʾarnebet* (11:6); probably also *rḥmn* / *rāḥām* (11:18). **Not the stork**: see the facsimile below.
 - **Names shared with Job**: El and Shaddai (Num 24:4); the idiom "take up his *mashal*" (Num 23:7; Job 27:1, 29:1).
 - **Swedenborg on Balaam**: *AC* §§1343, 1992, 2898, 3249, 3762 (read).
 
 **Not read**: Hoftijzer and van der Kooij 1976, Hackett 1980 (archive.org, borrow only), Way 2005 (*UF* 37: 679–93) and 2009, Wearne's Macquarie thesis (figshare, behind a robot check), Lemaire 1985 (Persée PDF, Altcha). Used in *The Children of the East* §3.6.
+
+## The letters themselves (2026-12-23)
+
+G. van der Kooij's facsimile of Combination I, in the colored version reproduced on bible.ca (`…book-of-balaam-museum-divine-seer-of-the-gods-drawing.jpg`, 2756 × 2424 px), was enlarged and read line by line against the published transcription. In the drawing, thick black or red letters stand on plaster; thin strokes outside the plaster are the editors' restorations. This is a check of a transcription on a drawing, not an independent edition.
+
+- **Line 7, end, and line 8, start**: *ky · ssʿgr · ḥr|pt · nšr* — clear.
+- **Line 8**: after *yʿnh* only part of a first letter (*ḥ*) stands on the plaster; *sd* is restored. The "stork" (*ḥ[sd]*) is therefore a restoration. *ʾnph · drr · nšrt* at the end of the line is on plaster.
+- **Line 9**: *ḥṭr · ʾrnbn · ʾk[l]* — on plaster; the first *n* of *ʾrnbn* is damaged.
+- **Line 10**: *štyw · ḥmr · wqbʿn · šmʿw · mwsr · gry · š* — clear. *šmʿw mwsr* has the same two words as Prov 8:33 (*šimʿû mûsār waḥăkāmû*); cf. Prov 4:1, Job 20:3. Division disputed: "the hyenas are listening to instruction" (translation on Wikipedia) or "Heed the admonition" (Levine).
+- **Line 11**: opens *lḥkmn · yqḥk* ("to the wise …") — clear.
+
+The image is copyrighted and is not stored in the repository.

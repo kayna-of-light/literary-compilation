@@ -721,11 +721,9 @@ The Timna evidence confirms:
 
 ### The Pig Taboo as Correspondential Marker
 
-Zooarchaeological surveys of Iron Age I sites in the Israelite highlands reveal a striking pattern: pig bones constitute **less than 1%** of faunal assemblages at sites like Mount Ebal, Shiloh, and 'Izbet Sartah.
+The Iron Age I villages of the Israelite highlands have **no pigs**, while in the Philistine cities pigs make up 10.8% of the livestock at Ashdod and 19.5% at Ekron (Sapir-Hen et al. 2013, 10). The avoidance came with the herding life the settlers had led. Judah kept it through the whole Iron Age and wrote it into the law (Lev 11:7; Deut 14:8).
 
-In contrast, Philistine coastal cities (Ekron, Ashdod) show pig remains at **10-20%** of assemblages. Ancient DNA suggests that the Philistines even brought European pigs with them.
-
-This sharp dichotomy was not merely economic; it was **correspondential**:
+What the herders carried was a reading of the animal, and the reading is **correspondential**:
 
 | Pig Characteristic | Correspondential Reading |
 |--------------------|--------------------------|
@@ -734,7 +732,7 @@ This sharp dichotomy was not merely economic; it was **correspondential**:
 | Scavenger diet | Internalization of death and chaos |
 | Urban association (sties) | Corruption of settled cities |
 
-For the Shasu/Israelites, the pig embodied everything the nomadic-Yahwistic tradition rejected: sedentary corruption, deceptive appearance, and the "sown land" orientation. The pig taboo was not primitive superstition; it was **applied correspondence**—reading the animal's nature to discern its spiritual alignment.
+For the Shasu/Israelites, the pig embodied everything the nomadic-Yahwistic tradition rejected: sedentary corruption, deceptive appearance, and the "sown land" orientation. The pig taboo was **applied correspondence**—reading the animal's nature to discern its spiritual alignment. The people who kept the law still knew the reading: Aristeas (150–54) and Philo (*Special Laws* IV.106–9) explain the hoof as discernment and the cud as inward working, and in the midrash the pig lies down with its hooves stretched out, saying "I am pure" (*Genesis Rabbah* 65:1).
 
 ### Codification: From Tradition to Text
 
@@ -925,7 +923,7 @@ These claims stand on their own evidentiary merit, verifiable independently of a
 | Southern origin of Yahwism | Epigraphic + biblical poetry convergence |
 | Midianite tent shrine at Timna | Archaeological (12th century BCE) |
 | Copper serpent in Midianite context | Archaeological (Timna) |
-| Pig taboo as Israelite marker | Zooarchaeological (<1% vs. 10-20%) |
+| Pig avoidance from the first highland villages to the law of Judah | Zooarchaeological (Sapir-Hen et al. 2013) |
 | *Damdat Nask* classified nature | Pahlavi textual evidence |
 | Magi practiced astronomy | Greco-Roman historical sources |
 
@@ -1091,39 +1089,42 @@ The *Wars of Jehovah* were spiritual conflicts—truth against falsity, good aga
 1. Swedenborg, Emanuel. *Arcana Coelestia*. London: 1749–1756.
 2. Swedenborg, Emanuel. *Divine Love and Wisdom*. Amsterdam: 1763.
 3. Swedenborg, Emanuel. *Heaven and Hell*. London: 1758.
+4. *Letter of Aristeas*. Translated by H. T. Andrews. In *The Apocrypha and Pseudepigrapha of the Old Testament in English*, edited by R. H. Charles, vol. 2. Oxford: Clarendon Press, 1913.
+5. Philo of Alexandria. *The Special Laws*, Book IV. Translated by C. D. Yonge. In *The Works of Philo Judaeus*. London: H. G. Bohn, 1854–1855.
+6. *Genesis Rabbah*. In *The Sefaria Midrash Rabbah*, 2022. https://www.sefaria.org/Bereshit_Rabbah.65.1.
 
 ### Archaeological and Historical Sources
 
-4. Schmidt, Klaus. *Göbekli Tepe: A Stone Age Sanctuary in South-Eastern Anatolia*. Berlin: ex oriente, 2012.
-5. von Petzinger, Genevieve. *The First Signs: Unlocking the Mysteries of the World's Oldest Symbols*. New York: Atria Books, 2016.
-6. Kelly, Lynne. *The Memory Code: The Secrets of Stonehenge, Easter Island and Other Ancient Monuments*. New York: Pegasus Books, 2017.
-7. Nunn, Patrick D., and Nicholas J. Reid. "Aboriginal Memories of Inundation of the Australian Coast Dating from More than 7000 Years Ago." *Australian Geographer* 47, no. 1 (2016): 11–47.
-8. Clark, Ella E. *Indian Legends of the Pacific Northwest*. Berkeley: University of California Press, 1953. "The Origin of Crater Lake" (Klamath).
-9. Boyce, Mary. *A History of Zoroastrianism*. Leiden: Brill, 1975–1991.
-10. Shaked, Shaul. *Dualism in Transformation: Varieties of Religion in Sasanian Iran*. London: SOAS, 1994.
-11. de Jong, Albert. *Traditions of the Magi: Zoroastrianism in Greek and Latin Literature*. Leiden: Brill, 1997.
-12. Redford, Donald B. *Egypt, Canaan, and Israel in Ancient Times*. Princeton: Princeton University Press, 1992.
-13. Finkelstein, Israel, and Neil Asher Silberman. *The Bible Unearthed: Archaeology's New Vision of Ancient Israel*. New York: Free Press, 2001.
-14. Levy, Thomas E., et al. "The Timna Excavations and the Midianite Tent Shrine." *Tel Aviv* 31 (2004): 45–72.
-15. Sapir-Hen, Lidar, et al. "Pig Husbandry in Iron Age Israel and Judah: New Insights Regarding the Origin of the 'Taboo'." *Zeitschrift des Deutschen Palästina-Vereins* 129 (2013): 1–20.
+7. Schmidt, Klaus. *Göbekli Tepe: A Stone Age Sanctuary in South-Eastern Anatolia*. Berlin: ex oriente, 2012.
+8. von Petzinger, Genevieve. *The First Signs: Unlocking the Mysteries of the World's Oldest Symbols*. New York: Atria Books, 2016.
+9. Kelly, Lynne. *The Memory Code: The Secrets of Stonehenge, Easter Island and Other Ancient Monuments*. New York: Pegasus Books, 2017.
+10. Nunn, Patrick D., and Nicholas J. Reid. "Aboriginal Memories of Inundation of the Australian Coast Dating from More than 7000 Years Ago." *Australian Geographer* 47, no. 1 (2016): 11–47.
+11. Clark, Ella E. *Indian Legends of the Pacific Northwest*. Berkeley: University of California Press, 1953. "The Origin of Crater Lake" (Klamath).
+12. Boyce, Mary. *A History of Zoroastrianism*. Leiden: Brill, 1975–1991.
+13. Shaked, Shaul. *Dualism in Transformation: Varieties of Religion in Sasanian Iran*. London: SOAS, 1994.
+14. de Jong, Albert. *Traditions of the Magi: Zoroastrianism in Greek and Latin Literature*. Leiden: Brill, 1997.
+15. Redford, Donald B. *Egypt, Canaan, and Israel in Ancient Times*. Princeton: Princeton University Press, 1992.
+16. Finkelstein, Israel, and Neil Asher Silberman. *The Bible Unearthed: Archaeology's New Vision of Ancient Israel*. New York: Free Press, 2001.
+17. Levy, Thomas E., et al. "The Timna Excavations and the Midianite Tent Shrine." *Tel Aviv* 31 (2004): 45–72.
+18. Sapir-Hen, Lidar, et al. "Pig Husbandry in Iron Age Israel and Judah: New Insights Regarding the Origin of the 'Taboo'." *Zeitschrift des Deutschen Palästina-Vereins* 129 (2013): 1–20.
 
 ### Biblical and Textual Scholarship
 
-16. Wellhausen, Julius. *Prolegomena to the History of Israel*. Berlin: 1878.
-17. Cross, Frank Moore. *Canaanite Myth and Hebrew Epic: Essays in the History of the Religion of Israel*. Cambridge: Harvard University Press, 1973.
-18. Olyan, Saul M., and Mark S. Smith. *Ugarit and the Bible: Proceedings of the International Symposium on Ugarit and the Bible*. Leiden: Brill, 1994.
-19. Hess, Richard S. *Israelite Religions: An Archaeological and Biblical Survey*. Grand Rapids: Baker Academic, 2007.
-20. Gnuse, Robert Karl. "The Emergence of Monotheism in Ancient Israel: A Survey of Recent Scholarship." *Religion* 29 (1999): 315–336.
+19. Wellhausen, Julius. *Prolegomena to the History of Israel*. Berlin: 1878.
+20. Cross, Frank Moore. *Canaanite Myth and Hebrew Epic: Essays in the History of the Religion of Israel*. Cambridge: Harvard University Press, 1973.
+21. Olyan, Saul M., and Mark S. Smith. *Ugarit and the Bible: Proceedings of the International Symposium on Ugarit and the Bible*. Leiden: Brill, 1994.
+22. Hess, Richard S. *Israelite Religions: An Archaeological and Biblical Survey*. Grand Rapids: Baker Academic, 2007.
+23. Gnuse, Robert Karl. "The Emergence of Monotheism in Ancient Israel: A Survey of Recent Scholarship." *Religion* 29 (1999): 315–336.
 
 ### Internal Library Documents
 
-21. [The Epistemic Architecture of Post-Materialist Inquiry: A Methodological Thesis on Hypothesis-Testing with the Swedenborgian Framework](../02_Swedenborgian_Theology/The%20Epistemic%20Architecture%20of%20Post-Materialist%20Inquiry_%20A%20Methodological%20Thesis%20on%20Hypothesis-Testing%20with%20the%20Swedenborgian%20Framework.md)
-22. [The Semiotics of the Spirit: An Empirical and Hermeneutic Validation of Swedenborg's Doctrine of Correspondences Against the Canon of the New Church](../02_Swedenborgian_Theology/The%20Semiotics%20of%20the%20Spirit_%20An%20Empirical%20and%20Hermeneutic%20Validation%20of%20Swedenborg%E2%80%99s%20Doctrine%20of%20Correspondences%20Against%20the%20Canon%20of%20the%20New%20Church.md)
-23. [The Semiotic Architecture of the Ancient Word: An Empirical Validation of 1 Enoch Through Swedenborgian Correspondences](../02_Swedenborgian_Theology/The%20Semiotic%20Architecture%20of%20the%20Ancient%20Word_%20An%20Empirical%20Validation%20of%201%20Enoch%20Through%20Swedenborgian%20Correspondences.md)
-24. [The Architecture of the Ancient Word: A Comparative Analysis of Enochic Literature, Zoroastrian Science, and Swedenborgian Hermeneutics](../06_Mythological_Studies/The%20Architecture%20of%20the%20Ancient%20Word_%20A%20Comparative%20Analysis%20of%20Enochic%20Literature,%20Zoroastrian%20Science,%20and%20Swedenborgian%20Hermeneutics.md)
-25. [The Lithic Archive and the Breath of Life: A Diachronic Re-Evaluation of Prehistoric Semiotics, Cognitive Evolution, and the Doctrine of Correspondences](../06_Mythological_Studies/The%20Lithic%20Archive%20and%20the%20Breath%20of%20Life_%20A%20Diachronic%20Re-Evaluation%20of%20Prehistoric%20Semiotics%2C%20Cognitive%20Evolution%2C%20and%20the%20Doctrine%20of.md)
-26. [The Transmission of the Ancient Word: A Thesis on the Science of Correspondences from Deep Antiquity to Modern Cultural Expression](The%20Transmission%20of%20the%20Ancient%20Word_%20A%20Thesis%20on%20the%20Science%20of%20Correspondences%20from%20Deep%20Antiquity%20to%20Modern%20Cultural%20Expression.md)
+24. [The Epistemic Architecture of Post-Materialist Inquiry: A Methodological Thesis on Hypothesis-Testing with the Swedenborgian Framework](../02_Swedenborgian_Theology/The%20Epistemic%20Architecture%20of%20Post-Materialist%20Inquiry_%20A%20Methodological%20Thesis%20on%20Hypothesis-Testing%20with%20the%20Swedenborgian%20Framework.md)
+25. [The Semiotics of the Spirit: An Empirical and Hermeneutic Validation of Swedenborg's Doctrine of Correspondences Against the Canon of the New Church](../02_Swedenborgian_Theology/The%20Semiotics%20of%20the%20Spirit_%20An%20Empirical%20and%20Hermeneutic%20Validation%20of%20Swedenborg%E2%80%99s%20Doctrine%20of%20Correspondences%20Against%20the%20Canon%20of%20the%20New%20Church.md)
+26. [The Semiotic Architecture of the Ancient Word: An Empirical Validation of 1 Enoch Through Swedenborgian Correspondences](../02_Swedenborgian_Theology/The%20Semiotic%20Architecture%20of%20the%20Ancient%20Word_%20An%20Empirical%20Validation%20of%201%20Enoch%20Through%20Swedenborgian%20Correspondences.md)
+27. [The Architecture of the Ancient Word: A Comparative Analysis of Enochic Literature, Zoroastrian Science, and Swedenborgian Hermeneutics](../06_Mythological_Studies/The%20Architecture%20of%20the%20Ancient%20Word_%20A%20Comparative%20Analysis%20of%20Enochic%20Literature,%20Zoroastrian%20Science,%20and%20Swedenborgian%20Hermeneutics.md)
+28. [The Lithic Archive and the Breath of Life: A Diachronic Re-Evaluation of Prehistoric Semiotics, Cognitive Evolution, and the Doctrine of Correspondences](../06_Mythological_Studies/The%20Lithic%20Archive%20and%20the%20Breath%20of%20Life_%20A%20Diachronic%20Re-Evaluation%20of%20Prehistoric%20Semiotics%2C%20Cognitive%20Evolution%2C%20and%20the%20Doctrine%20of.md)
+29. [The Transmission of the Ancient Word: A Thesis on the Science of Correspondences from Deep Antiquity to Modern Cultural Expression](The%20Transmission%20of%20the%20Ancient%20Word_%20A%20Thesis%20on%20the%20Science%20of%20Correspondences%20from%20Deep%20Antiquity%20to%20Modern%20Cultural%20Expression.md)
 
 ### Web Sources
 
-27. Nunn, Patrick. "Memories within Myth: The Stories of Oral Societies Are Scientific Records." *Aeon*, 6 April 2023. https://aeon.co/essays/the-stories-of-oral-societies-arent-myths-theyre-records.
+30. Nunn, Patrick. "Memories within Myth: The Stories of Oral Societies Are Scientific Records." *Aeon*, 6 April 2023. https://aeon.co/essays/the-stories-of-oral-societies-arent-myths-theyre-records.

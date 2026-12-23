@@ -44,3 +44,20 @@ G. van der Kooij's facsimile of Combination I, in the colored version reproduced
 - **Line 11**: opens *lḥkmn · yqḥk* ("to the wise …") — clear.
 
 The image is copyrighted and is not stored in the repository.
+
+## Where the translators choose, and what the letters favor (2026-12-23)
+
+The first pass compared the drawing with one transcription. This pass compares it with two translations that differ: Levine (*COS* 2.27) and P. Kyle McCarter (*BASOR* 239, 1980: 49–60, as reproduced with the plaster's line numbers on biblicalarchaeologygraves.blogspot.com, 29 Dec. 2014; the article itself not read). The drawing is an editor's record and carries his judgement; the photograph reachable here (2500 px, whole wall) does not resolve these lines.
+
+| Place | Choices | What the drawing shows |
+|---|---|---|
+| l. 1, first word | "book" (*spr*) / "sayings" (McCarter) | Red traces only; undecided |
+| l. 2 | "utterance of El" (*kmšʾ ʾl*, Levine) / "these words" (*kmlyʾ ʾlh*, McCarter) | *ʾl* stands between two divider dots with no *h*: favors El. Of the word before it only *km…ʾ* is there |
+| l. 6 | — | *šdyn · mwʿd*, the Shaddai-gods and the council: clear |
+| ll. 7–8 | one bird *ssʿgr* (Rendsburg, McCarter "swift") / two, "swift and crane" (Levine) | No divider inside *ssʿgr*, while its neighbors have them: favors one bird, which is what the Ebla equation needs |
+| l. 8 | "voice" (*wql*, McCarter) / "nest" (*wqn*, Levine) of vultures | A sign with a raised stroke and no long tail: favors *l*, "voice" |
+| l. 8 | "stork" | *ḥ* partly, *sd* restored |
+| l. 8 | "falcon and owl" (*wṣdh*, Levine) / "distress" (*wṣrh*, transcription on Sefaria) / "NHS-bird and ripped up" (McCarter) | The third letter has the remains of a leg, like the damaged *r* of *nšrt* in the same line: leans to *r*, so no owl. *nḥṣ* is not Hebrew *nēṣ*, "hawk" |
+| ll. 10–11 | "hyenas have listened to instruction. The whelps of the f[ox] laugh at wise men" (McCarter) / "Heed the admonition, adversaries of Sha[gar]" (Levine) | Line 10 ends *gry · š*, and the fragment placed at the start of line 11 opens with *ʿ*: *šʿ[l]*, "fox", not *šgr*. Favors McCarter, if the fragment is placed rightly |
+| l. 11 | *yqḥk* = "laughs" / "shall take you" | Letters clear; both divisions possible |
+

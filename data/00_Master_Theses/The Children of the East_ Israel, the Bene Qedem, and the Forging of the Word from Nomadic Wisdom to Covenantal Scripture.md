@@ -390,17 +390,17 @@ The correspondential framework reads the patriarchal narratives as **theological
 
 ### 6.2 Ishmael and the Eastern Stream: Rational Truth and Nature-Correspondence
 
-Ishmael is Abraham's firstborn, conceived with Hagar through natural means. Genesis describes him as *pere adam* — "a wild donkey of a man" (Genesis 16:12). In Swedenborgian correspondence, the wild donkey (*onager*, *pere*) signifies **Rational Truth**: the intellect operating on natural grounds, free and untamed, critical and independent. The wild donkey roams the steppe, free from domestication — it corresponds to a mind that reads truth from observation rather than receiving it from authority.
+Ishmael is Abraham's firstborn, conceived with Hagar through natural means. Genesis describes him as *pere adam* — "a wild donkey of a man" (Genesis 16:12). Swedenborg reads the wild donkey (*onager*, *pere*) as **rational truth** (*AC* §1949), and Ishmael as the first rational, whose mother is "the affection of memory-knowledges", Hagar the Egyptian (*AC* §§1895, 1964, 2650). This is the reason a person builds up from the senses, from experience and from the sciences (*AC* §2657). The animal shows its quality. In Job, whose home is the East, the wild donkey roams the steppe, scoffs at the tumult of the city and does not hear the shouts of the driver (Job 39:5–8). It corresponds to a mind that reads truth from observation rather than receiving it from authority.
 
-Ishmael's destiny is geographic: he settles in the wilderness of Paran (Genesis 21:21) — the Transjordanian steppe, the heart of Bene Qedem territory. His descendants are the Ishmaelites — caravan traders traversing the desert routes (Genesis 37:25–28), carrying goods and knowledge between Arabia and Egypt. They overlap with the Midianites (Genesis 37:28 uses both terms interchangeably), the Kedarites (Genesis 25:13), and the broader Bene Qedem network.
+Ishmael's destiny is geographic: he settles in the wilderness of Paran (Genesis 21:21), the desert south of Canaan, and his sons camp from Havilah to Shur, near Egypt (Genesis 25:18). His descendants are the Ishmaelites — caravan traders traversing the desert routes (Genesis 37:25–28), carrying goods and knowledge between Arabia and Egypt. They overlap with the Midianites (Genesis 37:28 uses both terms interchangeably), the Kedarites (Genesis 25:13), and the broader Bene Qedem network. Jeremiah names the two in one breath: "march against Kedar, and ravage the Kedemites" (*bene-qedem*, Jer 49:28).
 
-Critically, **Ishmael is not cursed**. God blesses him, promises him a great nation (Genesis 17:20, 21:18), and saves him from death in the wilderness (Genesis 21:17–19). The eastern stream is not rejected — it is **differentiated**. It carries the same Ancient Word but with a different orientation: **reading God through nature** (General Revelation — ascending from creation to Creator) rather than **receiving God through covenant** (Special Revelation — descending from Creator to creation).
+Critically, **Ishmael is not cursed**. God blesses him, promises him a great nation (Genesis 17:20, 21:18), and saves him from death in the wilderness (Genesis 21:17–19). Swedenborg finds in Ishmael and his twelve sons the spiritual church, "especially among the Gentiles": those who do not have the Word, many of whom "from rational light know that there is one God" (*AC* §§3263, 3268). The eastern stream is not rejected — it is **differentiated**. It carries the same Ancient Word but with a different orientation: **reading God through nature** (General Revelation — ascending from creation to Creator) rather than **receiving God through covenant** (Special Revelation — descending from Creator to creation).
 
 The eastern stream's trajectory: Ishmael → Ishmaelites/Bene Qedem → preservation of nature-wisdom and star-lore across the Arabian and Mesopotamian world → eventual appropriation by the Magian priesthood of Persia (c. 550 BCE), where the fluid nomadic tradition was institutionalized, rigidified, and eventually degraded into *mageia* (manipulation of correspondential forces for power).
 
 ### 6.3 Isaac and the Western Stream: Covenantal Revelation and Torah
 
-Isaac is born supernaturally — to a barren woman past childbearing age, in fulfillment of a divine promise. His birth required faith in the promise against all natural probability. He embodies what cannot be achieved naturally, only **received**. In correspondence, Isaac signifies **Spiritual Truth** — truth received from above, through the covenant, not discovered from below through observation.
+Isaac is born supernaturally — to a barren woman past childbearing age, in fulfillment of a divine promise. His birth required faith in the promise against all natural probability. He embodies what cannot be achieved naturally, only **received**. Swedenborg reads him as the Lord's Divine rational (*AC* §2083). Its image in every person is the second rational, which is not gathered from experience but "formed by the Lord through the affections of spiritual truth and good" (*AC* §2657). Ishmael is **reason built from below**. Isaac is **reason formed from above**, through the covenant.
 
 Isaac's destiny is geographic: he remains in Canaan. His descendants through Jacob become the twelve tribes of Israel — the people who receive the Torah at Sinai, build the Temple in Jerusalem, and produce the prophetic literature. The western stream's orientation is **covenantal**: truth is received through divine communication (prophecy, law, scripture) rather than extracted from nature through observation.
 
@@ -408,7 +408,7 @@ The western stream's trajectory: Isaac → Jacob/Israel → Shasu/Yahwistic past
 
 ### 6.4 The "Casting Out" as Epistemological Divergence
 
-The narrative of Hagar and Ishmael's expulsion (Genesis 21:9–21) is painful because it encodes a painful truth: the **epistemological divorce** of Science from Faith, of General from Special Revelation, of nature-reading from covenant-receiving.
+The narrative of Hagar and Ishmael's expulsion (Genesis 21:9–21) is painful because it encodes a painful truth: the **epistemological divorce** of Science from Faith, of General from Special Revelation, of nature-reading from covenant-receiving. Swedenborg gives the ground of it. Rational truth separated from good "looks at everything from truth, and at nothing from good", and "hence it is that Ishmael was driven out" (*AC* §1949). What agrees with the new rational is kept and given life (*AC* §2657).
 
 | Narrative Element | Encoded Meaning |
 |:---|:---|
@@ -416,7 +416,7 @@ The narrative of Hagar and Ishmael's expulsion (Genesis 21:9–21) is painful be
 | Ishmael becomes an archer in Paran | Natural skill and precision in the desert world |
 | God blesses Ishmael with a great nation | The correspondence tradition remains valid and blessed |
 | Isaac inherits the covenant | The faith/revelation tradition becomes the covenantal line |
-| Abraham gives Ishmael bread and water | The eastern stream receives truth (bread) and good (water) but not the covenant |
+| Abraham gives Hagar bread and a bottle of water | The eastern stream goes out with good (bread) and truth (water), as much as it can receive (*AC* §§2674, 2676), but not the covenant |
 
 Both streams carry the same fundamental knowledge — the Science of Correspondences inherited from the Bene Qedem. But they carry it with different emphases:
 

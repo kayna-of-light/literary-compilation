@@ -71,7 +71,7 @@
 - Abraham's emergence from the Bene Qedem matrix (Ur → Harran → Canaan)
 - The two sons as epistemological divergence:
   - Ishmael (*pere adam* = "Wild Ass"): Rational Truth / Nature Science
-  - Isaac: Spiritual Truth / Covenantal Revelation
+  - Isaac: Reason Formed from Above / Covenantal Revelation
 - The "casting out" as theological historiography
 - Geographic destinies: East (Arabia/Persia) vs. West (Canaan/Judea)
 - The same Ancient Word, two containers, two orientations
@@ -553,11 +553,11 @@ Genesis presents Abraham's two significant sons as embodying different destinies
 | Figure | Hebrew Description | Spiritual Correspondence | Epistemological Mode |
 |--------|-------------------|-------------------------|---------------------|
 | **Ishmael** | *pere adam* ("wild donkey of a man") | Rational Truth / Natural Science | Correspondence via observation |
-| **Isaac** | "laughter" (miraculous birth) | Spiritual Truth / Covenantal Faith | Revelation via reception |
+| **Isaac** | "laughter" (miraculous birth) | The Second Rational, Formed from Above / Covenantal Faith | Revelation via reception |
 
 **Ishmael** was Abraham's firstborn through Hagar—born by natural means, representing what can be achieved through human effort and natural wisdom. The "wild donkey" (*pere adam*) in Swedenborgian correspondence signifies **Rational Truth**—the intellect operating on natural grounds, free and untamed, reading correspondence from below (nature → spirit).
 
-**Isaac** was born through Sarah—supernaturally, to a barren woman past childbearing age. He represents what cannot be achieved naturally, only received. His birth required **faith in the promise** against all natural probability. Isaac embodies **Spiritual Truth**—received from above (spirit → human).
+**Isaac** was born through Sarah—supernaturally, to a barren woman past childbearing age. He represents what cannot be achieved naturally, only received. His birth required **faith in the promise** against all natural probability. Swedenborg reads him as the Lord's Divine rational (*Arcana Coelestia* §2083), whose image in every person is the second rational, "formed by the Lord through the affections of spiritual truth and good" (§2657). Isaac embodies **reason formed from above** (spirit → human).
 
 ### The "Casting Out" as Theological Historiography
 

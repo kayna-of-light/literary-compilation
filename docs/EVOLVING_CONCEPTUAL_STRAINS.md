@@ -503,7 +503,7 @@ Correspondence reframed as **ontological law**—a law of nature that the Magi d
 - Göbekli Tepe (9600 BCE), Australian Songlines = evidence of **deep antiquity** of the tradition, not zero-contact parallelism
 - Job as "greatest of the Bene Qedem" reading correspondences in nature = the tradition predates Zoroaster
 
-**Implication**: The "Science of Correspondences" is ontological reality (not Magian invention), but it was nevertheless transmitted through historical chains. The correction is about **who originated** (Bene Qedem, or deeper antiquity) vs **who institutionalized** (Magi), not about whether transmission occurred.
+**Implication**: The "Science of Correspondences" is ontological reality (not Magian invention), but it was nevertheless transmitted through historical chains. The correction is about **who carried** it from deep antiquity (Bene Qedem) vs **who institutionalized** it (Magi), not about whether transmission occurred.
 
 **Documents with reframing**:
 - [x] `data/02_Swedenborgian_Theology/The Epistemic Architecture of Post-Materialist Inquiry...md` (Part III, §3.3)
@@ -523,7 +523,7 @@ Correspondence reframed as **ontological law**—a law of nature that the Magi d
 ```markdown
 > **[REFRAMING #11: Correspondence Ontology]** This section frames correspondence as Magian invention or discovery.
 > Correspondence is ontological law (the Magi did not invent it), but transmission still occurred.
-> The correction concerns WHO originated (Bene Qedem / deep antiquity) vs WHO institutionalized (Magi).
+> The correction concerns WHO carried it from deep antiquity (Bene Qedem) vs WHO institutionalized it (Magi).
 > See "Epistemic Architecture" Part III §3.3 and "Bifurcated Gnosis" §3.
 ```
 
@@ -664,7 +664,7 @@ The Magi in Matthew are the **spiritual descendants of appropriators**, not orig
 - The **Bene Qedem** (nomadic "Children of the East") were the true carriers of correspondence
 - The Magi **institutionalized** this wisdom for imperial power (the "Magian Appropriation")
 - The Bethlehem visit symbolizes the **re-integration of bifurcated wisdom**: Eastern (Star/Science) meets Western (Scripture/Covenant)
-- Magi could *see* the sign (Ishmael's rationality) but needed *Torah* (Isaac's revelation) to locate the reality
+- Magi could *see* the sign (Ishmael's rationality) but needed *Scripture* (Mic 5:2; Isaac's revelation) to locate the reality
 
 **Key insight**: The "actual happening" is the **compositional act** of the evangelist using available cultural materials (bricolage).
 
@@ -833,36 +833,53 @@ Throughout earlier documents, the **Magi** are treated as the originators, inven
 - Attribution of correspondence wisdom to the Persian imperial priesthood
 
 #### Corrected Position
-The **Bene Qedem** ("Children of the East") were the true carriers of correspondence wisdom. The Magi **appropriated and institutionalized** this wisdom for imperial power:
+The **Bene Qedem** ("Children of the East") were the primary carriers of the living knowledge of correspondences. The Magi **appropriated and institutionalized** this wisdom for imperial power.
 
-**The True Transmission Chain**:
+**Perception and knowledge are two different things.** Direct perception belonged to the Most Ancient Church. What it had perceived was collected into doctrine, and the Ancient Church after it held that doctrine as living knowledge. The man of that church "knew but did not perceive what the representatives and significatives involved" (*AC* §2897). The Bene Qedem inherit the knowledge, not the perception. This is the same order as in strain #5, where the Ancient Church comes after the Fall.
+
+**The Transmission Chain**:
 ```
-Ancient Church (intuitive perception)
+Most Ancient Church (direct perception)
+    ↓ perception fades
+"Enoch" (what had been perceived is collected into doctrine)
     ↓
-"Enoch" (codification into doctrine)
-    ↓
-Bene Qedem (nomadic preservation via nature observation)
+Ancient Church (living knowledge: known, no longer perceived)
+    ↓ turned into idolatry and magic in one land after another
+Bene Qedem (the knowledge kept longest, in Syria and the steppe,
+            through the naming and observing of nature)
     ↓ [BIFURCATION]
     ├─→ EAST: Magi (appropriation → imperial science → *Mageia*)
     └─→ WEST: Isaac/Israel (covenantal revelation → Torah/Prophecy)
 ```
 
+| Step | Source |
+|------|--------|
+| Most Ancient Church | *AC* §920: "in each object of sense they perceived something Divine and heavenly" |
+| "Enoch" | *AC* §§519, 521: he "reduced to doctrine what in the Most Ancient Church had been a matter of perception"; *Sacred Scripture* §21 |
+| Ancient Church | *AC* §§920, 2897; cultivated in Canaan, Egypt, Assyria, Chaldea, Syria, Arabia, Tyre, Sidon and Nineveh (*Sacred Scripture* §21) |
+| Loss | *AC* §1241; *Sacred Scripture* §§22–23 |
+| Bene Qedem | *AC* §3249: "in Syria were the last remains of the Ancient Church"; the knowledge remained "among many eastern nations even until the Coming of the Lord" (*Sacred Scripture* §23). Outside Swedenborg: 1 Kgs 4:30–33; Job 12:7–8; the lists of Ebla (c. 2400 BCE); the book of Balaam at Deir 'Alla (c. 800 BCE) |
+
+The steps before the Bene Qedem are Swedenborg's account. From the Bene Qedem on, the chain also rests on the Hebrew Bible and on archaeology (*The Children of the East* §3).
+
 **Who Were the Bene Qedem?**
 | Aspect | Description |
 |--------|-------------|
-| Identity | Ishmaelites, Midianites, Edomites, Ketureans—Abrahamic offshoots "sent East" |
-| Geography | Syro-Arabian desert, Transjordanian plateau into deep Arabia |
-| Method | *Listenwissenschaft* ("science of lists")—taxonomic wisdom via nature observation |
-| Exemplar | **Job**—"greatest of all the Bene Qedem" (Job 1:3)—book contains zero Torah/Temple references; relies entirely on creation-revelation |
-| Connection | Linked to **Shasu** nomads of Yahweh; proto-Israelite bridge |
+| Identity | The peoples of the eastern steppe: Ishmaelites; Midianites and the other sons of Keturah, sent "eastward, to the land of the East" (Gen 25:6); Edomites; the Arameans of Jacob's kin (Gen 29:1) |
+| Geography | From Aram in northern Syria (Gen 29:1; Num 23:7) through the Syro-Arabian desert and the Transjordanian plateau into Arabia |
+| Method | *Listenwissenschaft* ("science of lists")—taxonomic wisdom via nature observation (1 Kgs 4:33) |
+| Exemplars | **Job**—"greatest of all the Bene Qedem" (Job 1:3)—whose book never refers to the Torah of Moses or the Temple, and in which God answers out of creation (Job 38–41). **Balaam**—the seer "from the mountains of the east" (Num 23:7)—who tells the state of the world through its animals |
+| Connection | Shared country and way of life with the **Shasu**, in whose land Egyptian lists place the name of Yahweh (c. 1390 and c. 1279 BCE); proto-Israelite bridge |
 
 **What Was the "Magian Appropriation"?**
 
-The Magi (*Magu*) began as a Median tribe (c. 550 BCE), then became hereditary imperial priests:
+The Magi (*Magu*) first appear as one of the tribes of the Medes (Herodotus 1.101). Under the Achaemenids, from c. 550 BCE, they were the hereditary priests of the empire:
 - **Stripped** the fluid nature-wisdom of its nomadic humility
-- **Rigidified** it into "imperial science" (*Damdat Nask* taxonomies)
+- **Rigidified** it into "imperial science" (the taxonomies of the *Dāmdād Nask*)
 - **Perverted** correspondence from *elevation* (seeing sun → thinking Divine Love) to *manipulation* (invoking sun to control outcomes)
-- This degradation is the origin of "Magic" (Greek *Mageia*)
+- Their name is the origin of the word "magic" (Greek *mageia*). Swedenborg describes the same turn from correspondence to magic among some of the nations (*AC* §1241)
+
+**Reach**: no record shows the Magi taking this knowledge from the Bene Qedem. The library infers it from the greater age of the tradition in the East and from the shared content (*The Bifurcated Gnosis* §4; *The Book of Zoroaster and the Children of the East*).
 
 **The Isaac-Ishmael Scribal Construct**
 
@@ -870,20 +887,21 @@ The separation of Isaac and Ishmael in Genesis is a **deliberate theological his
 
 | Figure | Corresponds To | Epistemology | Geographic Destiny |
 |--------|---------------|--------------|-------------------|
-| Ishmael (*pere adam* = "Wild Ass") | Rational Truth / Science / Correspondence | *Listenwissenschaft* / Nature observation | East (Arabia/Persia) |
-| Isaac | Spiritual Truth / Covenant / Revelation | Influx / Divine reception | West (Canaan/Judea) |
+| Ishmael (*pere adam* = "Wild Ass") | The first rational: rational truth (*AC* §1949), reason built from the senses, experience and the sciences (*AC* §2657) | *Listenwissenschaft* / Nature observation | The desert south and east of Canaan: Paran (Gen 21:21), from Havilah to Shur (Gen 25:18); his son Kedar beside the Bene Qedem (Jer 49:28) |
+| Isaac | The second rational: reason formed by the Lord from above (*AC* §2657); in the supreme sense the Lord's Divine rational (*AC* §2083) | Influx / Divine reception | West (Canaan/Judea) |
 
-The "casting out" of Hagar and Ishmael = the epistemological divorce of Science from Faith.
+The "casting out" of Hagar and Ishmael = the epistemological divorce of Science from Faith. Ishmael is not rejected. He is blessed (Gen 17:20), and his twelve sons signify the spiritual church "especially among the Gentiles" (*AC* §3268).
 
 **The Re-Integration at Bethlehem**
 
 The Magi narrative in Matthew 2 represents the **re-integration** of the bifurcated lineages:
 - Magi bring the **Eastern** method: reading the Star (General Revelation via nature)
 - Jewish scribes provide the **Western** content: Scripture (Special Revelation)
-- Magi could *see* the sign but needed *Torah* to locate the reality
+- Magi could *see* the sign but needed *Scripture* (Mic 5:2) to locate the reality
 - The synthesis: "Wild Ass" (Rationality) finally submits to the Divine Human
 
 **Documents with corrected position**:
+- [x] `data/00_Master_Theses/The Children of the East...md` (**PRIMARY**: §§3, 4, 6, 10.4)
 - [x] `data/04_Early_Christian_History/The Bifurcated Gnosis...md` (comprehensive treatment)
 - [x] `data/06_Mythological_Studies/The Architecture of Influx...md`
 - [x] `data/06_Mythological_Studies/The Agency of the Ancients...md`
@@ -892,7 +910,7 @@ The Magi narrative in Matthew 2 represents the **re-integration** of the bifurca
 ```markdown
 > **[CORRECTION: Magi Attribution]** This section attributes correspondence to the Magi.
 > Forensic analysis shows the **Bene Qedem** (nomadic "Children of the East"—Ishmaelites, 
-> Midianites, Edomites) were the true carriers. The Magi APPROPRIATED and INSTITUTIONALIZED
+> Midianites, Edomites) were the true carriers of the living knowledge. The Magi APPROPRIATED and INSTITUTIONALIZED
 > this wisdom for imperial power ("Magian Appropriation"). Job = exemplar of Bene Qedem wisdom.
 > See "The Bifurcated Gnosis" for the corrected transmission chain.
 ```
@@ -903,7 +921,7 @@ This correction affects multiple strains:
 
 | Strain | Impact |
 |--------|--------|
-| #6 (Magi and Daniel Historicity) | Daniel's "Rab-mag" role must be recontextualized—transmission, not origination |
+| #6 (Magi and Daniel Historicity) | Daniel's role as chief of the magicians (*Rab-hartummin*, Dan 4:9) is one of transmission, not origination |
 | #7 (Correspondences Validation) | Zoroastrian parallels remain valid but represent *parallel preservation*, not *source* |
 | #11 (Correspondence as Ontology) | Strongly supports—Bene Qedem preserved transmitted wisdom; Magi institutionalized it |
 | #15 (Magi Narrative) | Updated—Magi as descendants of appropriators, not originators |
@@ -1281,7 +1299,7 @@ Use blockquote format at the relevant section:
 
 ## Maintenance
 
-**Last Updated**: 2026-01-26  
+**Last Updated**: 2026-12-23  
 **Next Review**: After completing document review checklist
 
 ### Change Log
@@ -1298,6 +1316,7 @@ Use blockquote format at the relevant section:
 | 2026-06-15 | Added strain #25 (Filter Model as Framework Position)—CORRECTION (Medium). Four AI-generated corpus documents present the filter/transmission model as the framework's own position on brain–mind relation. Framework actual position established in *The Surface That Withholds Nothing* (data/01_Consciousness_Studies/). Annotation applies to: *The Seed and the Sun* (§3.5 + conclusion), *The Neurocentric Limit* (§7), *The Ontological Transition* (§2.3), *The Epistemic Architecture*. Anti-dying-brain arguments remain valid. |
 | 2026-12-22 | Added strain #27 (The Unknowing Scribe)—**CRITICAL** correction. Fourteen documents restated in the text itself; no annotations needed. |
 | 2026-12-22 | Added strain #28 (Swedenborg on a Pedestal)—flag list for passages where his name does the work of evidence. The rule itself is in `CLAUDE.md`. |
+| 2026-12-23 | Strain #18 corrected against its sources: direct perception belongs to the Most Ancient Church, living knowledge to the Ancient Church and the Bene Qedem; sources added for each step; Syria added to the geography, Balaam to the exemplars; Ishmael and Isaac stated as the first and second rational (*AC* §2657). Matching lines in #11 and #15. |
 
 ### 22. The Self and the Proprium: From "Gnostic Impulse" to Self-Sourcing
 

@@ -129,7 +129,7 @@ Ishmael is the firstborn, the son of the "Egyptian handmaid" (Hagar). In the Sci
 
 ### **6.2 Isaac: The Spiritual Rational and the Covenant**
 
-Isaac, the son of the "Free Woman" (Sarah), represents the **"Spiritual Rational"** or "Internal Truth".35
+Isaac, the son of the "Free Woman" (Sarah), represents the Lord's **Divine rational** (*Arcana Coelestia* §2083) and, in every person, the second or spiritual rational, "formed by the Lord through the affections of spiritual truth and good" (§2657).35
 
 * **Passive Reception:** Unlike the active, archer/hunter Ishmael, Isaac is characterized by passivity and submission (e.g., the *Akedah*). He represents wisdom received through **influx** and **revelation** rather than acquired through scientific observation.1  
 * **The Exclusive Container:** The scribal construct emphasizes that while Ishmael is *blessed* (given greatness, 12 princes), the *Covenant* is established *only* with Isaac (Genesis 17:21). This demarcates the separation: The "Science of Correspondences" (Ishmael/East) remains a valid, blessed wisdom of the *natural* world, but the "Word of God" (Isaac/West) is the vessel for *special revelation*.42
@@ -160,7 +160,7 @@ The Nativity narrative acts as a "Theological Bricolage" that unifies the two st
 1. **The Eastern Strain (Star):** The Magi provide the *General Revelation* via the "Book of Nature" (Astronomy/Correspondence). This is the legacy of Ishmael/Zoroaster—the rational deduction of truth from the cosmos.  
 2. **The Western Strain (Scripture):** The Jewish scribes in Jerusalem provide the *Special Revelation* via the "Book of Scripture" (Micah's prophecy of Bethlehem).
 
-The Magi could *see* the sign (Ishmael's rationality), but they needed the *Torah* (Isaac's revelation) to locate the reality. The synthesis occurs when the Magi (East) bow before the Jewish Messiah (West), offering gifts that correspond to the three degrees of the Ancient Church: Gold (Celestial), Frankincense (Spiritual), and Myrrh (Natural).18
+The Magi could *see* the sign (Ishmael's rationality), but they needed *Scripture* (Isaac's revelation) to locate the reality. The synthesis occurs when the Magi (East) bow before the Jewish Messiah (West), offering gifts that correspond to the three degrees of the Ancient Church: Gold (Celestial), Frankincense (Spiritual), and Myrrh (Natural).18
 
 This event symbolizes the healing of the fracture. The "Wild Ass" (Rationality) finally submits to the "Divine Human," fulfilling the promise that Ishmael would be a "great nation" and eventually gathered back to his people.40 The two streams of wisdom, separated in the tents of Abraham, are reunited at the cradle of Christ.
 
@@ -181,7 +181,7 @@ The "scribal construct" of Genesis, separating Isaac and Ishmael, was the theolo
 | :---- | :---- | :---- |
 | **Progenitor** | Ishmael / Keturah's Sons | Isaac / Jacob |
 | **Primary Text/Mode** | *Damdat Nask* / Nature Wisdom / Astronomy | Torah / Prophecy / Temple Ritual |
-| **Cognitive Faculty** | Rational Truth / *Pere Adam* (Wild Ass) | Spiritual Truth / Obedience |
+| **Cognitive Faculty** | Rational Truth / *Pere Adam* (Wild Ass) | Reason Formed from Above / Obedience |
 | **Epistemology** | *Listenwissenschaft* / Correspondence / Science | Revelation / Covenant / Law |
 | **Geographic Locus** | East (Arabia, Persia, "Great Tartary") | West (Canaan, Judea) |
 | **Institutional Form** | Magian Priesthood / *Mageia* | Levitical Priesthood / Judaism |

@@ -85,7 +85,7 @@ The internal evidence of the "tablets" strongly supports the colophon theory thr
 The plausibility of this structure is reinforced by the archival practices discovered at **Ebla (Tell Mardikh)** and **Nuzi (Yorghan Tepe)**.
 
 * **Ebla (c. 2350 BCE):** The Royal Archives contained over 17,000 tablets organized on wooden shelves. These texts utilized colophons to tag contents, including lexical lists and administrative records.12 The "Stratigraphy" document highlights that the Ebla tablets attest to the preservation of high-status names like **Ebrium** (cognate to Eber), validating the cultural setting of the Genesis genealogies as a list of historical figures rather than eponymous myths.1  
-* **Nuzi (c. 1450 BCE):** Family archives at Nuzi were passed down for generations. The "tablet of sistership" and adoption contracts were vital for establishing inheritance rights. The biblical preservation of the *toledot* formulas mirrors this Nuzi obsession with lineage and legal title deeds.14 The *toledot* was not just a story; it was a **title deed** asserting the family's legitimacy and right to the land, maintained in an archival format identical to the MBA norms.
+* **Nuzi (c. 1450 BCE):** Family archives at Nuzi were passed down for generations. Adoption contracts were vital for establishing inheritance rights. The biblical preservation of the *toledot* formulas mirrors this Nuzi obsession with lineage and legal title deeds.14 The *toledot* was not just a story; it was a **title deed** asserting the family's legitimacy and right to the land, maintained in an archival format identical to the MBA norms.
 
 ## ---
 
@@ -118,13 +118,13 @@ The narratives of the Patriarchs (Genesis 12–50) describe social behaviors tha
 
 #### **3.2.1 The Wife-Sister Motif (*Ahatu*)**
 
-Three times in Genesis (12:10–20; 20:1–18; 26:6–11), a patriarch presents his wife as his "sister." E.A. Speiser identified a direct parallel in the Nuzi legal documents regarding **fratriarchy** or "sistership" (*ahatu*). In Hurrian society, a man could legally adopt his wife as his sister. This dual status conferred upon the wife greater social protection, prestige, and specific inheritance rights that a mere "wife" did not possess.1
+Three times in Genesis (12:10–20; 20:1–18; 26:6–11), a patriarch presents his wife as his "sister." E.A. Speiser proposed a parallel in the Nuzi documents of "sistership" (*ahatu*): in Hurrian society, he argued, a man could adopt his wife as his sister, and this dual status gave her greater protection and prestige.1
 
-* **Implication:** Abraham and Isaac were appealing to a specific, high-status legal category recognized in the MBA Mesopotamian sphere. The irony within the narrative is that the Egyptian and Philistine kings (operating under different legal systems) misunderstood this legal fiction as a literal biological statement. This reflects a clash of legal cultures preserved in the text.16
+* **Implication:** On this reading, Abraham and Isaac appealed to a legal category that the Egyptian and Philistine kings took for a statement of kinship. The tablets Speiser cited, however, mention no special status or privilege for the wife, and the sistership adoptions that do speak of marriage let a man give his adopted "sister" to another and receive the payment (*Stratigraphy of the Archaic* §3.1). The motif itself therefore carries no date.16
 
 #### **3.2.2 Surrogacy and Inalienable Rights**
 
-The narrative of Sarah, Abraham, and Hagar (Genesis 16, 21\) is strictly governed by Nuzi marriage contracts. These contracts stipulated that a barren wife *must* provide a slave-girl to her husband to ensure an heir. Crucially, Nuzi law forbade the expulsion of the slave-girl's son if the primary wife subsequently bore a son of her own.1
+The narrative of Sarah, Abraham, and Hagar (Genesis 16, 21\) is strictly governed by Nuzi marriage contracts. A Nuzi contract (HSS 5 67) stipulates that a barren wife shall provide a slave woman for her husband to ensure an heir. Crucially, it adds that the wife may not send the offspring away.1
 
 * **Biblical Parallel:** This explains Abraham's deep distress and reluctance to send Hagar and Ishmael away in Genesis 21:11. It was not just emotional attachment; it was a violation of the customary law of his time. Divine intervention ("Listen to whatever Sarah tells you," Gen 21:12) was required to override the prevailing legal norm. The text preserves the legal tension perfectly.
 
@@ -150,7 +150,7 @@ The book of Deuteronomy has long been a battleground for dating, with critical s
 
 ### **4.1 The Six-Point Hittite Structure**
 
-Kenneth Kitchen and George Mendenhall identified a stable six-part structure common to Hittite treaties (e.g., between the Hittite Great King and a vassal) and the biblical covenant.1
+George Mendenhall, for the covenants of Exodus and Joshua 24, and Kenneth Kitchen, for Deuteronomy as well, identified a stable six-part structure common to Hittite treaties (e.g., between the Hittite Great King and a vassal) and the biblical covenant.1
 
 | Structural Element | Hittite Treaty (c. 1400–1200 BCE) | Deuteronomy (Biblical Covenant) | Neo-Assyrian Treaty (c. 700 BCE) |
 | :---- | :---- | :---- | :---- |
@@ -230,7 +230,7 @@ The names of the Patriarchs—**Isaac** (*Yitzhak*), **Jacob** (*Ya'aqob*), **Is
 The discovery of the Ebla archives revolutionized the understanding of third-millennium Syria. It proved that writing was not limited to Mesopotamia and Egypt but flourished in the Levant. The archival practices—tagging tablets, organizing by subject (textiles, metals, diplomacy), and using colophons—provide the physical model for the "Wiseman Hypothesis."
 
 * **Ebrium and Eber:** The appearance of the name *Ebrium* as a king or high official at Ebla establishes that the name *Eber* (the eponym of the Hebrews) was a prestige name in the 3rd millennium, not a late invention.6  
-* **Geographic Fidelity:** The "Stratigraphy" document argues that Genesis preserves **"fossil knowledge"** of geography that changed over time. The **Pishon River** (Gen 2:11) is identified with the Kuwait River system, a paleo-river that dried up c. 2000 BCE. Its description in Genesis implies a source text or tradition dating from when the river was still flowing—an "archival memory" of the physical landscape that would be invisible to an Iron Age author.2
+* **Geographic Fidelity:** The "Stratigraphy" document argues that Genesis preserves **"fossil knowledge"** of geography that changed over time. The **Pishon River** (Gen 2:11) is identified with the Kuwait River system, a paleo-river that dried up between 3500 and 2000 BCE. Its description in Genesis implies a source text or tradition dating from when the river was still flowing—an "archival memory" of a physical landscape that an Iron Age author could no longer see.2
 
 ### **7.2 Mari: Prophecy and Administration**
 

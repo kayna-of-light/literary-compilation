@@ -51,16 +51,16 @@ The *Listenwissenschaft* genre is attested at Ebla, Fara, and Abu Salabikh in th
 
 Genesis 2:11-12 describes the Pishon River, one of four rivers flowing from Eden, as encompassing "the whole land of Havilah, where there is gold."
 
-In 1993, Farouk El-Baz (Boston University) and James Sauer (Harvard) published satellite and geological evidence identifying the Pishon as the **Kuwait River**—a major watercourse that flowed across the Arabian Peninsula until it dried up c. 2000 BCE due to climate change.
+In 1993, Farouk El-Baz (Boston University) announced satellite and geological evidence of the **Kuwait River**—a major watercourse that flowed across the Arabian Peninsula until it dried up between 3500 and 2000 BCE due to climate change. In 1996, James Sauer (Harvard) identified it with the Pishon.
 
-The river left a visible paleochannel detectable by satellite radar. The region it watered (ancient Havilah) was indeed a gold-producing area in antiquity.
+The river left a paleochannel that satellite images can trace beneath the dunes. The region it watered (ancient Havilah) was indeed a gold-producing area in antiquity.
 
 **The implications**:
 - The author of Genesis 2 knew the location and characteristics of a river that **ceased to exist by 2000 BCE**
-- This geographic knowledge could not have been "rediscovered" in the Persian period—the river left no surface trace
+- This geographic knowledge could not have been "rediscovered" in the Persian period—what remained were separate dry wadis, not recognized as one river until satellites showed it
 - Either the text preserves third-millennium geographic tradition, or the correspondence is coincidental
 
-The probability of coincidence—correctly naming and locating a river that had been invisible for 1,500 years—is negligible.
+The probability of coincidence—correctly describing the course of a river that had not flowed for 1,500 years—is negligible.
 
 ### 2.4 The *Toledot* Colophons
 

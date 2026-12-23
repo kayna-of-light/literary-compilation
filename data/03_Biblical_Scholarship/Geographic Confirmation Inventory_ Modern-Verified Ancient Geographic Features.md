@@ -4,7 +4,7 @@
 
 The intersection of satellite remote sensing, geomorphology, and ancient Near Eastern philology has precipitated a fundamental re-evaluation of the geographic data embedded within the Hebrew Bible. For much of the 20th century, the prevailing scholarly consensus viewed the "Primeval History" (Genesis 1–11) and the "Patriarchal Narratives" (Genesis 12–50) as products of the Iron Age (c. 1200–586 BCE) or the Persian Period (c. 539–332 BCE), reflecting the geographic and political realities of first-millennium scribes rather than accurate memories of the Bronze Age. Under this paradigm, descriptions of ancient rivers, trade routes, and city-states were often dismissed as "mythogeography" or anachronistic retrojections.
 
-However, the application of space-borne imaging radar—specifically the Shuttle Imaging Radar (SIR-C/X-SAR) missions—and advanced digital elevation modeling has revealed a sub-surface "fossil landscape" beneath the sands of the Middle East. These technologies have exposed extinct river systems, paleo-lakes, and ancient coastlines that have been invisible to the naked eye for thousands of years. When these geological realities are synchronized with the archival data from Early and Middle Bronze Age sites like Ebla, Mari, and Nuzi, a different picture emerges. The biblical text appears to preserve "fossil knowledge": specific geographic and economic data describing the physical world of the 3rd and 2nd millennia BCE—a world that had largely vanished by the time the texts were supposedly composed in the Iron Age.
+However, the application of satellite photography, space-borne imaging radar, and advanced digital elevation modeling has revealed a sub-surface "fossil landscape" beneath the sands of the Middle East. These technologies have exposed extinct river systems, paleo-lakes, and ancient coastlines that have been invisible to the naked eye for thousands of years. When these geological realities are synchronized with the archival data from Early and Middle Bronze Age sites like Ebla, Mari, and Nuzi, a different picture emerges. The biblical text appears to preserve "fossil knowledge": specific geographic and economic data describing the physical world of the 3rd and 2nd millennia BCE—a world that had largely vanished by the time the texts were supposedly composed in the Iron Age.
 
 This report provides a comprehensive inventory of these verified features. It analyzes five critical vectors of geographic confirmation:
 
@@ -26,9 +26,9 @@ The most dramatic contribution of remote sensing to biblical studies is the phys
 
 Genesis 2:11–12 identifies the Pishon as the river that "winds through the entire land of Havilah, where there is gold," adding specific economic markers: "The gold of that land is good; aromatic resin \[bdellium\] and onyx are also there."
 
-#### **2.1.1 Remote Sensing Identification via SIR-C/X-SAR**
+#### **2.1.1 Remote Sensing Identification**
 
-In 1994, the Space Shuttle *Endeavour* deployed the SIR-C/X-SAR radar system, which penetrated up to five meters of dry desert sand in the Arabian Peninsula. Boston University geologist Farouk El-Baz analyzed these images and identified a massive, continuous paleo-river channel spanning over 850 kilometers.1
+In March 1993, Boston University geologist Farouk El-Baz announced a massive paleo-river channel some 850 kilometers long. Pebbles of granite and basalt in Kuwait, foreign to the local rock, had led him to satellite photographs of the Wadi al-Batin, where the dune patterns traced the line of a buried river. He then asked NASA to survey the region with shuttle radar, which penetrates dry sand.1
 
 * **The Channel Course:** The river originated in the Hijaz Mountains of western Saudi Arabia (specifically the region south of Medina), flowed northeast across the Arabian Shield following the modern Wadi al-Rummah and Wadi al-Batin, and emptied into the Persian Gulf near the modern Kuwaiti border.1 El-Baz designated this the "Kuwait River."  
 * **Hydrological Scale:** The channel width indicates a massive river system, up to 5 kilometers wide in sections, capable of supporting a significant riparian ecosystem during pluvial periods.4
@@ -37,9 +37,9 @@ In 1994, the Space Shuttle *Endeavour* deployed the SIR-C/X-SAR radar system, wh
 
 The identification of the physical channel is only the first step; the geological dating of its activity is the crucial constraint for biblical analysis.
 
-* **The Wet Phase Window:** Paleo-climatological data confirms that the Arabian Peninsula experienced a "Neolithic Wet Phase" (or African Humid Period) from approximately 9000 BCE to 3500 BCE. During this time, the Intertropical Convergence Zone (ITCZ) shifted northward, bringing monsoonal rains to Arabia.5  
-* **The Drying Event:** A severe aridification phase began c. 3500–3000 BCE, culminating in the total desiccation of the river system by c. 2000 BCE.2  
-* **Implication:** By the time of the Israelite Monarchy (c. 1000 BCE), the Pishon (Wadi al-Batin) had been a dry, sand-filled wadi for over a thousand years. It would have been invisible to a writer inventing a geography in the Iron Age. The text's description of a flowing river encircling Havilah constitutes "fossil knowledge"—a memory preserved from a time before 2000 BCE when the river was an active feature of the landscape.9
+* **The Wet Phase Window:** El-Baz places the last flow of the river between 11,000 and 5,000 years ago. Paleo-climatological data confirms that the Arabian Peninsula experienced a "Neolithic Wet Phase" (or African Humid Period) from approximately 9000 BCE to 3500 BCE. During this time, the Intertropical Convergence Zone (ITCZ) shifted northward, bringing monsoonal rains to Arabia.5  
+* **The Drying Event:** A severe aridification phase began c. 3500–3000 BCE, culminating in the total desiccation of the river system between 3500 and 2000 BCE.2  
+* **Implication:** By the time of the Israelite Monarchy (c. 1000 BCE), the Pishon (Wadi al-Batin) had been a dry, sand-filled wadi for over a thousand years. A writer inventing a geography in the Iron Age would have found dry valleys cut apart by dune fields; that they had formed one river was not recognized until satellite images showed it. The text's description of a flowing river encircling Havilah constitutes "fossil knowledge"—a memory preserved from a time before 2000 BCE when the river was an active feature of the landscape.9
 
 #### **2.1.3 Geochemical Sourcing: The Gold of Havilah**
 
@@ -213,7 +213,7 @@ The following table synthesizes the confirmed features, their biblical source, t
 
 | Feature | Biblical Text | Confirmation Method | Dating Constraint / Implication | Source |
 | :---- | :---- | :---- | :---- | :---- |
-| **Pishon River** | Gen 2:11-12 | **Satellite Radar (SIR-C)**; Geomorphology (El-Baz) | **Pre-2000 BCE:** River dried up c. 2000 BCE. Text preserves "fossil knowledge" of Holocene Wet Phase. | 1 |
+| **Pishon River** | Gen 2:11-12 | **Satellite Imagery**; Geomorphology (El-Baz) | **Pre-2000 BCE:** River dried up between 3500 and 2000 BCE. Text preserves "fossil knowledge" of Holocene Wet Phase. | 1 |
 | **Gihon River** | Gen 2:13 | **Satellite Imagery**; Hydrology of Karun/Karkheh | **3rd Millennium BCE:** Reflects hydrology before Shatt al-Arab progradation; "Cush" \= Kassite region. | 8 |
 | **Ur (Coastal)** | Gen 11:31 | **Geological Surveys**; Sedimentology | **c. 3000–2000 BCE:** Ur was a port city during Flandrian Transgression; inland by Iron Age. | 18 |
 | **Cities of Plain** | Gen 14; 19 | **Ebla Archives (EGA)**; Archaeological survey | **Early Bronze Age:** Admah/Zeboiim listed in Ebla Atlas (c. 2400 BCE); absent in Iron Age. | 15 |
@@ -232,7 +232,7 @@ The following table synthesizes the confirmed features, their biblical source, t
 The integration of satellite archaeology, geology, and epigraphic data documents that the geographic substructure of the Genesis and Exodus narratives corresponds to verifiable physical realities that existed in the Bronze Age but were often extinct or radically altered by the Iron Age.
 
 **What the data demonstrate:**
-- The **Pishon River** (Kuwait River system) was physically erased from the surface by climate change circa 2000 BCE, yet Genesis preserves accurate economic metadata (gold, bdellium) correlating to the Mahd adh Dhahab gold deposits at its headwaters
+- The **Pishon River** (Kuwait River system) ceased to flow by about 2000 BCE as the climate changed, yet Genesis preserves accurate economic metadata (gold, bdellium) correlating to the Mahd adh Dhahab gold deposits at its headwaters
 - The **coastline of Ur** in the Bronze Age placed the city on the sea; by the Iron Age it was far inland
 - **Slave prices** in the Patriarchal narratives match MBA economic conditions (Kitchen's inflation curve)
 - **Toponyms** in the Eblaite Atlas (3rd millennium BCE) correlate with Genesis place names

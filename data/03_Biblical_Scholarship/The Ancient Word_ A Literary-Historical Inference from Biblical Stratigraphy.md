@@ -20,7 +20,7 @@
 |------|--------|--------|
 | Ebla Archives | Tell Mardikh excavations (Pettinato, Matthiae) | Published transcriptions |
 | Mari Archives | Tell Hariri excavations | ARM publication series |
-| Satellite Imaging | SIR-C/X-SAR (El-Baz, Sauer) | NASA/JPL publications |
+| Satellite Imaging | Kuwait River (El-Baz, Sauer) | *Discover* 1993; *Biblical Archaeology Review* 1996 |
 | Philological Analysis | Dahood, Rendsburg, Tsumura | Academic journals |
 | Supporting Research | Internal analyses | [Lexical Fossil Inventory](Lexical%20Fossil%20Inventory_%20A%20Stratigraphic%20Analysis%20of%20Archaic%20Hebrew%20Vocabulary.md), [Geographic Confirmation Inventory](Geographic%20Confirmation%20Inventory_%20Modern-Verified%20Ancient%20Geographic%20Features.md), [Cross-Domain Convergence](Cross-Domain%20Convergence_%20Independent%20Research%20Programs%20with%20Converging%20Conclusions.md) |
 
@@ -32,7 +32,7 @@
 
 In *Arcana Coelestia* (1749–1756) and subsequent works, Emanuel Swedenborg made a specific claim: certain biblical texts did not originate with the Israelite nation but were inherited from an earlier tradition he called the "Ancient Word" (*Verbum Antiquum*). He identified Genesis 1–11 (the Primeval History), portions of Job, and elements scattered through the Prophets as carriers of this tradition. According to Swedenborg, the Ancient Word was composed in a correspondential mode—where every natural image systematically represented a spiritual reality—and originated with peoples predating the Hebrew nation, preserved in regions he identified as "Great Tartary" (Central Asia).[^swedenborg-aw]
 
-Swedenborg made these claims based on his theological method, not archaeological evidence. In 1758, no one could verify or falsify such assertions. The Ebla archives were undiscovered. Akkadian was undeciphered. The Pishon River was invisible under Arabian sands. Linguistic dating of biblical texts was in its infancy.
+Swedenborg made these claims based on his theological method, not archaeological evidence. In 1758, no one could verify or falsify such assertions. The Ebla archives were undiscovered. Akkadian was undeciphered. No one knew that a great river had once crossed Arabia. Linguistic dating of biblical texts was in its infancy.
 
 ### **1.2 The Methodological Question**
 
@@ -130,17 +130,17 @@ This cognitive structure is alien to the narrative prose of the Persian period. 
 
 ### **3.2 The Pishon Geographic Cutoff (Pre-2000 BCE)**
 
-Genesis 2:11–12 describes the Pishon River flowing around Havilah (Arabia) where gold is found. Satellite Imaging Radar (SIR-C/X-SAR) revealed a massive paleo-river channel—the "Kuwait River"—crossing the Arabian Peninsula from the Hijaz mountains to the Persian Gulf.[^el-baz]
+Genesis 2:11–12 describes the Pishon River flowing around Havilah (Arabia) where gold is found. Satellite images revealed a massive paleo-river channel—the "Kuwait River"—crossing the Arabian Peninsula from the Hijaz mountains to the Persian Gulf.[^el-baz]
 
 | Fact | Implication |
 |------|-------------|
 | The Kuwait River was 3+ miles wide, 500+ miles long | Major hydrological feature |
-| Active during Holocene Wet Phase (c. 8000–3500 BCE) | Real river system |
-| Completely desiccated by c. 2000 BCE | Hard chronological cutoff |
+| Last flowed in the Holocene Wet Phase (El-Baz: c. 9000–3000 BCE) | Real river system |
+| Dried up between 3500 and 2000 BCE (Sauer) | Hard chronological cutoff |
 | Headwaters near Mahd adh Dhahab gold deposits | Matches "land of Havilah where there is gold" |
-| Invisible by Iron Age (buried under sand dunes) | No surface trace for Iron Age writer to observe |
+| By the Iron Age only dry wadis, cut apart by dune fields | No river for an Iron Age writer to observe |
 
-**Finding**: The accurate description of a flowing Pishon River, correctly located and associated with Arabian gold, constitutes "fossil knowledge" that **must** derive from a tradition originating before 2000 BCE. An Iron Age scribe looking at Arabia would see only hyper-arid desert. The river had been invisible for a millennium.
+**Finding**: The accurate description of a flowing Pishon River, correctly located and associated with Arabian gold, constitutes "fossil knowledge" that **must** derive from a tradition originating before 2000 BCE. An Iron Age scribe looking at Arabia would see desert and dry wadis. That these had been one river was not recognized until satellite images showed it in 1993.
 
 This provides a **hard terminus ante quem**: the Eden pericope preserves tradition from the third millennium BCE, regardless of when it was finally compiled.
 

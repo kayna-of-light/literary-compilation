@@ -529,10 +529,10 @@ The vocabulary shows how old this inheritance is. The companion thesis *The Anci
 | *'ed* (אֵד) — irrigation term in Gen 2:6 | Eblaite *i-du*, c. 2400 BCE | Alien to rain-fed Judean highlands; from riverine agriculture |
 | *tehom* (תְּהוֹם) — "deep" in Gen 1:2 | Eblaite *ti-a-ma-tum*, c. 2400 BCE | Common noun "ocean/abyss" at Ebla — shared Semitic root, older than the Babylonian myth |
 | *mabbul* (מַבּוּל) — "flood" in Gen 6–9 | Eblaite *ma-ba-lum*, Akkadian *bubbulu* | Technical term for catastrophic flooding; extinct in post-exilic Hebrew |
-| Pishon River (Gen 2:11–12) | Active before c. 2000 BCE | A 500-mile paleo-river matches the description — invisible by the Iron Age |
+| Pishon River (Gen 2:11–12) | Dried up between 3500 and 2000 BCE | A 500-mile paleo-river matches the description — by the Iron Age only dry wadis cut apart by dunes |
 | Genesis 1 *Listenwissenschaft* structure | Uruk IV, c. 3200 BCE | Taxonomic liturgy using classifier *min* ("kind") — cognitive structure alien to Persian-period prose |
 
-Satellite imaging has traced the bed of that river across Arabia (El-Baz 1993), and the description gives a **hard terminus ante quem**: the Eden pericope preserves geographic knowledge from before 2000 BCE, when the river dried up. An Iron Age scribe looking at Arabia would see only desert. The river had been buried under sand dunes for a millennium.
+Satellite imaging has traced the bed of that river across Arabia (El-Baz 1993), and the description gives a **hard terminus ante quem**: the Eden pericope preserves geographic knowledge from before 2000 BCE, by which time the river had dried up. An Iron Age scribe looking at Arabia would see desert and dry wadis, their connection buried under the dunes; that they had been one river was not recognized until satellite images showed it.
 
 The **tradition** Genesis draws from — the "raw materials" of the bricolage — thus originates in the third millennium. The parallels with Mesopotamian mythology are a **shared inheritance** from a common Semitic intellectual tradition — the same tradition the Ebla archives document at 2400 BCE and the Bene Qedem carried across the Fertile Crescent. *From Shared Cosmos to Singular Creator* reaches the same result for *tehom* and Tiamat, which go back to one third-millennium word. The *tehom* of Genesis, plain water without a will of its own, may represent the **original** monotheistic form from which later polytheistic personifications (Tiamat) diverged.
 

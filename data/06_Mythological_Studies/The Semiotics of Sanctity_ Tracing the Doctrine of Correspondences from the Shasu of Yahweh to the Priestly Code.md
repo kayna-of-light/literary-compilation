@@ -54,27 +54,27 @@ Metallurgy itself was considered a sacred science in the ancient world, a transf
 
 ## **IV. The Material Evidence: Ecology as the Foundation of Correspondence**
 
-This inquiry highlights the absence of pork bones in early Jewish settlements (c. 1200 BCE) as evidence of a pre-existing doctrine. A superficial reading might suggest a simple materialist cause: pigs are ecologically unsuited for nomads. However, to the ancient mind, material reality and spiritual truth were not separate spheres. The ecological unsuitability of the pig was not merely an inconvenience; it was a revelation of the animal's ontological nature. The material facts *were* the correspondence.
+This inquiry highlights the absence of pork bones in early Jewish settlements (c. 1200 BCE) as evidence of a pre-existing doctrine. Pigs are unsuited to the life of nomads, and to the ancient mind material reality and spiritual truth were one sphere. The ecological unsuitability of the pig revealed the animal's ontological nature. The material facts *were* the correspondence.
 
 ### **4.1 The Pigless Highlands: A Cultural Boundary**
 
-Extensive zooarchaeological surveys of Iron Age I sites in the central hill country of Canaan (the heartland of early Israel) have revealed a striking pattern: an almost total absence of pig bones.23 At sites like Mount Ebal, Shiloh, and 'Izbet Sartah, pig remains constitute less than 1% of the faunal assemblage.23
+Extensive zooarchaeological surveys of Iron Age I sites in the central hill country of Canaan (the heartland of early Israel) have revealed a striking pattern: pigs are absent.23 The hill country could support pigs: they were kept there before the Iron Age and again after it. Judah held to the avoidance through the whole Iron Age, while the lowland towns of the northern kingdom raised pigs, and it was in Judah that the avoidance became written law.23
 
-This stands in sharp contrast to the coastal plain, settled by the Philistines (Sea Peoples) around the same time. At Philistine urban centers like Ekron and Ashdod, pig bones make up 10–20% of the assemblage.23 The Philistines, originating from the Aegean, brought with them a taste for pork and, according to ancient DNA analysis, even brought European pigs with them.26
+This stands in sharp contrast to the coastal plain, settled by the Philistines (Sea Peoples) around the same time. At the Philistine cities pigs make up 10.8% of the livestock at Ashdod and 19.5% at Ekron.23 The Philistines, originating from the Aegean, brought with them a taste for pork and, according to ancient DNA analysis, even brought European pigs with them.26
 
-This sharp dichotomy—pork-eating Philistines on the coast vs. pig-avoiding Israelites in the highlands—has led scholars to argue that the pig taboo was a primary "ethnic marker."23 However, the absence of pigs is not limited to the Israelite highlands; it is also a feature of the Shasu and Edomite sites in the south.
+The avoidance has been traced to the pastoral background of the settlers,23 and the absence of pigs is likewise a feature of the Shasu and Edomite sites in the south.
 
 ### **4.2 From Ecology to Ontology: The "Reading" of the Pig**
 
-While it is true that pigs are ill-suited for nomadic pastoralism due to their water requirements and inability to be driven like flocks,29 this material explanation does not negate the spiritual one. In fact, within a "correspondial" worldview, the physical limitations of the pig would have been interpreted as spiritual markers.
+Pigs are ill-suited for nomadic pastoralism due to their water requirements and inability to be driven like flocks.29 Within a "correspondial" worldview, these physical limitations are spiritual markers.
 
 For the Shasu and early Israelites, the "science of correspondences" functioned by observing the behavior and biology of an animal to determine its spiritual quality.
 
 1. **The Pig as "Other":** The pig is sedentary by nature. It cannot migrate; it requires the settled filth of the city or the sty. To the Shasu, who saw the nomadic life as one of freedom and purity (and later, dependence on Yahweh in the wilderness), the pig's biological necessity for the "sown land" marked it as spiritually aligned with the corruption of the cities and the immobile gods of Canaan.29 Its very biology corresponded to a "spirit of slavery" or static existence, diametrically opposed to the "Shasu of Yahweh" who moved with their God.  
-2. **Taxonomic Anomaly as Spiritual Deception:** As Mary Douglas famously argued, the pig is a taxonomic anomaly. It has a cloven hoof (like the clean sheep/goat) but does not chew the cud.31 In the correspondial thought of the *Bene Qedem*, physical form dictates spiritual function. The pig's physiology is "deceptive"—it displays the outward sign of purity (the hoof) but lacks the internal process of purity (the cud). Thus, the material reality of the pig was read as a correspondence to **hypocrisy** or **incompleteness**. It was an animal that "lied" with its body.  
-3. **The Scavenger Correspondence:** The pig eats filth and carrion. In the ancient worldview, you become what you eat. To consume the scavenger is to internalize the chaos and death it feeds upon. This is not just hygiene; it is ontology. The pig's diet physically corresponds to the spiritual category of *tumah* (death/impurity).
+2. **The Outward Sign Without the Inward Process:** The pig has a cloven hoof (like the clean sheep/goat) but does not chew the cud (Lev 11:7). In the correspondial thought of the *Bene Qedem*, physical form dictates spiritual function. The pig's physiology is "deceptive"—it displays the outward sign of purity (the hoof) but lacks the internal process of purity (the cud). Thus, the material reality of the pig was read as a correspondence to **hypocrisy** or **incompleteness**. It was an animal that "lied" with its body. The people who kept the law read the animal in the same way. The *Letter of Aristeas* (150–54) and Philo (*Special Laws* IV.106–9) explain the parted hoof as discernment and the chewing of the cud as the inward working of what has been received, and in the midrash the pig lies down with its hooves stretched out, saying "I am pure" (*Genesis Rabbah* 65:1).  
+3. **The Scavenger Correspondence:** The pig eats filth and carrion. In the ancient worldview, you become what you eat. To consume the scavenger is to internalize the chaos and death it feeds upon. The pig's diet physically corresponds to the spiritual category of *tumah* (death/impurity).
 
-Therefore, the nomads did not simply avoid pigs because they were "hard to herd." They avoided them because their science of correspondence revealed the pig to be an animal of chaos, deception, and sedentary corruption. The ecological fact was the *sign* of the spiritual reality. When they settled in the highlands and *could* have raised pigs (like their neighbors), they continued to abstain because the correspondence held firm: the pig was the anti-type of the Israelite ideal.
+The nomads avoided pigs because their science of correspondence revealed the pig to be an animal of chaos, deception, and sedentary corruption. The ecological fact was the *sign* of the spiritual reality. When they settled in the highlands and *could* have raised pigs (like their neighbors), they continued to abstain because the correspondence held firm: the pig was the anti-type of the Israelite ideal.
 
 ## **V. The Metallurgical Connection: Timna and the Serpent**
 
@@ -94,7 +94,7 @@ This find connects directly to the biblical account of the "Bronze Serpent" (*Ne
 
 This ritual is a quintessential example of **correspondence** or "sympathetic magic," a core component of the ancient "science."
 
-* **The Principle:** The cure must correspond to the curse. The "fiery" nature of the venom is neutralized by the "fiery" (red/copper) nature of the image. The Hebrew word for serpent (*nachash*) and copper (*nechoshet*) share the same root, a linguistic correspondence that the ancients viewed as revealing a deep ontological link.  
+* **The Principle:** The cure must correspond to the curse. The "fiery" nature of the venom is neutralized by the "fiery" (red/copper) nature of the image. In Hebrew the words for serpent (*nachash*) and copper (*nechoshet*) sound alike, and the story plays on the likeness.  
 * **The Science:** The ancients believed that "like cures like." The copper serpent was not an idol (initially) but a technological device operating on the laws of correspondence between the image and the reality. It channeled the "serpentine" energy to nullify the "serpentine" poison.  
 * **Shasu Context:** The discovery of this votive snake in a Midianite/Shasu shrine confirms that these nomads practiced rituals based on the correspondence between animal forms and spiritual forces. The snake was a "dual" symbol—capable of death and life, chaos and healing. Controlling the symbol (the copper snake) meant controlling the force (the venom).
 
@@ -162,8 +162,8 @@ Therefore, the hypothesis stands: The dietary habits of 1200 BCE were the early,
 | Period | Cultural Group | Pig Bone Frequency | Primary Reason (Proposed) | "Correspondence" Meaning |
 | :---- | :---- | :---- | :---- | :---- |
 | **LBA (1550-1200 BCE)** | **Canaanite City-States** | Low to Moderate | Urban Scavenging | Pigs as low-status food; connected to chthonic cults. |
-| **Iron I (1200-1000 BCE)** | **Philistines** | High (10-20%) | Cultural Preference / Import | Pigs as markers of Aegean/Urban identity. |
-| **Iron I (1200-1000 BCE)** | **Israelites (Highlands)** | **Negligible (\<1%)** | **Shasu Heritage / Taboo** | **Pigs as "Other"; rejection of sedentary chaos.** |
+| **Iron I (1200-1000 BCE)** | **Philistines** | High (10.8% at Ashdod, 19.5% at Ekron) | Cultural Preference / Import | Pigs as markers of Aegean/Urban identity. |
+| **Iron I (1200-1000 BCE)** | **Israelites (Highlands)** | **Absent** | **Shasu Heritage / Taboo** | **Pigs as "Other"; rejection of sedentary chaos.** |
 | **Iron I (1200-1000 BCE)** | **Shasu / Edomites** | Negligible | Ecological Constraint | Pigs incompatible with nomadic "order." |
 | **Iron II (1000-586 BCE)** | **Judahites** | Very Low | Religious Law (Codified) | Pigs as ritually "Unclean" (*Tamei*). |
 

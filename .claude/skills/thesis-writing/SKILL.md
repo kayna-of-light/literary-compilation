@@ -206,7 +206,7 @@ The Introduction is typically the longest section. It should be self-contained �
 ### Methodology (§2)
 
 Always includes:
-- **§2.1 Correspondential Reading** — what correspondence IS (not allegory, not symbol, not metaphor; grounded in function; one direction: inside→outside)
+- **§2.1 Correspondential Reading** — what correspondence IS (not allegory, not symbol, not metaphor; grounded in function; one direction: inside→outside). A reading rests on what each thing does in the passage, taken in order. It does not rest on Swedenborg having given it
 - **§2.2 [Source-specific method]** — how the primary text was prepared (stripping, extraction, etc.)
 - **§2.3 [Comparison source]** — what the comparison text is and how it was extracted
 - **§2.4 [Framework principle]** — the specific theoretical framework needed for this thesis (e.g., two registers/two churches, compression principle, bilateral teaching)
@@ -290,6 +290,10 @@ These MUST use relative markdown links with URL-encoded spaces:
 ### General Principle
 
 Read every source you cite. Do not cite from memory or assumption. If a source exists as a file in the workspace (JSON, markdown, PDF), read it before writing about it. If it is an external scholarly work you cannot access, note it as `[verification needed]`.
+
+### Swedenborg as a Source
+
+Quote him as you would any other strong scientist: for what he observed, with work and section, neither as final authority nor with special suspicion. Where the thesis depends on one of his readings, check that point independently on the text or the data and say so. Do not redo his work where nothing depends on it. Full rule and test: `CLAUDE.md`, "Swedenborg Is a Scientific Source Like Any Other".
 
 ### Source Categories in Works Cited
 

@@ -7,7 +7,7 @@ This guide sets out, period by period, which maps of the Southern Levant reflect
 This period corresponds to the settings of the primordial stories in Genesis. The relevant maps are those of paleogeography and of the archaeological cultures of the Neolithic, Chalcolithic, and Early Bronze Age.
 
 * **What to look for:** Maps of settlement patterns, climate change, and early urbanism.  
-* **Scientific Perspective:** Instead of a single "pre-flood" world, archaeology reveals millennia of developing cultures. The first cities of the region were abandoned around **2500 BCE** (Regev et al. 2012; Höflmayer et al. 2014). The **4.2 kiloyear aridification event** (c. 2200 BCE), a severe drought documented across the Near East, came some three centuries later and cannot have been the cause.  
+* **Scientific Perspective:** Instead of a single "pre-flood" world, archaeology reveals millennia of developing cultures. The first cities of the region were gradually abandoned around **2500 BCE** (Regev et al. 2012; Höflmayer et al. 2014), as their people returned to village and herding life. The **4.2 kiloyear aridification event** (c. 2200 BCE), a severe drought documented across the Near East, followed some three centuries later.  
 * **Representative Map:** A map from the **Digital Archaeological Atlas of the Holy Land (DAAHL)** (Savage and Levy 2014), showing the fortified settlements of the Early Bronze Age II–III and, beside them, the small unfortified villages of the Early Bronze Age IV (also called the Intermediate Bronze Age), most of them founded at new locations. This visually represents the collapse of the first cities.
 
 #### **2\. Middle & Late Bronze Age (c. 2000–1200 BCE) \- The World of Canaan**

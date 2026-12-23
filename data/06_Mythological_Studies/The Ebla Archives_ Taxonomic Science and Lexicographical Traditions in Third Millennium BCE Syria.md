@@ -4,9 +4,9 @@
 
 The recovery of the Royal Archives of Ebla (modern Tell Mardikh) in 1974–1975 fundamentally reordered the historiography of the ancient Near East. Prior to this watershed moment, the third millennium BCE was viewed primarily through a bipolar lens, dominated by the great riverine civilizations of Sumer and Akkad in Mesopotamia and the Old Kingdom in Egypt.1 The Levant, particularly inland Syria, was relegated to the periphery—a region assumed to be a cultural backwater, sparsely populated by nomadic Amorite tribes and lacking the urban complexity or literacy required for high civilization.2 The excavation of Palace G and its repository of nearly 20,000 cuneiform tablets shattered this paradigm, revealing Ebla not merely as a commercial outpost, but as a sovereign center of intellectual production, possessed of a scribal tradition that rivaled the great academies of Fara and Abu Salabikh.1
 
-This report presents a comprehensive analysis of the intellectual life of Ebla, with a specific focus on its achievements in taxonomic science and lexicography. The Eblaite scribes did not simply borrow Mesopotamian writing; they adapted it to classify and codify their own reality. Through the mechanism of *Listenwissenschaft* (list-science), they subjected the natural world—birds, fish, minerals, and plants—to rigorous categorization, creating the world’s first bilingual dictionaries in the process.4 Furthermore, the recent and startling discovery of alphabetic inscriptions on clay cylinders at the nearby site of Tell Umm el-Marra (ancient Tuba), dated to circa 2400 BCE, suggests that this region was also the crucible for the most enduring technology of knowledge transmission: the alphabet.7
+This report presents a comprehensive analysis of the intellectual life of Ebla, with a specific focus on its achievements in taxonomic science and lexicography. The Eblaite scribes did not simply borrow Mesopotamian writing; they adapted it to classify and codify their own reality. Through the mechanism of *Listenwissenschaft* (list-science), they subjected the natural world—birds, fish, minerals, and plants—to rigorous categorization, creating the world’s first bilingual dictionaries in the process.4 Furthermore, four clay cylinders found in 2004 at the nearby site of Tell Umm el-Marra (ancient Tuba), and dated to circa 2400 BCE, carry signs that are not cuneiform and are the earliest candidate for alphabetic writing. They suggest that this region was also the crucible for the most enduring technology of knowledge transmission: the alphabet.7
 
-The integration of these findings—the Eblaite encyclopedias and the Umm el-Marra alphabet—points to a distinct "Syrian" school of thought. This tradition, characterized by a pragmatic yet deeply theological drive to name and order the cosmos, provides the historical bedrock for the "wisdom of the Bene Qedem" (Children of the East) later celebrated in the biblical corpus.7 This report will trace the contours of this tradition from the clay shelves of Palace G to the trade routes of the Jabbul Plain, demonstrating how the scholars of the Early Bronze Age Levant laid the foundations for the taxonomic and lexicographical systems that would define the intellectual history of the ancient world.
+The integration of these findings—the Eblaite encyclopedias and the Umm el-Marra cylinders—points to a distinct "Syrian" school of thought. This tradition, characterized by a pragmatic yet deeply theological drive to name and order the cosmos, provides the historical bedrock for the "wisdom of the Bene Qedem" (Children of the East) later celebrated in the biblical corpus.7 This report will trace the contours of this tradition from the clay shelves of Palace G to the trade routes of the Jabbul Plain, demonstrating how the scholars of the Early Bronze Age Levant laid the foundations for the taxonomic and lexicographical systems that would define the intellectual history of the ancient world.
 
 ## **II. The Archaeological Context: Urbanism and Archival Practice in Palace G**
 
@@ -116,20 +116,20 @@ Approximately 50 kilometers east of Aleppo lies the site of Tell Umm el-Marra, s
 
 ### **B. The Clay Cylinders of Tomb 4**
 
-In excavations conducted between 1994 and 2010, and analyzed in subsequent years, a Johns Hopkins team led by Glenn Schwartz made a discovery in Tomb 4 at Umm el-Marra that challenged the timeline of the alphabet.7 Tomb 4 was an unlooted, high-elite burial dating to the Early Bronze Age IV (c. 2300 BCE), roughly contemporary with the fall of Ebla.9 Inside, alongside gold and silver jewelry and the skeletons of *kunga* equids (prestigious donkey-onager hybrids), were found four lightly baked clay cylinders, each about the size of a finger.7
+In 2004 the team directed by Glenn Schwartz of Johns Hopkins and Hans Curvers made a discovery in Tomb 4 at Umm el-Marra that may change the timeline of the alphabet.7 Tomb 4 was an unlooted, high-elite burial of the Early Bronze Age. Its pottery matches that of Palace G at Ebla, and it is dated to the twenty-fourth century BCE.63 Inside, alongside gold and silver jewelry and the skeletons of *kunga* equids (prestigious donkey-onager hybrids), were found four lightly baked clay cylinders, each about the size of a finger.7
 
 ### **C. The "Silanu" Inscription and Alphabetic Origins**
 
-These cylinders bear inscriptions that do not conform to cuneiform or hieroglyphic systems. Instead, they feature linear characters that closely resemble the letters of the later Semitic alphabets.7
+These cylinders bear inscriptions that do not conform to cuneiform or hieroglyphic systems. Instead, they carry linear signs, twelve in all and eight of them distinct, that resemble the letters of the Early Alphabetic inscriptions. Schwartz and the epigrapher Christopher Rollston both hold an early form of alphabetic writing to be the most reasonable explanation of them.7
 
 * **The "Silanu" Reading:** Semitist Ted Lewis has tentatively deciphered one of the sequences as the name **"Silanu"**.7 The etymology may be linked to the Semitic root *ṣlm* (image) or *ṣl* (shadow), suggesting a personal name.7  
-* **Dating Implications:** Radiocarbon dating of the tomb context places these artifacts at approximately **2400–2300 BCE**.7 This is approximately 500 to 600 years older than the Proto-Sinaitic inscriptions from Serabit el-Khadim and Wadi el-Hol, which were previously considered the oldest alphabetic writing (c. 1800 BCE).7
+* **Dating Implications:** Radiocarbon dating of the tomb context places these artifacts at approximately **2400–2300 BCE**.7 They are thus some 500 to 600 years older than the inscriptions from Serabit el-Khadim and Wadi el-Hol, the oldest writing that is certainly alphabetic (c. 1800 BCE).7
 
 ### **D. The "Tagging" Hypothesis**
 
 Unlike the monumental or bureaucratic texts of Ebla, these cylinders were likely used as tags. They are perforated, suggesting they were tied to vessels or goods to identify ownership or content—perhaps "Property of Silanu" or "Contents: \[Commodity\]".7 This points to a "utilitarian" origin for the alphabet: a simplified script developed not by scribal elites for state administration, but perhaps by merchants or "nomadic carriers" who needed a portable, easy-to-learn system for trade along the Jabbul Plain corridor.7
 
-Scholars like Christopher Rollston have hailed this as a "game changer," noting that the morphology of the signs fits the trajectory of early alphabetic writing, but pushes its origin back into the heart of the Syrian "Urban Revolution".51
+Christopher Rollston calls the find a "potential game changer": the shapes of the signs fit the trajectory of early alphabetic writing, and would take its origin back into the heart of the Syrian "Urban Revolution".51
 
 ## **VII. The Bene Qedem and the Wisdom of the East**
 
@@ -148,7 +148,9 @@ This fourfold categorization—Trees/Plants, Beasts, Birds, Fish/Creeping Things
 * **The Cedar and the Hyssop:** Solomon’s merism (from the greatest tree to the humblest herb) uses the same botanical extremes found in the Ebla lists (*arzatum* to *zūpu*).21  
 * **Animal Taxonomy:** The biblical category of *remes* ("creeping things") finds its conceptual ancestor in the Eblaite grouping of small terrestrial creatures, insects, and reptiles.59
 
-The discovery of the "Silanu" alphabet tags in a context of trade and elite burial at Umm el-Marra suggests that this "wisdom"—the ability to name, list, and categorize—was shared between the urban scribes of Ebla and the mobile, mercantile elites of the "East" (Bene Qedem).7 The alphabet, a tool of mobile commerce, may have been the vehicle by which this taxonomic worldview was preserved and transmitted by nomadic groups after the collapse of the Eblaite state.
+The inscribed cylinders, found in an elite burial at a trading town, suggest that this "wisdom"—the ability to name, list, and categorize—was shared between the urban scribes of Ebla and the mobile, mercantile elites of the "East" (Bene Qedem).7 A small and portable script suited mobile commerce, and may have been one of the vehicles by which this taxonomic worldview was preserved and transmitted by nomadic groups after the collapse of the Eblaite state.
+
+The East can also be heard in its own voice. The book of Balaam, "a seer of the gods", written in ink on the plaster of a wall at Deir 'Alla, east of the Jordan, around 800 BCE, tells the state of the world through the conduct of its animals. The small bird that there "reproaches the eagle", the *ssʿgr*, has been identified by Gary Rendsburg with the *sa-su-ga-lum* of the Ebla lists.63 What the scribes of Ebla named and ordered, a seer of the East read.
 
 ## **VIII. The Collapse: Climate Change and the End of the Eblaite World**
 
@@ -169,7 +171,7 @@ Dr. Glenn Schwartz argues that these early Syrian cities were "brittle" systems.
 
 The Ebla archives and the discoveries at Umm el-Marra demonstrate that third-millennium Syria was a center of scientific innovation that profoundly influenced the intellectual history of the Near East. The Eblaite scribes, through their *Listenwissenschaft*, developed a rigorous method for ordering the natural world, creating a taxonomic legacy that persisted for millennia.
 
-This tradition of listing and classifying—from the "cedar to the hyssop"—was not lost in the fires that consumed Palace G. Instead, it appears to have been carried into the Iron Age by the "Children of the East," encoded in the wisdom traditions of the Bible and, perhaps most significantly, in the very letters of the alphabet that were first scratched onto clay cylinders in the Jabbul Plain. The "Silanu" inscription serves as a silent witness to a moment when the administrative needs of Syrian commerce sparked a revolution in literacy, democratizing the power to name and creating a system of writing that would eventually conquer the world.
+This tradition of listing and classifying—from the "cedar to the hyssop"—was not lost in the fires that consumed Palace G. Instead, it appears to have been carried into the Iron Age by the "Children of the East," encoded in the wisdom traditions of the Bible and heard in the book of their seer Balaam.63 The cylinders of the Jabbul Plain may mark the beginning of a second legacy: a script small enough for Syrian commerce to carry, which put the power to name into hands outside the palace, and from which the alphabets of the world would descend.
 
 ## **X. Summary Data Tables**
 
@@ -189,7 +191,7 @@ This tradition of listing and classifying—from the "cedar to the hyssop"—was
 | Period | Approx. Dates | Key Events at Ebla/Tuba | Intellectual Development |
 | :---- | :---- | :---- | :---- |
 | **EB IVA** | 2500–2350 BCE | Height of Palace G Archives; Ebla Empire | Peak *Listenwissenschaft*; Bilingual Dictionaries |
-| **Transition** | c. 2400 BCE | Tomb 4 at Umm el-Marra | "Silanu" Alphabetic Cylinders |
+| **Transition** | c. 2400 BCE | Tomb 4 at Umm el-Marra | Inscribed cylinders, probably early alphabetic ("Silanu") |
 | **Collapse** | 2300–2200 BCE | Destruction of Ebla; 4.2kya Drought | Loss of Urban Literacy; Rise of Pastoralism |
 | **EB IVB** | 2200–2000 BCE | Post-Palace reorganization | Transmission of traditions via "Nomadic Carriers" |
 
@@ -256,4 +258,5 @@ This tradition of listing and classifying—from the "cedar to the hyssop"—was
 59. Genesis 1-15, Volume 1 (1) (Word Biblical Commentary) 9780310521761, 0310521769, accessed on February 5, 2026, [https://dokumen.pub/genesis-1-15-volume-1-1-word-biblical-commentary-9780310521761-0310521769.html](https://dokumen.pub/genesis-1-15-volume-1-1-word-biblical-commentary-9780310521761-0310521769.html)  
 60. MEE 04, 116 \[Akkadian list of animals\] \- dcclt, accessed on February 5, 2026, [https://oracc.museum.upenn.edu/dcclt/P241948](https://oracc.museum.upenn.edu/dcclt/P241948)  
 61. [The Southern Levant Through Time: A Scientific and Archaeological Analysis Correlated with the Biblical Narrative](../03_Biblical_Scholarship/The%20Southern%20Levant%20Through%20Time_%20A%20Scientific%20and%20Archaeological%20Analysis%20Correlated%20with%20the%20Biblical%20Narrative.md)  
-62. Beyond Pastoralism (Three) \- The Amorites and the Bronze Age Near East, accessed on February 5, 2026, [https://www.cambridge.org/core/books/amorites-and-the-bronze-age-near-east/beyond-pastoralism/1A19287FF3DC54DEEBF06F8DA2648CF8](https://www.cambridge.org/core/books/amorites-and-the-bronze-age-near-east/beyond-pastoralism/1A19287FF3DC54DEEBF06F8DA2648CF8)
+62. Beyond Pastoralism (Three) \- The Amorites and the Bronze Age Near East, accessed on February 5, 2026, [https://www.cambridge.org/core/books/amorites-and-the-bronze-age-near-east/beyond-pastoralism/1A19287FF3DC54DEEBF06F8DA2648CF8](https://www.cambridge.org/core/books/amorites-and-the-bronze-age-near-east/beyond-pastoralism/1A19287FF3DC54DEEBF06F8DA2648CF8)  
+63. [The Children of the East: Israel, the Bene Qedem, and the Forging of the Word from Nomadic Wisdom to Covenantal Scripture](../00_Master_Theses/The%20Children%20of%20the%20East_%20Israel%2C%20the%20Bene%20Qedem%2C%20and%20the%20Forging%20of%20the%20Word%20from%20Nomadic%20Wisdom%20to%20Covenantal%20Scripture.md), §§3.4–3.6

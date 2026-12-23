@@ -443,7 +443,9 @@ The Lord does not force Himself on anyone. Truth does not impose itself. The Lor
 
 For two thousand years, the number 666 has been read as a code for a specific person. Nero. Napoleon. Hitler. The latest despised politician. Each generation decodes the beast as its preferred enemy. The history of 666 interpretation is itself the beast in action: the outer form of the text — the number — is seized and used to serve whatever agenda the interpreter is wearing. The number was meant to illuminate the interpreter. Instead, the interpreter projects outward.
 
-The Greek text is specific. The verse invokes σοφία ("wisdom") and νοῦς ("understanding") — the two faculties of genuine spiritual perception, not the faculties of code-breaking. It calls the reader to ψηφισάτω — to count, to decompose, to analyze the composition of the number, not to match letter-values to a name. And it identifies the number as ἀριθμὸς ἀνθρώπου — "a number of humanity." The Greek is anarthrous: no article before ἀνθρώπου. This is a qualitative genitive. It does not mean "the number of a man" — identifying a specific person. It means "a number that characterizes the human condition." The grammar is pointing at the species, not at a person.
+The earliest commentator whose reading survives did not begin with a name. Irenaeus of Lyon, writing about 180 CE, read the number by its digits. The six is "adhered to throughout", in the hundreds, the tens and the units, and it signifies the apostasy "taken in its full extent": at the beginning, during the intermediate periods, and at the end (*Haer.* 5.30.1). He then tried three names and settled on none of them: had the name been needed, the seer would have announced it (*Haer.* 5.30.3).
+
+The Greek text is specific. The verse invokes σοφία ("wisdom") and νοῦς ("understanding") — the two faculties of genuine spiritual perception, not the faculties of code-breaking. It calls the reader to ψηφισάτω — to count, to decompose, to analyze the composition of the number, not to match letter-values to a name. And it identifies the number as ἀριθμὸς ἀνθρώπου — "a number of humanity." There is no article before ἀνθρώπου. Such a phrase can mean "a man's number", and it can mean a number that characterizes the human condition. Revelation shows its own use when it measures the wall of the New Jerusalem by μέτρον ἀνθρώπου, "a human measure, that is, an angel's" (21:17). No individual is meant there. The phrase points at the species, not at a person.
 
 The number is not pointing at someone else. The number is describing you.
 
@@ -459,7 +461,7 @@ Five is the rational degree — the five faculties of the human mind (considerat
 
 The number six hundred and sixty-six is not a single quantity. It is a description of a state of being, and every component contributes to the quality.
 
-The digit 6 is the product of 2 and 3 — love conjoined to truth in the positive sense, evil conjoined to falsity in the opposite. This is the conjunction of the two highest primaries. In the positive sense, this conjunction IS what makes a human being human: everything a person does arising from genuine good, formed by genuine truth. In the opposite sense — which is what Revelation 13 describes — it is the complete inversion: everything the person does arising from self-love, every thought a falsity serving that love.
+The digit 6 is the product of 2 and 3 — love conjoined to truth in the positive sense, evil conjoined to falsity in the opposite. This is the conjunction of the two highest primaries. In the positive sense, this conjunction IS what makes a human being human: everything a person does arising from genuine good, formed by genuine truth. In the opposite sense — which is what Revelation 13 describes — it is the complete inversion: everything the person does arising from self-love, every thought a falsity serving that love. Swedenborg takes the number apart in the same way: six is two and three multiplied together, and its tripling signifies "completeness and fullness from beginning to end" (*Apocalypse Explained* §847).
 
 But the number is not simply 6. It is six hundred and sixty-six — the digit carried through the rational degree. The positional system operates through 10, which is 5 × 2: the five rational faculties conjoined to self-love. Every degree of perception (3 × 2) is filled with self-love, and all faculties of the mind (5 × 2) are conjoined to self-love. The number describes self-love in its fullest possible extent — from its own origin in the celestial and spiritual primaries, through every faculty of the rational mind, permeating everything the person is and does. It is the most complete description of a spiritual state that can be given without going outside the person into ultimates. It describes who the person IS, from the inside out.
 
@@ -491,7 +493,7 @@ The ancient text says: "Here is wisdom." Not cleverness. Not intelligence. Not c
 
 ### 8.1 The Mortal Wound That Healed
 
-"One of its heads seemed to have a mortal wound, but its mortal wound was healed, and the whole earth marveled as they followed the beast" (Revelation 13:3).
+"One of its heads seemed to have received a death-blow, but its mortal wound had been healed. In amazement the whole earth followed the beast" (Revelation 13:3).
 
 Every genuine truth that enters the world strikes the beast. The Lord does not stop giving. Truth keeps arriving — through prophets, through seekers, through encounters, through the quiet light that reaches every heart that opens even a crack. And every time truth arrives, it wounds the system. The wound is real. One of the heads — one of the organizing principles of self-love's dominion — is struck mortally. The system should die. The truth should expose the costume for what it is.
 
@@ -726,7 +728,7 @@ The fire does not stop.
 5. Meyer, Marvin, ed. *The Nag Hammadi Scriptures.* New York: HarperOne, 2007.
 6. Swedenborg, Emanuel. *Arcana Coelestia* (1749–1756). *Divine Love and Wisdom* (1763). *Heaven and Hell* (1758). *Apocalypse Revealed* (1766). *Apocalypse Explained* (posthumous, unfinished).
 7. Tertullian. *Adversus Marcionem.* English: Ernest Evans. Oxford: Clarendon Press, 1972.
-8. Irenaeus of Lyon. *Against Heresies.* Book V, Chapter 30.3.
+8. Irenaeus of Lyon. *Against Heresies.* Translated by Alexander Roberts and William Rambaut. In *Ante-Nicene Fathers*, vol. 1. Buffalo, NY: Christian Literature Publishing, 1885. New Advent. https://www.newadvent.org/fathers/0103530.htm. Book 5, chapter 30. Cited as *Haer.*
 
 **Scholarly Works:**
 

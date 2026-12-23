@@ -115,7 +115,7 @@ If the Gospel of John translates Enochic concepts into a Greek philosophical key
 
 John's vision of the heavenly throne room in Revelation 4 is a direct literary descendant of the first ascent vision in **1 Enoch 14**.
 
-- **The Crystal Structure:** Enoch sees a "lofty building" built of "hailstones and tongues of fire" with a floor of crystal (1 En 14:10). John sees a "sea of glass like crystal" before the throne (Rev 4:6).
+- **The Crystal Structure:** Enoch sees "a large house which was built of crystals", ringed by "tongues of fire", with a groundwork of crystal (1 En 14:9–10; Charles 1912). John sees a "sea of glass like crystal" before the throne (Rev 4:6).
 - **The Attendants:** Both visions feature myriads of angels and specific classes of beings surrounding the throne. 1 Enoch describes Seraphim, Cherubim, and Ophanim (1 En 71:7). Revelation consolidates these into the "Four Living Creatures" (*Zōa*), which combine the features of Ezekiel's Cherubim and Isaiah's Seraphim.
 - **The Divine Presence:** Enoch sees the "Great Glory" whose gown is brighter than the sun (1 En 14:20). John sees the One seated looking like jasper and carnelian (Rev 4:3).
 
@@ -129,10 +129,10 @@ The central image of Revelation, the **Lamb (*Arnion*)**, finds its closest ante
 
 | Feature | 1 Enoch 90 (Animal Apocalypse) | Revelation 5 |
 | :---- | :---- | :---- |
-| **The Figure** | A sheep/lamb is born, develops a **"great horn"** (1 En 90:9). | A Lamb (*Arnion*) standing as if slain, having **"seven horns"** (Rev 5:6). |
-| **Function** | It becomes a warrior-leader (often identified as Judas Maccabeus) who fights the "ravaging birds." | It opens the seals and conquers (Rev 5:5), leading the battle against the Beast. |
-| **Transformation** | The lamb becomes a Ram (*Krios*) to lead the flock. | The Lion of Judah is revealed as a Lamb; the Lamb acts with the power of the Lion. |
-| **Interaction** | The Lord of the Sheep rejoices over it. | The Lamb stands in the midst of the Throne; receives worship. |
+| **The Figure** | Horns grow on the lambs, and **"a great horn of one of those sheep"** sprouts (1 En 90:9); at the consummation a lamb becomes "a great animal" with "great black horns on its head" (90:38). | A Lamb (*Arnion*) standing as if slain, having **"seven horns"** (Rev 5:6). |
+| **Function** | The sheep with the great horn becomes a warrior-leader (often identified as Judas Maccabeus) who fights the "ravaging birds." | It opens the seals and conquers (Rev 5:5), leading the battle against the Beast. |
+| **Transformation** | Before this, in the history of David, a lamb is raised to be a ram (*Krios*), prince and leader of the sheep (1 En 89:45–46). | The Lion of Judah is revealed as a Lamb; the Lamb acts with the power of the Lion. |
+| **Interaction** | The Lord of the Sheep rejoices over the final lamb and all the oxen (90:38). | The Lamb stands in the midst of the Throne; receives worship. |
 
 The juxtaposition of "slain" (sacrificial vulnerability) and "seven horns" (omnipotent power) fuses the Johannine sacrificial theology with the Enochic militant messianism. The Enochic "horned lamb" conquers through force; the Johannine Lamb conquers through death.
 
@@ -319,3 +319,5 @@ The Johannine writings, therefore, represent the preservation of the Ancient Wor
 15\. Josephus, Flavius. *Antiquitates Judaicae* XX.9.1 (death of James).
 
 16\. Swedenborg, Emanuel. *Arcana Coelestia*, §§ 920–921 (on "Enoch" as collective doctrine); *Apocalypse Revealed*, passim (correspondential exegesis of Revelation).
+
+17\. Charles, R. H., trans. *The Book of Enoch, or 1 Enoch: Translated from the Editor's Ethiopic Text*. Oxford: Clarendon Press, 1912\. Quoted for 1 Enoch 14, 89 and 90.

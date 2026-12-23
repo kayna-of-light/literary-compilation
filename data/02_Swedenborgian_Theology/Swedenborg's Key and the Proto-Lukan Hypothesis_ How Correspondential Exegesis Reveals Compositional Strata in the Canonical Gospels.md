@@ -166,7 +166,7 @@ So he creates the epicycle: the passages serve "different functions." Some are f
 
 This is the self operating at its subtlest. Swedenborg's love of the Lord was genuine. But genuine love doesn't make you immune to the self — it makes the self subtler. Instead of corrupting the key itself, it corrupts the application. He follows the data fearlessly everywhere *except* where it touches Jesus. Genesis 1-11 is "made-up history" — no sacred cows. The Israelites are spiritually corrupt — described without flattery. Paul's epistles are not the Word — said plainly. Acts is historical narrative without internal sense — said plainly. But the moment Jesus enters the system, he locks into a predetermined Christology and makes the text serve it.
 
-The same pattern appears in the *Apocalypse Explained*: up through Revelation 12, the correspondential readings are brilliant. After chapter 12, Swedenborg begins reading *his own historical moment* into the text — the Last Judgment happened in 1757, the New Church is being established now. The prophecy terminates in him. That is the self entering through the back door: the conviction that *your* historical moment is the fulfillment.
+The same pattern appears in the *Apocalypse Explained*: through Revelation 11, the correspondential readings are brilliant. From chapter 12 on, where faith alone becomes the governing theme, Swedenborg reads *his own historical moment* into the text — the Last Judgment happened in 1757, the New Church is being established now. The prophecy terminates in him. That is the self entering through the back door: the conviction that *your* historical moment is the fulfillment.
 
 ---
 

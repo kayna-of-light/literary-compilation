@@ -493,7 +493,7 @@ The ancient text says: "Here is wisdom." Not cleverness. Not intelligence. Not c
 
 ### 8.1 The Mortal Wound That Healed
 
-"One of its heads seemed to have a mortal wound, but its mortal wound was healed, and the whole earth marveled as they followed the beast" (Revelation 13:3).
+"One of its heads seemed to have received a death-blow, but its mortal wound had been healed. In amazement the whole earth followed the beast" (Revelation 13:3).
 
 Every genuine truth that enters the world strikes the beast. The Lord does not stop giving. Truth keeps arriving — through prophets, through seekers, through encounters, through the quiet light that reaches every heart that opens even a crack. And every time truth arrives, it wounds the system. The wound is real. One of the heads — one of the organizing principles of self-love's dominion — is struck mortally. The system should die. The truth should expose the costume for what it is.
 

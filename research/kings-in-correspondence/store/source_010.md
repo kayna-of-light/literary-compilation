@@ -20,3 +20,15 @@
 ## Open
 
 - The wording of the heading and the content (a vision of a divine council and a darkened heaven) must be checked in Levine (*COS* 2.27) before it is quoted in the thesis.
+
+## Update 2026-12-23: what has now been read
+
+- **Levine's translation of Combination I** (*COS* 2.27), as reproduced in full on *Biblical Scholarship* (biblicalscholarship.wordpress.com, 26 July 2017) and, with a transcription in Hebrew letters, on Sefaria sheet 191651. The heading reads "The misfortunes of the book of Balaam, the son of Beor; a divine seer is he". The vision comes "in accordance with El's utterance". The Shadday-gods hold a council and have the heavens closed.
+- **Ehrlich 2018** (*TheTorah.com*, body read): found 1967 under H. J. Franken; red and black ink on plaster from a collapsed wall; destruction level c. 800 BCE; Pethor "has been identified with the Mesopotamian city of Pitru". Alternatives: Ammon (Samaritan Pentateuch at Num 22:5) or Gilead.
+- **The animal lines.** Rendsburg 1992, 151 (page images read): "The context at this point in the inscription is the reversal of natural happenings … 'the *ssʿgr*-bird reproaches the eagle'." Hoftijzer and van der Kooij 1976, 201, as quoted in C. Stavleu's *nešer* entry (*SAHD*, 2026, work in progress): "mention made by means of animal symbols of a disobedience of mortal men to the central goddess (or the gods) and contempt for her (them)". Translators divide the lines differently (Levine; McCarter's reading on Wikipedia).
+- **Animals as signs in the Balaam traditions**: Way 2009, 50, as reported in Noegel, *JANES* 34 (2020): 133 (read).
+- **Names shared with Leviticus 11** (Hebrew checked on Sefaria): *nšr* / *nešer* (11:13), *ḥsd* / *ḥăsîdâ* and *ʾnph* / *ʾănāpâ* (11:19), *ʾrnbn* / *ʾarnebet* (11:6); probably also *rḥmn* / *rāḥām* (11:18).
+- **Names shared with Job**: El and Shaddai (Num 24:4); the idiom "take up his *mashal*" (Num 23:7; Job 27:1, 29:1).
+- **Swedenborg on Balaam**: *AC* §§1343, 1992, 2898, 3249, 3762 (read).
+
+**Not read**: Hoftijzer and van der Kooij 1976, Hackett 1980 (archive.org, borrow only), Way 2005 (*UF* 37: 679–93) and 2009, Wearne's Macquarie thesis (figshare, behind a robot check), Lemaire 1985 (Persée PDF, Altcha). Used in *The Children of the East* §3.6.

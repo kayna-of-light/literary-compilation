@@ -325,7 +325,7 @@ The evidence contradicts the biblical Conquest narrative (Joshua) at virtually e
 - Ai had been abandoned for centuries
 - The primary phenomenon is not the destruction of lowland cities but the peaceful founding of **new** villages in the sparsely settled highlands
 
-This reversal of the biblical narrative is Tier 1 evidence. The archaeological record is unambiguous: Israel emerged from within Canaan, not from outside it. The identity-forming process was **cultural differentiation** — groups defining themselves against the Canaanite urban culture through distinctive practices (pig avoidance, egalitarianism) — rather than military conquest.
+This reversal of the biblical narrative is Tier 1 evidence. The archaeological record is unambiguous: Israel emerged from within Canaan, not from outside it. The identity-forming process was **cultural differentiation** — groups defining themselves against the surrounding city cultures, Canaanite and Philistine, through distinctive practices (pig avoidance, egalitarianism) — rather than military conquest.
 
 For the correspondential framework, this finding is significant. If Israel emerged from the Bene Qedem/Shasu matrix — from within the nomadic pastoral tradition that already carried correspondential nature-wisdom and Yahwistic worship — then the religion of Israel was not a *new* creation but a **continuation and codification** of a pre-existing tradition. The highland settlers brought their pig taboo, their Yahwism, their tent-shrine worship, and their nature-correspondence with them from the southern desert. What happened in the highlands was not the invention of a new religion but the crystallization of an existing one in a new social form.
 
@@ -634,7 +634,7 @@ BENE QEDEM / SHASU MATRIX (c. 1400–1200 BCE)
   → Star-lore and calendrical knowledge
 
 HIGHLAND SETTLEMENT (c. 1200–1000 BCE)
-  → Cultural differentiation: pig avoidance, egalitarianism, aniconism
+  → Cultural differentiation: pig avoidance, egalitarianism
   → Transition from nomadic to sedentary existence
   → Preservation of oral tradition: ancestral narratives, laws, wisdom
 
@@ -736,7 +736,7 @@ The Bene Qedem — the Children of the East — were not primitive nomads on the
 
 The evidence for this tradition is no longer speculative. The Umm el-Marra discovery (2400 BCE) demonstrates alphabetic literacy in the Bene Qedem geographic zone five centuries earlier than previously attested. The Ebla archives (2400 BCE) demonstrate sophisticated *Listenwissenschaft* — taxonomic list-science — in the same region at the same date. The Shasu of Yahweh inscriptions (1390–1279 BCE) place Yahwistic worship in the southern desert, among populations culturally continuous with the Bene Qedem. The Timna tent-shrine (12th century BCE) provides material evidence of Midianite worship practices that prefigure the biblical Tabernacle. The highland pig taboo (1200+ BCE) demonstrates correspondential classification applied to dietary practice centuries before any written codification. The lexical fossils of Genesis (Eblaite cognates, the Pishon paleo-river) prove that the traditions the Hebrew Bible drew from originate in the third millennium.
 
-From this matrix — the Shasu, the Midianites, the Bene Qedem — Israel emerged. Not through military conquest but through cultural crystallization: a pastoral population settling in the Canaanite highlands, carrying their pig taboo, their Yahwism, their tent-shrine worship, and their nature-correspondence as identity markers that distinguished them from the Canaanite city-state culture they were leaving behind.
+From this matrix — the Shasu, the Midianites, the Bene Qedem — Israel emerged. Not through military conquest but through cultural crystallization: a pastoral population settling in the Canaanite highlands, carrying their pig taboo, their Yahwism, their tent-shrine worship, and their nature-correspondence as identity markers that distinguished them from the city cultures around them.
 
 The Abrahamic bifurcation — Ishmael east, Isaac west — encodes the epistemological divergence that split the common tradition into two streams: one oriented toward reading God through nature (General Revelation), the other toward receiving God through covenant (Special Revelation). Neither stream was complete alone. The eastern would eventually degrade into *mageia* — the manipulation of correspondential forces for power. The western would eventually freeze into legalism — the observance of correspondential law without the perception that generated it.
 

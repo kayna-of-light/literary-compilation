@@ -249,7 +249,7 @@ The presence of the name *Ebrium* in Ebla tablets proves that "Eber" was a high-
 
 Genesis 2:10-14 describes four rivers: Pishon, Gihon, Hiddekel (Tigris), and Euphrates.
 
-**The Pishon Identification:** Geologist Farouk El-Baz of Boston University, using satellite photography, traced a dry channel from Kuwait up the Wadi al-Batin and Wadi al-Rummah system, originating near Medina—a distance of some 850 kilometers. James A. Sauer, former curator of the Harvard Semitic Museum, connected this discovery to the biblical Pishon, noting that the river system dried up c. 3500–2000 BCE due to climate change.
+**The Pishon Identification:** Geologist Farouk El-Baz of Boston University, using satellite photography, traced a dry channel from Kuwait up the Wadi al-Batin and Wadi al-Rummah system, originating near Medina—a distance of some 850 kilometers (*Discover* 1993; El-Baz and Al-Sarawi 1996). James A. Sauer, former curator of the Harvard Semitic Museum, connected this discovery to the biblical Pishon, noting that the river system dried up c. 3500–2000 BCE due to climate change.
 
 **Implication:** A text composed in the 6th century BCE would be unlikely to recall a river system that had been extinct for 1,500 years. The preservation of this geographic memory suggests a much earlier origin for the tradition.
 
@@ -365,38 +365,40 @@ The evidence speaks to age; it does not speak to intention.
 
 2. Dahood, Mitchell. "Ebla, Ugarit, and the Bible." Afterword in Giovanni Pettinato, *The Archives of Ebla: An Empire Inscribed in Clay*, 271–321. Garden City, NY: Doubleday, 1981.
 
-3. El-Baz, Farouk. "A River in the Desert." *Discover*, July 1993.
+3. "A River in the Desert." *Discover* 14, no. 7 (July 1993): 10. On Farouk El-Baz's discovery of the Kuwait River. https://web.archive.org/web/20050328021358/http://findarticles.com/p/articles/mi_m1511/is_n7_v14/ai_13921228.
 
-4. Futato, Mark D. "Because It Had Rained: A Study of Gen 2:5-7 with Implications for Gen 2:4-25 and Gen 1:1-2:3." *Westminster Theological Journal* 60 (1998): 1-21.
+4. El-Baz, Farouk, and Mohammad Al-Sarawi. "Kuwait as an Alluvial Fan of a Paleo-River." *Zeitschrift für Geomorphologie* N.F., Supplementband 103 (1996): 49–59. https://pure.ku.edu.kw/en/publications/kuwait-as-an-alluvial-fan-of-a-paleo-river/.
 
-5. Häner, Tobias. "Job's Dark View of Creation: On the Ironic Allusions to Genesis 1:1-2:4a in Job 3 and their Echo in Job 38-39." *Old Testament Essays* 33, no. 2 (2020): 232-255.
+5. Futato, Mark D. "Because It Had Rained: A Study of Gen 2:5-7 with Implications for Gen 2:4-25 and Gen 1:1-2:3." *Westminster Theological Journal* 60 (1998): 1-21.
 
-6. Heidel, Alexander. *The Babylonian Genesis: The Story of Creation*. Chicago: University of Chicago Press, 1951.
+6. Häner, Tobias. "Job's Dark View of Creation: On the Ironic Allusions to Genesis 1:1-2:4a in Job 3 and their Echo in Job 38-39." *Old Testament Essays* 33, no. 2 (2020): 232-255.
 
-7. Institute for the Study of Ancient Cultures. *The Origins of Writing*. Oriental Institute Museum Publications 32. Chicago: University of Chicago, 2010.
+7. Heidel, Alexander. *The Babylonian Genesis: The Story of Creation*. Chicago: University of Chicago Press, 1951.
 
-8. Ouro, Roberto. "The Earth of Genesis 1:2: Abiotic or Chaotic? Part II." *Andrews University Seminary Studies* 38, no. 1 (2000): 59-67.
+8. Institute for the Study of Ancient Cultures. *The Origins of Writing*. Oriental Institute Museum Publications 32. Chicago: University of Chicago, 2010.
 
-9. Penley, Paul T. "A Historical Reading of Genesis 11:1–9: The Sumerian Demise and Dispersion under the Ur III Dynasty." *Journal of the Evangelical Theological Society* 50, no. 4 (2007): 693-714.
+9. Ouro, Roberto. "The Earth of Genesis 1:2: Abiotic or Chaotic? Part II." *Andrews University Seminary Studies* 38, no. 1 (2000): 59-67.
 
-10. Pettinato, Giovanni. *The Archives of Ebla: An Empire Inscribed in Clay*. Garden City: Doubleday, 1981.
+10. Penley, Paul T. "A Historical Reading of Genesis 11:1–9: The Sumerian Demise and Dispersion under the Ur III Dynasty." *Journal of the Evangelical Theological Society* 50, no. 4 (2007): 693-714.
 
-11. Rendsburg, Gary A. "Ancient Hebrew Morphology." In *Morphologies of Asia and Africa*, edited by Alan S. Kaye, 85-105. Winona Lake: Eisenbrauns, 2007.
+11. Pettinato, Giovanni. *The Archives of Ebla: An Empire Inscribed in Clay*. Garden City: Doubleday, 1981.
 
-12. Rendsburg, Gary A. "Eblaite and Some Northwest Semitic Lexical Links." In *Eblaitica: Essays on the Ebla Archives and Eblaite Language*, vol. 4, edited by Cyrus H. Gordon and Gary A. Rendsburg. Winona Lake, IN: Eisenbrauns, 2002.
+12. Rendsburg, Gary A. "Ancient Hebrew Morphology." In *Morphologies of Asia and Africa*, edited by Alan S. Kaye, 85-105. Winona Lake: Eisenbrauns, 2007.
 
-13. Sauer, James A. "The River Runs Dry: Creation Story Preserves Historical Memory." *Biblical Archaeology Review* 22, no. 4 (July/August 1996): 52-54, 57, 64.
+13. Rendsburg, Gary A. "Eblaite and Some Northwest Semitic Lexical Links." In *Eblaitica: Essays on the Ebla Archives and Eblaite Language*, vol. 4, edited by Cyrus H. Gordon and Gary A. Rendsburg. Winona Lake, IN: Eisenbrauns, 2002.
 
-14. Stol, Marten. "The Hebrew Term *'ed* in Gen 2,6 and Its Connection in Ancient Near Eastern Literature." *Vetus Testamentum* 32 (1982): 471-478.
+14. Sauer, James A. "The River Runs Dry: Creation Story Preserves Historical Memory." *Biblical Archaeology Review* 22, no. 4 (July/August 1996): 52-54, 57, 64.
 
-15. Tsumura, David T. *Creation and Destruction: A Reappraisal of the Chaoskampf Theory in the Old Testament*. Winona Lake: Eisenbrauns, 2005.
+15. Stol, Marten. "The Hebrew Term *'ed* in Gen 2,6 and Its Connection in Ancient Near Eastern Literature." *Vetus Testamentum* 32 (1982): 471-478.
 
-16. Tsumura, David T. "Gen 1:1-31 Interpreted as an Ancient Near Eastern Lexical List: A New Hypothesis." Paper presented at the 17th World Congress of Jewish Studies, Jerusalem, August 2017.
+16. Tsumura, David T. *Creation and Destruction: A Reappraisal of the Chaoskampf Theory in the Old Testament*. Winona Lake: Eisenbrauns, 2005.
 
-17. Veldhuis, Niek. "Cuneiform: Changes and Developments." In *The Cambridge World History of Lexicography*, edited by John Considine, 25-47. Cambridge: Cambridge University Press, 2019.
+17. Tsumura, David T. "Gen 1:1-31 Interpreted as an Ancient Near Eastern Lexical List: A New Hypothesis." Paper presented at the 17th World Congress of Jewish Studies, Jerusalem, August 2017.
 
-18. Walton, John H. *Creation: Biblical Theologies in the Context of the Ancient Near East*. Winona Lake: Eisenbrauns, 2018.
+18. Veldhuis, Niek. "Cuneiform: Changes and Developments." In *The Cambridge World History of Lexicography*, edited by John Considine, 25-47. Cambridge: Cambridge University Press, 2019.
 
-19. Wiseman, P.J. *Ancient Records and the Structure of Genesis: A Case for Literary Unity*. Nashville: Thomas Nelson, 1985.
+19. Walton, John H. *Creation: Biblical Theologies in the Context of the Ancient Near East*. Winona Lake: Eisenbrauns, 2018.
 
-20. CDLI Wiki. "Archaic Lexical Texts." Cuneiform Digital Library Initiative, Oxford.
+20. Wiseman, P.J. *Ancient Records and the Structure of Genesis: A Case for Literary Unity*. Nashville: Thomas Nelson, 1985.
+
+21. CDLI Wiki. "Archaic Lexical Texts." Cuneiform Digital Library Initiative, Oxford.

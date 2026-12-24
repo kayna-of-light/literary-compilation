@@ -47,7 +47,7 @@ But findings are not isolated. They converge from **multiple independent discipl
 |---------------|------------|---------|
 | Lexical fossils | Comparative Semitic philology | *'ed*, *tehom*, *mabbul*, *qesitah* |
 | Structural parallels | Literary analysis | *Listenwissenschaft* in Genesis 1 |
-| Geographic knowledge | Geology / satellite imaging | Pishon/Kuwait River (extinct c. 2000 BCE) |
+| Geographic knowledge | Geology / satellite imaging | Pishon/Kuwait River (extinct by 2000 BCE) |
 | Legal/economic parallels | ANE law codes | Slave prices, Nuzi customs, treaty forms |
 | Morphological features | Historical linguistics | Archaic verb forms in Song of the Sea |
 | Administrative structures | Archival science | *Toledot* colophon patterns |
@@ -106,10 +106,10 @@ The literary structure of Genesis 1 betrays a genre alien to the narrative prose
 
 #### **3\. Geographic Constraints: The Pishon River**
 
-A significant archaeological constraint is the description of the Pishon River in Genesis 2:11–12, described as flowing around the land of Havilah (Arabia) where there is gold. The use of Satellite Imaging Radar (SIR-C/X-SAR) by geologists Farouk El-Baz revealed the existence of a massive paleo-river channel, the "Kuwait River," which flowed from the Hijaz mountains across Saudi Arabia to the Persian Gulf.[^el-baz] James Sauer subsequently proposed the identification of this channel with the biblical Pishon.[^sauer]
+A significant archaeological constraint is the description of the Pishon River in Genesis 2:11–12, described as flowing around the land of Havilah (Arabia) where there is gold. In 1993 the geologist Farouk El-Baz announced, from satellite images, a massive paleo-river channel, the "Kuwait River," which flowed from the Hijaz mountains across Saudi Arabia to the Persian Gulf.[^el-baz] James Sauer subsequently proposed the identification of this channel with the biblical Pishon.[^sauer]
 
-* **Dating the River:** Geological evidence indicates this river system was active during the Neolithic Wet Phase (c. 7000–3500 BCE) and dried up completely by c. 2000 BCE due to regional aridification.  
-* **Implications:** A scribe writing in the 1st millennium BCE (Solomonic or Persian) would have looked at the Arabian peninsula and seen only hyper-arid desert. The Pishon left no surface trace; it was invisible. The text's accurate placement of a river in a region that has been dry for 4,000 years constitutes "fossil knowledge" that must have been transmitted from a period when the river was observable.
+* **Dating the River:** The river last flowed during the Holocene wet phase, by El-Baz's estimate between about 9000 and 3000 BCE; Sauer places its drying between 3500 and 2000 BCE, as the region grew arid.  
+* **Implications:** A scribe writing in the 1st millennium BCE (Solomonic or Persian) would have looked at the Arabian peninsula and seen desert, with dry wadis cut apart by dune fields. Those wadis were not recognized as one great river until satellite images showed it. The text's accurate placement of a flowing river in a region that has been dry for 4,000 years constitutes "fossil knowledge" that must have been transmitted from a period when the river was observable.
 
 > **Caveat:** The Pishon identification, while geologically plausible, is not universally accepted. Alternative identifications place the Pishon in other regions (e.g., the Karun River in Iran). The "fossil knowledge" argument assumes the Eden pericope was transmitted textually rather than orally; oral tradition can preserve geographic details longer than sometimes assumed (cf. Australian songlines preserving coastline data for 7,000+ years). The argument is suggestive but not conclusive.
 
@@ -138,10 +138,10 @@ Kenneth Kitchen’s analysis of ancient inflation provides a mathematically rigo
 
 The Nuzi tablets (c. 15th century BCE) describe a Hurrian society with legal customs that illuminate otherwise obscure patriarchal practices.[^nuzi-speiser]
 
-* **The Wife-Sister Motif:** The repeated narrative of a patriarch presenting his wife as his sister (Gen 12, 20, 26\) mirrors the Nuzi legal status of *ahatu* ("sistership"), where a wife adopted as a sister enjoyed higher social protection. This concept was alien to the Iron Age usage.  
-* **Surrogacy and Inheritance:** The Nuzi texts stipulate that a barren wife must provide a slave-girl to her husband (Sarah/Hagar), and crucially, that the son of the handmaid *cannot* be expelled if the primary wife later bears a son. This explains Abraham's extreme reluctance to expel Ishmael (Gen 21:11), which required divine intervention to override the prevailing legal custom.  
-* **The Teraphim:** Rachel’s theft of the household gods (*teraphim*) in Genesis 31 is clarified by Nuzi inheritance law, where possession of the household idols often signified the right to the primary inheritance.
-> **Counter-argument (Thompson/Van Seters):** Many of these "parallels" are not unique to the second millennium. Similar customs appear in later periods and other regions. The wife-sister motif has been questioned as a misreading of the Nuzi evidence. The parallels may reflect widespread ANE practices rather than a specific MBA dating. This argument has weakened since its 1970s peak, but the critiques remain partially valid.
+* **The Wife-Sister Motif:** E. A. Speiser connected the repeated narrative of a patriarch presenting his wife as his sister (Gen 12, 20, 26\) with "sistership" adoption at Nuzi. The tablets he cited mention no special status for a wife so adopted (*Stratigraphy of the Archaic* §3.1), and the motif is not evidence for the date of the tradition.  
+* **Surrogacy and Inheritance:** A Nuzi contract (HSS 5 67) stipulates that a barren wife shall provide a slave woman for her husband (Sarah/Hagar), and crucially, that she may not send the offspring away. The arrangement is known from a marriage contract at Kanesh (19th century BCE) and the Laws of Hammurabi onward. This explains Abraham's extreme reluctance to expel Ishmael (Gen 21:11), which required divine intervention to override the prevailing legal custom.  
+* **The Teraphim:** Rachel’s theft of the household gods (*teraphim*) in Genesis 31 has been read against Nuzi inheritance texts, in which the household gods pass to the chief heir. The gods accompanied the inheritance; they did not confer title to it (*Stratigraphy of the Archaic* §3.3).
+> **Counter-argument (Thompson/Van Seters):** Customs last for centuries, so a parallel does not by itself date a text: the gift of a slave woman by a childless wife still appears in a Neo-Assyrian marriage contract of the seventh century. The custom fits the second millennium; it is the prices and the names that give the date.
 
 > **Critical Note on Historicity:** There is **no archaeological evidence** for the patriarchs as historical individuals. No inscription mentions Abraham, Isaac, or Jacob; no site can be confidently identified with their encampments. The evidence cited above (slave prices, Nuzi customs, naming patterns) demonstrates the **antiquity of the traditions**, not the historicity of the persons. The patriarchal narratives may represent **composite traditions**—Abraham stories, Isaac stories, Jacob stories—woven together by later scribes into a genealogical framework. The MBA cultural coloring proves that *some* traditions originated in that period; it does not prove that Abraham existed.
 
@@ -480,9 +480,9 @@ This is not an argument—it is a documented absence. Either the texts circulate
 
 ### **E. Treaty Structure Persistence: A Contested Diagnostic**
 
-**Documented Finding:** Kitchen identified structural parallels between Deuteronomy and Hittite treaties (1400-1200 BCE) rather than Neo-Assyrian treaties (8th-7th c. BCE). However, scholars have documented that some structural elements (historical prologue, blessing/curse sequence) appear in first-millennium treaties as well.
+**Documented Finding:** Kitchen identified structural parallels between Deuteronomy and Hittite treaties (1400-1200 BCE) rather than Neo-Assyrian treaties (8th-7th c. BCE). No Assyrian treaty has the blessings that balance the curses, and none has an undisputed historical prologue. The Aramaic treaties of Sefire (8th century BCE), however, carry other features of the Hittite tradition, so that parts of the older form survived in the Levant into the Iron Age.
 
-**What This Means:** The treaty-structure argument is weaker than philological or archaeological evidence because the diagnostic specificity is contested. The structures may be period-specific, or they may persist across periods. This finding does not eliminate the early-dating case but reduces its weight in the cumulative argument.
+**What This Means:** The treaty-structure argument is weaker than philological or archaeological evidence because the diagnostic specificity is contested. The structure belongs to the Late Bronze Age, but the tradition behind it persisted. This finding does not eliminate the early-dating case but reduces its weight in the cumulative argument.
 
 ---
 
@@ -496,19 +496,19 @@ The philological case for antiquity rests on vocabulary that appears in biblical
 
 ### **B. The Economic and Legal Evidence**
 
-The economic case centers on Kenneth Kitchen's slave price analysis, which demonstrates that Joseph's sale price of 20 shekels matches MBA valuations (Code of Hammurabi, Mari), not the 90-120 shekels of the Persian period.[^kitchen-prices] A detailed examination of economic indices and legal parallels confirms this pattern while also noting where the evidence is weaker.[^stratigraphy-archaic] The Nuzi parallels for wife-sister status, surrogacy customs, and teraphim inheritance rights remain compelling, though the Thompson/Van Seters critique that some customs may be pan-ANE rather than period-specific has not been fully refuted.[^nuzi-speiser]
+The economic case centers on Kenneth Kitchen's slave price analysis, which demonstrates that Joseph's sale price of 20 shekels matches MBA valuations (Code of Hammurabi, Mari), not the 90-120 shekels of the Persian period.[^kitchen-prices] A detailed examination of economic indices and legal parallels confirms this pattern while also noting where the evidence is weaker.[^stratigraphy-archaic] Of the Nuzi parallels, the slave woman given by a childless wife stands, as a custom known from the 19th century BCE on; the wife-sister and teraphim theories do not.[^nuzi-speiser]
 
 ### **C. The Administrative and Structural Evidence**
 
-The structural case draws on parallels between biblical literary forms and Bronze Age scribal practices. Genesis 1's taxonomic structure mirrors the *Listenwissenschaft* tradition originating at Uruk IV (c. 3200 BCE). The *toledot* formulae may function as colophons rather than headings, paralleling Mesopotamian tablet practices.[^wiseman] The Hittite treaty-structure parallels with Deuteronomy remain contested; while Kitchen demonstrated closer affinity with second-millennium forms than Neo-Assyrian variants, some structural elements appear in both periods, reducing diagnostic specificity.[^administrative-parallels]
+The structural case draws on parallels between biblical literary forms and Bronze Age scribal practices. Genesis 1's taxonomic structure mirrors the *Listenwissenschaft* tradition originating at Uruk IV (c. 3200 BCE). The *toledot* formulae may function as colophons rather than headings, paralleling Mesopotamian tablet practices.[^wiseman] The Hittite treaty-structure parallels with Deuteronomy remain contested; Kitchen demonstrated closer affinity with second-millennium forms than Neo-Assyrian variants, while the Sefire treaties show that parts of the older tradition lived on into the Iron Age, reducing diagnostic specificity.[^administrative-parallels]
 
 ### **D. The Geographic Evidence**
 
-The geographic case provides some of the most striking constraints. The Pishon River of Genesis 2:11-12, accurately placed in a region that has been hyper-arid desert for 4,000 years, was confirmed by satellite imaging to correspond to the extinct Kuwait River system, which ceased flowing c. 2000 BCE.[^el-baz] [^sauer] A comprehensive inventory of such geographic confirmations—including Ebla place names, Dead Sea geology, and Ur coastline reconstruction—documents knowledge that could not have been derived from first-millennium observation.[^geographic-inventory]
+The geographic case provides some of the most striking constraints. The Pishon River of Genesis 2:11-12, accurately placed in a region that has been hyper-arid desert for 4,000 years, was confirmed by satellite imaging to correspond to the extinct Kuwait River system, which had ceased flowing by 2000 BCE.[^el-baz] [^sauer] A comprehensive inventory of such geographic confirmations—including Ebla place names, Dead Sea geology, and Ur coastline reconstruction—documents knowledge that could not have been derived from first-millennium observation.[^geographic-inventory]
 
 ### **E. Convergence Assessment**
 
-When these research programs are evaluated for independence and diagnostic strength, a pattern emerges.[^cross-domain] Four of six major evidence streams show strong or valid convergence on MBA/LBA origins: the Ebla *Listenwissenschaft* parallels, Kitchen's slave price curve, the Kuwait River/Pishon identification, and the lexical fossil inventory. Two streams show only partial or invalid convergence: the treaty-structure argument (contested diagnostic specificity) and the Nuzi sistership parallels (Thompson/Van Seters critique partially sustained).
+When these research programs are evaluated for independence and diagnostic strength, a pattern emerges.[^cross-domain] Four of six major evidence streams show strong or valid convergence on MBA/LBA origins: the Ebla *Listenwissenschaft* parallels, Kitchen's slave price curve, the Kuwait River/Pishon identification, and the lexical fossil inventory. Two streams show only partial or invalid convergence: the treaty-structure argument (contested diagnostic specificity) and the Nuzi sistership parallels (Thompson/Van Seters critique sustained).
 
 The cumulative weight is significant. A wholly late composition hypothesis (Persian period) must explain the accurate deployment of extinct vocabulary, correct economic values, and knowledge of geographic features that ceased to exist 1,500+ years before the supposed composition date. Each individual finding might have an alternative explanation; the convergence of independent findings from distinct disciplines reduces the probability that all correlations are coincidental.
 
@@ -570,9 +570,9 @@ Finally, a methodological note: the evidence presented in this document consists
 
 [^tsumura]: Tsumura, David Toshio. *Creation and Destruction: A Reappraisal of the Chaoskampf Theory in the Old Testament*. Winona Lake, IN: Eisenbrauns, 2005. Pp. 36-57 argue against direct Babylonian dependence.
 
-[^el-baz]: El-Baz, Farouk. "A River in the Desert." *Discover* (July 1993): 33-39. Satellite imagery of the Kuwait River system.
+[^el-baz]: "A River in the Desert." *Discover* 14, no. 7 (July 1993): 10. On Farouk El-Baz's discovery of the Kuwait River. https://web.archive.org/web/20050328021358/http://findarticles.com/p/articles/mi_m1511/is_n7_v14/ai_13921228. Published scientifically as El-Baz, Farouk, and Mohammad Al-Sarawi. "Kuwait as an Alluvial Fan of a Paleo-River." *Zeitschrift für Geomorphologie* N.F., Supplementband 103 (1996): 49–59. https://pure.ku.edu.kw/en/publications/kuwait-as-an-alluvial-fan-of-a-paleo-river/.
 
-[^sauer]: Sauer, James A. "The River Runs Dry: Biblical Story Preserves Historical Memory." *Biblical Archaeology Review* 22.4 (July/August 1996): 52-57, 64.
+[^sauer]: Sauer, James A. "The River Runs Dry: Creation Story Preserves Historical Memory." *Biblical Archaeology Review* 22.4 (July/August 1996): 52-57, 64.
 
 [^wiseman]: Wiseman, P. J. *Ancient Records and the Structure of Genesis: A Case for Literary Unity*. Ed. D. J. Wiseman. Nashville: Thomas Nelson, 1985. Originally published as *New Discoveries in Babylonia about Genesis* (1936).
 

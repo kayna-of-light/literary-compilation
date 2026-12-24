@@ -62,7 +62,7 @@ Archi attacked the linguistic basis of the Yahweh connection. The debate centere
 * **The Logographic Argument**: Later, Archi adopted a suggestion by Hans-Peter Müller that the sign **NI** should be read as an abbreviation for the Sumerian **NI-NI**, which is read as *í-lí* ("gods" or "god"). Archi modified this to read **NI** simply as *íl* ("god"). Under this reading, the name *Mi-ka-ya* (as read by Pettinato) was actually *Mi-ka-il*. This reading effectively erased "Yah" from the tablets.3  
 * **The Lack of Cultic Evidence**: Archi bolstered his philological argument by pointing out that no god named "Ya" or "Yahweh" appeared in the official god lists or offering lists of Ebla. This argument from silence was used to dismiss the possibility of Yahwistic worship.3
 
-**The Geographic and Literary Dismissal:** Archi challenged the identification of the "Cities of the Plain," arguing that the toponyms were merely similar-sounding Syrian villages. Pettinato eventually retracted his reading of *Zoar*. Regarding the Creation Hymn, Archi asserted that the text was "unclear to the point of being incomprehensible" and dismissed Pettinato’s translation as wishful thinking, stating categorically that "there is no Genesis creation story" at Ebla.3
+**The Geographic and Literary Dismissal:** Archi challenged the identification of the "Cities of the Plain," arguing that the toponyms were merely similar-sounding Syrian villages. Pettinato reduced the five cities he had announced to three—Sodom, Gomorrah, and Zoar—and allowed that these might not be the cities of Genesis. Regarding the Creation Hymn, Archi asserted that the text was "unclear to the point of being incomprehensible" and dismissed Pettinato’s translation as wishful thinking, stating categorically that "there is no Genesis creation story" at Ebla.3
 
 ### **2.3 Analysis: Political Context and the "Zombie Datum"**
 
@@ -126,7 +126,7 @@ The structural analysis of the biblical covenants represents another area where 
 
 ### **4.1 The Finding: Hittite vs. Neo-Assyrian Forms**
 
-In the mid-20th century, George Mendenhall and later Kenneth Kitchen identified striking structural parallels between the biblical covenants (especially Deuteronomy and Exodus 20\) and Ancient Near Eastern suzerainty treaties. They distinguished between two distinct historical forms.12
+In the mid-20th century, George Mendenhall identified striking structural parallels between the covenants of Exodus 20 and Joshua 24 and Ancient Near Eastern suzerainty treaties, and Kenneth Kitchen later extended them to Deuteronomy. They distinguished between two distinct historical forms.12
 
 **The Structural Findings:**
 

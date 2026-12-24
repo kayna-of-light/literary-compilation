@@ -2095,7 +2095,7 @@ Three outcomes must be kept strictly apart, since they are routinely conflated: 
 
 | Category | Count |
 |----------|-------|
-| **Total Open** | 56 |
+| **Total Open** | 58 |
 | **NDE Domain** | 9 |
 | **GDR Domain** | 12 |
 | **CROSS Domain** | 10 |
@@ -2588,6 +2588,38 @@ In *Cosmic Cradle* (2013), do the authors or their informants describe pre-birth
 **Context**: Several library documents told of a delegation of Jesus's relatives (the *Desposyni*), led by one Joses, that sailed to Ostia in 318, was received by Bishop Sylvester at the Lateran, asked for Desposyni bishops in Jerusalem, Antioch, Ephesus and Alexandria and for the resumption of payments to the Jerusalem church, and was refused. The library variously credited it to the Liber Pontificalis, to "the early church historian Malchi as cited by Eutychius", and to Julius Africanus via Eusebius; none of these holds. Traced on 2026-12-10: the earliest teller found is Malachi Martin, *The Decline and Fall of the Roman Church* (New York: Putnam, 1981; London: Secker & Warburg, 1982), pp. 43–44, read in full — the book has no notes, names no source, and says "The vital interview was not, so far as we know, recorded." Laurence Gardner, *Bloodline of the Holy Grail* (1996), pp. 158–159, retells it and cites Martin; the web and Gemini copy Gardner. Richard Bauckham, *Jude and the Relatives of Jesus in the Early Church* (1990), the standard study, carries the family's attestations to Conon (c. 250) and does not mention it. An archive.org full-text search on "desposyni" with Silvester/Sylvester finds only Martin and books that copy him. "Malchi" in one library document looks like Martin's first name garbled into an ancient author. Until a source turns up, the library treats the story as an unattested modern claim, not as a fact.
 
 **Research Question**: Does any source earlier than Martin (1981) — ancient, medieval (e.g. the *Actus Silvestri*, Eutychius's *Annales*, Michael the Syrian, Bar Hebraeus, Syriac or Arabic chronicles), early-modern or modern — record a meeting between relatives of Jesus and Sylvester, or Jewish-Christian requests to Rome of this kind? Did Martin ever name a source for it — in his other books (e.g. *Jesus Now*, 1973; *The Final Conclave*, 1978), interviews, or his papers — or claim it from an unpublished archive? Report author, work, date, passage, and whether the details (318, Ostia, Joses, the four sees, the payments) match.
+
+**Status**: Open
+
+---
+
+### [GDR] Sauer 1996, "The River Runs Dry" — what the full article rests its dates on
+
+**Priority**: LOW
+**Related Documents**: `data/03_Biblical_Scholarship/Cross-Domain Convergence_ Independent Research Programs with Converging Conclusions.md` (§6), and the Pishon passages of `The Stratigraphy of the Hebrew Bible`, `The Ancient Word_ A Literary-Historical Inference…`, `The Ancient Word_ Philological Evidence…`, `Geographic Confirmation Inventory`, `The Paradigm That Cannot See`, `Lexical Fossil Inventory` (`03`) and `The Children of the East` (`00_Master_Theses`)
+
+**Context**: James A. Sauer, "The River Runs Dry: Creation Story Preserves Historical Memory," *Biblical Archaeology Review* 22.4 (July/August 1996): 52–57, 64, proposed that the Kuwait River is the Pishon of Genesis 2. The article is behind the BAS Library paywall (author confirmed, 2026-12-24); only its opening lines and notes are open. Its two sentences the library relies on are quoted verbatim by others: the river "dried up between about 3500 and 2000 B.C." (p. 64, in Hill 2000) and "No other river would seem to fit the Biblical description" (in Cline 2009). Hill, a geologist, reaches the same identification from the geology. No library claim waits on the full text.
+
+**Research Question**: On what evidence (which climate records, lake levels, archaeological surveys) does Sauer base the range 3500–2000 BCE for the end of the river's flow, and does he say how certain he is of it? Has any geological study since dated the last flow of the Wadi Rimah/Batin directly?
+
+**Status**: Open
+
+---
+
+### [GDR] El-Baz and Al-Sarawi 1996 — a peer-reviewed date for the last flow of the Kuwait River
+
+**Priority**: LOW
+**Related Documents**: the documents listed under the Sauer 1996 question above; the paper is cited in `Cross-Domain Convergence…` (§6.1), `The Stratigraphy of the Hebrew Bible`, `The Paradigm That Cannot See`, both `The Ancient Word_…` documents (`03`) and `The Children of the East` (`00_Master_Theses`)
+
+**Context**: The discovery of the Kuwait River, which James Sauer identified with the Pishon of Genesis 2, was reported in *Discover* in July 1993 and published scientifically as Farouk El-Baz and Mohammad Al-Sarawi, "Kuwait as an Alluvial Fan of a Paleo-River," *Zeitschrift für Geomorphologie* N.F., Supplementband 103 (1996): 49–59. A related study is Jawad S. Al-Sulaimi and Alistair F. Pitty, "Origin and Depositional Model of Wadi Al-Batin and Its Associated Alluvial Fan, Saudi Arabia and Kuwait," *Sedimentary Geology* 97 (1995): 203–229. The library has only their abstracts: these support a river of 850 km and its fan over Kuwait, and give no date for its drying. The full texts are paywalled or not online (author checked, 2026-12-24). The dates now rest on *Discover* 1993 ("by 5,000 years ago, the Kuwait River had dried up") and Sauer 1996 (3500–2000 BCE). No library claim waits on the full texts.
+
+**Where to look**:
+- El-Baz and Al-Sarawi 1996: https://pure.ku.edu.kw/en/publications/kuwait-as-an-alluvial-fan-of-a-paleo-river/ (abstract); https://www.schweizerbart.de/papers/zfg_suppl/list/103 (publisher's volume list); https://www.bue.edu.eg/farouk-el-baz/ (El-Baz Library, British University in Egypt; a copy there is reported but not confirmed)
+- Al-Sulaimi and Pitty 1995: https://doi.org/10.1016/0037-0738(95)00011-V
+- A 1993 paper, "Kuwait as Delta of an Ancient River," is said to be listed in the Farouk El-Baz Papers, Smithsonian Institution Archives; not confirmed: https://sova.si.edu/record/sia.fa17-262 and https://siarchives.si.edu/collections/siris_arc_404980
+- Otherwise a university library or interlibrary loan
+
+**Research Question**: What date, if any, do El-Baz and Al-Sarawi (1996) give for the last flow or the drying of the river, on what evidence, and on which page? Do Al-Sulaimi and Pitty (1995) date the fan or its later incision, and does their model of the river agree with El-Baz's?
 
 **Status**: Open
 

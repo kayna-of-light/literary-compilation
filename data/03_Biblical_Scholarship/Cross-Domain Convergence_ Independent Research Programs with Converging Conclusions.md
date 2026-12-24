@@ -155,14 +155,14 @@ This research program is arguably the most "independent" because it relies on ge
 In March 1993, Boston University geologist **Farouk El-Baz** announced the discovery of a dried-up river across the Arabian Peninsula. Nothing in the work concerned the Bible. Pebbles of granite and basalt lie scattered over Kuwait, where such rock does not occur; the nearest source is the Hijaz Mountains, some 650 miles to the west. Satellite photographs showed the dry Wadi al-Batin ending at the dunes and the dune patterns changing along the line on which the river would have continued (Meinhardt 1996). El-Baz named it the "Kuwait River."
 
 * **Geological Facts:** The channel runs some 850 kilometers from the Hijaz to a delta that covers more than two-thirds of Kuwait, and was in places up to 5 kilometers wide. Its parts had been mapped as separate wadis, but "no one had recognized it as a large river system because large dune fields cut across it" (*New Scientist* 1993). Later radar work, co-authored by El-Baz, confirms a trans-peninsular system, the Wadi Rimah/Batin, dammed in its middle course by linear sand dunes (Abdelkareem et al. 2020).  
-* **Date:** The river is old; its delta was built up in the wet phases of the Pleistocene (Sissakian et al. 2014, 706). El-Baz put its last flow between 11,000 and 5,000 years ago, in the Holocene wet phase (*New Scientist* 1993). James Sauer dated its drying "sometime between 3500 and 2000 B.C." (Sauer 1996, quoted in Cline 2009).  
+* **Date:** The river is old; its delta was built up in the wet phases of the Pleistocene (Sissakian et al. 2014, 706). El-Baz put its last flow between 11,000 and 5,000 years ago, in the Holocene wet phase (*New Scientist* 1993). James Sauer concluded that it "dried up between about 3500 and 2000 B.C." (Sauer 1996, 64, quoted in Hill 2000); the climate of Arabia turned hyper-arid, and its rivers failed, at about 2000 BCE (Hill 2000).  
 * **Biblical Connection:** Archaeologist **James Sauer** identified this paleo-river with the biblical **Pishon** (Gen 2:11), which the text describes as flowing around the land of **Havilah** "where there is gold." He did so, in his own words, "as a former skeptic" of the second-millennium setting of the patriarchs (Sauer 1996).
 
 ### **6.2 The Convergence**
 
 The convergence here is threefold:
 
-1. **Geography:** The river rose near **Mahd edh-Dhahab** ("Cradle of Gold"), the one large gold deposit of the region, and ran to the head of the Persian Gulf, matching the biblical description of a river that joins Havilah and its gold to the Tigris and Euphrates (Sauer 1996, quoted in Cline 2009; Kitchen 2003, 429). "No other river," Sauer concluded, "would seem to fit the Biblical description" (quoted in Cline 2009).  
+1. **Geography:** The river rose near **Mahd edh-Dhahab** ("Cradle of Gold"), the one large gold deposit of the region, and ran to the head of the Persian Gulf, matching the biblical description of a river that joins Havilah and its gold to the Tigris and Euphrates (Sauer 1996, quoted in Cline 2009; Kitchen 2003, 429). "No other river," Sauer concluded, "would seem to fit the Biblical description" (quoted in Cline 2009). The geologist Carol Hill reached the same identification: gold and onyx lie at the headwaters, bdellium grows in southern Arabia, and the Wadi al-Batin meets the Tigris and Euphrates (Hill 2000).  
 2. **Chronology:** The river ceased to flow by about 2000 BCE at the latest. By the Iron Age (c. 1000–500 BCE), what remained was a chain of dry valleys broken by dune fields.  
 3. **Fossil Knowledge:** Genesis describes a flowing river, and names what lies at its source. A writer in the 6th century BCE could have seen dry wadis; that they had once been a single river from the gold country to the Gulf escaped even the modern geographers who mapped them, until satellites showed it. The description in Genesis 2 preserves a **"geographic memory"** or "fossil knowledge" from the time when the river ran—the 3rd millennium or earlier. Kitchen draws the same conclusion: the memory was handed down in south Mesopotamian and north Arabian tradition (Kitchen 2003, 430).
 
@@ -244,42 +244,43 @@ This supports the "Stratified Evolution" model: biblical texts are not "written"
 6. Gordon, Cyrus H. "Biblical Customs and the Nuzu Tablets." *Biblical Archaeologist* 3, no. 1 (1940): 1–12.
 7. Gordon, Cyrus H. *A Scholar's Odyssey*. Biblical Scholarship in North America 20. Atlanta: Society of Biblical Literature, 2000.
 8. Hendel, Ronald S. "Dating the Patriarchal Age: Where Kitchen Erred." Sidebar to "Finding Historical Memories in the Patriarchal Narratives." *Biblical Archaeology Review* 21, no. 4 (July/August 1995).
-9. Hornkohl, Aaron D. *Diachronic Diversity in Classical Biblical Hebrew*. Semitic Languages and Cultures 29. Cambridge: Open Book Publishers, 2024. https://doi.org/10.11647/OBP.0433.
-10. Kitchen, Kenneth A. "The Patriarchal Age: Myth or History?" *Biblical Archaeology Review* 21, no. 2 (March/April 1995): 48–57, 88–94.
-11. Kitchen, Kenneth A. *On the Reliability of the Old Testament*. Grand Rapids: Eerdmans, 2003.
-12. Kline, Meredith G. *Treaty of the Great King: The Covenant Structure of Deuteronomy: Studies and Commentary*. Grand Rapids: Eerdmans, 1963.
-13. Lévi-Strauss, Claude. *The Savage Mind*. Chicago: University of Chicago Press, 1966.
-14. Mendenhall, George E. "Covenant Forms in Israelite Tradition." *Biblical Archaeologist* 17, no. 3 (1954): 50–76.
-15. Pettinato, Giovanni. *The Archives of Ebla: An Empire Inscribed in Clay*. With an afterword by Mitchell Dahood, S.J. Garden City, NY: Doubleday, 1981.
-16. Polk, Nicholas O. "Deuteronomy and Treaty Texts: A Critical Reexamination of Deuteronomy 13, 17, 27, and 28." PhD diss., University of Chicago, 2020.
-17. Rendsburg, Gary A. "Late Biblical Hebrew and the Date of 'P'." *Journal of the Ancient Near Eastern Society* 12 (1980): 65–80.
-18. Rendsburg, Gary A. "Pentateuch, Linguistic Layers in the." In *Encyclopedia of Hebrew Language and Linguistics*, edited by Geoffrey Khan, 3:60–63. Leiden: Brill, 2013.
-19. Russell, Stephen C. *Images of Egypt in Early Biblical Literature: Cisjordan-Israelite, Transjordan-Israelite, and Judahite Portrayals*. Beihefte zur Zeitschrift für die alttestamentliche Wissenschaft 403. Berlin: de Gruyter, 2009.
-20. Sauer, James A. "The River Runs Dry: Creation Story Preserves Historical Memory." *Biblical Archaeology Review* 22, no. 4 (July/August 1996).
-21. Selman, Martin J. "Comparative Methods and the Patriarchal Narratives." *Themelios* 3, no. 1 (1977). https://www.thegospelcoalition.org/themelios/article/comparative-methods-and-the-patriarchal-narratives/.
-22. Sissakian, Varoujan K., Ahmad T. Shihab, Nadhir Al-Ansari, and Sven Knutsson. "Al-Batin Alluvial Fan, Southern Iraq." *Engineering* 6 (2014): 699–711. https://doi.org/10.4236/eng.2014.611069.
-23. Speiser, E. A. *Genesis*. Anchor Bible 1. Garden City, NY: Doubleday, 1964.
-24. Thompson, Thomas L. *The Historicity of the Patriarchal Narratives: The Quest for the Historical Abraham*. Beihefte zur Zeitschrift für die alttestamentliche Wissenschaft 133. Berlin: de Gruyter, 1974.
-25. van der Toorn, Karel. "Yahweh." In *Dictionary of Deities and Demons in the Bible*, edited by Karel van der Toorn, Bob Becking, and Pieter W. van der Horst. 2nd ed. Leiden: Brill, 1999.
-26. Van Seters, John. *Abraham in History and Tradition*. New Haven: Yale University Press, 1975.
-27. Veldhuis, Niek. *History of the Cuneiform Lexical Tradition*. Guides to the Mesopotamian Textual Record 6. Münster: Ugarit-Verlag, 2014.
-28. Weinfeld, Moshe. "Traces of Assyrian Treaty Formulae in Deuteronomy." *Biblica* 46 (1965): 417–427. Cited after Polk 2020.
-29. Yamauchi, Edwin M. "The Proofs, Problems, and Promises of Biblical Archaeology." *Journal of the American Scientific Affiliation* 36 (September 1984): 129–138.
-30. Young, Ian, Robert Rezetko, and Martin Ehrensvärd. *Linguistic Dating of Biblical Texts*. 2 vols. London: Equinox, 2008.
+9. Hill, Carol A. "The Garden of Eden: A Modern Landscape." *Perspectives on Science and Christian Faith* 52 (March 2000): 31–46. https://www.asa3.org/ASA/PSCF/2000/PSCF3-00Hill.html.
+10. Hornkohl, Aaron D. *Diachronic Diversity in Classical Biblical Hebrew*. Semitic Languages and Cultures 29. Cambridge: Open Book Publishers, 2024. https://doi.org/10.11647/OBP.0433.
+11. Kitchen, Kenneth A. "The Patriarchal Age: Myth or History?" *Biblical Archaeology Review* 21, no. 2 (March/April 1995): 48–57, 88–94.
+12. Kitchen, Kenneth A. *On the Reliability of the Old Testament*. Grand Rapids: Eerdmans, 2003.
+13. Kline, Meredith G. *Treaty of the Great King: The Covenant Structure of Deuteronomy: Studies and Commentary*. Grand Rapids: Eerdmans, 1963.
+14. Lévi-Strauss, Claude. *The Savage Mind*. Chicago: University of Chicago Press, 1966.
+15. Mendenhall, George E. "Covenant Forms in Israelite Tradition." *Biblical Archaeologist* 17, no. 3 (1954): 50–76.
+16. Pettinato, Giovanni. *The Archives of Ebla: An Empire Inscribed in Clay*. With an afterword by Mitchell Dahood, S.J. Garden City, NY: Doubleday, 1981.
+17. Polk, Nicholas O. "Deuteronomy and Treaty Texts: A Critical Reexamination of Deuteronomy 13, 17, 27, and 28." PhD diss., University of Chicago, 2020.
+18. Rendsburg, Gary A. "Late Biblical Hebrew and the Date of 'P'." *Journal of the Ancient Near Eastern Society* 12 (1980): 65–80.
+19. Rendsburg, Gary A. "Pentateuch, Linguistic Layers in the." In *Encyclopedia of Hebrew Language and Linguistics*, edited by Geoffrey Khan, 3:60–63. Leiden: Brill, 2013.
+20. Russell, Stephen C. *Images of Egypt in Early Biblical Literature: Cisjordan-Israelite, Transjordan-Israelite, and Judahite Portrayals*. Beihefte zur Zeitschrift für die alttestamentliche Wissenschaft 403. Berlin: de Gruyter, 2009.
+21. Sauer, James A. "The River Runs Dry: Creation Story Preserves Historical Memory." *Biblical Archaeology Review* 22, no. 4 (July/August 1996).
+22. Selman, Martin J. "Comparative Methods and the Patriarchal Narratives." *Themelios* 3, no. 1 (1977). https://www.thegospelcoalition.org/themelios/article/comparative-methods-and-the-patriarchal-narratives/.
+23. Sissakian, Varoujan K., Ahmad T. Shihab, Nadhir Al-Ansari, and Sven Knutsson. "Al-Batin Alluvial Fan, Southern Iraq." *Engineering* 6 (2014): 699–711. https://doi.org/10.4236/eng.2014.611069.
+24. Speiser, E. A. *Genesis*. Anchor Bible 1. Garden City, NY: Doubleday, 1964.
+25. Thompson, Thomas L. *The Historicity of the Patriarchal Narratives: The Quest for the Historical Abraham*. Beihefte zur Zeitschrift für die alttestamentliche Wissenschaft 133. Berlin: de Gruyter, 1974.
+26. van der Toorn, Karel. "Yahweh." In *Dictionary of Deities and Demons in the Bible*, edited by Karel van der Toorn, Bob Becking, and Pieter W. van der Horst. 2nd ed. Leiden: Brill, 1999.
+27. Van Seters, John. *Abraham in History and Tradition*. New Haven: Yale University Press, 1975.
+28. Veldhuis, Niek. *History of the Cuneiform Lexical Tradition*. Guides to the Mesopotamian Textual Record 6. Münster: Ugarit-Verlag, 2014.
+29. Weinfeld, Moshe. "Traces of Assyrian Treaty Formulae in Deuteronomy." *Biblica* 46 (1965): 417–427. Cited after Polk 2020.
+30. Yamauchi, Edwin M. "The Proofs, Problems, and Promises of Biblical Archaeology." *Journal of the American Scientific Affiliation* 36 (September 1984): 129–138.
+31. Young, Ian, Robert Rezetko, and Martin Ehrensvärd. *Linguistic Dating of Biblical Texts*. 2 vols. London: Equinox, 2008.
 
 **Internal Library Documents:**
 
-31. [Forging a Foundation: An Anthropological Analysis of the Exodus Narrative as Mythic Bricolage](../06_Mythological_Studies/Forging%20a%20Foundation_%20An%20Anthropological%20Analysis%20of%20the%20Exodus%20Narrative%20as%20Mythic%20Bricolage.md). The library's account of biblical narrative as an assembly of older memories.
-32. [Stratigraphy of the Archaic: A Philological and Archaeological Re-evaluation of Legal and Economic Realia in the Hebrew Bible](Stratigraphy%20of%20the%20Archaic_%20A%20Philological%20and%20Archaeological%20Re-evaluation%20of%20Legal%20and%20Economic%20Realia%20in%20the%20Hebrew%20Bible.md). The Nuzi tablets, the slave-price series, and the exchange between Kitchen and Hendel in detail.
-33. [The Stratigraphy of the Hebrew Bible: A Philological and Archaeological Re-evaluation](The%20Stratigraphy%20of%20the%20Hebrew%20Bible_%20A%20Philological%20and%20Archaeological%20Re-evaluation.md). The convergence argument and the Stratified Evolution model assessed in this report.
+32. [Forging a Foundation: An Anthropological Analysis of the Exodus Narrative as Mythic Bricolage](../06_Mythological_Studies/Forging%20a%20Foundation_%20An%20Anthropological%20Analysis%20of%20the%20Exodus%20Narrative%20as%20Mythic%20Bricolage.md). The library's account of biblical narrative as an assembly of older memories.
+33. [Stratigraphy of the Archaic: A Philological and Archaeological Re-evaluation of Legal and Economic Realia in the Hebrew Bible](Stratigraphy%20of%20the%20Archaic_%20A%20Philological%20and%20Archaeological%20Re-evaluation%20of%20Legal%20and%20Economic%20Realia%20in%20the%20Hebrew%20Bible.md). The Nuzi tablets, the slave-price series, and the exchange between Kitchen and Hendel in detail.
+34. [The Stratigraphy of the Hebrew Bible: A Philological and Archaeological Re-evaluation](The%20Stratigraphy%20of%20the%20Hebrew%20Bible_%20A%20Philological%20and%20Archaeological%20Re-evaluation.md). The convergence argument and the Stratified Evolution model assessed in this report.
 
 **Web Sources:**
 
-34. Biblical Archaeology Review. "New Ebla Epigrapher Attacks Conclusion of Ousted Ebla Scholar." *Biblical Archaeology Review* 6, no. 3 (May/June 1980). https://library.biblicalarchaeology.org/article/new-ebla-epigrapher-attacks-conclusion-of-ousted-ebla-scholar/.
-35. *Christianity Today*. "Unearthing Ebla's Ancient Secrets." 8 May 1981. https://www.christianitytoday.com/1981/05/unearthing-eblas-ancient-secrets/.
-36. Cline, Eric H. "The Garden of Eden." *The Bible and Interpretation*, October 2009. https://bibleinterp.arizona.edu/articles/2009/10/eden357918. Excerpted from *From Eden to Exile: Unraveling Mysteries of the Bible* (Washington, DC: National Geographic, 2007).
-37. Huffmon, H. B. "George E. Mendenhall (1916–2016)." University of Michigan, Department of Middle East Studies, 2016. https://prod.lsa.umich.edu/middleeast/news-events/all-news/search-news/george-mendenhall.html.
-38. Meinhardt, Molly Dewsnap. "How to Find a River—No Divining Rod Needed." Sidebar to Sauer 1996. *Biblical Archaeology Review* 22, no. 4 (July/August 1996): 55. https://library.biblicalarchaeology.org/sidebar/how-to-find-a-river-no-divining-rod-needed/.
-39. *New Scientist*. "Satellite Uncovers Ancient Arabian River." 3 April 1993.
-40. Ostling, Richard N. "Religion: New Grounding for the Bible?" *Time*, 21 September 1981. https://time.com/archive/6698786/religion-new-grounding-for-the-bible/.
-41. Young, Ian, Robert Rezetko, and Martin Ehrensvärd. "Linguistic Dating of Biblical Texts." *The Bible and Interpretation*, July 2010. https://bibleinterp.arizona.edu/articles/yount357913.
+35. Biblical Archaeology Review. "New Ebla Epigrapher Attacks Conclusion of Ousted Ebla Scholar." *Biblical Archaeology Review* 6, no. 3 (May/June 1980). https://library.biblicalarchaeology.org/article/new-ebla-epigrapher-attacks-conclusion-of-ousted-ebla-scholar/.
+36. *Christianity Today*. "Unearthing Ebla's Ancient Secrets." 8 May 1981. https://www.christianitytoday.com/1981/05/unearthing-eblas-ancient-secrets/.
+37. Cline, Eric H. "The Garden of Eden." *The Bible and Interpretation*, October 2009. https://bibleinterp.arizona.edu/articles/2009/10/eden357918. Excerpted from *From Eden to Exile: Unraveling Mysteries of the Bible* (Washington, DC: National Geographic, 2007).
+38. Huffmon, H. B. "George E. Mendenhall (1916–2016)." University of Michigan, Department of Middle East Studies, 2016. https://prod.lsa.umich.edu/middleeast/news-events/all-news/search-news/george-mendenhall.html.
+39. Meinhardt, Molly Dewsnap. "How to Find a River—No Divining Rod Needed." Sidebar to Sauer 1996. *Biblical Archaeology Review* 22, no. 4 (July/August 1996): 55. https://library.biblicalarchaeology.org/sidebar/how-to-find-a-river-no-divining-rod-needed/.
+40. *New Scientist*. "Satellite Uncovers Ancient Arabian River." 3 April 1993.
+41. Ostling, Richard N. "Religion: New Grounding for the Bible?" *Time*, 21 September 1981. https://time.com/archive/6698786/religion-new-grounding-for-the-bible/.
+42. Young, Ian, Robert Rezetko, and Martin Ehrensvärd. "Linguistic Dating of Biblical Texts." *The Bible and Interpretation*, July 2010. https://bibleinterp.arizona.edu/articles/yount357913.

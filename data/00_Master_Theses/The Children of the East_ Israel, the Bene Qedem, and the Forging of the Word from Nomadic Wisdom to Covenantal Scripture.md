@@ -862,7 +862,7 @@ From desert to scripture. From knowledge to law. From the Children of the East t
 9. Budde, Karl. *Religion of Israel to the Exile*. New York: G. P. Putnam's Sons, 1899.
 10. Dever, William G. *Who Were the Early Israelites and Where Did They Come From?* Grand Rapids: Eerdmans, 2003.
 11. Ehrlich, Carl S. "Balaam the Seer: From the Bible to the Deir ʿAlla Inscription." *TheTorah.com*, June 26, 2018. https://www.thetorah.com/article/balaam-the-seer-from-the-bible-to-the-deir-alla-inscription.
-12. El-Baz, Farouk. "A River in the Desert." *Discover* 14 (1993): 32–38.
+12. El-Baz, Farouk. "A River in the Desert." *Discover* 14, no. 7 (July 1993): 10.
 13. Essig, Mark. *Lesser Beasts: A Snout-to-Tail History of the Humble Pig*. New York: Basic Books, 2015.
 14. Finkelstein, Israel. *The Archaeology of the Israelite Settlement*. Jerusalem: Israel Exploration Society, 1988.
 15. Finkelstein, Israel, and Neil Asher Silberman. *The Bible Unearthed: Archaeology's New Vision of Ancient Israel and the Origin of Its Sacred Texts*. New York: Free Press, 2001.

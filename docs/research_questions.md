@@ -2095,7 +2095,7 @@ Three outcomes must be kept strictly apart, since they are routinely conflated: 
 
 | Category | Count |
 |----------|-------|
-| **Total Open** | 56 |
+| **Total Open** | 57 |
 | **NDE Domain** | 9 |
 | **GDR Domain** | 12 |
 | **CROSS Domain** | 10 |
@@ -2588,6 +2588,19 @@ In *Cosmic Cradle* (2013), do the authors or their informants describe pre-birth
 **Context**: Several library documents told of a delegation of Jesus's relatives (the *Desposyni*), led by one Joses, that sailed to Ostia in 318, was received by Bishop Sylvester at the Lateran, asked for Desposyni bishops in Jerusalem, Antioch, Ephesus and Alexandria and for the resumption of payments to the Jerusalem church, and was refused. The library variously credited it to the Liber Pontificalis, to "the early church historian Malchi as cited by Eutychius", and to Julius Africanus via Eusebius; none of these holds. Traced on 2026-12-10: the earliest teller found is Malachi Martin, *The Decline and Fall of the Roman Church* (New York: Putnam, 1981; London: Secker & Warburg, 1982), pp. 43–44, read in full — the book has no notes, names no source, and says "The vital interview was not, so far as we know, recorded." Laurence Gardner, *Bloodline of the Holy Grail* (1996), pp. 158–159, retells it and cites Martin; the web and Gemini copy Gardner. Richard Bauckham, *Jude and the Relatives of Jesus in the Early Church* (1990), the standard study, carries the family's attestations to Conon (c. 250) and does not mention it. An archive.org full-text search on "desposyni" with Silvester/Sylvester finds only Martin and books that copy him. "Malchi" in one library document looks like Martin's first name garbled into an ancient author. Until a source turns up, the library treats the story as an unattested modern claim, not as a fact.
 
 **Research Question**: Does any source earlier than Martin (1981) — ancient, medieval (e.g. the *Actus Silvestri*, Eutychius's *Annales*, Michael the Syrian, Bar Hebraeus, Syriac or Arabic chronicles), early-modern or modern — record a meeting between relatives of Jesus and Sylvester, or Jewish-Christian requests to Rome of this kind? Did Martin ever name a source for it — in his other books (e.g. *Jesus Now*, 1973; *The Final Conclave*, 1978), interviews, or his papers — or claim it from an unpublished archive? Report author, work, date, passage, and whether the details (318, Ostia, Joses, the four sees, the payments) match.
+
+**Status**: Open
+
+---
+
+### [GDR] Sauer 1996, "The River Runs Dry" — what the full article rests its dates on
+
+**Priority**: LOW
+**Related Documents**: `data/03_Biblical_Scholarship/Cross-Domain Convergence_ Independent Research Programs with Converging Conclusions.md` (§6), and the Pishon passages of `The Stratigraphy of the Hebrew Bible`, `The Ancient Word_ A Literary-Historical Inference…`, `The Ancient Word_ Philological Evidence…`, `Geographic Confirmation Inventory`, `The Paradigm That Cannot See`, `Lexical Fossil Inventory` (`03`) and `The Children of the East` (`00_Master_Theses`)
+
+**Context**: James A. Sauer, "The River Runs Dry: Creation Story Preserves Historical Memory," *Biblical Archaeology Review* 22.4 (July/August 1996): 52–57, 64, proposed that the Kuwait River is the Pishon of Genesis 2. The article is behind the BAS Library paywall (author confirmed, 2026-12-24); only its opening lines and notes are open. Its two sentences the library relies on are quoted verbatim by others: the river "dried up between about 3500 and 2000 B.C." (p. 64, in Hill 2000) and "No other river would seem to fit the Biblical description" (in Cline 2009). Hill, a geologist, reaches the same identification from the geology. No library claim waits on the full text.
+
+**Research Question**: On what evidence (which climate records, lake levels, archaeological surveys) does Sauer base the range 3500–2000 BCE for the end of the river's flow, and does he say how certain he is of it? Has any geological study since dated the last flow of the Wadi Rimah/Batin directly?
 
 **Status**: Open
 

@@ -570,7 +570,7 @@ Finally, a methodological note: the evidence presented in this document consists
 
 [^tsumura]: Tsumura, David Toshio. *Creation and Destruction: A Reappraisal of the Chaoskampf Theory in the Old Testament*. Winona Lake, IN: Eisenbrauns, 2005. Pp. 36-57 argue against direct Babylonian dependence.
 
-[^el-baz]: El-Baz, Farouk. "A River in the Desert." *Discover* (July 1993): 33-39. Satellite imagery of the Kuwait River system.
+[^el-baz]: El-Baz, Farouk. "A River in the Desert." *Discover* 14, no. 7 (July 1993): 10. Satellite imagery of the Kuwait River system.
 
 [^sauer]: Sauer, James A. "The River Runs Dry: Creation Story Preserves Historical Memory." *Biblical Archaeology Review* 22.4 (July/August 1996): 52-57, 64.
 

@@ -47,7 +47,7 @@ But findings are not isolated. They converge from **multiple independent discipl
 |---------------|------------|---------|
 | Lexical fossils | Comparative Semitic philology | *'ed*, *tehom*, *mabbul*, *qesitah* |
 | Structural parallels | Literary analysis | *Listenwissenschaft* in Genesis 1 |
-| Geographic knowledge | Geology / satellite imaging | Pishon/Kuwait River (extinct c. 2000 BCE) |
+| Geographic knowledge | Geology / satellite imaging | Pishon/Kuwait River (extinct by 2000 BCE) |
 | Legal/economic parallels | ANE law codes | Slave prices, Nuzi customs, treaty forms |
 | Morphological features | Historical linguistics | Archaic verb forms in Song of the Sea |
 | Administrative structures | Archival science | *Toledot* colophon patterns |
@@ -570,7 +570,7 @@ Finally, a methodological note: the evidence presented in this document consists
 
 [^tsumura]: Tsumura, David Toshio. *Creation and Destruction: A Reappraisal of the Chaoskampf Theory in the Old Testament*. Winona Lake, IN: Eisenbrauns, 2005. Pp. 36-57 argue against direct Babylonian dependence.
 
-[^el-baz]: "A River in the Desert." *Discover* 14, no. 7 (July 1993): 10. On Farouk El-Baz's discovery of the Kuwait River.
+[^el-baz]: "A River in the Desert." *Discover* 14, no. 7 (July 1993): 10. On Farouk El-Baz's discovery of the Kuwait River. https://web.archive.org/web/20050328021358/http://findarticles.com/p/articles/mi_m1511/is_n7_v14/ai_13921228.
 
 [^sauer]: Sauer, James A. "The River Runs Dry: Creation Story Preserves Historical Memory." *Biblical Archaeology Review* 22.4 (July/August 1996): 52-57, 64.
 

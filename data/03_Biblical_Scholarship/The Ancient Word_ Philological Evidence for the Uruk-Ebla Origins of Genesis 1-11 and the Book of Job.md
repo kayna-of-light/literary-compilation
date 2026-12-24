@@ -365,7 +365,7 @@ The evidence speaks to age; it does not speak to intention.
 
 2. Dahood, Mitchell. "Ebla, Ugarit, and the Bible." Afterword in Giovanni Pettinato, *The Archives of Ebla: An Empire Inscribed in Clay*, 271–321. Garden City, NY: Doubleday, 1981.
 
-3. "A River in the Desert." *Discover* 14, no. 7 (July 1993): 10. On Farouk El-Baz's discovery of the Kuwait River.
+3. "A River in the Desert." *Discover* 14, no. 7 (July 1993): 10. On Farouk El-Baz's discovery of the Kuwait River. https://web.archive.org/web/20050328021358/http://findarticles.com/p/articles/mi_m1511/is_n7_v14/ai_13921228.
 
 4. Futato, Mark D. "Because It Had Rained: A Study of Gen 2:5-7 with Implications for Gen 2:4-25 and Gen 1:1-2:3." *Westminster Theological Journal* 60 (1998): 1-21.
 

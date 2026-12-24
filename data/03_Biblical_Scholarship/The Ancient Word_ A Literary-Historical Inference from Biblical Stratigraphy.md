@@ -329,7 +329,7 @@ The question is no longer "Did an Ancient Word exist?" but "How much of it can w
 
 [^swedenborg-aw]: Swedenborg, Emanuel. *Arcana Coelestia* §§ 66, 2897, 10248. Swedenborg Foundation.
 
-[^el-baz]: "A River in the Desert." *Discover* 14, no. 7 (July 1993): 10. On Farouk El-Baz's discovery of the Kuwait River.
+[^el-baz]: "A River in the Desert." *Discover* 14, no. 7 (July 1993): 10. On Farouk El-Baz's discovery of the Kuwait River. https://web.archive.org/web/20050328021358/http://findarticles.com/p/articles/mi_m1511/is_n7_v14/ai_13921228.
 
 [^sauer]: Sauer, James A. "The River Runs Dry: Creation Story Preserves Historical Memory." *Biblical Archaeology Review* 22:4 (1996): 52–54, 57, 64.
 

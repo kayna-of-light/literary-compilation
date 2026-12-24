@@ -51,7 +51,7 @@ The *Listenwissenschaft* genre is attested at Ebla, Fara, and Abu Salabikh in th
 
 Genesis 2:11-12 describes the Pishon River, one of four rivers flowing from Eden, as encompassing "the whole land of Havilah, where there is gold."
 
-In 1993, Farouk El-Baz (Boston University) announced satellite and geological evidence of the **Kuwait River**—a major watercourse that flowed across the Arabian Peninsula until it dried up between 3500 and 2000 BCE due to climate change (*Discover* 1993; El-Baz and Al-Sarawi 1996). In 1996, James Sauer (Harvard) identified it with the Pishon.
+In 1993, Farouk El-Baz (Boston University) announced satellite and geological evidence of the **Kuwait River**—a major watercourse that once flowed across the Arabian Peninsula (*Discover* 1993; El-Baz and Al-Sarawi 1996). In 1996, James Sauer (Harvard) identified it with the Pishon and placed its drying, as the climate changed, between 3500 and 2000 BCE (Sauer 1996).
 
 The river left a paleochannel that satellite images can trace beneath the dunes. The region it watered (ancient Havilah) was indeed a gold-producing area in antiquity.
 

@@ -305,7 +305,7 @@ The truth is not determined by consensus. The truth shows itself because it is t
 
 1. Dahood, Mitchell. "Ebla, Ugarit, and the Bible." Afterword in Giovanni Pettinato, *The Archives of Ebla: An Empire Inscribed in Clay*, 271–321. Garden City, NY: Doubleday, 1981.
 
-2. El-Baz, Farouk. "A River in the Desert." *Discover* 14, no. 7 (July 1993): 10.
+2. "A River in the Desert." *Discover* 14, no. 7 (July 1993): 10. On Farouk El-Baz's discovery of the Kuwait River.
 
 3. Kuhn, Thomas S. *The Structure of Scientific Revolutions*. Chicago: University of Chicago Press, 1962.
 

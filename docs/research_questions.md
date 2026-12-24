@@ -2095,7 +2095,7 @@ Three outcomes must be kept strictly apart, since they are routinely conflated: 
 
 | Category | Count |
 |----------|-------|
-| **Total Open** | 57 |
+| **Total Open** | 58 |
 | **NDE Domain** | 9 |
 | **GDR Domain** | 12 |
 | **CROSS Domain** | 10 |
@@ -2601,6 +2601,25 @@ In *Cosmic Cradle* (2013), do the authors or their informants describe pre-birth
 **Context**: James A. Sauer, "The River Runs Dry: Creation Story Preserves Historical Memory," *Biblical Archaeology Review* 22.4 (July/August 1996): 52–57, 64, proposed that the Kuwait River is the Pishon of Genesis 2. The article is behind the BAS Library paywall (author confirmed, 2026-12-24); only its opening lines and notes are open. Its two sentences the library relies on are quoted verbatim by others: the river "dried up between about 3500 and 2000 B.C." (p. 64, in Hill 2000) and "No other river would seem to fit the Biblical description" (in Cline 2009). Hill, a geologist, reaches the same identification from the geology. No library claim waits on the full text.
 
 **Research Question**: On what evidence (which climate records, lake levels, archaeological surveys) does Sauer base the range 3500–2000 BCE for the end of the river's flow, and does he say how certain he is of it? Has any geological study since dated the last flow of the Wadi Rimah/Batin directly?
+
+**Status**: Open
+
+---
+
+### [GDR] El-Baz and Al-Sarawi 1996 — a peer-reviewed date for the last flow of the Kuwait River
+
+**Priority**: LOW
+**Related Documents**: the documents listed under the Sauer 1996 question above; the paper is cited in `Cross-Domain Convergence…` (§6.1), `The Stratigraphy of the Hebrew Bible`, `The Paradigm That Cannot See`, both `The Ancient Word_…` documents (`03`) and `The Children of the East` (`00_Master_Theses`)
+
+**Context**: The discovery of the Kuwait River, which James Sauer identified with the Pishon of Genesis 2, was reported in *Discover* in July 1993 and published scientifically as Farouk El-Baz and Mohammad Al-Sarawi, "Kuwait as an Alluvial Fan of a Paleo-River," *Zeitschrift für Geomorphologie* N.F., Supplementband 103 (1996): 49–59. A related study is Jawad S. Al-Sulaimi and Alistair F. Pitty, "Origin and Depositional Model of Wadi Al-Batin and Its Associated Alluvial Fan, Saudi Arabia and Kuwait," *Sedimentary Geology* 97 (1995): 203–229. The library has only their abstracts: these support a river of 850 km and its fan over Kuwait, and give no date for its drying. The full texts are paywalled or not online (author checked, 2026-12-24). The dates now rest on *Discover* 1993 ("by 5,000 years ago, the Kuwait River had dried up") and Sauer 1996 (3500–2000 BCE). No library claim waits on the full texts.
+
+**Where to look**:
+- El-Baz and Al-Sarawi 1996: https://pure.ku.edu.kw/en/publications/kuwait-as-an-alluvial-fan-of-a-paleo-river/ (abstract); https://www.schweizerbart.de/papers/zfg_suppl/list/103 (publisher's volume list); https://www.bue.edu.eg/farouk-el-baz/ (El-Baz Library, British University in Egypt; a copy there is reported but not confirmed)
+- Al-Sulaimi and Pitty 1995: https://doi.org/10.1016/0037-0738(95)00011-V
+- A 1993 paper, "Kuwait as Delta of an Ancient River," is said to be listed in the Farouk El-Baz Papers, Smithsonian Institution Archives; not confirmed: https://sova.si.edu/record/sia.fa17-262 and https://siarchives.si.edu/collections/siris_arc_404980
+- Otherwise a university library or interlibrary loan
+
+**Research Question**: What date, if any, do El-Baz and Al-Sarawi (1996) give for the last flow or the drying of the river, on what evidence, and on which page? Do Al-Sulaimi and Pitty (1995) date the fan or its later incision, and does their model of the river agree with El-Baz's?
 
 **Status**: Open
 

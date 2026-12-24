@@ -62,20 +62,13 @@ The river left a paleochannel that satellite images can trace beneath the dunes.
 
 The probability of coincidence—correctly describing the course of a river that had not flowed for 1,500 years—is negligible.
 
-### 2.4 The *Toledot* Colophons
+### 2.4 The *Toledot* Frame
 
-Genesis is structured by a recurring formula: "These are the *toledot* (generations/records) of X" (Gen 2:4, 5:1, 6:9, 10:1, 11:10, 11:27, 25:12, 25:19, 36:1, 36:9, 37:2).
+Genesis is structured by a recurring heading: "These are the *toledot* (generations) of X" (Gen 2:4, 5:1, 6:9, 10:1, 11:10, 11:27, 25:12, 25:19, 36:1, 36:9, 37:2). At 5:1 the heading names a written document: "This is the *book* of the *toledot* of Adam."
 
-P.J. Wiseman (1936) proposed that these are **colophons**—ownership/authorship tags placed at the *end* of cuneiform tablets, not the beginning. This matches Mesopotamian archival practice: tablets were stored with their edges visible, and the colophon at the bottom identified the contents.
+The frame that these headings build in Genesis 1–11 is a known literary form. The Sumerian King List, the *Atrahasis* epic, and the Sumerian flood tale all run from the beginnings through the flood to a new start and the present day. They were composed between about 1900 and 1600 BCE. After that the old works were recopied, but no new one of the kind is known from Mesopotamia (Kitchen 2003, 423–426).
 
-If the *toledot* formulae are colophons, Genesis is a **compilation of originally separate cuneiform documents**, assembled in the order of their colophon attributions.
-
-This hypothesis:
-- Explains the structural peculiarities of Genesis (repetitions, seams, shifts in divine names)
-- Matches Eblaite archival practice precisely
-- Provides a transmission mechanism for third-millennium traditions reaching the biblical text
-
-The Wiseman Hypothesis has been largely ignored by mainstream scholarship—not refuted, simply not engaged.
+**The question**: Why does Genesis 1–11 follow a plan that had been out of use for a thousand years when it is supposed to have been written?
 
 ---
 
@@ -113,13 +106,7 @@ You cannot reliably date a biblical text by its linguistic features.
 
 ### 3.4 The Response
 
-YRE's work has been:
-- **Cited** (over 500 citations as of 2025)
-- **Reviewed** (mostly respectfully)
-- **Acknowledged** ("yes, there are problems with the method")
-- **Ignored in practice** (the method continues to be used)
-
-No comprehensive refutation has been published. The critique stands. The paradigm continues.
+The reply came from Hebraists who defend the method, above all Ronald Hendel and Jan Joosten in *How Old Is the Hebrew Bible?* (2018). The two sides now charge each other with not listening: for Hendel and Joosten, in their opponents' work "the desired outcome determines the method" (Hendel and Joosten 2019), while Young and Rezetko answer that the assumptions behind the method remain "mere assertions" in the face of the manuscript evidence (Young and Rezetko 2019, 18). The method continues to be used.
 
 ---
 
@@ -199,14 +186,14 @@ When confronted with anomalous evidence, paradigm-defenders employ predictable s
 
 ### 5.1 Ignore
 
-The most common response to challenging evidence is no response. YRE's critique is simply not engaged. Eblaite cognates are not discussed. The Pishon identification is not mentioned.
+The most common response to challenging evidence is no response. A survey of the field reports that in fifteen years "only a miniscule amount of effort has been put to comparisons of Ebla and the Bible," and adds: "This is preferable" (Chavalas 2002, 41).
 
 Silence is effective: if the challenge isn't acknowledged, it doesn't need to be answered.
 
 ### 5.2 Dismiss the Source
 
 If the evidence cannot be ignored, attack the source:
-- "Wiseman was an amateur" (true, but his hypothesis matches Eblaite practice)
+- Kline's comparison of Deuteronomy with the Hittite treaties "is obviously written from a polemical religious viewpoint" (Polk 2020, 4 n. 9), which leaves the comparison itself unanswered
 - "Early-dating proposals are apologetic" (genetic fallacy)
 - "Swedenborg was a mystic" (irrelevant to whether his predictions match evidence)
 
@@ -289,7 +276,7 @@ This evidence has been available for decades. It has not been refuted. It has be
 
 The path forward requires:
 
-1. **Acknowledging the critique**: YRE's work must be seriously engaged, not politely shelved.
+1. **Acknowledging the critique**: YRE's work must be carried into practice, not politely shelved.
 
 2. **Integrating Eblaite data**: The implications of Ebla for biblical origins must be systematically explored.
 
@@ -305,22 +292,32 @@ The truth is not determined by consensus. The truth shows itself because it is t
 
 1. Dahood, Mitchell. "Ebla, Ugarit, and the Bible." Afterword in Giovanni Pettinato, *The Archives of Ebla: An Empire Inscribed in Clay*, 271–321. Garden City, NY: Doubleday, 1981.
 
-2. "A River in the Desert." *Discover* 14, no. 7 (July 1993): 10. On Farouk El-Baz's discovery of the Kuwait River. https://web.archive.org/web/20050328021358/http://findarticles.com/p/articles/mi_m1511/is_n7_v14/ai_13921228.
+2. Chavalas, Mark W. "Assyriology and Biblical Studies: A Century and a Half of Tension." In *Mesopotamia and the Bible: Comparative Explorations*, edited by Mark W. Chavalas and K. Lawson Younger Jr., 21–67. London: Sheffield Academic Press, 2002.
 
-3. El-Baz, Farouk, and Mohammad Al-Sarawi. "Kuwait as an Alluvial Fan of a Paleo-River." *Zeitschrift für Geomorphologie* N.F., Supplementband 103 (1996): 49–59. https://pure.ku.edu.kw/en/publications/kuwait-as-an-alluvial-fan-of-a-paleo-river/.
+3. "A River in the Desert." *Discover* 14, no. 7 (July 1993): 10. On Farouk El-Baz's discovery of the Kuwait River. https://web.archive.org/web/20050328021358/http://findarticles.com/p/articles/mi_m1511/is_n7_v14/ai_13921228.
 
-4. Kuhn, Thomas S. *The Structure of Scientific Revolutions*. Chicago: University of Chicago Press, 1962.
+4. El-Baz, Farouk, and Mohammad Al-Sarawi. "Kuwait as an Alluvial Fan of a Paleo-River." *Zeitschrift für Geomorphologie* N.F., Supplementband 103 (1996): 49–59. https://pure.ku.edu.kw/en/publications/kuwait-as-an-alluvial-fan-of-a-paleo-river/.
 
-5. Pettinato, Giovanni. *The Archives of Ebla: An Empire Inscribed in Clay*. Garden City, NY: Doubleday, 1981.
+5. Hendel, Ronald, and Jan Joosten. *How Old Is the Hebrew Bible? A Linguistic, Textual, and Historical Study*. New Haven: Yale University Press, 2018.
 
-6. Rendsburg, Gary A. "Eblaite and Some Northwest Semitic Lexical Links." In *Eblaitica: Essays on the Ebla Archives and Eblaite Language*, vol. 4, edited by Cyrus H. Gordon and Gary A. Rendsburg. Winona Lake, IN: Eisenbrauns, 2002.
+6. Hendel, Ronald, and Jan Joosten. "Flawed Philology." *The Bible and Interpretation*, March 2019. https://bibleinterp.arizona.edu/articles/flawed-philology.
 
-7. Sauer, James A. "The River Runs Dry: Creation Story Preserves Historical Memory." *Biblical Archaeology Review* 22, no. 4 (1996): 52-54, 57, 64.
+7. Kitchen, Kenneth A. *On the Reliability of the Old Testament*. Grand Rapids: Eerdmans, 2003.
 
-8. Swedenborg, Emanuel. *Arcana Coelestia*. 12 vols. London: Swedenborg Society, 1749-1756.
+8. Kuhn, Thomas S. *The Structure of Scientific Revolutions*. Chicago: University of Chicago Press, 1962.
 
-9. Swedenborg, Emanuel. *True Christian Religion*. London: Swedenborg Society, 1771.
+9. Pettinato, Giovanni. *The Archives of Ebla: An Empire Inscribed in Clay*. Garden City, NY: Doubleday, 1981.
 
-10. Wiseman, P.J. *New Discoveries in Babylonia about Genesis*. London: Marshall, Morgan & Scott, 1936.
+10. Polk, Nicholas O. "Deuteronomy and Treaty Texts: A Critical Reexamination of Deuteronomy 13, 17, 27, and 28." PhD diss., University of Chicago, 2020.
 
-11. Young, Ian, Robert Rezetko, and Martin Ehrensvärd. *Linguistic Dating of Biblical Texts*. 2 vols. London: Equinox, 2008.
+11. Rendsburg, Gary A. "Eblaite and Some Northwest Semitic Lexical Links." In *Eblaitica: Essays on the Ebla Archives and Eblaite Language*, vol. 4, edited by Cyrus H. Gordon and Gary A. Rendsburg. Winona Lake, IN: Eisenbrauns, 2002.
+
+12. Sauer, James A. "The River Runs Dry: Creation Story Preserves Historical Memory." *Biblical Archaeology Review* 22, no. 4 (1996): 52-54, 57, 64.
+
+13. Swedenborg, Emanuel. *Arcana Coelestia*. 12 vols. London: Swedenborg Society, 1749-1756.
+
+14. Swedenborg, Emanuel. *True Christian Religion*. London: Swedenborg Society, 1771.
+
+15. Young, Ian, and Robert Rezetko. "Can the Ages of Biblical Literature Be Discerned Without Literary Analysis?" *The Bible and Interpretation*, January 2019. https://bibleinterp.arizona.edu/articles/can-ages-biblical-literature-be-discerned-without-literary-analysis.
+
+16. Young, Ian, Robert Rezetko, and Martin Ehrensvärd. *Linguistic Dating of Biblical Texts*. 2 vols. London: Equinox, 2008.

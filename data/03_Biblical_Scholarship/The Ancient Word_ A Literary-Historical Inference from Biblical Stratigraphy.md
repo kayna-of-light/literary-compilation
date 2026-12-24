@@ -140,7 +140,7 @@ Genesis 2:11–12 describes the Pishon River flowing around Havilah (Arabia) whe
 | Headwaters near Mahd adh Dhahab gold deposits | Matches "land of Havilah where there is gold" |
 | By the Iron Age only dry wadis, cut apart by dune fields | No river for an Iron Age writer to observe |
 
-**Finding**: The accurate description of a flowing Pishon River, correctly located and associated with Arabian gold, constitutes "fossil knowledge" that **must** derive from a tradition originating before 2000 BCE. An Iron Age scribe looking at Arabia would see desert and dry wadis. That these had been one river was not recognized until satellite images showed it in 1993.
+**Finding**: The accurate description of a flowing Pishon River, correctly located and associated with Arabian gold, constitutes "fossil knowledge" that **must** derive from a tradition originating before 2000 BCE. An Iron Age scribe looking at Arabia would see desert and dry wadis. That these had been one river was not recognized until satellite images showed it.
 
 This provides a **hard terminus ante quem**: the Eden pericope preserves tradition from the third millennium BCE, regardless of when it was finally compiled.
 

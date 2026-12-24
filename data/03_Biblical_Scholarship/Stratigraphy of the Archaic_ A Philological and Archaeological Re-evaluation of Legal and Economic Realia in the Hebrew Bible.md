@@ -184,9 +184,9 @@ The discovery of the Ebla archives (c. 2400 B.C.E.) revealed a Northwest Semitic
 * ***'Ed*** **(Genesis 2:6):** Traditionally translated "mist." E. A. Speiser derived it from Akkadian *edû*, a loanword from Sumerian *a.de.a*, and read it of the rise of subterranean waters, citing the use of *edû* for irrigation (Speiser 1955, as summarized in Harris 1968, 177–78); the *Chicago Assyrian Dictionary* glosses *edû* "onrush of water, high water" (*CAD* E, s.v. *edû*). On this derivation the technical hydrological term reflects the riverine geography of Mesopotamia, not the rain-fed agriculture of Canaan, pointing to a Mesopotamian source tradition. Mitchell Dahood instead read Eblaite *i-du* and Hebrew *'ed* as "rain cloud" (Dahood 1981b).  
 * ***Mw*** **(Water):** Job 9:30 uses the archaic spelling *mw* for water, matching the Eblaite *ma-wu*, "whose consonants are identical with biblical *mw*," distinct from the standard Hebrew *mayim* (Dahood 1981a, 303 and n. 57).
 
-### **5.3 The *Toledot* Formula as Colophon**
+### **5.3 The *Toledot* Formula and the Frame of Genesis 1–11**
 
-The recurring phrase "These are the generations (*toledot*) of X" in Genesis has been analyzed by P. J. Wiseman as a reflection of Mesopotamian colophons (Wiseman 1936). In cuneiform culture, the colophon (title/summary) appeared at the end of the tablet, not the beginning. While modern scholars debate the precise application, the structure of the *toledot* sections mirrors the "catch-lines" used to link tablet series in the ANE, suggesting the material may have originally existed on clay tablets before being compiled onto scrolls (*The Paradigm That Cannot See*).
+The recurring phrase "These are the generations (*toledot*) of X" is the heading that divides Genesis (DeRouchie 2013, 222–224), and at Genesis 5:1 it names a written source: "This is the book (*sefer*) of the generations of Adam." The frame it builds in Genesis 1–11 has dated counterparts. The Sumerian King List, the *Atrahasis* epic, and the Sumerian flood tale share its plan, from the beginnings through the flood to a new start and the present day; they were composed between about 1900 and 1600 BCE, and afterwards no new work of the kind is known from Mesopotamia, only copies of the old ones (Kitchen 2003, 423–426). The plan of the primeval history thus belongs to the same horizon as the prices and customs examined above.
 
 ## **6\. The Priestly Source (P): Archaism vs. Innovation**
 
@@ -222,6 +222,7 @@ While these findings do not constitute "proof" of the Patriarchs' individual exi
 - Brown, Francis, S. R. Driver, and Charles A. Briggs. *A Hebrew and English Lexicon of the Old Testament*. Oxford: Clarendon Press, 1906.
 - Dahood, Mitchell. 1981a. "Ebla, Ugarit, and the Bible." Afterword in Giovanni Pettinato, *The Archives of Ebla: An Empire Inscribed in Clay*, 271–321. Garden City, NY: Doubleday, 1981.
 - Dahood, Mitchell. 1981b. "Eblaite *i-du* and Hebrew *ʾēd*, 'Rain-Cloud'." *Catholic Biblical Quarterly* 43 (1981): 534–38.
+- DeRouchie, Jason S. "The Blessing-Commission, the Promised Offspring, and the *Toledot* Structure of Genesis." *Journal of the Evangelical Theological Society* 56, no. 2 (2013): 219–247.
 - Eichler, Barry L. *Indenture at Nuzi: The Personal Tidennūtu Contract and Its Mesopotamian Analogues*. Yale Near Eastern Researches 5. New Haven: Yale University Press, 1973.
 - Gordon, Cyrus H. "Biblical Customs and the Nuzu Tablets." *Biblical Archaeologist* 3, no. 1 (1940): 1–12.
 - Greenberg, Moshe. "Another Look at Rachel's Theft of the Teraphim." *Journal of Biblical Literature* 81 (1962): 239–48.
@@ -229,6 +230,7 @@ While these findings do not constitute "proof" of the Patriarchs' individual exi
 - Hendel, Ronald S. "Dating the Patriarchal Age: Where Kitchen Erred." Sidebar to "Finding Historical Memories in the Patriarchal Narratives." *Biblical Archaeology Review* 21, no. 4 (July/August 1995).
 - Hoffner, Harry A., Jr. "Some Contributions of Hittitology to Old Testament Study." *Tyndale Bulletin* 20 (1969): 27–55.
 - Kitchen, Kenneth A. "The Patriarchal Age: Myth or History?" *Biblical Archaeology Review* 21, no. 2 (March/April 1995): 48–57, 88–94.
+- Kitchen, Kenneth A. *On the Reliability of the Old Testament*. Grand Rapids: Eerdmans, 2003.
 - Lehmann, Manfred R. "Abraham's Purchase of Machpelah and Hittite Law." *Bulletin of the American Schools of Oriental Research* 129 (1953): 15–18.
 - Mendelsohn, Isaac. *Slavery in the Ancient Near East*. New York: Oxford University Press, 1949.
 - Petschow, Herbert. "Die neubabylonische Zwiegesprächsurkunde und Genesis 23." *Journal of Cuneiform Studies* 19 (1965): 103–20.
@@ -239,7 +241,6 @@ While these findings do not constitute "proof" of the Patriarchs' individual exi
 - Speiser, E. A. "*ʾED* in the Story of Creation." *Bulletin of the American Schools of Oriental Research* 140 (1955): 9–11.
 - Tucker, Gene M. "The Legal Background of Genesis 23." *Journal of Biblical Literature* 85 (1966): 77–84.
 - Westbrook, Raymond. *Property and the Family in Biblical Law*. JSOT Supplement Series 113. Sheffield: JSOT Press, 1991.
-- Wiseman, P. J. *New Discoveries in Babylonia about Genesis*. London: Marshall, Morgan & Scott, 1936.
 
 ### Internal Library Documents
 

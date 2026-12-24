@@ -196,7 +196,7 @@ To validate a term as a true "fossil," one must demonstrate its extinction or re
 
 ### **5.3 The Meaning of *Toledot***
 
-**Term:** *Toledot* ("Generations"). **Cognate:** Akkadian *w-l-d* / Colophon usage. P.J. Wiseman proposed (Wiseman 1936) that the phrase "These are the *toledot* of..." functions as a **colophon** (a concluding signature), mirroring the structure of Mesopotamian tablets ("This is the tablet of..."). In the biblical text, this fossilized structure serves as the "binding" of the Genesis narrative. While the word *toledot* continued to be used for "genealogy," its structural function as a literary divider is a fossil of cuneiform scribal practice (*The Paradigm That Cannot See*).
+**Term:** *Toledot* ("Generations"). **Root:** *y-l-d*, "to bear" (Akkadian *w-l-d*). The noun names what someone brings forth, and the formula "These are the *toledot* of..." is a heading for what follows (Gen 5:1; 25:12; Num 3:1; Ruth 4:18; DeRouchie 2013, 222–224). It divides the whole book of Genesis. The word itself remained in use; what is old is the frame that the formula builds in Genesis 1–11. The Sumerian King List, the *Atrahasis* epic, and the Sumerian flood tale share its plan, from the beginnings through the flood to a new start and the present day; they were composed between about 1900 and 1600 BCE, and afterwards no new work of the kind is known from Mesopotamia, only copies of the old ones (Kitchen 2003, 423–426).
 
 ## ---
 
@@ -265,8 +265,10 @@ The lexical evidence speaks only to age and transmission. The fossils mark a "Ur
 - Dahood, Mitchell. 1981a. "Ebla, Ugarit, and the Bible." Afterword in Giovanni Pettinato, *The Archives of Ebla: An Empire Inscribed in Clay*, 271–321. Garden City, NY: Doubleday, 1981.
 - Dahood, Mitchell. 1981b. "Eblaite *i-du* and Hebrew *ʾēd*, 'Rain-Cloud'." *Catholic Biblical Quarterly* 43 (1981): 534–38.
 - Dahood, Mitchell. "The Temple and Other Sacred Places in the Ebla Tablets." In *The Temple in Antiquity: Ancient Records and Modern Perspectives*, edited by Truman G. Madsen, 77–89. Provo, UT: Religious Studies Center, Brigham Young University, 1984.
+- DeRouchie, Jason S. "The Blessing-Commission, the Promised Offspring, and the *Toledot* Structure of Genesis." *Journal of the Evangelical Theological Society* 56, no. 2 (2013): 219–247.
 - Futato, Mark D. "Because It Had Rained: A Study of Gen 2:5–7 with Implications for Gen 2:4–25 and Gen 1:1–2:3." *Westminster Theological Journal* 60 (1998): 1–21.
 - Harris, R. Laird. "The Mist, the Canopy, and the Rivers of Eden." *Bulletin of the Evangelical Theological Society* 11 (1968): 177–79.
+- Kitchen, Kenneth A. *On the Reliability of the Old Testament*. Grand Rapids: Eerdmans, 2003.
 - Noegel, Scott B., and Gary A. Rendsburg. *Solomon's Vineyard: Literary and Linguistic Studies in the Song of Songs*. Ancient Israel and Its Literature 1. Atlanta: Society of Biblical Literature, 2009.
 - Notarius, Tania. "Lexical Isoglosses of Archaic Hebrew: פְּלִילִים (Deut 32:31) and כֵּן (Judg 5:15) as Case Studies." *Hebrew Studies* 58 (2017): 81–97.
 - Pat-El, Na'ama, and Aren Wilson-Wright. "Features of Archaic Biblical Hebrew and the Linguistic Dating Debate." *Hebrew Studies* 54 (2013): 387–410.
@@ -274,7 +276,6 @@ The lexical evidence speaks only to age and transmission. The fossils mark a "Ur
 - Sanders, Paul. Review of *Il Poema di Baal di Ilumilku*, by Giovanni Garbini. *Review of Biblical Literature*, June 2016.
 - Speiser, E. A. "*ʾED* in the Story of Creation." *Bulletin of the American Schools of Oriental Research* 140 (1955): 9–11.
 - Tsumura, David Toshio. *The Earth and the Waters in Genesis 1 and 2: A Linguistic Investigation*. JSOT Supplement Series 83. Sheffield: Sheffield Academic Press, 1989.
-- Wiseman, P. J. *New Discoveries in Babylonia about Genesis*. London: Marshall, Morgan & Scott, 1936.
 - Young, Ian, Robert Rezetko, and Martin Ehrensvärd. *Linguistic Dating of Biblical Texts*. 2 vols. London: Equinox, 2008.
 
 ### Internal Library Documents

@@ -570,7 +570,7 @@ Finally, a methodological note: the evidence presented in this document consists
 
 [^tsumura]: Tsumura, David Toshio. *Creation and Destruction: A Reappraisal of the Chaoskampf Theory in the Old Testament*. Winona Lake, IN: Eisenbrauns, 2005. Pp. 36-57 argue against direct Babylonian dependence.
 
-[^el-baz]: "A River in the Desert." *Discover* 14, no. 7 (July 1993): 10. On Farouk El-Baz's discovery of the Kuwait River. https://web.archive.org/web/20050328021358/http://findarticles.com/p/articles/mi_m1511/is_n7_v14/ai_13921228.
+[^el-baz]: "A River in the Desert." *Discover* 14, no. 7 (July 1993): 10. On Farouk El-Baz's discovery of the Kuwait River. https://web.archive.org/web/20050328021358/http://findarticles.com/p/articles/mi_m1511/is_n7_v14/ai_13921228. Published scientifically as El-Baz, Farouk, and Mohammad Al-Sarawi. "Kuwait as an Alluvial Fan of a Paleo-River." *Zeitschrift für Geomorphologie* N.F., Supplementband 103 (1996): 49–59. https://pure.ku.edu.kw/en/publications/kuwait-as-an-alluvial-fan-of-a-paleo-river/.
 
 [^sauer]: Sauer, James A. "The River Runs Dry: Creation Story Preserves Historical Memory." *Biblical Archaeology Review* 22.4 (July/August 1996): 52-57, 64.
 

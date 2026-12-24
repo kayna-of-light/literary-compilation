@@ -51,7 +51,7 @@ The *Listenwissenschaft* genre is attested at Ebla, Fara, and Abu Salabikh in th
 
 Genesis 2:11-12 describes the Pishon River, one of four rivers flowing from Eden, as encompassing "the whole land of Havilah, where there is gold."
 
-In 1993, Farouk El-Baz (Boston University) announced satellite and geological evidence of the **Kuwait River**—a major watercourse that flowed across the Arabian Peninsula until it dried up between 3500 and 2000 BCE due to climate change. In 1996, James Sauer (Harvard) identified it with the Pishon.
+In 1993, Farouk El-Baz (Boston University) announced satellite and geological evidence of the **Kuwait River**—a major watercourse that flowed across the Arabian Peninsula until it dried up between 3500 and 2000 BCE due to climate change (*Discover* 1993; El-Baz and Al-Sarawi 1996). In 1996, James Sauer (Harvard) identified it with the Pishon.
 
 The river left a paleochannel that satellite images can trace beneath the dunes. The region it watered (ancient Havilah) was indeed a gold-producing area in antiquity.
 
@@ -307,18 +307,20 @@ The truth is not determined by consensus. The truth shows itself because it is t
 
 2. "A River in the Desert." *Discover* 14, no. 7 (July 1993): 10. On Farouk El-Baz's discovery of the Kuwait River. https://web.archive.org/web/20050328021358/http://findarticles.com/p/articles/mi_m1511/is_n7_v14/ai_13921228.
 
-3. Kuhn, Thomas S. *The Structure of Scientific Revolutions*. Chicago: University of Chicago Press, 1962.
+3. El-Baz, Farouk, and Mohammad Al-Sarawi. "Kuwait as an Alluvial Fan of a Paleo-River." *Zeitschrift für Geomorphologie* N.F., Supplementband 103 (1996): 49–59. https://pure.ku.edu.kw/en/publications/kuwait-as-an-alluvial-fan-of-a-paleo-river/.
 
-4. Pettinato, Giovanni. *The Archives of Ebla: An Empire Inscribed in Clay*. Garden City, NY: Doubleday, 1981.
+4. Kuhn, Thomas S. *The Structure of Scientific Revolutions*. Chicago: University of Chicago Press, 1962.
 
-5. Rendsburg, Gary A. "Eblaite and Some Northwest Semitic Lexical Links." In *Eblaitica: Essays on the Ebla Archives and Eblaite Language*, vol. 4, edited by Cyrus H. Gordon and Gary A. Rendsburg. Winona Lake, IN: Eisenbrauns, 2002.
+5. Pettinato, Giovanni. *The Archives of Ebla: An Empire Inscribed in Clay*. Garden City, NY: Doubleday, 1981.
 
-6. Sauer, James A. "The River Runs Dry: Creation Story Preserves Historical Memory." *Biblical Archaeology Review* 22, no. 4 (1996): 52-54, 57, 64.
+6. Rendsburg, Gary A. "Eblaite and Some Northwest Semitic Lexical Links." In *Eblaitica: Essays on the Ebla Archives and Eblaite Language*, vol. 4, edited by Cyrus H. Gordon and Gary A. Rendsburg. Winona Lake, IN: Eisenbrauns, 2002.
 
-7. Swedenborg, Emanuel. *Arcana Coelestia*. 12 vols. London: Swedenborg Society, 1749-1756.
+7. Sauer, James A. "The River Runs Dry: Creation Story Preserves Historical Memory." *Biblical Archaeology Review* 22, no. 4 (1996): 52-54, 57, 64.
 
-8. Swedenborg, Emanuel. *True Christian Religion*. London: Swedenborg Society, 1771.
+8. Swedenborg, Emanuel. *Arcana Coelestia*. 12 vols. London: Swedenborg Society, 1749-1756.
 
-9. Wiseman, P.J. *New Discoveries in Babylonia about Genesis*. London: Marshall, Morgan & Scott, 1936.
+9. Swedenborg, Emanuel. *True Christian Religion*. London: Swedenborg Society, 1771.
 
-10. Young, Ian, Robert Rezetko, and Martin Ehrensvärd. *Linguistic Dating of Biblical Texts*. 2 vols. London: Equinox, 2008.
+10. Wiseman, P.J. *New Discoveries in Babylonia about Genesis*. London: Marshall, Morgan & Scott, 1936.
+
+11. Young, Ian, Robert Rezetko, and Martin Ehrensvärd. *Linguistic Dating of Biblical Texts*. 2 vols. London: Equinox, 2008.

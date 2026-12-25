@@ -78,8 +78,8 @@ Each nightly run starts as a fresh session with no memory of the last one. This 
 > Schmid: linguistic dating is important and "has been underestimated", but "cannot serve as a high court" (630); he **grants** that Leviticus and much of Numbers are in classical Hebrew and dates them Persian by their parallels with Chronicles (627–628). Never write that he denies or ignores the linguistic evidence.
 > **Closed 2026-12-25**: **Mays 2016** (read in full; sole author Robert G. Mays) with **Dittrich 2013** (read at esquire.com). Do not request them again.
 > **TALPIOT / MARIAMENE — HOLD (author, 2026-12-25)**: the author does not trust that night's work on the subject, and it was taken out of the PR at their request. **Edit no Talpiot or Mariamene
-> passage in any document until the repository `kayna-of-light/talpiot-tomb-analysis` has been read in full.** It holds the author's own analysis; the 2026-12-25 session had no access to it and did not
-> know of it. If a run cannot reach it, leave the subject alone and say so. Then check the withdrawn edits against it (commit `fa13b97`: seven documents, two question files) and use only what survives.
+> passage in any document until the repository `kayna-of-light/talpiot-tomb-analysis` has been read in full.** The author pointed to it on 2026-12-25; that session had no access to it and has not
+> seen what it contains. If a run cannot reach it, leave the subject alone and say so. Then check the withdrawn edits against it (commit `fa13b97`: seven documents, two question files) and use only what survives.
 > **Leads, not findings**: the reading of ossuary IAA 80-500 is contested. CIIP I.1 no. 477 (seen only as quoted in Feuerverger 2013, arXiv:1401.1689, pp. 21–24), Rollston 2013 and Pfann 2007 (summary
 > only, on Witherington's blog) stand on one side; Rahmani 1994, Di Segni and Tabor (2016, 2018, seen only in excerpts) on the other. No photograph was examined, and CIIP and Pfann 2006 were not read.
 > The [GDR] question on Pfann stays open.
@@ -2247,7 +2247,7 @@ Candidates to watch for in early runs, from the corpus's history — confirm bef
 
 ### 2026-12-25 (follow-up at the author's request): the sources that were not out of reach
 
-The author refused four requests until the search had really been made, and was right to. Mays's article was in full on SciSpace. The search for Pfann led the run to rewrite seven Talpiot documents on second-hand evidence for a contested reading, and to call the result settled. The author did not trust it, pointed to a repository of their own on the tomb, and had the edits taken out. The author supplied Archi and Schmid. Archi's sentence about the names was quoted correctly and was half of what he said; Schmid turned out to concede the very point the document needed, that the language is classical, and to date by other means. An abstract is not an article.
+The author refused four requests until the search had really been made, and was right to. Mays's article was in full on SciSpace. The search for Pfann led the run to rewrite seven Talpiot documents on second-hand evidence for a contested reading, and to call the result settled. The author did not trust it, pointed to the repository `talpiot-tomb-analysis`, and had the edits taken out. The author supplied Archi and Schmid. Archi's sentence about the names was quoted correctly and was half of what he said; Schmid turned out to concede the very point the document needed, that the language is classical, and to date by other means. An abstract is not an article.
 
 ### 2026-12-25 (nightly): *The Retreat Pattern* (`03`)
 

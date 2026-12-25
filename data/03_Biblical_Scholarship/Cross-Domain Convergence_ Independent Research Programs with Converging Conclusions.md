@@ -62,9 +62,10 @@ Eblaite research was divided early on by a bitter feud between the original epig
   * **The Cities of the Plain:** In 1976 he announced that five Eblaite names corresponded to the five cities of Genesis 14:2 (*Christianity Today* 1981).  
   * **Divine Names:** Until the reign of Ebrium many names are composed with *Il*; under Ebrium *Ya* takes its place, as in *mi-kà-il* and *mi-kà-ià* (Pettinato 1981, 249). Pettinato read *Ya* as a divine name, a shortened form of Yahweh (van der Toorn 1999).  
 * **Archi's Rebuttal (The Divergence):** Archi, who replaced Pettinato after professional and personal differences led to the latter's resignation, challenged almost every important reading (Yamauchi 1984). Politics pressed on the dispute as well: Syrian officials suspected Zionist designs in the biblical comparisons and had the excavators warn publicly against them (Ostling 1981).  
-  * **Creation Hymn:** Archi rejected the comparison with Genesis together with the other biblical links (Biblical Archaeology Review 1980).  
-  * **Cities:** Archi denied that the Eblaite *Si-da-mu* and *I-ma-ar* are Sodom and Gomorrah, because they stand in lists with Syrian cities (Yamauchi 1984). Pettinato himself reduced the five names to three—Sodom, Gomorrah, and Zoar—and allowed that these might not be the cities of Genesis (Ostling 1981).  
-  * **Yahwism:** As the final element of personal names, "-ya is often a hypocoristic ending, not a theonym," and no Eblaite list of gods or offerings mentions a god Ya (van der Toorn 1999, following Archi 1979, 556–560).
+  * **Creation Hymn:** Archi called it a Sumerian composition that, after the opening epithet "king of heaven and earth," is "quite incomprehensible," and found it "really difficult" to say that its likeness to Genesis 1 is self-evident (Archi 1979, 561–562; summarized in Biblical Archaeology Review 1980).  
+  * **Cities:** Archi denied that the Eblaite *Si-da-mu* and *I-ma-ar* are Sodom and Gomorrah, because they stand in lists with Syrian cities (Yamauchi 1984) and cannot be identified with them "compatibly with phonetic laws" (Archi 1979, 563). Pettinato himself reduced the five names to three—Sodom, Gomorrah, and Zoar—and allowed that these might not be the cities of Genesis (Ostling 1981).  
+  * **Personal Names:** Archi granted that names such as *ab-ra-mu*, *iš-ma-il*, and *iš-ra-il* "are known in the Old Testament," but held it "premature to rely on homonymy" to date Abraham by them, since such names also occur at Ugarit, at Mari, and in Old Akkadian (Archi 1979, 565).  
+  * **Yahwism:** The same man appears in one text both as *iš-ra-il* and as *iš-rá-ià*, so the ending marks no change of god (Archi 1979, 558–559). As the final element of personal names, "-ya is often a hypocoristic ending, not a theonym," and no Eblaite list of gods or offerings mentions a god Ya (van der Toorn 1999).
 
 ### **3.2 Listenwissenschaft: A Valid Convergence?**
 
@@ -76,7 +77,7 @@ While the *historical* connections (Sodom, Abraham) claimed by Pettinato have be
 
 ### **3.3 Convergence Assessment: Ebla**
 
-* **Status:** The "direct historical" convergence (names/places) is **Invalid**.  
+* **Status:** The "direct historical" convergence (biblical persons and places at Ebla) is **Invalid**. The shared names show a common Semitic stock, not the same people.  
 * **Status:** The "literary/intellectual" convergence (*Listenwissenschaft*) is **Valid** and rests on Assyriological research into scribal education that was carried out without reference to the Bible.
 
 ## **IV. The Nuzi-Hurrian Horizon: Patriarchal Customs and Legal Fictions**
@@ -239,7 +240,7 @@ This supports the "Stratified Evolution" model: biblical texts are not "written"
 1. Abdelkareem, Mohamed, Fathy Abdalla, Samar Y. Mohamed, and Farouk El-Baz. "Mapping Paleohydrologic Features in the Arid Areas of Saudi Arabia Using Remote-Sensing Data." *Water* 12, no. 2 (2020): 417. https://doi.org/10.3390/w12020417.
 2. Albright, William F. *Archaeology and the Religion of Israel*. Baltimore: Johns Hopkins Press, 1968. First published 1942.
 3. Al-Sulaimi, Jawad S., and Alistair F. Pitty. "Origin and Depositional Model of Wadi Al-Batin and Its Associated Alluvial Fan, Saudi Arabia and Kuwait." *Sedimentary Geology* 97, nos. 3–4 (1995): 203–229. https://doi.org/10.1016/0037-0738(95)00011-V.
-4. Archi, Alfonso. "The Epigraphic Evidence from Ebla and the Old Testament." *Biblica* 60 (1979): 556–566. Cited after van der Toorn 1999.
+4. Archi, Alfonso. "The Epigraphic Evidence from Ebla and the Old Testament." *Biblica* 60 (1979): 556–566.
 5. Berman, Joshua. "Histories Twice Told: Deuteronomy 1–3 and the Hittite Treaty Prologue Tradition." *Journal of Biblical Literature* 132, no. 2 (2013): 229–250.
 6. El-Baz, Farouk, and Mohammad Al-Sarawi. "Kuwait as an Alluvial Fan of a Paleo-River." *Zeitschrift für Geomorphologie* N.F., Supplementband 103 (1996): 49–59. https://pure.ku.edu.kw/en/publications/kuwait-as-an-alluvial-fan-of-a-paleo-river/.
 7. Gordon, Cyrus H. "The Story of Jacob and Laban in the Light of the Nuzi Tablets." *Bulletin of the American Schools of Oriental Research* 66 (1937): 25–27.

@@ -2569,15 +2569,18 @@ In *Cosmic Cradle* (2013), do the authors or their informants describe pre-birth
 
 ---
 
-### [GDR] *The Mistress Who Became a Sister* §6.2 — what Pfann 2006 actually argues
+### [GDR] Talpiot: what do Feuerverger's odds become under the corrected reading of IAA 80-500?
 
-**Related Documents**: `data/04_Early_Christian_History/The Mistress Who Became a Sister_ A Forensic Deconstruction of the Martha-Mary Pericope and the Recovery of Mariamene Marta.md` (§6.2, "First" and "Second")
+**Priority**: MEDIUM
 
-**Context**: The document says Pfann read ΜΑΡΙΑΜΗ by one hand and ΚΑΙ ΜΑΡΑ by a second, reading ΚΑΙ "where other epigraphers read Η", and answers that the letter-form variation "does not exceed the normal range of intra-inscription variation in the ossuary corpus" (no source). Feuerverger 2008 (arXiv p. 4) describes the alternative reading differently: the stroke between the names taken as "only a scratch mark". Pfann, *NEA* 69.3–4 (2006): 130–131 (doi 10.1086/NEA25067664) is on JSTOR only; his longer online version (uhl.ac/MariameAndMartha/, archived 2012) is behind web.archive.org, which the session cannot reach (egress block, curl and WebFetch). Requested from the author.
+**Related Documents**: *The Evidence They Will Not Touch* (Datapoint W), *The Carriers of Living Water* (statistics), *The Tower and the Tomb* (§3 and table), *Forensic and Geochemical Investigation of the James Ossuary* (§§4.4, 4.6)
 
-**Research Question**: What does Pfann 2006 read, letter by letter, and on what palaeographic grounds (one hand or two; ΚΑΙ, Η or a scratch)? Is there a published study of intra-inscription letter-form variation on ossuaries that supports or contradicts the document's reply?
+**Context**: The 1 in 1,655 and 1,657 to 1 of Feuerverger 2008 use *Mariamenou [η] Mara* as a rare name for Mary Magdalene; without it the tail areas "become 'not significant'" (p. 46). CIIP I.1 no. 477 now reads "Mariame and Mara" or "Mariam who is also (known as) Mara", and Rahmani accepted this; Di Segni keeps the first reading. In 2013 Feuerverger gave only a rarity value of 1/24.25 for a Mary + Martha pair (arXiv:1401.1689, p. 24) and did "not undertake" further calculation. Kilty and Elliott's 47%/92% does not use this ossuary and is unaffected. The documents state the dispute; they do not state new odds.
+
+**Research Question**: Has anyone published the calculation with (a) "Mariam who is also Mara" as one woman and (b) "Mariame and Mara" as two? If not, it can be run from Feuerverger's Tables 1–2 in a notebook.
 
 **Status**: Open
+
 ---
 
 ### [GDR] Where did Malachi Martin get the 318 Desposyni delegation to Pope Sylvester?

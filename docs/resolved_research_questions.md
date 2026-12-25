@@ -2085,21 +2085,35 @@ Identify the publication behind each figure and cite it; if none states it, the 
 **Resolution**: Settled at the author's pointer from the critical edition, held in `manichaean-analysis` (`output/texts/Cologne_Mani_Codex.md`, OCR of `data/Cologne-Mani-Codex-25.9.24.pdf.json`) and on the Drive (`Cologne-Mani-Codex-25.9.24.pdf`): the Database of Manichaean Texts draft (Lieu, CFM Series Graeca I, 25 Sept. 2024), which reproduces Koenen & Römer's 1988 Greek text and Mark Vermes's translation of their Foreword. Foreword n. 6 (Lieu 2024, xii): "There it is stated on page XXI [of the diplomatic edition, 1985] that the apostrophe is regularly used after the final consonant of names with apparent non-Greek endings. The exception that confirms the rule is not mentioned: the apostrophe is missing at the end of the line of p. 48:16 (αδαμ). It is also noteworthy that Ενως (52:9), unlike Ενωχ' (58:6 and 9), does not have an apostrophe because the ending doesn't look un-Greek." The quoted phrase is verbatim; *Mistress* §§1, 7.1 now cite it. Cameron & Dewey (1979) do not reproduce scribal apostrophes, which is why the 2026-12-10 and 2026-12-12 runs could not find it. The same Foreword holds the other phrases those runs called absent: the codex "3.8 x 4.5 cm", "end of the fourth or the fifth century", "probably translated in Egypt from East Aramaic into Greek around the middle of the fourth century" (v), and the editors' statement about **themselves**, "The editors are aware that their limited, collective reading knowledge of Syriac and Aramaic is completely inadequate for their undertaking" (xiii) — Koenen and Römer on their own competence, not the ancient translators'. Lieu 2024 also adds a Greek index (Μάρθα "pr. name 92.15,17", p. 101), and its text prints the codex reading ἐκλήθη "he was invited" at 92.16 (apparatus: "εκληθη cod. : ἐκλίθη ed. pr.").
 ---
 
+### [GDR] *The Mistress Who Became a Sister* §6.2 — what Pfann 2006 actually argues
+
+**Related Documents**: `data/04_Early_Christian_History/The Mistress Who Became a Sister_ A Forensic Deconstruction of the Martha-Mary Pericope and the Recovery of Mariamene Marta.md` (§6.2, "First" and "Second")
+
+**Context**: The document says Pfann read ΜΑΡΙΑΜΗ by one hand and ΚΑΙ ΜΑΡΑ by a second, reading ΚΑΙ "where other epigraphers read Η", and answers that the letter-form variation "does not exceed the normal range of intra-inscription variation in the ossuary corpus" (no source). Feuerverger 2008 (arXiv p. 4) describes the alternative reading differently: the stroke between the names taken as "only a scratch mark". Pfann, *NEA* 69.3–4 (2006): 130–131 (doi 10.1086/NEA25067664) is on JSTOR only; his longer online version (uhl.ac/MariameAndMartha/, archived 2012) is behind web.archive.org, which the session cannot reach (egress block, curl and WebFetch). Requested from the author.
+
+**Research Question**: What does Pfann 2006 read, letter by letter, and on what palaeographic grounds (one hand or two; ΚΑΙ, Η or a scratch)? Is there a published study of intra-inscription letter-form variation on ossuaries that supports or contradicts the document's reply?
+
+**Status**: ✅ RESOLVED (2026-12-25)
+
+**Resolution**: Both descriptions were right. Pfann reads **ΜΑΡΙΑΜΗ** (first hand) + **ΚΑΙ ΜΑΡΑ** (second hand, "numerous cursive elements", "added sometime later"), and he also takes the stroke before ΜΑΡΑ, Rahmani's η, for a scratch made with another tool (his March 2007 paper, summary and conclusion reproduced by Ben Witherington, 12 March 2007; Bentley 2008, arXiv:0804.0090, pp. 5–6, reporting the article). ΚΑΙ stands where Rahmani read the end of *Mariamenou*, not where he read η. **The published judgement** is CIIP I.1 (2010), no. 477 (J. Price), quoted at length in Feuerverger 2013 (arXiv:1401.1689, pp. 22–23): the letters are Pfann's; Rahmani accepted the correction in a personal communication; the sense is open "without any firm criterion" between "Mariame and Mara" and "Mariam who is also (known as) Mara"; and a second hand "cannot be conclusively proven … since in ossuary inscriptions letters are often formed by the same inscriber in an inconsistent manner", which is the source the document's reply lacked. Against: Leah Di Segni re-examined it and keeps Rahmani's first reading; Tabor sees one hand and a real stroke (TaborBlog, 10 Jan. 2016 and 17 Feb. 2018). Rollston 2013 (p. 3 n. 1) accepts Pfann. Applied in *Mistress* §6.2 and six sibling documents. The *NEA* article itself was not read; nothing rests on it alone.
+
+---
+
 ## Statistics
 
 | Category | Count |
 |----------|-------|
-| **Total Resolved** | 54 |
+| **Total Resolved** | 55 |
 | **NDE Domain** | 14 |
 | **BIBL Domain** | 6 |
 | **SWED Domain** | 3 |
 | **CROSS Domain** | 1 |
 | **EARLY Domain** | 2 |
 | **GNOS Domain** | 2 |
-| **GDR Domain** | 22 |
+| **GDR Domain** | 23 |
 | **Critical Priority** | 3 |
 | **High Priority** | 16 |
 | **Medium Priority** | 24 |
 | **Low Priority** | 9 |
 
-**Last Updated**: 2026-12-15
+**Last Updated**: 2026-12-25

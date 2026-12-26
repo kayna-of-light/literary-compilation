@@ -2083,23 +2083,43 @@ Identify the publication behind each figure and cite it; if none states it, the 
 **Status**: ✅ RESOLVED (2026-12-15)
 
 **Resolution**: Settled at the author's pointer from the critical edition, held in `manichaean-analysis` (`output/texts/Cologne_Mani_Codex.md`, OCR of `data/Cologne-Mani-Codex-25.9.24.pdf.json`) and on the Drive (`Cologne-Mani-Codex-25.9.24.pdf`): the Database of Manichaean Texts draft (Lieu, CFM Series Graeca I, 25 Sept. 2024), which reproduces Koenen & Römer's 1988 Greek text and Mark Vermes's translation of their Foreword. Foreword n. 6 (Lieu 2024, xii): "There it is stated on page XXI [of the diplomatic edition, 1985] that the apostrophe is regularly used after the final consonant of names with apparent non-Greek endings. The exception that confirms the rule is not mentioned: the apostrophe is missing at the end of the line of p. 48:16 (αδαμ). It is also noteworthy that Ενως (52:9), unlike Ενωχ' (58:6 and 9), does not have an apostrophe because the ending doesn't look un-Greek." The quoted phrase is verbatim; *Mistress* §§1, 7.1 now cite it. Cameron & Dewey (1979) do not reproduce scribal apostrophes, which is why the 2026-12-10 and 2026-12-12 runs could not find it. The same Foreword holds the other phrases those runs called absent: the codex "3.8 x 4.5 cm", "end of the fourth or the fifth century", "probably translated in Egypt from East Aramaic into Greek around the middle of the fourth century" (v), and the editors' statement about **themselves**, "The editors are aware that their limited, collective reading knowledge of Syriac and Aramaic is completely inadequate for their undertaking" (xiii) — Koenen and Römer on their own competence, not the ancient translators'. Lieu 2024 also adds a Greek index (Μάρθα "pr. name 92.15,17", p. 101), and its text prints the codex reading ἐκλήθη "he was invited" at 92.16 (apparatus: "εκληθη cod. : ἐκλίθη ed. pr.").
+
+---
+
+### [GDR] *The Mistress Who Became a Sister* §6.2 — what Pfann 2006 actually argues
+
+**Related Documents**: `data/04_Early_Christian_History/The Mistress Who Became a Sister_ A Forensic Deconstruction of the Martha-Mary Pericope and the Recovery of Mariamene Marta.md` (§6.2, "First" and "Second")
+
+**Context**: The document says Pfann read ΜΑΡΙΑΜΗ by one hand and ΚΑΙ ΜΑΡΑ by a second, reading ΚΑΙ "where other epigraphers read Η", and answers that the letter-form variation "does not exceed the normal range of intra-inscription variation in the ossuary corpus" (no source). Feuerverger 2008 (arXiv p. 4) describes the alternative reading differently: the stroke between the names taken as "only a scratch mark". Pfann, *NEA* 69.3–4 (2006): 130–131 (doi 10.1086/NEA25067664) is on JSTOR only; his longer online version (uhl.ac/MariameAndMartha/, archived 2012) is behind web.archive.org, which the session cannot reach (egress block, curl and WebFetch). Requested from the author.
+
+**Research Question**: What does Pfann 2006 read, letter by letter, and on what palaeographic grounds (one hand or two; ΚΑΙ, Η or a scratch)? Is there a published study of intra-inscription letter-form variation on ossuaries that supports or contradicts the document's reply?
+
+**Status**: ✅ RESOLVED (2026-12-26)
+
+**Resolution**: Read in Pfann's own text, "Mary Magdalene Is Now Missing: A Corrected Reading of Ossuaries CJO 701 and CJO 108" (University of the Holy Land, 2007, 16 pp.), supplied by the author.
+- **Letters**: ΜΑΡΙΑΜΗ ΚΑΙ ΜΑΡΑ. He reads ΚΑΙ in the three letters Rahmani read as ΝΟΥ, not in place of the Η. The stroke Rahmani took for Η is a word divider or an accidental scratch (6–7).
+- **Hands**: two. ΜΑΡΙΑΜΗ is in documentary script; ΚΑΙ ΜΑΡΑ is cursive, with a sharper point (4–8), compared with P. Yadin 12 and 16 and the Masada *tituli picti*.
+- **One woman**: he grants that a single hand would allow "Mariam who is also Mara" and rejects it because the hand changes (Appendix 2, 14–16).
+- ***CIIP* I/1, no. 477** (499–500) prints the same letters, reports that Rahmani accepted the correction, gives both divisions "without any firm criterion for preferring one or the other", and holds that a second hand "cannot be conclusively proven". Its example of one inscriber varying his letters is no. 508. No count of such variation was found, so the old sentence about a "normal range" is removed.
+- *Mistress* §6 is rebuilt on this evidence.
+
 ---
 
 ## Statistics
 
 | Category | Count |
 |----------|-------|
-| **Total Resolved** | 54 |
+| **Total Resolved** | 55 |
 | **NDE Domain** | 14 |
 | **BIBL Domain** | 6 |
 | **SWED Domain** | 3 |
 | **CROSS Domain** | 1 |
 | **EARLY Domain** | 2 |
 | **GNOS Domain** | 2 |
-| **GDR Domain** | 22 |
+| **GDR Domain** | 23 |
 | **Critical Priority** | 3 |
 | **High Priority** | 16 |
 | **Medium Priority** | 24 |
 | **Low Priority** | 9 |
 
-**Last Updated**: 2026-12-15
+**Last Updated**: 2026-12-26

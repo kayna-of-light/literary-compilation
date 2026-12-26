@@ -50,7 +50,7 @@ But findings are not isolated. They converge from **multiple independent discipl
 | Geographic knowledge | Geology / satellite imaging | Pishon/Kuwait River (extinct by 2000 BCE) |
 | Legal/economic parallels | ANE law codes | Slave prices, Nuzi customs, treaty forms |
 | Morphological features | Historical linguistics | Archaic verb forms in Song of the Sea |
-| Administrative structures | Archival science | *Toledot* colophon patterns |
+| Administrative structures | Archival science | Written sources named in the text (Gen 5:1); closing subscriptions of the Joshua land records |
 
 The probability calculus changes with convergence. A Persian-period scribe could *perhaps*:
 - Archaize vocabulary (retrieve extinct terms from... where?)
@@ -113,11 +113,9 @@ A significant archaeological constraint is the description of the Pishon River i
 
 > **Caveat:** The Pishon identification, while geologically plausible, is not universally accepted. Alternative identifications place the Pishon in other regions (e.g., the Karun River in Iran). The "fossil knowledge" argument assumes the Eden pericope was transmitted textually rather than orally; oral tradition can preserve geographic details longer than sometimes assumed (cf. Australian songlines preserving coastline data for 7,000+ years). The argument is suggestive but not conclusive.
 
-#### **4\. The *Toledot* Formula as Colophon**
+#### **4\. The *Toledot* Formula and the Written Sources of Genesis**
 
-The structure of Genesis is punctuated by the phrase "These are the generations (*toledot*) of X." P.J. Wiseman proposed that this not as a chapter heading (as in modern books) but as a **colophon**—a subscript used in ancient Mesopotamian tablets to identify the owner or author of the tablet *after* the text is concluded.[^wiseman] This matches archival practices at Ebla and Nuzi. If the *toledot* phrases are colophons, Genesis 1–11 may be a compilation of originally separate cuneiform tablets, with the editor faithfully preserving the "signatures" of the source documents.
-
-> **Caveat:** The Wiseman ("tablet") hypothesis is not widely accepted in mainstream scholarship. Most scholars view *toledot* as an editorial heading introducing what follows, not a colophon identifying what precedes. The colophon reading, while intriguing, requires further corroboration.
+The structure of Genesis is punctuated by the formula "These are the generations (*toledot*) of X." P. J. Wiseman took it as the trace of the **colophon**, the closing note by which a Mesopotamian tablet names its writer or owner, and concluded that Genesis was compiled from family records.[^wiseman] The formula itself is a heading: in Numbers 3:1 and Ruth 4:18, as in Genesis 11:10 and 11:27, it opens the genealogy that follows. The case for written sources rests on firmer evidence. Genesis 5:1 calls its source by name, "the *book* (*sefer*) of the generations of Adam." Hebrew scribes also closed documents with subscriptions, in other formulas: the laws of Leviticus ("This is the law of …," Lev 7:37; 11:46; 15:32) and the land records of Joshua ("This is the inheritance of the sons of Benjamin," Josh 18:20, 28). Kenneth Kitchen compares the latter with the treaty of Ebla and its neighbor (c. 2300 BCE), whose town lists close with a colophon that assigns them.[^kitchen-colophons] Genesis 1–11 may thus be a compilation of originally separate written documents, whose headings the editor preserved.
 
 * **Proposed Core Stratum:** c. 2500–2300 BCE (Uruk-Ebla Horizon).  
 * **Proposed Compilation:** c. 1400–1000 BCE (Early Israelite scribal curation).
@@ -500,7 +498,7 @@ The economic case centers on Kenneth Kitchen's slave price analysis, which demon
 
 ### **C. The Administrative and Structural Evidence**
 
-The structural case draws on parallels between biblical literary forms and Bronze Age scribal practices. Genesis 1's taxonomic structure mirrors the *Listenwissenschaft* tradition originating at Uruk IV (c. 3200 BCE). The *toledot* formulae may function as colophons rather than headings, paralleling Mesopotamian tablet practices.[^wiseman] The Hittite treaty-structure parallels with Deuteronomy remain contested; Kitchen demonstrated closer affinity with second-millennium forms than Neo-Assyrian variants, while the Sefire treaties show that parts of the older tradition lived on into the Iron Age, reducing diagnostic specificity.[^administrative-parallels]
+The structural case draws on parallels between biblical literary forms and Bronze Age scribal practices. Genesis 1's taxonomic structure mirrors the *Listenwissenschaft* tradition originating at Uruk IV (c. 3200 BCE). The *toledot* formulae head the documents they introduce, and one names its source as a written *sefer* (Gen 5:1); the land records of Joshua close with subscriptions, as Bronze Age documents do.[^wiseman] The Hittite treaty-structure parallels with Deuteronomy remain contested; Kitchen demonstrated closer affinity with second-millennium forms than Neo-Assyrian variants, while the Sefire treaties show that parts of the older tradition lived on into the Iron Age, reducing diagnostic specificity.[^administrative-parallels]
 
 ### **D. The Geographic Evidence**
 
@@ -575,6 +573,8 @@ Finally, a methodological note: the evidence presented in this document consists
 [^sauer]: Sauer, James A. "The River Runs Dry: Creation Story Preserves Historical Memory." *Biblical Archaeology Review* 22.4 (July/August 1996): 52-57, 64.
 
 [^wiseman]: Wiseman, P. J. *Ancient Records and the Structure of Genesis: A Case for Literary Unity*. Ed. D. J. Wiseman. Nashville: Thomas Nelson, 1985. Originally published as *New Discoveries in Babylonia about Genesis* (1936).
+
+[^kitchen-colophons]: Kitchen, K. A. *On the Reliability of the Old Testament*. Grand Rapids: Eerdmans, 2003. Pp. 179-182 on the colophons of the land grants in Joshua and of the Ebla treaty.
 
 [^thompson]: Thompson, Thomas L. *The Historicity of the Patriarchal Narratives: The Quest for the Historical Abraham*. BZAW 133. Berlin: de Gruyter, 1974. The classic minimalist critique.
 

@@ -196,7 +196,7 @@ To validate a term as a true "fossil," one must demonstrate its extinction or re
 
 ### **5.3 The Meaning of *Toledot***
 
-**Term:** *Toledot* ("Generations"). **Cognate:** Akkadian *w-l-d* / Colophon usage. P.J. Wiseman proposed (Wiseman 1936) that the phrase "These are the *toledot* of..." functions as a **colophon** (a concluding signature), mirroring the structure of Mesopotamian tablets ("This is the tablet of..."). In the biblical text, this fossilized structure serves as the "binding" of the Genesis narrative. While the word *toledot* continued to be used for "genealogy," its structural function as a literary divider is a fossil of cuneiform scribal practice (*The Paradigm That Cannot See*).
+**Term:** *Toledot* ("Generations"), from *yalad*, "to beget." In Genesis the word belongs to a documentary formula, "These are the *toledot* of...," that heads the sections of the book, as it heads genealogies in Numbers 3:1 and Ruth 4:18. Genesis 5:1 gives the formula in its fullest form: "This is the *book* (*sefer*) of the *toledot* of Adam," the title of a written record. P. J. Wiseman (1936) saw in the formula the practice of Mesopotamian tablets, whose colophons name the writer or owner. Hebrew records do keep that practice, in other words: the land grants of Joshua close with "This is the inheritance of..." (Josh 18:20, 28), as town lists close with a colophon in a treaty of Ebla (Kitchen 2003, 179–182). While *toledot* continued to be used for "genealogy," its use as a documentary title preserves an older scribal habit (*The Paradigm That Cannot See*).
 
 ## ---
 
@@ -267,6 +267,7 @@ The lexical evidence speaks only to age and transmission. The fossils mark a "Ur
 - Dahood, Mitchell. "The Temple and Other Sacred Places in the Ebla Tablets." In *The Temple in Antiquity: Ancient Records and Modern Perspectives*, edited by Truman G. Madsen, 77–89. Provo, UT: Religious Studies Center, Brigham Young University, 1984.
 - Futato, Mark D. "Because It Had Rained: A Study of Gen 2:5–7 with Implications for Gen 2:4–25 and Gen 1:1–2:3." *Westminster Theological Journal* 60 (1998): 1–21.
 - Harris, R. Laird. "The Mist, the Canopy, and the Rivers of Eden." *Bulletin of the Evangelical Theological Society* 11 (1968): 177–79.
+- Kitchen, Kenneth A. *On the Reliability of the Old Testament*. Grand Rapids: Eerdmans, 2003.
 - Noegel, Scott B., and Gary A. Rendsburg. *Solomon's Vineyard: Literary and Linguistic Studies in the Song of Songs*. Ancient Israel and Its Literature 1. Atlanta: Society of Biblical Literature, 2009.
 - Notarius, Tania. "Lexical Isoglosses of Archaic Hebrew: פְּלִילִים (Deut 32:31) and כֵּן (Judg 5:15) as Case Studies." *Hebrew Studies* 58 (2017): 81–97.
 - Pat-El, Na'ama, and Aren Wilson-Wright. "Features of Archaic Biblical Hebrew and the Linguistic Dating Debate." *Hebrew Studies* 54 (2013): 387–410.

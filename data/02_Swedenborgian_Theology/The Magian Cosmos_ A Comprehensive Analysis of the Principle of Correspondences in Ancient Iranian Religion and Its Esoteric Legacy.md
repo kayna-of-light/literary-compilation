@@ -214,7 +214,7 @@ The "Science of Correspondences" is the legacy of a worldview that refused to se
 | **Connecting Law** | *Asha* (Truth/Order) | *'Ilm al-mīzān* (Balance) | Likeness between planet and thing | Correspondence |
 | **Human Role** | Guardian of the six other creations | Pilgrim of the spirit | Operator | Regenerating human |
 
-## **Works Cited**
+## Works Cited
 
 **Primary Sources:**
 

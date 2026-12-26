@@ -127,7 +127,7 @@ The Magi of history were a priesthood: a Median tribe, then the official clergy 
 The Magi of Matthew carry that knowledge home. The evangelist gives them the name of the Persian priesthood, the question of a king-making council, and the hope of a people who awaited a virgin's son. He gives them also the star of Balaam and the gifts of Midian and Sheba, and these are older than Persia. They are the signs of the Children of the East, among whom, Swedenborg writes, "the knowledge and wisdom of the men of old" had remained, "which consisted in understanding and seeing heavenly and Divine things in those which are in the world" (*Arcana Coelestia* §9293:3).  
 Two streams meet at Bethlehem, the East that reads creation and Israel that keeps the Scripture. The star brings the one, the prophet directs it, and the gifts set in order the whole of what a human being can offer: love, faith, and the life of the body. That is the fulfillment of correspondences the narrative presents. A sign in nature, understood by those who still knew how to read it, leads to the Lord.
 
-## **Works Cited**
+## Works Cited
 
 **Primary Sources:**
 

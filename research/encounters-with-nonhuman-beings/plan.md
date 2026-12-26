@@ -43,6 +43,8 @@ The library already separates the **contact literature** (books, channelling, st
 | 21 | Registered test 4: replication on Mack 1994/1999; FREE Phase 2 aftereffects | Registered; Mack loans unavailable | Not run (Mack); FREE Phase 2 descriptive only, no per-type data | `synthesis/preregistration_mack_replication.md`, 021 |
 | 22 | FREE Phase 2 decks "Summary, Phase 2, Nature of the ETs" (35 slides) and "Phase 2, ETs, the Spirit World & Spirituality" (28 slides) | Yes/no check by another agent, 2026-12-21 | Closed: one per-type question only (Q139, slides 10–11, the being type believed to run a breeding programme: a belief item); no per-type aftereffects; not usable for the registered tests | — |
 | 17 | Registered test: quality vs form of the beings | Pre-registered; blind masked coding of 314 cases | H1, H2 Underdetermined; H3 Miss; H4 consistent | `synthesis/preregistration_quality_vs_form.md`, 017 |
+| 23 | Registered test 11: how near-death survivors came back, against age (the author's survivor idea) | Registered before coding; 2,622 accounts, blind route and age codes (`structured-data-analysis`, nb 15) | P1 Hit (40+: alone 7.9% vs medicine 18.6%, also within accidents); P2 Not shown | `synthesis/survivor_tests_11_12.md` |
+| 24 | Registered test 12: abductees' ages (Bullard 1987, 314 records) against those near-death groups | Registered before coding; blind codes, 60 double-coded (nb 16) | A1 Not shown; A2, A3 Miss (abductees 40+ 19.1%, like medicine); confounded by selection at the young end | `synthesis/survivor_tests_11_12.md` |
 
 ## Rules for this project
 

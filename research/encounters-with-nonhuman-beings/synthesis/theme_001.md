@@ -87,3 +87,9 @@ Sources: 001–008; library context in `context.md`.
 - **The form–quality result is the library's law of expression** (*The Surface That Withholds Nothing*) applied to beings met. It answers the open question of *The Being of Light* §4.3 for this material: form, including the perceptual form, is not free-floating with respect to quality.
 - **The abduction record extends *The Empty Room* §16's test of experience.** That test found genuine opposition in unasked NDEs. The abduction record reports it at scale, and Hopkins documents the starseed milieu's axiom being enforced against an experiencer.
 - **Contactee cases removed** (017 addendum 2): the form–quality link holds but weakens for human-looking beings.
+
+## 14. The survivor idea: tests 11 and 12 (`survivor_tests_11_12.md`)
+- **Inside the near-death archive the premise holds** (test 11, Hit): those who came round on their own were 40 or older in 7.9% of cases, those brought back by medicine in 18.6%, and the gap holds within accidents. Children come back mostly through the people around them.
+- **On the abduction record the age prediction is not supported** (test 12: A1 Not shown, A2 and A3 Miss). In Bullard's catalogue 19.1% of abductees with a known age were 40 or older, like the medicine group. Bullard's own graph shows the same decline after 40 that his investigators later reported.
+- **Selection decides much of it.** The miss comes mostly from the young end, where the catalogue holds few children and teenagers and the near-death archive many. Among adults only, seen after the fact, the abductees sit with those who came round alone. The question stays open until an abduction record gathered like the near-death archive can be counted.
+

@@ -839,9 +839,9 @@ Remember that Ishmael was characterized as *pere adam*—"wild ass of a man"—c
 At the manger, the "Wild Ass" kneels. Rationality—which had roamed freely, reading stars and classifying nature—**submits to the Divine Human**. This is not the destruction of reason but its **proper orientation**: rational investigation arriving at the point where it must bow before what it cannot comprehend from below.
 
 The Magi's gifts encode this submission:
-- **Gold**: Kingship (they acknowledge his sovereignty)
-- **Frankincense**: Divinity (they recognize more than human status)
-- **Myrrh**: Mortality/suffering (they anticipate the full incarnational arc)
+- **Gold**: celestial good, the good of love
+- **Frankincense**: spiritual good, the good of faith
+- **Myrrh**: natural good, love and faith in outward things (*Arcana Coelestia* §9293:3)
 
 These are correspondential gifts—objects carrying spiritual significance. The Magi bring the Science of Correspondences itself as offering, submitting the Eastern method to the Western fulfillment.
 

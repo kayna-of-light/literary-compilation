@@ -34,7 +34,7 @@
   - [3.3 Marcion as Paul's Most Consistent Interpreter](#33-marcion-as-pauls-most-consistent-interpreter)
   - [3.4 The Prohibition of Allegory as the Self's Defense](#34-the-prohibition-of-allegory-as-the-selfs-defense)
 - [4. The Antitheses: What Marcion Saw](#4-the-antitheses-what-marcion-saw)
-  - [4.1 The Ego/Lord Duality Is Real](#41-the-egoLord-duality-is-real)
+  - [4.1 The Ego/Lord Duality Is Real](#41-the-egolord-duality-is-real)
   - [4.2 The Catalogue of the Self's Complaints](#42-the-catalogue-of-the-selfs-complaints)
   - [4.3 Tertullian's Counter-Argument and the Correspondential Position](#43-tertullians-counter-argument-and-the-correspondential-position)
   - [4.4 Where Marcion Was Correspondentially Accurate](#44-where-marcion-was-correspondentially-accurate)
@@ -72,7 +72,7 @@ The question this thesis investigates is not the conventional one — whether Ma
 
 The question is genuinely open, and the answer is genuinely layered, because the library's research establishes several things that prevent a simple dismissal.
 
-First, the companion thesis *The Pauline Matrix* establishes that Paul of Tarsus is the "essential Gnostic seed" — the architect of the structural logic that undergirds all subsequent Gnostic systems. Paul's functional dualism — "the god of this world" (2 Cor. 4:4) who blinds minds, versus the Father of Jesus who reveals light — provides the explicit scriptural warrant for the ditheism Marcion made explicit. Marcion did not invent two gods from nothing. He followed Paul's rhetoric to its logical conclusion. He was, as the companion thesis identifies him, Paul's "most consistent interpreter" — the "arch-Pauline hermeneutist" who carried Paul's functional dualism to its explicit theological endpoint. Any analysis of Marcion must therefore account for the Pauline substrate from which his theology grew.
+First, the companion thesis *The Pauline Matrix* establishes that Paul of Tarsus is the "essential Gnostic seed" — the architect of the structural logic that undergirds the anti-cosmic systems that followed. Paul's functional dualism — "the god of this world" (2 Cor. 4:4) who blinds minds, versus the Father of Jesus who reveals light — provides the explicit scriptural warrant for the ditheism Marcion made explicit. Marcion did not invent two gods from nothing. He followed Paul's rhetoric to its logical conclusion. He was, as the companion thesis identifies him, Paul's "most consistent interpreter" — the "arch-Pauline hermeneutist" who carried Paul's functional dualism to its explicit theological endpoint. Any analysis of Marcion must therefore account for the Pauline substrate from which his theology grew.
 
 Second, the New Marcionite Paradigm (Klinghardt, BeDuhn, Vinzent), adopted by this library's Proto-Luke reconstruction, establishes that Marcion was not a mutilator of canonical Luke but a **witness to an earlier text**. The companion thesis *The Jamesian Protograph* identifies the *Evangelion* with proto-Luke itself — the Jamesian Jerusalem Gospel, composed c. 50–65 CE, characterized by absolute poverty theology, spiritual resurrection Christology, and correspondential parabolic depth. Marcion is the "accidental archivist" who preserved the Jamesian text — misinterpreting its anti-Temple polemic as anti-Creator theology, but preserving the text faithfully because its "spiritual" Jesus fit his own theology. This means Marcion was transmitting correspondential text — proto-Luke is a text written in correspondences — whether or not he knew what he was transmitting.
 

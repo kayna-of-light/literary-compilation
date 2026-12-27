@@ -36,7 +36,7 @@ The Pauline corpus satisfies all three. The "Christianity" that Paul constructs 
 
 A critical piece of evidence often overlooked is the reception history of Paul's letters. Who were the first Christians to comment on, collect, and revere Paul? They were not the proto-orthodox fathers like Justin Martyr (who never mentions Paul by name; Bauer 1971, 213–215), but the Gnostics.
 
-Of the Valentinian school, led by Valentinus (c. 100–160 AD), Clement repeats a report that its founder had heard Theudas, a pupil of Paul (*Strom.* 7.17.106; Pagels 1975, 1–2). They revered Paul as the *pneumatikos* par excellence, "the one of the apostles who — above all others — was himself a gnostic initiate" (Pagels 1975, 1), the one apostle who had truly understood the "Mystery" of the separation between the Pleroma and the Kenoma (void). Elaine Pagels’ research in *The Gnostic Paul* demonstrates that Valentinian exegesis of Paul was not a distortion of his text, but a close, rigorous reading of his pneumatology (Pagels 1975).
+Of the Valentinian school, led by Valentinus (c. 100–160 AD), Clement repeats a report that its founder had heard Theudas, a pupil of Paul (*Strom.* 7.17.106; Pagels 1975, 1–2). They revered Paul as the *pneumatikos* par excellence, "the one of the apostles who — above all others — was himself a gnostic initiate" (Pagels 1975, 1), the one apostle who had truly understood the "Mystery" of the separation between the Pleroma and the Kenoma (void). Elaine Pagels’ research in *The Gnostic Paul* demonstrates that Valentinian exegesis of Paul was not a distortion of his text, but a close, rigorous reading of his pneumatology (Pagels 1975). Reverence is not descent, however. In its main contents the school's own teaching is found on the side of James and those who looked to him (*When We Were Hebrews*).
 
 Furthermore, Marcion of Sinope, often termed the "first reformer," built his entire church on the foundation of his Gospel and ten Pauline epistles, rejecting the Old Testament entirely (Tertullian, *Marc.* 1.19; BeDuhn 2013). For Marcion, Paul was the sole possessor of the truth—the truth that the God of Jesus Christ was *not* the Creator of the material world.
 
@@ -326,6 +326,8 @@ The battle was indeed between different Gnostic movements. The "Losers" (Sethian
 
 27. [They Killed His Brother and Took His Name: A Forensic Reconstruction of the Suppression of the Jamesian Church and the Editorial Invention of Pauline Christianity](They%20Killed%20His%20Brother%20and%20Took%20His%20Name_%20A%20Forensic%20Reconstruction%20of%20the%20Suppression%20of%20the%20Jamesian%20Church%20and%20the%20Editorial%20Invention%20of%20Pauline%20Christianity.md). The end of the Jerusalem community that preceded the contest Chapter VI describes.
 
+28. [When We Were Hebrews: The Valentinian Teaching as an Inheritance of the Community of James](When%20We%20Were%20Hebrews_%20The%20Valentinian%20Teaching%20as%20an%20Inheritance%20of%20the%20Community%20of%20James.md). The Valentinian teaching set beside the literature of James, element by element.
+
 **Web Sources:**
 
-28. Godfrey, Neil. "Are the 'Rulers of the Age' in 1 Cor. 2:6-8 Human or Spiritual? The Sea Change." *Vridar*, 14 June 2018. https://vridar.org/2018/06/14/are-the-rulers-of-the-age-in-1-cor-26-8-human-or-spiritual-the-sea-change/.
+29. Godfrey, Neil. "Are the 'Rulers of the Age' in 1 Cor. 2:6-8 Human or Spiritual? The Sea Change." *Vridar*, 14 June 2018. https://vridar.org/2018/06/14/are-the-rulers-of-the-age-in-1-cor-26-8-human-or-spiritual-the-sea-change/.

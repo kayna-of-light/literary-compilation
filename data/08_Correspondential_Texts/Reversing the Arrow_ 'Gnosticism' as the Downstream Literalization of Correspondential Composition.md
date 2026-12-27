@@ -38,7 +38,7 @@ A community that possesses the key to correspondences can read *through* the nat
 
 ### 2.2 The Composite Profile
 
-[*The Dynastic Archive*](../04_Early_Christian_History/The%20Dynastic%20Archive_%20The%20Nag%20Hammadi%20Library%20as%20the%20Family%20Record%20of%20the%20Jesus%20Movement.md) (companion document) establishes the community's pattern of engagement with other traditions as a **composite profile**: not the product of a tradition that is PART of these movements but the record of a community that STUDIED them from a position of independent authority. The Thomas sayings provide the wisdom base. The Sethian texts provide the cosmological architecture. The Valentinian material documents the most sophisticated recipient tradition. The Hermetic texts provide the Egyptian philosophical bridge. The Platonic fragment documents the Greek reception. Together, they form a systematic survey of how correspondential knowledge appears when received through different cultural vessels.
+[*The Dynastic Archive*](../04_Early_Christian_History/The%20Dynastic%20Archive_%20The%20Nag%20Hammadi%20Library%20as%20the%20Family%20Record%20of%20the%20Jesus%20Movement.md) (companion document) establishes the community's pattern of engagement with other traditions as a **composite profile**: not the product of a tradition that is PART of these movements but the record of a community that STUDIED them from a position of independent authority. The Thomas sayings provide the wisdom base. The Sethian texts provide the cosmological architecture. The Valentinian books carry the inheritance of the community of James in its most fully written form (*When We Were Hebrews*). The Hermetic texts provide the Egyptian philosophical bridge. The Platonic fragment documents the Greek reception. Together, they form a systematic survey of how correspondential knowledge appears when received through different cultural vessels.
 
 This is precisely what a community with the key would produce. Not a collection of texts it *believes*, but a collection of texts it *can read* — texts whose architecture resolves under correspondence even when their surface interpretation has been literalized.
 
@@ -168,13 +168,13 @@ But there IS a pattern. The texts arrange along a gradient from pure corresponde
 - **Apocalypse of Adam** — No Christian content, pure fall narrative in Enochic correspondential form, the thirteen kingdoms as meta-correspondential survey
 - **Three Steles of Seth** — Liturgical ascent through three discrete degrees (natural → spiritual → celestial), no mythological apparatus
 - **Gospel of Thomas** — Wisdom sayings with correspondential depth, no narrative overlay, no Pauline theology
+- **Gospel of Philip** — The key itself stated ("truth did not come into the world naked"; Gos. Phil. II 67,9–10); the bridal chamber read as the Holy of Holies, an inheritance from the community of James (*When We Were Hebrews* §§5–6); nothing of the thirty Aeons that opponents report of the Valentinian school
 - **Trimorphic Protennoia** — First Thought descending in three forms (Voice, Speech, Word), the Memphite theology re-expressed in Sethian vocabulary
 
 **Intermediate** (architecture intact, literalization visible):
 - **Apocryphon of John** — Full architecture resolves (Monad, Barbelo, Four Luminaries), but the Demiurge has been externalized into a separate deity and the divine spark has been reified into a substance
 - **Gospel of the Egyptians** — Liturgical and cosmogonic material, vowel liturgy preserved from Egyptian priestly practice (Demetrius, *Eloc.* 71), some literalization of the emanation hierarchy
 - **Zostrianos** — Ascent through heavens; correspondence of "living waters" and baptismal stages intact, but the heavens have been spatialized into locations
-- **Gospel of Philip** — Bridal Chamber sacramentology; correspondential key explicitly discussed ("truth did not come into the world naked"; Gos. Phil. II 67,9–10), but Valentinian elaboration adds layers
 
 **Lowest correspondential integrity** (architecture present but heavily literalized):
 - **Hypostasis of the Archons** — Theriomorphic archons as literal entities; the self's assault on innocence (Norea) externalized into attempted rape; Sabaoth's repentance retains the correspondence but the frame has become literal myth
@@ -190,7 +190,7 @@ Every text in the NHL is a new composition — none are copies of earlier source
 
 The texts at the bottom of the gradient show progressive elaboration: the Hypostasis of the Archons adds narrative drama, the Origin of the World adds encyclopedic detail, the Second Treatise adds docetic Christology. Each addition represents a layer of literalization — a point where a recipient *without* the key read the form and elaborated it according to natural categories.
 
-The middle texts show the architecture still intact but the literalization beginning. The Apocryphon of John preserves the full emanation structure (which resolves completely under correspondence) but has externalized the self into Yaldabaoth as a separate deity. The Gospel of Philip preserves the correspondential key explicitly ("the names given to the worldly carry a great wandering"; Gos. Phil. II 53,23–25) but has absorbed Valentinian sacramental elaboration.
+The middle texts show the architecture still intact but the literalization beginning. The Apocryphon of John preserves the full emanation structure (which resolves completely under correspondence) but has externalized the self into Yaldabaoth as a separate deity. The Valentinian school can be seen on both sides of this line. *Philip* states the key ("the names given to the worldly carry a great wandering"; Gos. Phil. II 53,23–25) and reads its sacraments as states. In the system of thirty Aeons that Irenaeus reports (*Haer.* 1.1), and in the ruler who has become the maker of the world, teaching of the same school has begun to be told as a history of beings.
 
 The gradient is not temporal (earlier vs later), geographical (Egyptian vs Syrian), or sectarian (Sethian vs Valentinian). It is *epistemological*: the degree to which the text's composer could read through the natural form to the correspondential content. The texts at the top were composed by those with the key. The texts at the bottom were composed — or elaborated — by those without it.
 
@@ -243,7 +243,7 @@ The standard narrative creates anomalies the reversed arrow resolves:
 
 It is important to note that "the community" is not reducible to a single family or a single generation. The founding generation — the Desposyni, the relatives of Jesus who led the Jamesian movement after the crucifixion — provided the authority anchor and the initial orientation. But across eight to ten generations (c. 30–350 CE), what persisted was not bloodline but **orientation**: correspondential literacy, the capacity to read through natural forms to spiritual content, the method of re-expression that preserves architecture while changing vocabulary.
 
-The community evolved. It absorbed new members, encountered new traditions, responded to new historical circumstances. The Sethian core texts may have been composed in the first or second century. The Valentinian material represents a later elaboration by affiliated communities. The Hermetic and Platonic texts represent the community's investigation of non-Jewish traditions that preserved the same architecture. By the fourth century — when the codices were buried near Nag Hammadi — the community's situation had changed entirely: Christianity had become imperial, the Jamesian tradition had been marginalized, and preservation of the archive became an act of concealment.
+The community evolved. It absorbed new members, encountered new traditions, responded to new historical circumstances. The Sethian core texts may have been composed in the first or second century. The Valentinian books are the work of heirs of the same community in the second century and after. They wrote out what the circle of James had kept, and in one part of their teaching let the ruler of this age become the maker of the world (*When We Were Hebrews*). The Hermetic and Platonic texts represent the community's investigation of non-Jewish traditions that preserved the same architecture. By the fourth century — when the codices were buried near Nag Hammadi — the community's situation had changed entirely: Christianity had become imperial, the Jamesian tradition had been marginalized, and preservation of the archive became an act of concealment.
 
 Throughout this evolution, the key was transmitted. Not as doctrine (which can be debated and distorted) but as *reading practice* — the capacity to perceive through natural forms to spiritual content. This is what makes correspondential knowledge different from propositional knowledge: it cannot be literalized by its possessors, because the moment it is literalized, it is no longer possessed. The key is a mode of perception, not a set of beliefs.
 
@@ -372,38 +372,40 @@ They did not know they were creating an archive that would survive 1,600 years o
 1. Charles, R. H., trans. *The Book of Enoch or 1 Enoch.* Oxford: Clarendon Press, 1912. Cited by chapter and verse as 1 En.; the Animal Apocalypse is chapters 85–90.
 2. Demetrius. *Demetrius on Style: The Greek Text of Demetrius De Elocutione.* Edited and translated by W. Rhys Roberts. Cambridge: Cambridge University Press, 1902. Cited by section as *Eloc.*
 3. *The Holy Bible: New International Version.* Grand Rapids: Zondervan, 2011. Quoted for Mark 10:18 and John 5:30.
-4. *The Holy Bible: New Revised Standard Version.* New York: National Council of the Churches of Christ in the U.S.A., 1989. Quoted for Proverbs, Sirach and the Wisdom of Solomon.
-5. Layton, Bentley. *The Gnostic Scriptures: A New Translation with Annotations and Introductions.* Garden City, NY: Doubleday, 1987.
-6. Linssen, Martijn A. T. *Nag Hammadi Library Complete Transcription.* Thomas Miscellaneous, Part X. 2024. A Unicode transcription of all the codices from Milan Konvička's *Marcion* digitization, released under CC BY-NC-SA 4.0. The Coptic of the Apocalypse of Adam (V,5), the Gospel of Philip (II,3), the Gospel of Thomas (II,2) and the Gospel of the Egyptians (III,2) is quoted from it, in this document's own translation, by codex page and line.
-7. Meyer, Marvin, ed. *The Nag Hammadi Scriptures: The Revised and Updated Translation of Sacred Gnostic Texts.* New York: HarperOne, 2007.
-8. Robinson, James M., ed. *The Nag Hammadi Library in English.* 3rd rev. ed. San Francisco: HarperSanFrancisco, 1990. The standard English translations, consulted alongside the Coptic.
-9. Swedenborg, Emanuel. *Arcana Coelestia.* Translated by John Clowes, revised and edited by John Faulkner Potts. 12 vols. Standard Edition. West Chester, PA: Swedenborg Foundation, 2009. Cited by section number as *AC*; Genesis 2–3 is expounded at §§73–313, Egypt as memory-knowledge at §§1164–1165 and 1462, mountains at §795, the worship of the ancient church at §§920–925 and its decline at §1327, and the Word of the ancient church at §2686.
-10. Swedenborg, Emanuel. *Divine Love and Wisdom.* Translated by John C. Ager. Standard Edition. West Chester, PA: Swedenborg Foundation, 2009. Love as the life of man at §§1–3; discrete degrees at §§184–188.
-11. Swedenborg, Emanuel. *Heaven and Hell.* Translated by John C. Ager. Standard Edition. West Chester, PA: Swedenborg Foundation, 2009. Cited by section number as *HH*; heaven as one man at §§59–67, the four quarters at §§141–153, the wisdom of the angels at §§265–275.
-12. Swedenborg, Emanuel. *True Christian Religion.* Translated by John C. Ager. 2 vols. Standard Edition. West Chester, PA: Swedenborg Foundation, 2009. Cited by section number as *TCR*; the Word among the ancients, preserved in Great Tartary, at §§264–266.
+4. Irenaeus. *Against Heresies.* Translated by Alexander Roberts and William Rambaut. Ante-Nicene Fathers, vol. 1. Buffalo: Christian Literature, 1885. Cited as *Haer.*
+5. *The Holy Bible: New Revised Standard Version.* New York: National Council of the Churches of Christ in the U.S.A., 1989. Quoted for Proverbs, Sirach and the Wisdom of Solomon.
+6. Layton, Bentley. *The Gnostic Scriptures: A New Translation with Annotations and Introductions.* Garden City, NY: Doubleday, 1987.
+7. Linssen, Martijn A. T. *Nag Hammadi Library Complete Transcription.* Thomas Miscellaneous, Part X. 2024. A Unicode transcription of all the codices from Milan Konvička's *Marcion* digitization, released under CC BY-NC-SA 4.0. The Coptic of the Apocalypse of Adam (V,5), the Gospel of Philip (II,3), the Gospel of Thomas (II,2) and the Gospel of the Egyptians (III,2) is quoted from it, in this document's own translation, by codex page and line.
+8. Meyer, Marvin, ed. *The Nag Hammadi Scriptures: The Revised and Updated Translation of Sacred Gnostic Texts.* New York: HarperOne, 2007.
+9. Robinson, James M., ed. *The Nag Hammadi Library in English.* 3rd rev. ed. San Francisco: HarperSanFrancisco, 1990. The standard English translations, consulted alongside the Coptic.
+10. Swedenborg, Emanuel. *Arcana Coelestia.* Translated by John Clowes, revised and edited by John Faulkner Potts. 12 vols. Standard Edition. West Chester, PA: Swedenborg Foundation, 2009. Cited by section number as *AC*; Genesis 2–3 is expounded at §§73–313, Egypt as memory-knowledge at §§1164–1165 and 1462, mountains at §795, the worship of the ancient church at §§920–925 and its decline at §1327, and the Word of the ancient church at §2686.
+11. Swedenborg, Emanuel. *Divine Love and Wisdom.* Translated by John C. Ager. Standard Edition. West Chester, PA: Swedenborg Foundation, 2009. Love as the life of man at §§1–3; discrete degrees at §§184–188.
+12. Swedenborg, Emanuel. *Heaven and Hell.* Translated by John C. Ager. Standard Edition. West Chester, PA: Swedenborg Foundation, 2009. Cited by section number as *HH*; heaven as one man at §§59–67, the four quarters at §§141–153, the wisdom of the angels at §§265–275.
+13. Swedenborg, Emanuel. *True Christian Religion.* Translated by John C. Ager. 2 vols. Standard Edition. West Chester, PA: Swedenborg Foundation, 2009. Cited by section number as *TCR*; the Word among the ancients, preserved in Great Tartary, at §§264–266.
 
 **Scholarly Works:**
 
-13. Allen, James P. *Genesis in Egypt: The Philosophy of Ancient Egyptian Creation Accounts.* Yale Egyptological Studies 2. New Haven: Yale Egyptological Seminar, 1988.
-14. Assmann, Jan. *The Search for God in Ancient Egypt.* Translated by David Lorton. Ithaca: Cornell University Press, 2001.
-15. Brakke, David. *The Gnostics: Myth, Ritual, and Diversity in Early Christianity.* Cambridge, MA: Harvard University Press, 2010.
-16. Camp, Claudia V. *Wisdom and the Feminine in the Book of Proverbs.* Bible and Literature Series 11. Sheffield: Almond Press, 1985.
-17. DeConick, April D. *The Gnostic New Age: How a Countercultural Spirituality Revolutionized Religion from Antiquity to Today.* New York: Columbia University Press, 2016.
-18. Hornung, Erik. *Conceptions of God in Ancient Egypt: The One and the Many.* Translated by John Baines. Ithaca: Cornell University Press, 1982.
-19. King, Karen L. *What Is Gnosticism?* Cambridge, MA: Harvard University Press, 2003.
-20. MacRae, George W. "The Jewish Background of the Gnostic Sophia Myth." *Novum Testamentum* 12, no. 2 (1970): 86–101. https://doi.org/10.1163/156853670X00171.
-21. MacRae, George W. "The Apocalypse of Adam (V,5): Introduction." In *The Nag Hammadi Library in English*, edited by James M. Robinson, 3rd rev. ed. San Francisco: HarperSanFrancisco, 1990.
-22. Nickelsburg, George W. E. *1 Enoch 1: A Commentary on the Book of 1 Enoch, Chapters 1–36; 81–108.* Hermeneia. Minneapolis: Fortress Press, 2001.
-23. Pearson, Birger A. *Gnosticism, Judaism, and Egyptian Christianity.* Studies in Antiquity and Christianity. Minneapolis: Fortress Press, 1990.
-24. Perdue, Leo G. *Wisdom and Creation: The Theology of Wisdom Literature.* Nashville: Abingdon Press, 1994.
-25. Tiller, Patrick A. *A Commentary on the Animal Apocalypse of I Enoch.* Early Judaism and Its Literature 4. Atlanta: Scholars Press, 1993.
-26. Turner, John D. *Sethian Gnosticism and the Platonic Tradition.* Bibliothèque copte de Nag Hammadi, Section « Études » 6. Québec: Les Presses de l'Université Laval; Louvain: Peeters, 2001.
-27. van den Broek, Roelof. *Gnostic Religion in Antiquity.* Cambridge: Cambridge University Press, 2013.
-28. VanderKam, James C. *Enoch and the Growth of an Apocalyptic Tradition.* Catholic Biblical Quarterly Monograph Series 16. Washington, DC: Catholic Biblical Association of America, 1984.
-29. Williams, Michael A. *Rethinking "Gnosticism": An Argument for Dismantling a Dubious Category.* Princeton: Princeton University Press, 1996.
+14. Allen, James P. *Genesis in Egypt: The Philosophy of Ancient Egyptian Creation Accounts.* Yale Egyptological Studies 2. New Haven: Yale Egyptological Seminar, 1988.
+15. Assmann, Jan. *The Search for God in Ancient Egypt.* Translated by David Lorton. Ithaca: Cornell University Press, 2001.
+16. Brakke, David. *The Gnostics: Myth, Ritual, and Diversity in Early Christianity.* Cambridge, MA: Harvard University Press, 2010.
+17. Camp, Claudia V. *Wisdom and the Feminine in the Book of Proverbs.* Bible and Literature Series 11. Sheffield: Almond Press, 1985.
+18. DeConick, April D. *The Gnostic New Age: How a Countercultural Spirituality Revolutionized Religion from Antiquity to Today.* New York: Columbia University Press, 2016.
+19. Hornung, Erik. *Conceptions of God in Ancient Egypt: The One and the Many.* Translated by John Baines. Ithaca: Cornell University Press, 1982.
+20. King, Karen L. *What Is Gnosticism?* Cambridge, MA: Harvard University Press, 2003.
+21. MacRae, George W. "The Jewish Background of the Gnostic Sophia Myth." *Novum Testamentum* 12, no. 2 (1970): 86–101. https://doi.org/10.1163/156853670X00171.
+22. MacRae, George W. "The Apocalypse of Adam (V,5): Introduction." In *The Nag Hammadi Library in English*, edited by James M. Robinson, 3rd rev. ed. San Francisco: HarperSanFrancisco, 1990.
+23. Nickelsburg, George W. E. *1 Enoch 1: A Commentary on the Book of 1 Enoch, Chapters 1–36; 81–108.* Hermeneia. Minneapolis: Fortress Press, 2001.
+24. Pearson, Birger A. *Gnosticism, Judaism, and Egyptian Christianity.* Studies in Antiquity and Christianity. Minneapolis: Fortress Press, 1990.
+25. Perdue, Leo G. *Wisdom and Creation: The Theology of Wisdom Literature.* Nashville: Abingdon Press, 1994.
+26. Tiller, Patrick A. *A Commentary on the Animal Apocalypse of I Enoch.* Early Judaism and Its Literature 4. Atlanta: Scholars Press, 1993.
+27. Turner, John D. *Sethian Gnosticism and the Platonic Tradition.* Bibliothèque copte de Nag Hammadi, Section « Études » 6. Québec: Les Presses de l'Université Laval; Louvain: Peeters, 2001.
+28. van den Broek, Roelof. *Gnostic Religion in Antiquity.* Cambridge: Cambridge University Press, 2013.
+29. VanderKam, James C. *Enoch and the Growth of an Apocalyptic Tradition.* Catholic Biblical Quarterly Monograph Series 16. Washington, DC: Catholic Biblical Association of America, 1984.
+30. Williams, Michael A. *Rethinking "Gnosticism": An Argument for Dismantling a Dubious Category.* Princeton: Princeton University Press, 1996.
 
 **Internal Library Documents:**
 
-30. [A Substantial Profile of the Volunteer Soul Incarnation: A Synthesized Analysis of Phenomenological and Psychological Data](../01_Consciousness_Studies/A%20Substantial%20Profile%20of%20the%20Volunteer%20Soul%20Incarnation_%20A%20Synthesized%20Analysis%20of%20Phenomenological%20and%20Psychological%20Data.md). The volunteer soul profile applied to Jesus in §9.3.
-31. [The Dynastic Archive: The Nag Hammadi Library as the Family Record of the Jesus Movement](../04_Early_Christian_History/The%20Dynastic%20Archive_%20The%20Nag%20Hammadi%20Library%20as%20the%20Family%20Record%20of%20the%20Jesus%20Movement.md). The companion thesis whose composite profile of the compiling community §2.2 builds on.
-32. [The Literalized Fall: The Sethian Corpus as Correspondential Architecture Without the Key](The%20Literalized%20Fall_%20The%20Sethian%20Corpus%20as%20Correspondential%20Architecture%20Without%20the%20Key.md). The sibling thesis that reads the Sethian corpus text by text as the literalized fall narrative.
+31. [A Substantial Profile of the Volunteer Soul Incarnation: A Synthesized Analysis of Phenomenological and Psychological Data](../01_Consciousness_Studies/A%20Substantial%20Profile%20of%20the%20Volunteer%20Soul%20Incarnation_%20A%20Synthesized%20Analysis%20of%20Phenomenological%20and%20Psychological%20Data.md). The volunteer soul profile applied to Jesus in §9.3.
+32. [The Dynastic Archive: The Nag Hammadi Library as the Family Record of the Jesus Movement](../04_Early_Christian_History/The%20Dynastic%20Archive_%20The%20Nag%20Hammadi%20Library%20as%20the%20Family%20Record%20of%20the%20Jesus%20Movement.md). The companion thesis whose composite profile of the compiling community §2.2 builds on.
+33. [The Literalized Fall: The Sethian Corpus as Correspondential Architecture Without the Key](The%20Literalized%20Fall_%20The%20Sethian%20Corpus%20as%20Correspondential%20Architecture%20Without%20the%20Key.md). The sibling thesis that reads the Sethian corpus text by text as the literalized fall narrative.
+34. [When We Were Hebrews: The Valentinian Teaching as an Inheritance of the Community of James](../04_Early_Christian_History/When%20We%20Were%20Hebrews_%20The%20Valentinian%20Teaching%20as%20an%20Inheritance%20of%20the%20Community%20of%20James.md). The Valentinian teaching set beside the literature of James, element by element.

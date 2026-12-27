@@ -7,7 +7,7 @@
 
 The author's hypothesis: what the Valentinians taught aligns with the correspondential knowledge that came through Second Temple Judaism and the Essenes, with Iranian teaching behind it, through Jesus and the community of James. The close parallels between the *Gospel of Philip* and Bardaisan suggest that this tradition was near the original community, and more may be claimable.
 
-The library says two things that do not fit together. *The Dynastic Archive* §4.1 calls the Valentinian texts "structurally Pauline" and filled "with foreign content"; its §6 calls the *Gospel of Philip*, a Valentinian text, "the community's own reading of the Temple they knew intimately".
+When the project began, the library said two things that did not fit together. *The Dynastic Archive* §4.1 called the Valentinian texts "structurally Pauline" and filled "with foreign content"; its §6 calls the *Gospel of Philip*, a Valentinian text, "the community's own reading of the Temple they knew intimately".
 
 ## What would count for and against
 
@@ -48,17 +48,20 @@ Fixed before the reading of the sources. The claim is tested on the texts.
 
 The thesis is `data/04_Early_Christian_History/When We Were Hebrews_ The Valentinian Teaching as an Inheritance of the Community of James.md`. The weighing against the criteria above is in `synthesis/theme_005_weighing.md`.
 
-## What the result would change elsewhere in the library
+## What the result changed elsewhere in the library
 
-Not changed: these are positions of the library, and the author decides on them.
+Applied on 2026-12-27 at the author's request ("You should align these documents in pr 129").
 
-*The Imperial Gnosis* has been tied to the thesis in both directions: the thesis §12.5 takes from it how the inheritance came to be called foreign, and the document now names what the school and Edessa had received (§§2.3, 3.1.2, 3.4, V, VII).
-
-| Document | Place | What would change |
+| Document | Place | What changed |
 |---|---|---|
-| *The Dynastic Archive* | §4.1; §4.5; §7.3; the lines on a "Valentinian collection" in §§2–3 and the comparison table | "Structurally Pauline", "foreign content" and "Valentinian appropriation" become inheritance, with the maker as the point of departure. The *First Apocalypse of James* and Addai join the James texts |
-| *Reversing the Arrow* | §5.1; §6.4 ("a later elaboration by affiliated communities") | Philip's bridal chamber counted as inherited |
-| *The Transmission of the Ancient Word* | §VII.E; §VII.H; §X (the tables) | It ends the Jewish strain in 62–70 CE and makes Valentinus a "faithful reader" of Paul. The strain goes on through James, Addai and Edessa, as *The Living Book* §2.4 already has it. See `synthesis/theme_007` |
-| *The Carriers of Living Water* | the three channels; the passage on 1 Cor 2:14–15 | The Valentinians as the place where the three channels meet; *soulish* also in James 3:15 and Jude 19 |
-| *The Pauline Matrix* | the passage on 1 Cor 2:14–15 | The same two verses beside Paul's |
-| *The Living Book* | *Gospel of Truth* | The Name theology and its Jerusalem root |
+| *The Dynastic Archive* | §§2, 3, 4 (opening), 4.1, 4.2, 4.5, 7.1–7.3, 9 | §4.1 rewritten: the Valentinian books are the inheritance written out, with five of the eighteen elements in a table and the maker as the point of departure |
+| *Reversing the Arrow* | §§2.2, 5.1, 5.2, 6.4 | *Philip* moves from the intermediate to the highest group; the school stands on both sides of the line between key and letter |
+| *The Transmission of the Ancient Word* | §VII.E; §VII.H; §X; conclusion | The strain loses its center in 62–70 CE and goes on with the heirs until the fourth and fifth centuries; Marcion alone is Paul's "most faithful reader"; "Gnosticism" is divided into texts with the key and systems that lost it. "Seventeen centuries" from Persepolis to Swedenborg corrected to two thousand years |
+| *The Carriers of Living Water* | §§5.5, 8.1, 9.7, 11.2, 11.3, 12.1, Appendix B | The road through Edessa; the school as the place where the three channels meet; *soulish* also in James 3:15 and Jude 19 |
+| *The Pauline Matrix* | abstract, §§1.1, 1.2, 5.1, 5.2, Table 3 | The same two verses beside Paul's; the *First Apocalypse of James* no longer read as Pauline co-option |
+| *The Living Book* | §2.4 | The heirs, the Name, and Roberts on its Jerusalem root |
+| *The Imperial Gnosis* | §§2.3, 3.1.2, 3.4, V, VII | What the school and Edessa had received; the thesis §12.5 takes from it how the inheritance came to be called foreign |
+
+Found by searching the corpus for the same view, one or two sentences each: *The Architectural Suppression* (the "dossier" passage), *Rome's Gravity* (three passages), *The Apostle of the Archons* (reception of Paul), *The Beast That Wears the Lamb* (two passages), *The Architecture of Autonomy* ("Valentinian heresy"), *A Prophet Mighty in Deed and Word* §6.3, *Dancing with Fire* (one clause).
+
+What was kept: that Paul's letters hold the seed of the anti-cosmic systems, that the Valentinians honored and interpreted him, and that part of the school literalized the ruler of this age.

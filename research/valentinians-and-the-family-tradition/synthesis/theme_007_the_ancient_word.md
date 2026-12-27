@@ -5,7 +5,7 @@
 **Read whole**: *The Transmission of the Ancient Word* (`00`), *The Living Book* (`00`), *The Garment and What Wears It* (`08`), *The Bifurcated Gnosis* (`04`), *The Book of Zoroaster and the Children of the East* (`08`); strain #18.
 **Read in part**: *The Ancient Word Recovered* (`00`) §§2–3, 9–11; *The River and the Vessel* (`00_Master_Theses`) §§2–3, 6, 8.3, 10; *The Archival Rupture* and *The Lithic Palimpsest* (`06`), first two thirds.
 **Read in part since**: *The Children of the East* §§10–11, *The Bifurcated Inheritance* §§VII and X, *Two Registers* §§6, 8.4, 9, *Perfect in All Its Limbs* §§13, 15.2, *The Golden Chain* (first half).
-**Audit state**: *The Transmission*, *The Golden Chain* and *The Archival Rupture* (`06`) have not been audited, and *The Bifurcated Inheritance* only in part. The thesis rests no claim on them. It cites *The Bifurcated Gnosis*, *The Ancient Word Recovered*, *The Living Book* and *The Garment*, and names *The Transmission* only where it differs.
+**Audit state**: *The Transmission*, *The Golden Chain* and *The Archival Rupture* (`06`) have not been audited, and *The Bifurcated Inheritance* only in part. The thesis rests no claim on them. It cites *The Bifurcated Gnosis*, *The Ancient Word Recovered*, *The Living Book* and *The Garment*, and names *The Transmission* only for §VII.H, which was brought into line with it on 2026-12-27.
 
 ## What the library already holds
 
@@ -27,7 +27,7 @@ So the account "known until it wasn't, and some strains survived, one of them in
 - *Qahat* ("do not give your heritage to strangers") belongs, by its more probable date, after the center fell. A thing is guarded when it is no longer common.
 
 ## Where the thesis changes the library's account
-*Transmission* §VII.H ends the Jewish strain with the destructions of 62–70 CE, calls Valentinus one of Paul's "most faithful readers", and puts "Gnosticism" among the inversions (§VII.E). *The Living Book* §2.4 has the community of James carry the knowledge on to the Nag Hammadi books. The two do not agree. *When We Were Hebrews* supports the second: the strain goes on through James, Addai and Edessa, and through the school. *Transmission* §§VII.E, VII.H and X belong on the list of documents to revise (`plan.md`).
+*Transmission* §VII.H ended the Jewish strain with the destructions of 62–70 CE, called Valentinus one of Paul's "most faithful readers", and put "Gnosticism" among the inversions (§VII.E). *The Living Book* §2.4 has the community of James carry the knowledge on to the Nag Hammadi books. The two did not agree. *When We Were Hebrews* supports the second: the strain goes on through James, Addai and Edessa, and through the school. *Transmission* §§VII.E, VII.H and X have been revised accordingly (`plan.md`).
 
 ## The Manichaean test, begun
 The library had used the *Kephalaia* for the body, the world and regeneration. It had not followed the soul after death there. Read for this file: *Keph.* 36.12–21, 41.11–25, 83, 269–270 (Gardner); the *Fihrist* 335.9–29 (Ferard after Flügel, with the Arabic).

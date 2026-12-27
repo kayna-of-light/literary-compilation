@@ -276,7 +276,7 @@ This is not conjecture. It is the documented Roman *modus operandi*, demonstrate
 
 ### 6.2 The Pre-Positioned Vessel
 
-After 70 CE, the surviving landscape of the Jesus movement was not homogeneous. It was *polycentric and diverse*: Jamesian-Jewish remnants regrouped at Pella (surviving as Ebionites and Nazarenes), Johannine communities preserving their own high-Christological witness, Thomassine and proto-Encratite streams, Marcionite churches dominating Asia Minor within two generations, Valentinian and Sethian schools dominating Alexandria and Edessa, Bardaisanite communities in Mesopotamia, and the Pauline-network communities of the Aegean coast.
+After 70 CE, the surviving landscape of the Jesus movement was not homogeneous. It was *polycentric and diverse*: Jamesian-Jewish remnants regrouped at Pella (surviving as Ebionites and Nazarenes), Johannine communities preserving their own high-Christological witness, Thomassine and proto-Encratite streams, Marcionite churches dominating Asia Minor within two generations, Valentinian and Sethian schools in Egypt, Bardaisanite communities at Edessa and in Mesopotamia, and the Pauline-network communities of the Aegean coast.
 
 Bauer's foundational demonstration (*Rechtgläubigkeit und Ketzerei*, 1934) — modified but not overturned by subsequent scholarship — stands: in Egypt, Edessa, and significant parts of Asia Minor, what later scholarship calls "heresy" was the *original and dominant* manifestation of the faith. "Proto-orthodoxy" was not the surviving substrate. It was a late second-century synthesis.
 

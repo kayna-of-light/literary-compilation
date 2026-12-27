@@ -183,7 +183,7 @@ The Jerusalem community of James was destroyed in the decade of the Jewish war (
 
 ### **6.1 Paul: The Trophy of the Gnostics**
 
-It is a historical fact that the earliest commentaries on Paul came from the Gnostics, not the "Orthodox." The Valentinians and Marcionites were the first to collect and canonize Paul’s letters (Pagels 1975; BeDuhn 2013). Valentinus claimed a direct lineage from Paul via Theudas (Clement of Alexandria, *Strom.* 7.17.106). Marcion built his entire church on the foundation of his Gospel and ten Pauline epistles, rejecting the Old Testament (Tertullian, *Marc.* 1.19; BeDuhn 2013).
+The earliest sustained interpretation of Paul's letters that survives is Valentinian, not "Orthodox" (Pagels 1975), and Marcion is the first person known to have gathered them as scripture (BeDuhn 2013). Valentinus claimed a direct lineage from Paul via Theudas (Clement of Alexandria, *Strom.* 7.17.106). Marcion built his entire church on the foundation of his Gospel and ten Pauline epistles, rejecting the Old Testament (Tertullian, *Marc.* 1.19; BeDuhn 2013).
 
 This proves that in the 2nd century, Paul was widely viewed as the **Greatest Gnostic**. His letters were the primary weapon used *against* the developing proto-orthodox focus on the Hebrew Scriptures and apostolic tradition. The battle for the "Soul of Christianity" was effectively a battle for the interpretation of Paul.
 

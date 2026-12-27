@@ -91,9 +91,9 @@
     - The double catastrophe: physical destruction + literary displacement
     - Proto-Luke (Jamesian, ~50-65 CE) → Mark (Pauline, ~70 CE) → Matthew/Luke (counter-movement, ~80-90 CE)
     - Mark as Pauline capture of the narrative during the destruction
-    - The anti-cosmic seed in Paul: dualism, pneumatic hierarchy, salvation as escape
+    - The anti-cosmic turn: Paul's oppositions taken at the letter, and Marcion's two gods
     - The heirs of James at Edessa and in Egypt, among them the Valentinian school
-    - "Orthodoxy" as partial correction of Pauline extremes, but without recovering the method
+    - "Orthodoxy" keeps the one God and the good creation, without recovering the method
     - Why reconstruction was impossible: the center destroyed in the first century, the heirs suppressed in the fourth and fifth
 
 ### VIII. Swedenborg: Restoration via New Channel
@@ -740,21 +740,17 @@ Matthew and Luke, composed a decade or two later, represent a partial counter-mo
 
 **The Anti-Cosmic Turn**
 
-This brings us to the deepest layer of the darkness. The Pauline mission was not merely ignorant of the correspondential method. It was actively hostile to the framework that made correspondences meaningful.
+This brings us to the deepest layer of the darkness. The correspondential framework requires that natural objects genuinely correspond to spiritual realities, and that the material world is meaningful, readable, a "theatre representative" of heaven. In the second century a church was built on the opposite view, and the letters it was built on were Paul's.
 
-Paul's theology contains the essential seed of it:^[H7]
-- **Anti-cosmic dualism**: flesh versus spirit, with flesh structurally incapable of salvation
-- **Pneumatic hierarchy**: the spiritual (*pneumatikos*) versus the natural (*psychikos*) person
-- **Salvation as escape**: extraction from matter rather than restoration of creation
-- **Forensic categories**: justification, imputation, adoption—legal metaphors without natural correlates
+The letters themselves do not hold that view. God's unseen nature, Paul writes, is "seen, being understood through the things that are made" (Rom 1:20), and this is the principle on which every correspondence rests. There is "one God, the Father, from whom are all things" (1 Cor 8:6). The Law is holy and spiritual (Rom 7:12, 14), and the creation itself will be set free (8:21). The "god of this age" who blinds minds (2 Cor 4:4) is not its maker, for the God who said "light shall shine out of darkness" is the one who has shone in our hearts (4:6). Paul reads the Scriptures by their inner sense as well. Hagar and Sarah are two covenants (Gal 4:24), and the rock in the desert was Christ (1 Cor 10:4).
 
-The correspondential framework requires that natural objects genuinely correspond to spiritual realities—that the material world is meaningful, readable, a "theatre representative" of heaven. Paul's framework inverts this: the material world is a prison, the body a tomb, salvation is escape from matter into pure spirit.
+What the letters contain is a series of sharp oppositions: letter and spirit, law and faith, flesh and spirit, the soulish and the spiritual. They are oppositions of life and not of substance. The works of the flesh are enmity, strife and envy as much as anything done with the body (Gal 5:19–21), and people who are still in their bodies are told that they are no longer in the flesh (Rom 8:9). They are resolved in love, by which the whole Law is fulfilled (Gal 5:14; Rom 13:10). Much of this is argued in the terms of a court, justification and reckoning, which have no counterpart in nature. A reader who set faith apart from love, and the terms apart from the life they describe, was left with two camps and no bridge between them.
 
-Marcion, who built a church on it in the second century, did not corrupt Paul. He was his most faithful reader. He systematized what was already implicit in the letters: the "god of this world" who blinds minds, the "rulers of this age" who crucified Christ in ignorance, the gospel that owes nothing to the Law and the prophets.
+Marcion read them so. He laid the Creator who says in Isaiah that he creates evil beside the Lord's word about the good tree and the corrupt one, and concluded that there were two gods (Tertullian, *Marc.* 1.2). His own copy of Paul's letters spoke against it. In it the Law was still holy and spiritual, love of the neighbor still fulfilled it, and the God who commanded the light still shone in the hearts, and his opponents refuted him from it (Tertullian, *Marc.* 5.11, 5.13–14; Epiphanius, *Pan.* 42.11.8). Of the passages named above only Romans 1:20 and 8:21 are not attested for his copy. He was not Paul's most faithful reader. He was a man looking for the God of love who took the letter for the whole. Where the natural no longer expresses the spiritual, a harsh letter can only come from a harsh god.
 
-The Valentinians honored Paul as well, but their teaching does not come from him. In its main contents it is what the community of James had handed on: the soul's answers on its way, the sanctuary that only the high priest enters, the bridal chamber, the Law sorted by the words of the Savior (*When We Were Hebrews* §11). Their maker of the world is not Marcion's. He is an image of the Father, through whom the Spirit works, and he believes that he acts by his own power (*Philip*, NHC II 55,14–19; *Tripartite Tractate*, NHC I 100,21–101,5). That is a state of the self, told as a person.
+The Valentinians honored Paul as well, but their teaching does not come from him. In its main contents it is what the community of James had handed on: the soul's answers on its way, the sanctuary that only the high priest enters, the bridal chamber, the Law sorted by the words of the Savior (*When We Were Hebrews* §11). Their maker of the world is not Marcion's. He is an image of the Father, through whom the Spirit works, and he believes that he acts by his own power (*Philip*, NHC II 55,14–19; *Tripartite Tractate*, NHC I 100,21–101,5). That is the natural degree, which does not see what is above it, told as a person. Nor did the school take its own figures at the letter. "Each one of the Aeons is a name", says its longest book, "each of the virtues and powers of the Father" (*Tripartite Tractate*, NHC I 73,8–11).
 
-The church fathers who eventually fought Marcion and the schools were not defending Paul's original vision. They were *correcting* it—pulling Christianity back from the logical conclusions of Pauline anti-cosmicism toward a more creation-affirming theology. The "orthodoxy" that emerged from the councils was a compromise formation: Pauline enough to claim apostolic authority, but tempered by the Jamesian material preserved in the later gospels.
+The church fathers who fought Marcion kept the one God and the goodness of what he made, and they could do so from Paul as well as from James. They fought the schools with the same weapon, and took for a second god what the Valentinians had told as a figure. The "orthodoxy" that emerged from the councils was a compromise formation: Pauline enough to claim apostolic authority, but tempered by the Jamesian material preserved in the later gospels.
 
 But in the church that emerged, the Science of Correspondences was gone. The method that would have made the parables transparent, that would have revealed the spiritual sense of Scripture, that would have connected heaven and earth through systematic knowledge—this was lost. What remained there were the words without the key, the symbols without the science.
 
@@ -766,7 +762,7 @@ Five things together explain why the loss was so complete:
 
 2. **Literary displacement captured the narrative** — Mark (~70 CE) overwrote Proto-Luke as the foundational gospel. In the books of the church that won, the Jamesian tradition survived only as fragments embedded in later texts.
 
-3. **Theological inversion corrupted the framework** — The Pauline mission, which dominated the Gentile churches, operated from an anti-cosmic metaphysics fundamentally incompatible with correspondential thinking.
+3. **Theological inversion corrupted the framework** — In the Gentile churches faith was set apart from love and works, and in Marcion's the world was taken from the Father altogether. Where the natural is no longer the form of the spiritual, there is nothing left to read.
 
 4. **The heirs were suppressed** — At Edessa and in Egypt the teaching went on for some three centuries: in Bardaisan and the prayers of the *Acts of Thomas*, in the Valentinian school, in the books of Nag Hammadi. Its teachers were measured against lists of bishops and found to have no pedigree. Its books were condemned in 367 and went into the ground, and its meeting houses were taken (*The Imperial Gnosis* §§1.2.3, 2.4, 3.3).
 
@@ -1344,3 +1340,5 @@ The key is available again. The question is whether we will use it.
 60. [When We Were Hebrews: The Valentinian Teaching as an Inheritance of the Community of James](../04_Early_Christian_History/When%20We%20Were%20Hebrews_%20The%20Valentinian%20Teaching%20as%20an%20Inheritance%20of%20the%20Community%20of%20James.md). The teaching of the Valentinian school as an inheritance of the community of James, with the sources for it.
 61. [The Imperial Gnosis: A Forensic Validation of the Displacement of Early Heterodoxies by the Roman Ecclesiastical Machine](../04_Early_Christian_History/The%20Imperial%20Gnosis_%20A%20Forensic%20Validation%20of%20the%20Displacement%20of%20Early%20Heterodoxies%20by%20the%20Roman%20Ecclesiastical%20Machine.md). The suppression of the heirs in Egypt and at Edessa.
 62. [Reversing the Arrow: "Gnosticism" as the Downstream Literalization of Correspondential Composition](../08_Correspondential_Texts/Reversing%20the%20Arrow_%20'Gnosticism'%20as%20the%20Downstream%20Literalization%20of%20Correspondential%20Composition.md). The texts composed with the key and the systems that lost it.
+63. Epiphanius of Salamis. *The Panarion of Epiphanius of Salamis, Book I (Sects 1–46)*. Translated by Frank Williams. 2nd ed. Nag Hammadi and Manichaean Studies 63. Leiden: Brill, 2009. Cited as *Pan.*; Marcion's text of Paul at 42.11.8.
+64. Tertullian. *Adversus Marcionem*. Edited and translated by Ernest Evans. 2 vols. Oxford: Clarendon Press, 1972. Cited as *Marc.*; Marcion's text of Paul is examined in book 5.

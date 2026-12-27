@@ -16,10 +16,11 @@ The thesis says that no road from Iran to the school is documented. That was tru
 | 8. James, Edessa, the school | Toll-collectors; Addai; Thomas's prayer; Bardaisan's Crossing-place; the rite | As in the thesis |
 
 ## What this changes
+- Read this file with `theme_007_the_ancient_word.md`. The stations are traces of one strain of a wider knowledge. They are not a chain in which each text depends on the one before.
 - The road is **shown as a series of stations**, each with a text or document. It is not one text that names its Iranian source, and no one should say so.
 - The strongest new link is the **crossing place**: *Vendidad* and Gathas (bridge), Zephaniah (*mn-jioore*), Bardaisan (*maʿbartā*).
 - The second is **custody**: Qahat's chain of books through Levi stands three or four centuries before the chain through James and Addai.
-- The *bride and bridegroom* at the end of the way have no Iranian road shown here. In the Jewish texts the maiden is an angel or a spirit.
+- The *bride and bridegroom* at the end of the way have no Iranian road shown here. In the Jewish texts the maiden is an angel or a spirit. **Corrected in `theme_007`**: the soul's own self that comes to meet it has an Iranian form (*Hadokht Nask* 2), and it is found again at Edessa and with Mani, outside the Jewish texts.
 
 ## Against
 - Morton Smith denies proven dependence on any Iranian source in the Bible. His objection is to details taken singly.

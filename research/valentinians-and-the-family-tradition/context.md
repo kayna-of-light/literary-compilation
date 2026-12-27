@@ -38,3 +38,7 @@ Strain #18: no people owns the knowledge; the form is handed on, often by people
 - The teaching of pairs in the *Clementine Homilies* beside the Valentinian pairs.
 - Philo's Therapeutae beside the Alexandrian schools.
 - Any join between the two roads, Alexandria and Edessa.
+
+## 7. The Ancient Word
+
+The library's account of the wider knowledge, its loss in 330 BCE and the strain that entered Second Temple Judaism under Persian rule is set out in `synthesis/theme_007_the_ancient_word.md`, with section references. It was missed in the first reading and belongs before §5 above.

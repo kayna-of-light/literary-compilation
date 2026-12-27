@@ -56,6 +56,7 @@ Not changed yet: these are positions of the library, and the thesis has to be re
 |---|---|---|
 | *The Dynastic Archive* | §4.1; §4.5; §7.3; the lines on a "Valentinian collection" in §§2–3 and the comparison table | "Structurally Pauline", "foreign content" and "Valentinian appropriation" become inheritance, with the maker as the point of departure. The *First Apocalypse of James* and Addai join the James texts |
 | *Reversing the Arrow* | §5.1; §6.4 ("a later elaboration by affiliated communities") | Philip's bridal chamber counted as inherited |
+| *The Transmission of the Ancient Word* | §VII.E; §VII.H; §X (the tables) | It ends the Jewish strain in 62–70 CE and makes Valentinus a "faithful reader" of Paul. The strain goes on through James, Addai and Edessa, as *The Living Book* §2.4 already has it. See `synthesis/theme_007` |
 | *The Carriers of Living Water* | the three channels; the passage on 1 Cor 2:14–15 | The Valentinians as the place where the three channels meet; *soulish* also in James 3:15 and Jude 19 |
 | *The Pauline Matrix* | the passage on 1 Cor 2:14–15 | The same two verses beside Paul's |
 | *The Living Book* | *Gospel of Truth* | The Name theology and its Jerusalem root |

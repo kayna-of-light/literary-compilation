@@ -9,10 +9,12 @@
 | 48,8–10 | "I died in a death; but they will find me in life" |
 | 50,5–23 | The Lord opens the door: "Hail, my brother." James's mother: "Do not be frightened, my son, that he said to you 'my brother'. For you were nourished with this same milk. Therefore he calls me 'my mother'. For he is no stranger to us; he is the brother [on] your father's side" |
 | 51,19–22 | "Your father is not my father; but my Father has become a father to you" |
+| 53,9–21; 54,10–14 | One who boasts of an inheritance that will prove small; his gifts "are not good things"; he "will be lord for a time that has been counted for him"; he took captive those from the Father and "made them resemble himself" |
 | 55,6–19 | "Through you they open the good **door** … those who wish to enter and who seek to walk in the way that is before the door follow you and enter, and you bring them in, and you give the reward to each one as is his due. You are not the redeemer and helper of strangers; you are one who gathers in (ⲟⲩⲣⲉϥⲧⲟⲟⲧⲉ ⲉϩⲟⲩⲛ; rare word, decided by ⲉϩⲟⲩⲛ, "inward") and a redeemer of those who are mine, and now of those who are yours" |
 | 56,2–5 | "Because of you they will be told these things and **find rest**; because of you they will **reign and become kings**; because of you they will have mercy on whomever they have mercy" |
 | 56,7–13 | "As you are first to have clothed yourself, you are also the first who will strip himself, and you will become as you were before you stripped" |
 | 56,14–20 | "He kissed my mouth and embraced me: My beloved, see, I will reveal to you the things that the heavens did not know, nor their archons" |
+| 58,2–6 | "He was that one whom **he who made the heaven and the earth, and is in it, did not see**" (see source 026) |
 | 59,1–11 | "Leave this hard way, which has many forms, and walk according to him who wills that you become free with me … he will not judge you for what you did, but will have mercy on you … he was [not] a wrathful one but a kind Father" |
 | 59,12 | "You have judged yourselves" |
 | 61,13–62,12 | "Come, let us stone the Just One." At the wing (ⲧⲛ̅ϩ, Greek πτερύγιον, the "pinnacle" of Hegesippus) of the Temple beside the strong cornerstone; thrown down; seized, struck, dragged; a stone on his belly; "You have gone astray"; made to dig a pit; stood in it, covered to the belly, stoned |

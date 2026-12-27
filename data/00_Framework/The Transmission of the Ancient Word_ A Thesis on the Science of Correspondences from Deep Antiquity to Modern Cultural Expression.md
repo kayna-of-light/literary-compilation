@@ -752,7 +752,7 @@ The correspondential framework requires that natural objects genuinely correspon
 
 Marcion, who built a church on it in the second century, did not corrupt Paul. He was his most faithful reader. He systematized what was already implicit in the letters: the "god of this world" who blinds minds, the "rulers of this age" who crucified Christ in ignorance, the gospel that owes nothing to the Law and the prophets.
 
-The Valentinians honored Paul as well, but their teaching does not come from him. In its main contents it is what the community of James had handed on: the soul's answers on its way, the sanctuary that only the high priest enters, the bridal chamber, the Law sorted by the words of the Savior (*When We Were Hebrews* §11). Where part of the school made the ruler of this age the maker of the world, it had let a state of the self become a being, and at that point it came close to Marcion.
+The Valentinians honored Paul as well, but their teaching does not come from him. In its main contents it is what the community of James had handed on: the soul's answers on its way, the sanctuary that only the high priest enters, the bridal chamber, the Law sorted by the words of the Savior (*When We Were Hebrews* §11). Their maker of the world is not Marcion's. He is an image of the Father, through whom the Spirit works, and he believes that he acts by his own power (*Philip*, NHC II 55,14–19; *Tripartite Tractate*, NHC I 100,21–101,5). That is a state of the self, told as a person.
 
 The church fathers who eventually fought Marcion and the schools were not defending Paul's original vision. They were *correcting* it—pulling Christianity back from the logical conclusions of Pauline anti-cosmicism toward a more creation-affirming theology. The "orthodoxy" that emerged from the councils was a compromise formation: Pauline enough to claim apostolic authority, but tempered by the Jamesian material preserved in the later gospels.
 
@@ -1021,7 +1021,7 @@ Applying these markers across the historical record produces the following gradi
 
 **The community of James and its heirs** — What Jesus taught, kept in Jerusalem under his brother and carried on at Edessa and in Egypt, where the Valentinian school wrote much of it out (*When We Were Hebrews*).
 
-*Quality markers*: Rites and images explained by what they do; a teaching guarded and handed on in trust. In part of the school the images had begun to be taken for beings.
+*Quality markers*: Rites and images explained by what they do; a teaching guarded and handed on in trust. States are often told as persons, which a reader without the key can take for beings.
 
 #### Tier 3: Fragmentary Access (Post-Catastrophe)
 

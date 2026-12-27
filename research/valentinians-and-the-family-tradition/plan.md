@@ -54,8 +54,8 @@ Applied on 2026-12-27 at the author's request ("You should align these documents
 
 | Document | Place | What changed |
 |---|---|---|
-| *The Dynastic Archive* | §§2, 3, 4 (opening), 4.1, 4.2, 4.5, 7.1–7.3, 9 | §4.1 rewritten: the Valentinian books are the inheritance written out, with five of the eighteen elements in a table and the maker as the point of departure |
-| *Reversing the Arrow* | §§2.2, 5.1, 5.2, 6.4 | *Philip* moves from the intermediate to the highest group; the school stands on both sides of the line between key and letter |
+| *The Dynastic Archive* | §§2, 3, 4 (opening), 4.1, 4.2, 4.5, 7.1–7.3, 9 | §4.1 rewritten: the Valentinian books are the inheritance written out, with five of the eighteen elements in a table, and the maker of the world read from the school's own books (source 026) |
+| *Reversing the Arrow* | §§2.2, 5.1, 5.2, 6.4 | *Philip* moves from the intermediate to the highest group; the school's own books hold the key, and its opponents' reports are taken at the letter |
 | *The Transmission of the Ancient Word* | §VII.E; §VII.H; §X; conclusion | The strain loses its center in 62–70 CE and goes on with the heirs until the fourth and fifth centuries; Marcion alone is Paul's "most faithful reader"; "Gnosticism" is divided into texts with the key and systems that lost it. "Seventeen centuries" from Persepolis to Swedenborg corrected to two thousand years |
 | *The Carriers of Living Water* | §§5.5, 8.1, 9.7, 11.2, 11.3, 12.1, Appendix B | The road through Edessa; the school as the place where the three channels meet; *soulish* also in James 3:15 and Jude 19 |
 | *The Pauline Matrix* | abstract, §§1.1, 1.2, 5.1, 5.2, Table 3 | The same two verses beside Paul's; the *First Apocalypse of James* no longer read as Pauline co-option |
@@ -64,4 +64,4 @@ Applied on 2026-12-27 at the author's request ("You should align these documents
 
 Found by searching the corpus for the same view, one or two sentences each: *The Architectural Suppression* (the "dossier" passage), *Rome's Gravity* (three passages), *The Apostle of the Archons* (reception of Paul), *The Beast That Wears the Lamb* (two passages), *The Architecture of Autonomy* ("Valentinian heresy"), *A Prophet Mighty in Deed and Word* §6.3, *Dancing with Fire* (one clause).
 
-What was kept: that Paul's letters hold the seed of the anti-cosmic systems, that the Valentinians honored and interpreted him, and that part of the school literalized the ruler of this age.
+What was kept: that Paul's letters hold the seed of the anti-cosmic systems, that the Valentinians honored and interpreted him, and that Ptolemy and the *Homilies* disputed over a lawgiver who is not the good God.

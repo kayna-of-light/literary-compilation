@@ -72,11 +72,13 @@ What he does when someone asks where he has it from is the plainest evidence aga
 
 - Of the three pillars in Jerusalem, James, Cephas and John: they "seemed to be something. **What they were makes no difference to me** … they added nothing to me" (Gal 2:6).
 - Of those who came to look into his teaching: "false brothers, who slipped in to spy" (2:4).
-- Of Cephas at Antioch, when some had come from James: "I opposed him to his face, because he stood condemned" (2:11). He tells this to a third party. He does not say what Cephas answered, or how it ended, only that all the other Jews there, "even Barnabas", went with Cephas (2:13).
+- Of Cephas at Antioch, when some had come from James: "I opposed him to his face, because he stood condemned" (2:11). He tells this to a third party. He does not say what Cephas answered, or how it ended, only that the other Jews there, "even Barnabas", went with Cephas (2:13).
 - Of rival teachers in Corinth: "false apostles, deceitful workers", servants of Satan disguised as servants of righteousness (2 Cor 11:13–15). He does not say what they taught.
 - Of those who ask for his credentials: "It is a very small thing to me that I should be examined by you" (1 Cor 4:3). "What I write to you is a command of the Lord. If anyone does not recognize this, he is not recognized" (14:37–38).
 
-He asks the churches to test every prophet (1 Thess 5:21; 1 Cor 14:29). He does not readily let himself be tested. This is an injustice in the sense of John 7:18, and it has to be called one.
+He asks the churches to test every prophet (1 Thess 5:21; 1 Cor 14:29). He does not readily let himself be tested. This is an injustice in the sense of John 7:18, and it has to be called one. Jesus said that whoever speaks against him will be forgiven (Matt 12:32), and he was angry only for the sake of others. Here Paul is angry for himself (*A Foundational Divergence*).
+
+Later readers felt it too. Tertullian, who wished to keep Paul for the church, puts the question to Marcion that the people of James had put to Paul. "He professes himself to be an apostle … Of course, any one may make a profession concerning himself; but his profession is only rendered valid by the authority of a second person … No one is at once a proposer and a seconder to himself" (*Marc.* 5.1).
 
 ### **C. The Claim Has One Subject**
 
@@ -145,7 +147,7 @@ There is another fruit. By his own account there was strife in Antioch, in Galat
 
 He told the Thessalonians "by a word of the Lord" that "we who are alive, who are left until the coming of the Lord" would be caught up with the dead (1 Thess 4:15–17). He expected to be among them. It did not happen in that way.
 
-The Lord said, "Do not swear at all; let your word be yes, yes, no, no" (Matt 5:34–37), and James repeats it (Jas 5:12). Paul calls God to witness, or swears that he is not lying, nine times in seven letters (1 Thess 2:5; Gal 1:20; 2 Cor 1:23; 11:11, 31; 12:2–3; Rom 1:9; 9:1; Phil 1:8). Most of these oaths are about himself.
+The Lord said, "Do not swear at all; let your word be yes, yes, no, no" (Matt 5:34–37), and James repeats it (Jas 5:12). Paul calls God to witness, or swears that he is not lying, ten times in the seven letters (1 Thess 2:5, 10; Gal 1:20; 1 Cor 15:31; 2 Cor 1:23; 11:11, 31; Rom 1:9; 9:1; Phil 1:8). Each time he swears about himself: what he did, what he feels, or that he is telling the truth.
 
 ## **VIII. Paul and James**
 
@@ -182,7 +184,7 @@ What remained between them was a real question: must a Gentile become a Jew in o
 
 **The Nag Hammadi books send him to Jerusalem.** A prayer in his name opens the first codex, and it asks to receive (*Prayer of the Apostle Paul*, I,1). In the *Apocalypse of Paul* a small child meets him on the road and asks his name, though the child already knows it. It says: "Let your mind awake, Paul, and see that this mountain on which you step is the mountain of Jericho, so that you may know what is hidden in what is visible" (V 19,10–14). He is on his way up to Jerusalem, to the twelve apostles, and they greet him (18,17–19; 19,15–20). In Galatians he says that he did not go up to those who were apostles before him (1:17). In the seventh heaven an old man stops him and asks where he is. He answers with what he is going to do. "How will you be able to get away from me?" says the old man, and the gate opens when he gives the sign that he had been given (23,1–30).
 
-**Swedenborg saw the danger and missed the rest.** In his private diary he calls Paul "among the worst of the apostles", because the love of self "whereby he was ensnared before he preached the gospel, remained with him also afterwards" (*Spiritual Diary* §4412), and says that he wished to take the keys from Peter "because he had laboured more" (§4631m). That is an account of a spirit he believed he had met, and an account of that kind is no evidence about a man of the first century. What it says can be compared with the letters. That self-love was Paul's danger is what Paul says. That he "took all things from himself" (§4824), and did not mention "the least word of what the Lord taught" (§4412), is wrong. He quotes the Lord on divorce (1 Cor 7:10–11), on the support of preachers (9:14) and at the supper (11:23–25), he marks off his own opinion from the Lord's command (7:10, 12, 25), and his teaching on enemies, on the law of love and on what is clean is the Lord's teaching (Rom 12:14; 13:8–10; 14:14). Swedenborg did not publish the diary. In what he published, Paul agrees with James.
+**Swedenborg saw the danger and missed the rest.** In his private diary he calls Paul "among the worst of the apostles", because the love of self "whereby he was ensnared before he preached the gospel, remained with him also afterwards" (*Spiritual Diary* §4412), and says that he wished to take the keys from Peter "because he had laboured more" (§4631m). That is an account of a spirit he believed he had met, and an account of that kind is no evidence about a man of the first century. What it says can be compared with the letters. That self-love was Paul's danger is what Paul says. That he "took all things from himself" (§4824), and did not mention "the least word of what the Lord taught" (§4412), is wrong. Paul quotes the Lord on divorce (1 Cor 7:10–11), on the support of preachers (9:14) and at the supper (11:23–25), he marks off his own opinion from the Lord's command (7:10, 12, 25), and his teaching on enemies, on the law of love and on what is clean is the Lord's teaching (Rom 12:14; 13:8–10; 14:14). Swedenborg did not publish the diary. In what he published, Paul agrees with James, and in a letter of 1766 he says of the writings of the apostles, Paul among them, that they insist "upon the doctrine of charity and its faith as strongly as the Lord Himself has done in the Gospels" (Tafel 1877, 241).
 
 ## **X. What Paul Does**
 
@@ -223,7 +225,7 @@ For this reason he should not be read as an enemy of James, and not as his equal
 
 **What does it do?** It fed the poor, it protected the weak, it brought strangers to one table, and it carried the teaching from Jerusalem to Illyricum and on to Rome. It also divided, and it left a name behind that others could speak from.
 
-John 7:18 describes two people, one who speaks from himself and one who is true. Paul is neither of them. He is what lies between, the soul in which the two are contending, and there is no other in the New Testament whom we can watch at it so closely. He should not be made the measure of the Gospel, and he never was its measure to those who knew what Jesus had taught. He can be read with profit by everyone who has been given something and has noticed how soon it feels like his own.
+John 7:18 describes two people, one who speaks from himself and one who is true. Paul is neither of them. He is what lies between, the soul in which the two are contending, and there is no other in the New Testament whom we can watch at it so closely. He should not be made the measure of the Gospel. The people of James asked that every teacher be compared with James (*Hom.* 11.35), and that is the right order. He can be read with profit by everyone who has been given something and has noticed how soon it feels like his own.
 
 ## **XII. Limits**
 
@@ -251,19 +253,22 @@ John 7:18 describes two people, one who speaks from himself and one who is true.
 11. *The Greek New Testament: SBL Edition.* Edited by Michael W. Holmes. Atlanta: Society of Biblical Literature, 2010. The word counts of section II were made on this text.
 12. Swedenborg, Emanuel. *Angelic Wisdom about Divine Providence.* Translated by William Frederic Wunsch. Standard Edition. West Chester, PA: Swedenborg Foundation, 2009. Cited by section number (§).
 13. Swedenborg, Emanuel. *Apocalypse Revealed.* Translated by John Whitehead. Standard Edition. 2 vols. West Chester, PA: Swedenborg Foundation, 2009. Cited by section number (§).
-14. Swedenborg, Emanuel. *The Spiritual Diary of Emanuel Swedenborg.* Vol. 4. Translated by George Bush and James F. Buss; revised and edited by James F. Buss. London: James Speirs, 1889. Cited by number (§); "m" marks the numbers of the Smaller Diary.
+14. Swedenborg, Emanuel. *The Spiritual Diary of Emanuel Swedenborg.* Vol. 3, translated by George Bush and John H. Smithson. London: James Speirs, 1883 (§4412). Vol. 4, translated by George Bush and James F. Buss, revised and edited by James F. Buss. London: James Speirs, 1889 (§§4631m, 4824). Cited by number (§); "m" marks the numbers of the Smaller Diary.
 15. Swedenborg, Emanuel. *True Christian Religion.* Translated by John C. Ager. Standard Edition. 2 vols. West Chester, PA: Swedenborg Foundation, 2009. Cited by section number (§).
+16. Tertullian. *Against Marcion.* Translated by Peter Holmes. In *Ante-Nicene Fathers*, vol. 3. Buffalo, NY: Christian Literature Publishing Co., 1885. Cited by book and chapter (*Marc.*).
 
 **Scholarly Works:**
 
-16. Fung, Ronald Y. K. "Revelation and Tradition: The Origins of Paul's Gospel." *The Evangelical Quarterly* 57, no. 1 (1985): 23–41. https://biblicalstudies.org.uk/pdf/eq/1985-1_023.pdf.
+17. Fung, Ronald Y. K. "Revelation and Tradition: The Origins of Paul's Gospel." *The Evangelical Quarterly* 57, no. 1 (1985): 23–41. https://biblicalstudies.org.uk/pdf/eq/1985-1_023.pdf.
+18. Tafel, R. L., ed. *Documents Concerning the Life and Character of Emanuel Swedenborg.* Vol. 2, part 1. London: Swedenborg Society, 1877. Document 224, the letter to Gabriel Beyer of 15 April 1766, 240–241.
 
 **Internal Library Documents:**
 
-17. [The Apostle of the Archons: How an Empire Put Paul to Use](../04_Early_Christian_History/The%20Apostle%20of%20the%20Archons_%20How%20an%20Empire%20Put%20Paul%20to%20Use.md). What the church of the empire made of his words.
-18. [The Architecture of Autonomy: How the Self That Claims Builds Its World](The%20Architecture%20of%20Autonomy_%20How%20the%20Self%20That%20Claims%20Builds%20Its%20World.md). The self that claims, and what it builds.
-19. [The Architecture of Hidden Divinity: What Works in Secret and the Self That Claims It](The%20Architecture%20of%20Hidden%20Divinity_%20What%20Works%20in%20Secret%20and%20the%20Self%20That%20Claims%20It.md). Acting as if of oneself (§II), and the claim in the prophets, in Philo and in the Nag Hammadi books.
-20. [A Comparative Analysis of Non-Religious Christologies: Receiving and Claiming](../03_Biblical_Scholarship/A%20Comparative%20Analysis%20of%20Non-Religious%20Christologies_%20Receiving%20and%20Claiming.md). The measure of receiving and claiming, from John 7:16–18.
-21. [The Damascus Divergence: Paul's Call in His Own Words and in Acts](../04_Early_Christian_History/The%20Damascus%20Divergence_%20Paul%27s%20Call%20in%20His%20Own%20Words%20and%20in%20Acts.md). His call, in his own words and in Acts.
-22. [The Pauline Matrix: What Later Readers Took from Paul's Letters](../04_Early_Christian_History/The%20Pauline%20Matrix_%20What%20Later%20Readers%20Took%20from%20Paul%27s%20Letters.md). The sentences on which later systems were built, read in their place.
-23. [When We Were Hebrews: The Valentinian Teaching as an Inheritance of the Community of James](../04_Early_Christian_History/When%20We%20Were%20Hebrews_%20The%20Valentinian%20Teaching%20as%20an%20Inheritance%20of%20the%20Community%20of%20James.md). The persons read by function (§3.4), and the community of James.
+19. [The Apostle of the Archons: How an Empire Put Paul to Use](../04_Early_Christian_History/The%20Apostle%20of%20the%20Archons_%20How%20an%20Empire%20Put%20Paul%20to%20Use.md). What the church of the empire made of his words.
+20. [The Architecture of Autonomy: How the Self That Claims Builds Its World](The%20Architecture%20of%20Autonomy_%20How%20the%20Self%20That%20Claims%20Builds%20Its%20World.md). The self that claims, and what it builds.
+21. [The Architecture of Hidden Divinity: What Works in Secret and the Self That Claims It](The%20Architecture%20of%20Hidden%20Divinity_%20What%20Works%20in%20Secret%20and%20the%20Self%20That%20Claims%20It.md). Acting as if of oneself (§II), and the claim in the prophets, in Philo and in the Nag Hammadi books.
+22. [A Foundational Divergence: Jesus and Paul When They Are Contradicted](../04_Early_Christian_History/A%20Foundational%20Divergence_%20Jesus%20and%20Paul%20When%20They%20Are%20Contradicted.md). How each of them behaves when he is contradicted.
+23. [A Comparative Analysis of Non-Religious Christologies: Receiving and Claiming](../03_Biblical_Scholarship/A%20Comparative%20Analysis%20of%20Non-Religious%20Christologies_%20Receiving%20and%20Claiming.md). The measure of receiving and claiming, from John 7:16–18.
+24. [The Damascus Divergence: Paul's Call in His Own Words and in Acts](../04_Early_Christian_History/The%20Damascus%20Divergence_%20Paul%27s%20Call%20in%20His%20Own%20Words%20and%20in%20Acts.md). His call, in his own words and in Acts.
+25. [The Pauline Matrix: What Later Readers Took from Paul's Letters](../04_Early_Christian_History/The%20Pauline%20Matrix_%20What%20Later%20Readers%20Took%20from%20Paul%27s%20Letters.md). The sentences on which later systems were built, read in their place.
+26. [When We Were Hebrews: The Valentinian Teaching as an Inheritance of the Community of James](../04_Early_Christian_History/When%20We%20Were%20Hebrews_%20The%20Valentinian%20Teaching%20as%20an%20Inheritance%20of%20the%20Community%20of%20James.md). The persons read by function (§3.4), and the community of James.

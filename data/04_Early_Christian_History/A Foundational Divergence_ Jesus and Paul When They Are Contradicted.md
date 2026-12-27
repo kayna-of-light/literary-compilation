@@ -77,7 +77,7 @@ How this one point runs through all his letters is followed in *Whoever Speaks f
 
 ## **5. Limits**
 
-- The sayings of Jesus come from Gospels that were written after Paul's letters. Paul's letters come from his own hand, in the middle of quarrels. We see the one through the love of his disciples, and the other as he was on a bad day.
+- The sayings of Jesus come from Gospels that were written after Paul's letters. Paul's letters come from his own hand, in the middle of quarrels. We see the one through the love of his disciples, and the other in the heat of the quarrel itself.
 - The second half of Luke 9:55, "you do not know of what spirit you are", is missing from the oldest manuscripts and has not been used.
 - Where Paul's opponents were right we cannot always know, because only his side has come down to us.
 

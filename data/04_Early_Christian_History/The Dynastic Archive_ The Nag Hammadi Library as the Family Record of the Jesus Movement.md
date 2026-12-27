@@ -333,7 +333,7 @@ The Jamesian community — rooted in the Temple tradition, inheriting the prophe
 
 ## 7. The Pauline Appropriation: The Apostle Who Was Emptied
 
-The treatment of Paul within the Nag Hammadi corpus reveals a precise and consistent pattern: Paul's cosmic rhetoric is preserved while everything historically, ethnically, and theologically specific to Paul is stripped away. The result is not "the real Paul" recovered from proto-orthodox domestication, as Elaine Pagels argued in *The Gnostic Paul* (1975). It is a Pauline shell filled with Gnostic content — an appropriation, not a preservation.
+The treatment of Paul within the Nag Hammadi corpus reveals a precise and consistent pattern: Paul's cosmic rhetoric is preserved while everything historically, ethnically, and theologically specific to Paul is stripped away. The result is not a portrait of the historical Paul. It is the apostle of the ascent, detached from his churches and his quarrels. In one respect these books see him clearly. They bring him back to those from whom he had received (§7.3).
 
 ### 7.1 What Is Present
 
@@ -357,7 +357,7 @@ The forensic absences are more revealing than the presences:
 
 ### 7.3 What the Pattern Reveals
 
-The texts that speak in Paul's name did not preserve "the real Paul." They performed a selective extraction: they took Paul's cosmic language — the *archons*, the ascent through the heavens, the body/spirit distinction — and discarded everything else. The result is Paul as mystagogue, detached from his history and from the churches he governed. He is no longer the man who owes nothing to the others. The Apocalypse sends him to the Twelve and does not let him pass on his own answer, and in this it stands against the Paul of Galatians. The Valentinian treatises stand apart from this. They honor the apostle and quote him, and what carries their teaching comes from elsewhere, from John's prologue and from what the community of James had handed on (Section 4.1).
+The texts that speak in Paul's name did not preserve "the real Paul." They performed a selective extraction: they took Paul's cosmic language — the *archons*, the ascent through the heavens, the body/spirit distinction — and discarded everything else. The result is Paul as mystagogue, detached from his history and from the churches he governed. He is no longer the man who owes nothing to the others. The Apocalypse sends him to the Twelve and does not let him pass on his own answer, and in this it stands against the Paul of Galatians, and beside the Paul of Romans, who goes up to Jerusalem to the saints and says that the nations are in their debt (Rom 15:25–27; *Whoever Speaks from Himself* §§VI, IX). The Valentinian treatises stand apart from this. They honor the apostle and quote him, and what carries their teaching comes from elsewhere, from John's prologue and from what the community of James had handed on (Section 4.1).
 
 The pattern tells us something about the collectors of the NHL. They preserved both the emptied Paul and the anti-Pauline polemic (the Jamesian texts that closed the timeframe of valid revelation, the Apocalypse of Peter that attacked Pauline institutional offices). They documented both sides of the battle because they were the party being displaced.
 

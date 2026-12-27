@@ -117,22 +117,22 @@ This profile posits that the movement of James was effectively a public, urbaniz
 
 ## ---
 
-**5\. The Great Schism: The Incompatibility of the Pauline Innovation**
+**5\. The Great Schism: James, Paul, and the Churches That Followed**
 
-A purely scientific view of the early Christian movement requires the acknowledgment of a fundamental fracture. The research indicates that the "Christianity" that survived (Pauline) was distinct from and often hostile to the original "Jesus Movement" (Jacobean). The analysis of the "Foundational Divergence" confirms that the ethos and methodology of Paul were incompatible with the family of Jesus (*A Foundational Divergence*).
+A purely scientific view of the early Christian movement requires the acknowledgment of a fundamental fracture. The "Christianity" that survived in the churches of the empire was distinct from and often hostile to the original "Jesus Movement" led by James. Paul stands at the place where they parted. In what he teaches about how to live he agrees with the family of Jesus in the main. He parts from them over his own authority, and over what Gentiles must take on (*A Foundational Divergence*; *Whoever Speaks from Himself* §VIII).
 
 ### **5.1 The Divergence of Ethos and Authority**
 
-The ethical model of Jesus, maintained by James, was characterized by "Internal Purity," "Proactive Reconciliation," and a "Spirit of Gentleness"; in contrast, the Pauline model is defined by an "Aggressive Assertion of Independence" and the use of "Inflammatory Language" (*A Foundational Divergence*).
+Jesus could be sharp, and he was so for the sake of others: the sick, the children, the poor. When he was attacked himself he forgave it (Matt 12:32). Paul could be gentle, and he was sharpest where his own standing was in question (*A Foundational Divergence*).
 
 **Table 2: Comparative Analysis of Leadership Ethos**
 
-| Feature | The Jesus/James Model (Jerusalem) | The Pauline Model (Gentile Mission) |
+| Feature | The Jesus/James Model (Jerusalem) | Paul and the Gentile Mission |
 | :---- | :---- | :---- |
-| **Source of Authority** | Dynastic succession and direct instruction from the historical Jesus; physical proximity to the Messiah. | Private, subjective "revelation" of the cosmic Christ, independent of human instruction; rejection of the "flesh" (Gal 1:11–12, 16). |
-| **Conflict Resolution** | Private reconciliation (Matt 18); Gentle correction; emphasis on unity. | Public confrontation (Galatians 2:11); "I opposed him to his face"; willingness to split the community. |
-| **View of the Law** | The "Royal Law" of Liberty; intensified ethics; faith demonstrated through *Ma'asim* (Works/Loyalty) (Jas 1:25; 2:8, 14–26). | Justification by Faith alone; Law viewed as a "Curse" or "Slavery" (Gal 3:10–13; 4:24–25; 5:1). |
-| **Soteriology** | Preservation of the Covenant; restoration of the Twelve Tribes; inclusion of Gentiles as "God-fearers" without losing Jewish identity. | Universalist salvation; breaking of the partition wall; rejection of Covenantal distinctiveness; "New Creation." |
+| **Source of Authority** | Dynastic succession and direct instruction from the historical Jesus; physical proximity to the Messiah. | A revelation received within, which he claims is independent of human instruction (Gal 1:11–12, 16); elsewhere, what he "received" from others (1 Cor 15:3; Rom 15:27). |
+| **Conflict Resolution** | Private reconciliation (Matt 18); emphasis on unity. | Public confrontation when his standing is questioned (Gal 2:11–14); at other times blessing and forgiveness (1 Cor 4:12; 2 Cor 2:5–10). |
+| **View of the Law** | The "Royal Law" of Liberty; intensified ethics; faith demonstrated through works (*erga*) (Jas 1:25; 2:8, 14–26). | Holy, and fulfilled in love (Rom 7:12; 13:8–10); circumcision, food and calendar not required of Gentiles; the covenant of Sinai compared to slavery (Gal 4:24–25; 5:1–6). |
+| **Soteriology** | Preservation of the Covenant; restoration of the Twelve Tribes; inclusion of Gentiles as "God-fearers" without losing Jewish identity. | Gentiles grafted into the root of Israel, which carries them (Rom 11:16–18); neither circumcision nor uncircumcision, but "a new creation" (Gal 6:15). |
 
 ### **5.2 The "Enemy" in the Temple**
 
@@ -140,7 +140,7 @@ The *Pseudo-Clementine* writings, which utilize earlier Jewish-Christian sources
 
 This "Enemy," widely identified by scholars as Saul (Paul) prior to his conversion—or perhaps a polemical representation of his later theology—physically attacks James, throwing him "headlong from the top of the steps" and leaving him for dead; the same enemy then receives a commission from Caiaphas to arrest believers in Damascus (*Rec.* 1.70–71).
 
-This narrative suggests that the split between James and Paul was not merely a "gentleman’s disagreement" over circumcision, but a violent, schismatic rupture. Paul’s theology was viewed by the Jerusalem leadership not as a valid variation, but as an existential threat to the "True Israel." The "Incident at Antioch" (Gal 2:11–14), where Paul publicly rebuked Peter for siding with James's representatives, was, in this reconstruction, a definitive break. The envoys of James effectively excommunicated the Pauline faction, separating the Jerusalem church from the Gentile mission.
+The narrative does not judge Paul's later teaching. It ends with the enemy setting out for Damascus. It does show how he was remembered among those who stood close to James. The "Incident at Antioch" (Gal 2:11–14), where Paul publicly rebuked Peter for leaving the table when people came from James, shows that the wound was not healed. It was not the end of the relation on his side, for he went on collecting for the poor of Jerusalem and brought them the gift himself (Rom 15:25–31). The separation of the Gentile churches from Jerusalem came after both men were dead and the city had been destroyed.
 
 ## ---
 
@@ -262,9 +262,10 @@ The "Church of James" was the original trunk of the tree—Torah-observant, dual
 **Internal Library Documents:**
 
 21. [A Foundational Divergence: Jesus and Paul When They Are Contradicted](A%20Foundational%20Divergence_%20Jesus%20and%20Paul%20When%20They%20Are%20Contradicted.md). How each of them behaves when he is contradicted.
-22. [The Bulwark of the People: An Exhaustive Historical and Theological Profile of James the Brother of Jesus](The%20Bulwark%20of%20the%20People_%20An%20Exhaustive%20Historical%20and%20Theological%20Profile%20of%20James%20the%20Brother%20of%20Jesus.md). The profile of James on which §§ 2–3 and 6–8 here build: kinship theories, the *Desposyni*, the Opposition High Priest and the martyrdom.
-23. [Forensic and Geochemical Investigation of the James Ossuary and the Talpiot Tomb: An Integrated Analysis of Provenance, Epigraphy, and Statistical Probability](Forensic%20and%20Geochemical%20Investigation%20of%20the%20James%20Ossuary%20and%20the%20Talpiot%20Tomb_%20An%20Integrated%20Analysis%20of%20Provenance%2C%20Epigraphy%2C%20and%20Statistical.md). The full evidence for the James Ossuary's authenticity and its Talpiot provenance, summarized in § 6 here.
+22. [Whoever Speaks from Himself: Paul Between Receiving and Claiming](../05_The_Self/Whoever%20Speaks%20from%20Himself_%20Paul%20Between%20Receiving%20and%20Claiming.md). Paul between receiving and claiming, and his agreement with James (§VIII).
+23. [The Bulwark of the People: An Exhaustive Historical and Theological Profile of James the Brother of Jesus](The%20Bulwark%20of%20the%20People_%20An%20Exhaustive%20Historical%20and%20Theological%20Profile%20of%20James%20the%20Brother%20of%20Jesus.md). The profile of James on which §§ 2–3 and 6–8 here build: kinship theories, the *Desposyni*, the Opposition High Priest and the martyrdom.
+24. [Forensic and Geochemical Investigation of the James Ossuary and the Talpiot Tomb: An Integrated Analysis of Provenance, Epigraphy, and Statistical Probability](Forensic%20and%20Geochemical%20Investigation%20of%20the%20James%20Ossuary%20and%20the%20Talpiot%20Tomb_%20An%20Integrated%20Analysis%20of%20Provenance%2C%20Epigraphy%2C%20and%20Statistical.md). The full evidence for the James Ossuary's authenticity and its Talpiot provenance, summarized in § 6 here.
 
 **Web Sources:**
 
-24. Shanks, Hershel. "Verdict: Not Guilty." *Bible History Daily*, Biblical Archaeology Society, 14 March 2012. https://www.biblicalarchaeology.org/daily/news/verdict-not-guilty/.
+25. Shanks, Hershel. "Verdict: Not Guilty." *Bible History Daily*, Biblical Archaeology Society, 14 March 2012. https://www.biblicalarchaeology.org/daily/news/verdict-not-guilty/.

@@ -2,13 +2,13 @@
 
 ## **I. Two Accounts**
 
-What happened to Paul near Damascus is told twice over. He speaks of it himself, briefly, in letters written about twenty years after the event. The Acts of the Apostles tells it at length three times, a generation or more after his death. The two accounts agree that he had persecuted the followers of Jesus, that something was given to him which he had not looked for, and that it sent him to the nations. They differ on one question, and it is the question that divided him from the community of James: **did he receive this through anyone?**
+What happened to Paul near Damascus is told twice over. He speaks of it himself, briefly, in letters written about twenty years after the event. The Acts of the Apostles, probably written some decades after his death, tells it at length three times. The two accounts agree that he had persecuted the followers of Jesus, that something was given to him which he had not looked for, and that it sent him to the nations. They differ on one question, and it is the question that divided him from the community of James: **did he receive this through anyone?**
 
 He says no. Acts says yes, twice, and is silent the third time. This document compares the accounts, asks what each of them wants, and asks what can be known. What Paul made of his call, and how he stood toward the people who had been called before him, is the subject of *Whoever Speaks from Himself*.
 
 ## **II. What Paul Says**
 
-He never describes a light, a fall or a voice. He says five things.
+He never tells of a fall or of a voice on a road. Of a light he speaks once, and it is an inner one: the God who called light out of darkness "has shone **in our hearts**" (2 Cor 4:6). Of the call itself he says five things.
 
 - God, "who set me apart from my mother's womb and called me through his grace, was pleased **to reveal his Son in me** (ἐν ἐμοί), so that I might proclaim him among the nations" (Gal 1:15–16).
 - "I did not receive it from a human being, nor was I taught it, but through a revelation of Jesus Christ" (1:12).

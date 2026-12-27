@@ -224,7 +224,7 @@ It remains to explain *why* and *how* Rome won. The Roman Church offered what th
 
 ### **6.1 The Spiritual Technology of Empire**
 
-Pauline Christianity (in its domesticated form) triumphed because it offered a "spiritual technology capable of unifying a fracturing state" (*The Apostle of the Archons*).
+Pauline Christianity (in its domesticated form) triumphed because it offered what a fracturing state could use (*The Apostle of the Archons*).
 
 * **Universalism:** The Valentinian spiritual were few by definition (Clement of Alexandria, *Exc.* 56). The Great Church offered salvation to everyone who would believe and obey, and it prayed for the government in the same breath: prayers "for kings and all who are in high positions, that we may lead a peaceful and quiet life," for God "desires all people to be saved" (1 Tim 2:1–4, ESV).
 * **Hierarchy:** One bishop in each city, in communion with the others, gave the emperor a structure he could address. Constantine's first letters to the African church go to bishops and governors together (Eusebius, *Hist. eccl.* 10.5–7).
@@ -232,7 +232,7 @@ Pauline Christianity (in its domesticated form) triumphed because it offered a "
 
 ### **6.2 The Weaponization of Paul**
 
-Paul was first the hero of the Valentinians and Marcionites, and the Orthodox "rescued" him (*The Apostle of the Archons*, Chapter VI):
+Paul was first the hero of the Valentinians and Marcionites, and the Orthodox "rescued" him (*The Apostle of the Archons* §§III–V):
 
 * **First Interpreters:** The earliest sustained interpretation of Paul's letters that survives is Valentinian, and by the end of the second century Paul could be called "the apostle of the heretics" (Pagels 1975, 157).
 * **First Canon:** Marcion is the first person known to have had a collection of Paul's letters as scripture, and his followers held "that Paul alone knew the truth" (Irenaeus, *Haer.* 3.13.1; BeDuhn 2013).

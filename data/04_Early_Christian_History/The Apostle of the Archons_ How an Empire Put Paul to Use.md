@@ -56,7 +56,7 @@ These letters are not the work of an empire. They come from communities that wan
 
 ## **IV. The Apostle Whom the Heretics Adopt**
 
-In the second century Paul did not belong to the bishops. Marcion is the first person known to have had a collection of his letters as scripture, and he held that Paul alone had known the truth (Irenaeus, *Haer.* 3.13.1; BeDuhn 2013). The oldest continuous interpretations of the letters are Valentinian (Pagels 1975). Justin, who wrote in Rome about 150 and argues at length on Paul's own subjects, never names him. Tertullian calls him "the very apostle whom our heretics adopt" (*Marc.* 3.5).
+In the second century Paul did not belong to the bishops. Marcion is the first person known to have had a collection of his letters as scripture, and he held that Paul alone had known the truth (Irenaeus, *Haer.* 3.13.1; BeDuhn 2013). The earliest sustained interpretation of the letters that survives is Valentinian (Pagels 1975, 157). Justin, who wrote in Rome about 150 and argues at length on Paul's own subjects, never names him. Tertullian calls him "the very apostle whom our heretics adopt" (*Marc.* 3.5).
 
 Tertullian also saw what is weak in Paul's claim. To Marcion, who had no other witness for him, he puts the question that the people of James had put: who sent him? "He professes himself to be an apostle — to use his own words — *not of men, nor by man, but by Jesus Christ*. Of course, any one may make a profession concerning himself; but his profession is only rendered valid by the authority of a second person … **No one is at once a proposer and a seconder to himself**" (*Marc.* 5.1).
 

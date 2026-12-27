@@ -237,7 +237,7 @@ From other locations, adjust path accordingly:
 ### Anchor Format
 
 Anchors are auto-generated from headings:
-- `### 18. The Bene Qedem and the Magi (Two Traditions, Neither the Origin)` → `#18-the-bene-qedem-and-the-magi-two-traditions-neither-the-origin`
+- `### 18. How the Knowledge Was Carried (Bene Qedem, Magi and Others)` → `#18-how-the-knowledge-was-carried-bene-qedem-magi-and-others`
 - `### 5. The Most Ancient Church` → `#5-the-most-ancient-church`
 
 ---

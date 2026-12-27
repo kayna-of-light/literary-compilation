@@ -843,6 +843,7 @@ Neither people originated the knowledge of correspondences. The *Bene Qedem* ("C
 | The Iranian tradition linked spiritual qualities to created things early | Good purpose and cattle (*Yasna* 28.1, 31.10), truth and fire (34.4, 43.4), devotion and earth (30.7, 47.3), wholeness and immortality with water and plants (33.8, 51.7): all the links but one are "subtly adumbrated in the Gāthās" (Boyce, *Iranica*, "Aməša Spənta", following Lommel; some scholars held the scheme to be later) | Attested, on Boyce's reading |
 | That tradition comes from eastern Iran, far from the Syrian steppe | "General agreement" (Gnoli, *Iranica*, "Avestan Geography"). The nearest thing to a consensus date is c. 1000 BCE, "give or take a century or so", with proposals from c. 1750 BCE to the sixth century (Malandra, *Iranica*, "Zoroaster ii") | Scholarly reconstruction |
 | The Magi were a priesthood of the state | Official priests from at least Darius I. When and how far they took up the Zoroastrian teaching is disputed (Dandamayev) | Attested; the adoption is open |
+| Genesis tells the parting of the East and Israel as that of Ishmael and Isaac | Gen 17:20–21; 25:6, 9, 12–18; Judg 8:10, 24; Jer 49:28; Massa and Tema in Assyrian record; *AC* §§2657, 3268 (below) | The author's reading, on the fit of history and spiritual sense |
 | "Magi" is also a name for those who knew the correspondences | "Those who knew the correspondences of that Word were called wise and intelligent, and afterward diviners and Magi" (*TCR* §279); the knowledge was long preserved in Asia "among those called diviners and sages, and by some Magi" (*TCR* §203); "wise men were so called at that time" (*AC* §3762:5) | Swedenborg. He speaks of wise men in general, not of the Persian priesthood |
 
 **What is inference, and must be written as inference**
@@ -870,6 +871,7 @@ Most Ancient Church (direct perception)                              Swedenborg
 Ancient Church (living knowledge, in many kingdoms of Asia)          Swedenborg
     ├─→ Syria and the steppe: the Bene Qedem (Job, Balaam)           Hebrew Bible, Deir 'Alla, Swedenborg
     ├─→ Israel: the Word; the rites kept without their meaning       Hebrew Bible, Swedenborg
+    │      (Genesis tells the parting of these two as Ishmael and Isaac)
     ├─→ Iran: the Gathas, the Avesta, the Magi as priesthood         Avesta; its place in this tree is the library's inference
     └─→ elsewhere: idolatry, myth and magic                          Swedenborg
 ```
@@ -881,12 +883,18 @@ Ancient Church (living knowledge, in many kingdoms of Asia)          Swedenborg
 | Ancient Church | *AC* §§920, 1238, 2897; cultivated "especially in the land of Canaan, in Egypt, Assyria, Chaldea, Syria, Arabia, Tyre, Sidon, and Nineveh" (*TCR* §202; *Sacred Scripture* §21) |
 | Loss | *AC* §1241; *TCR* §204; *Sacred Scripture* §§22–23 |
 
-**Isaac and Ishmael**
+**Isaac and Ishmael: the parting told as a family**
 
-- **What Genesis says**: the peoples of the desert and the East belong to Abraham's own family and stand outside the covenant line: the twelve sons of Ishmael (Gen 25:12–18) and the sons of Keturah, sent east (25:6). Ishmael is blessed (17:20).
-- **What Swedenborg says**: they are two states in one person. The first rational, before regeneration, is built from the senses, experience and the sciences; the second is formed by the Lord (*AC* §2657; the wild ass as rational truth, §1949). In the supreme sense Isaac is the Lord's Divine rational (§2083). The sons of Ishmael signify the spiritual church "especially among the Gentiles" (§3268).
-- **What the library adds**: the pair can also be read as two ways of knowing among peoples, the East from creation and Israel from the covenant (*The Children of the East* §6). That is an interpretation.
-- **Not claimed**: that the Magi descend from Ishmael or Keturah, or that their history is what the separation in Genesis records. No text says so.
+Genesis describes a real parting of ways: one household, and two sons who go on differently, the East that reads creation and Israel that holds the covenant. The observation is the author's. Its ground is that the same story fits at two levels, in history and in the spirit.
+
+- **In history.**
+  - Ishmael's sons are peoples of record. Massa and Tema (Gen 25:14–15) brought camels and aromatics to Tiglath-pileser III in the eighth century BCE (RINAP 1, no. 42; the list is partly restored).
+  - They belong to the East. The army "of the people of the East" that Gideon defeats (Judg 8:10) are called Ishmaelites (8:24), and Kedar, a son of Ishmael (Gen 25:13), stands beside the Bene Qedem in Jeremiah (49:28).
+  - The East is known for wisdom, not for the covenant: 1 Kgs 4:30; Job, whose book never refers to the Torah of Moses or the Temple; perhaps also Agur and Lemuel, if "Massa" in Prov 30:1 and 31:1 names the tribe, which is disputed (*Those Who Spoke in Parables* §6.3). Israel has the covenant, the law and the prophets.
+  - Genesis makes the two brothers. Ishmael is blessed and the covenant goes to Isaac (17:20–21), and together they bury their father (25:9).
+- **In the spirit, as Swedenborg reads it.** The first rational is built from the senses, experience and the sciences; the second is formed by the Lord (*AC* §2657; the wild ass as rational truth, §1949; Isaac as the Lord's Divine rational, §2083). He speaks of states in a person, and of peoples as well: Ishmael's sons signify the spiritual church "especially among the Gentiles" (§3268), who "from rational light know that there is one God" (§3263), and he takes "Kedar and the sons of the east" together for that church (§3268:5).
+- **The fit.** What Ishmael does is the same at both levels: he comes to truth from below, from what is seen. Isaac receives it. That is what correspondence leads one to expect (*The Children of the East* §6).
+- **Its reach.** It is a reading of what the story describes. No record outside the Bible tells of the parting, or of Abraham's household (*The Children of the East* §6.1). It covers the East and Israel. Iran is not in the family, and no text makes the Magi descend from Ishmael or Keturah.
 
 **Matthew 2**
 
@@ -897,12 +905,12 @@ The scene is the evangelist's composition (strain #15). In it, wise men from the
 - [x] `data/02_Swedenborgian_Theology/The Science of Correspondences... Magi...md`
 
 **Documents that support it, with parts in the older, stronger form** (to be restated at their next audit):
-- [ ] `data/00_Master_Theses/The Children of the East...md` — evidence for the Bene Qedem in §3 and its limits in §10 stand; older form in §1 and §3.2 ("point for point", "the same intellectual reservoir") and §6.2 (appropriation c. 550 BCE)
-- [ ] `data/04_Early_Christian_History/The Bifurcated Gnosis...md` — §§2.3, 3.3, 4, 6, 8
+- [ ] `data/00_Master_Theses/The Children of the East...md` — the evidence for the Bene Qedem in §3, Ishmael and Isaac in §6, and the limits in §10 stand; older form in §1 and §3.2 ("point for point", "the same intellectual reservoir") and in the last paragraph of §6.2 (appropriation c. 550 BCE)
+- [ ] `data/04_Early_Christian_History/The Bifurcated Gnosis...md` — Ishmael and Isaac in §6 stand for the East and Israel; older form in §§2.3, 3.3, 4 and 8, and wherever the line of Ishmael is carried on to the Magi
 - [ ] `data/08_Correspondential_Texts/The Garment and What Wears It...md` — §7 ("point for point", "one taxonomy, two national codifications"); its limits in §11.5 stand
 - [ ] `data/08_Correspondential_Texts/The Book of Zoroaster and the Children of the East...md` — §4.5
 - [ ] `data/00_Framework/The Transmission of the Ancient Word...md` — §IV B–D distinguishes carriers and institutionalizers without a theft; the Magi "inherited it from carriers" is inference
-- [ ] `data/00_Framework/The Bifurcated Inheritance...md` — §§VI–VII
+- [ ] `data/00_Framework/The Bifurcated Inheritance...md` — §VII; §VI where it leads from Ishmael to the Magi
 - [ ] The inline `[CORRECTION #18]` notes in the documents annotated in January 2026. That the Magi did not originate the science stands; "appropriated" and "true carriers" do not
 
 #### Annotation Template
@@ -1314,7 +1322,7 @@ Use blockquote format at the relevant section:
 | 2026-12-22 | Added strain #27 (The Unknowing Scribe)—**CRITICAL** correction. Fourteen documents restated in the text itself; no annotations needed. |
 | 2026-12-22 | Added strain #28 (Swedenborg on a Pedestal)—flag list for passages where his name does the work of evidence. The rule itself is in `CLAUDE.md`. |
 | 2026-12-23 | Strain #18 corrected against its sources: direct perception belongs to the Most Ancient Church, living knowledge to the Ancient Church and the Bene Qedem; sources added for each step; Syria added to the geography, Balaam to the exemplars; Ishmael and Isaac stated as the first and second rational (*AC* §2657). Matching lines in #11 and #15. |
-| 2026-12-27 | Strain #18 rewritten at the author's request to what the evidence carries: the Bene Qedem and the Magi as two traditions, neither the origin. Withdrawn as claims: that the Magi took the knowledge from the Bene Qedem, that the animal classes of Leviticus and the Persian tradition match point for point, that the Magi perverted the science into magic, and a descent of the Magi from Ishmael. Added: the Gathas, *TCR* §§203, 279, Diogenes Laertius 1.8. New heading and anchor. Matching lines in #7, #11 and #15. |
+| 2026-12-27 | Strain #18 rewritten at the author's request to what the evidence carries: the Bene Qedem and the Magi as two traditions, neither the origin. Withdrawn as claims: that the Magi took the knowledge from the Bene Qedem, that the animal classes of Leviticus and the Persian tradition match point for point, that the Magi perverted the science into magic, and a descent of the Magi from Ishmael. Kept, as the author's reading, and given its evidence: Ishmael and Isaac as the parting of the East and Israel (Judg 8:10, 24; RINAP 1, no. 42; *AC* §3268:5). Added: the Gathas, *TCR* §§203, 279, Diogenes Laertius 1.8. New heading and anchor. Matching lines in #7, #11 and #15. |
 
 ### 22. The Self and the Proprium: From "Gnostic Impulse" to Self-Sourcing
 

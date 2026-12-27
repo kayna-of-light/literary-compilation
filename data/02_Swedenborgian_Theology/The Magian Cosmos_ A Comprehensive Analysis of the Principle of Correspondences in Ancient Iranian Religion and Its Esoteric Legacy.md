@@ -120,7 +120,7 @@ Swedenborg's account of Matthew 2 needs no astrological code. Among some in the 
 
 ### **4.3 The Star and the Scripture**
 
-Matthew's story joins the "Book of Nature" to the "Book of Scripture". The star tells the wise men that the king is born and brings them to Judea. The place they learn in Jerusalem, where the chief priests and scribes answer Herod from the prophet Micah: "And you, O Bethlehem, in the land of Judah..." (Matt 2:4–6; Mic 5:2). Two streams, the East that reads creation and Israel that holds the written Word, meet at this point (*The Bifurcated Gnosis* §7.2). What the East knows by its sign, the Scripture locates.
+Matthew's story joins the "Book of Nature" to the "Book of Scripture". The star tells the wise men that the king is born and brings them to Judea. The place they learn in Jerusalem, where the chief priests and scribes answer Herod from the prophet Micah: "And you, O Bethlehem, in the land of Judah..." (Matt 2:4–6; Mic 5:2). The two streams that Genesis parts in the tents of Abraham, the East that reads creation and Israel that holds the written Word (*The Children of the East* §6), meet at this point (*The Bifurcated Gnosis* §7.2). What the East knows by its sign, the Scripture locates.
 
 ## **5\. The Historical Conduit: Daniel, Balaam, and the East**
 

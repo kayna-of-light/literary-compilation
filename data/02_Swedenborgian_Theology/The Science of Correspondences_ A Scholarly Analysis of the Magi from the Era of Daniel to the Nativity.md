@@ -93,7 +93,7 @@ The table below juxtaposes the core attributes of the Zoroastrian Saoshyant and 
 | **Mission** | Lead final battle against evil, raise the dead | Restore Israel, defeat enemies, establish justice |
 | **Ultimate Outcome** | *Frashokereti* (World Renovation) | Messianic Age of universal peace |
 
-Both traditions anticipate a savior bound to a specific lineage and destined to inaugurate a final, perfected age. Matthew writes where they meet. His star is the Jewish text's own sign, spoken by a seer of the East; his witnesses are the priests of the nation that awaited the other savior. Genesis had sent the sons of Keturah away "eastward to the east country" (Gen 25:6). In the wise men, whom Swedenborg counts among the sons of the east, the East comes back to the house of David (*Arcana Coelestia* §3762:5; *The Bifurcated Gnosis* §7).
+Both traditions anticipate a savior bound to a specific lineage and destined to inaugurate a final, perfected age. Matthew writes where they meet. His star is the Jewish text's own sign, spoken by a seer of the East; his witnesses are the priests of the nation that awaited the other savior. Genesis tells the parting of the East and Israel as a story of Abraham's sons: Ishmael goes into the desert and the sons of Keturah "eastward to the east country", and the covenant stays with Isaac (Gen 17:20–21; 21:14–21; 25:6; *The Children of the East* §6). In the wise men, whom Swedenborg counts among the sons of the east, the East comes back to the house of David (*Arcana Coelestia* §3762:5; *The Bifurcated Gnosis* §7).
 
 ## **Part IV: The Nativity Narrative through the Magian Lens**
 

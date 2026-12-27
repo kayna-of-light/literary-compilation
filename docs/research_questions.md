@@ -2614,6 +2614,32 @@ In *Cosmic Cradle* (2013), do the authors or their informants describe pre-birth
 
 ---
 
+### [NLM] Do Paul's letters reject the world? The documents that rest on the "Gnostic Paul"
+
+**Priority**: HIGH
+**Related Documents**: main argument: `The Pauline Matrix` (`04`), `The Apostle of the Archons` (`04`), `Dancing with Fire` §3.2 (`05`), `The Scandal of the Flesh` §3.1.1, `The Correction of the Archons` §§2.1.1, 4.1, `The Carriers of Living Water` §§5.5, 10.2 (`00_Master_Theses`). One or two passages: `Rome's Gravity`, `The Architectural Suppression`, `The Damascus Divergence`, `Speaking in Tongues`, `The Jamesian Protograph`, `A Prophet Mighty in Deed and Word` §5.2
+
+**Context**: These documents hold that Paul's letters contain an anti-cosmic dualism and that Marcion only drew the conclusion. The claim was tested on the Greek letters and on what Marcion's own copy still said according to Tertullian and Epiphanius (`research/valentinians-and-the-family-tradition/store/source_028_paul_and_marcion_tested.md`). It did not hold. One example lies inside *The Pauline Matrix* §2.2: the "god of this age" of 2 Cor 4:4 is read as the maker, while the same section notes that the Father of Christ is the God who said "Let light shine" (4:6), who is the maker of Genesis. The letters set letter against spirit and flesh against spirit under one God. Marcion took the terms at the letter. *The Transmission of the Ancient Word* §VII.H and *When We Were Hebrews* §11.2 now say this. The library's finding that Paul claims an independent gospel (Gal 1:12; 2:6) is not touched by the test.
+
+**Research Question**: Which parts of the case for the "Gnostic Paul" stand when the claim to reject the world is taken out, and how should the listed documents be restated? In particular, does the finding about self-sourcing carry their argument by itself?
+
+**Status**: Open. The author decides whether these documents are to be reworked.
+
+---
+
+### [NLM] Are the Sethian books that *Reversing the Arrow* calls literalized really so?
+
+**Priority**: MEDIUM
+**Related Documents**: `Reversing the Arrow` §§5.1–5.2 and `The Literalized Fall` (`08`); `The Carriers of Living Water` §11; `nag-hammadi-analysis/findings/SYNTHESIS_the_whole_picture.md` §§1–2
+
+**Context**: *Reversing the Arrow* places the *Hypostasis of the Archons*, *On the Origin of the World*, the *Second Treatise of the Great Seth* and the *Paraphrase of Shem* in the group "heavily literalized", and the *Apocryphon of John* in the middle. The Valentinian books stood lower than they should, because their teaching was judged by what their opponents reported; their own books say that the Aeons are names (*Tripartite Tractate* I 73,8–11). The later synthesis in `nag-hammadi-analysis` reads the *Hypostasis* and *On the Origin of the World* as working in correspondence (the two Eves, the snake and the Instructor, Sabaoth's turning) and does not find them literal.
+
+**Research Question**: Does any of these books itself take its figures for beings with a history of their own, or is that again the reading of others? What in the Coptic would decide it?
+
+**Status**: Open
+
+---
+
 ## AGENT HANDOFF RECOMMENDATIONS
 
 ### @source-tracer

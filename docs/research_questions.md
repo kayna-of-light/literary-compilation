@@ -2623,7 +2623,7 @@ In *Cosmic Cradle* (2013), do the authors or their informants describe pre-birth
 
 **Research Question**: Which parts of the case for the "Gnostic Paul" stand when the claim to reject the world is taken out, and how should the listed documents be restated? In particular, does the finding about self-sourcing carry their argument by itself?
 
-**Status**: Open. **Set aside for a session of its own**, as the author proposed (2026-12-27). It is not a source audit of one document: Paul is to be read whole first, the seven undisputed letters in Greek, beside Marcion's copy, the James literature, the *Homilies*, Acts and the two Nag Hammadi books in his name, and the listed documents are restated after that.
+**Status**: Open. **Set aside for a session of its own**, as the author proposed (2026-12-27). It is not a source audit of one document: Paul is to be read whole first, the seven undisputed letters in the Greek of Nestle-Aland 28 (the author's Drive, `Bible/Books`), beside Marcion's copy, the James literature, the *Homilies*, Acts and the two Nag Hammadi books in his name, and the listed documents are restated after that.
 
 **Where to begin**: `store/source_028` (the letters and Marcion's copy; what Paul received and claims; how he speaks of those who check him) and *When We Were Hebrews* §3.4 (Paul by function: truth that goes out and takes what it received for its own, marked there as less certain) and §11.2. Neither side of the result is to be dropped: he does not reject the world, and he does claim what he received. *The Dynastic Archive* §7.1 now describes the *Apocalypse of Paul* from the Coptic: he goes up to the Twelve, they walk with him and greet him, and his own answer does not open the seventh gate.
 
@@ -2642,16 +2642,16 @@ In *Cosmic Cradle* (2013), do the authors or their informants describe pre-birth
 
 ---
 
-### [NLM] Do the Nag Hammadi books teach the self-deification that the "Gnostic Impulse" documents describe?
+### [NLM] What do the two *Architecture* documents rest on, once "Gnosis" is no longer a path?
 
-**Priority**: MEDIUM
-**Related Documents**: `The Architecture of Hidden Divinity` §§2–3 and `The Architecture of Autonomy` §§1.2, 3.1 (`05`); `A Comparative Analysis of Non-Religious Christologies` §§III–IV (`03`); against `Reversing the Arrow` §§1, 5 and `The Living Library` (`08`)
+**Priority**: HIGH
+**Related Documents**: `The Architecture of Hidden Divinity` and `The Architecture of Autonomy` (`05`), whole; `The Empty Room` §2.4 (`05`), which cites both for the pattern of the self that claims; `The Apostle of the Archons` (`04`); against `Reversing the Arrow` §§1, 5 and `The Living Library` (`08`)
 
-**Context**: These three documents describe a self that takes the divine for its own, and trace it from antiquity to modern movements. For antiquity they quote *Thomas* 3 (II 32,26–33,2), *Philip* 67,26–27 ("no longer a Christian but a Christ") and the answers of the *First Apocalypse of James* (V 33–34). The library elsewhere reads these books as holding the key. In the Coptic the line from *Philip* stands in a passage on receiving: whoever does not receive the names for himself will have even the name taken from him, and he receives them in the anointing (67,19–27). James's answers declare whose he is. The split of Jesus and Christ, their other ancient example, has been moved from the Valentinians to Cerinthus, because the school's own books do not divide the Savior (`research/valentinians-and-the-family-tradition/store/source_030_the_undivided_savior.md`).
+**Context**: *A Comparative Analysis of Non-Religious Christologies* (`03`) has been rebuilt on one question, whether a teaching receives or claims, with the measure taken from Jesus's own words (John 7:16–18; Matt 7:21–23; 25:37–40; John 14:12). Its ancient examples did not hold. *Philip* 67,26–27 ("no longer a Christian but a Christ") stands in a passage on receiving the names in the anointing, and 61,29–36 goes on: "Faith receives, love gives". *Thomas* 3 speaks of knowing whose child one is. James answers: "I am from the Father" (V 33,16–18). The one ancient case of a divided Christ is Cerinthus, as Irenaeus reports him. The two *Architecture* documents still use "Gnosticism" as the name of one impulse from antiquity to the New Age. The passages that rested on the old *Non-Religious Christologies* were corrected (*Hidden Divinity* Introduction, §§2.2, 4.1, 4.2, 6.1, Table 1; *Autonomy* §§1.2, 2.2, 2.3, 4, Tables 1 and 2); their framing was not.
 
-**Research Question**: Do these passages show a self that claims, or a self that receives and is named by what it receives? If the second, which ancient witnesses can the three documents rest on, and does their description of the modern movements need an ancient one at all?
+**Research Question**: What remains of the two documents when the ancient books are taken out of the charge? What they say of the self that claims seems to stand without them, on Swedenborg, on Theosophy and its descendants, and on the measure of John 7:18. Should they be rebuilt on that, and under which titles?
 
-**Status**: Open
+**Status**: Open. The author decides whether they are rebuilt in the same way.
 
 ---
 

@@ -33,7 +33,7 @@ André Lemaire of the École Pratique des Hautes Études (Sorbonne) found the cu
 ### **1.3 The Hypothesis of Connection**
 
 The central hypothesis investigated here is that the James Ossuary is the "missing link" of the Talpiot Tomb assemblage. The archaeological drawings made at the excavation show ten ossuaries, yet IAA records show only nine retained in the permanent collection. The tenth, uninscribed and unornamented, measuring 60 × 26 × 30 cm, is "missing" (Feuerverger 2008, 9); the excavation report lists it in a single line, "10. IAA 80.509: 60 × 26 × 30 cm. Plain" (Kloner 1996, 21), and it disappeared from the IAA collection at an unknown date and under unexplained circumstances (Shimron et al. 2020). Proponents of the connection hypothesis argue that the James Ossuary is either this missing tenth vessel or, more likely, an eleventh ossuary that was removed from the tomb before the 1980 excavation (Rosenfeld et al. 2011).  
-Establishing a forensic link between the James Ossuary and the Talpiot Tomb would have profound implications. It would chemically reunite the "Brother of Jesus" with the "Jesus son of Joseph" ossuary, raising the probability that the tomb is the final resting place of the Jesus family from 47% to 92% in Kilty and Elliott's Bayesian model (Kilty and Elliott 2011).
+Establishing a forensic link between the James Ossuary and the Talpiot Tomb would have profound implications. It would chemically reunite the "Brother of Jesus" with the "Jesus son of Joseph" ossuary, raising the probability that the tomb is the final resting place of the Jesus family to 92% in Kilty and Elliott's Bayesian model (Kilty and Elliott 2011).
 
 ## **2\. Geochemical Forensics: The Shimron Study**
 
@@ -193,7 +193,7 @@ One ossuary in the tomb is inscribed in Greek: ΜΑΡΙΑΜΗΚΑΙΜΑΡΑ, wit
 * **Reading:** Rahmani first published it as Μαριαμηνου (η) Μαρα, "Mariamene who is also called Mara" (Rahmani 1994, 222). Stephen Pfann read ΚΑΙ (Pfann 2006; 2007); the *Corpus Inscriptionum Iudaeae/Palaestinae* confirmed the letters on re-examination, and Rahmani accepted the correction (Cotton et al. 2010, 499).  
 * **Translation:** "Mariam who is also (known as) Mara," one woman, or "Mariame and Mara," two. The *Corpus* finds no "firm criterion for preferring one or the other" (Cotton et al. 2010, 499). Mara is a short form of Martha (Kloner 1996, 17).  
 * **Link to Mary Magdalene:** The inscription establishes a Mariam in the tomb besides *Marya*. *Mariamne*, a Greek form of the same name, is what the *Acts of Philip* calls Philip's sister, an apostle and leader whom François Bovon identifies as Mary Magdalene (Bovon 1984); critics answer that this text is late (4th century) and that some manuscripts seem to understand her as Mary of Bethany (DeConick 2008). The name alone does not identify the woman in the box.  
-* **Statistical Impact:** The cluster does not depend on this ossuary. Kilty and Elliott's model counts it as a woman's name that matches no one, and still reaches 92% with the James Ossuary and 47% without it (Kilty and Elliott 2011). The Mariam in the box is evidence that the figure does not yet include.
+* **Statistical Impact:** The cluster does not depend on this ossuary. Kilty and Elliott's model counts it as a woman's name that matches no one, and reaches 92% without giving it any credit (Kilty and Elliott 2011). The Mariam in the box is further evidence, outside the figure.
 
 ### **4.5 The "Judah Son of Jesus" Complication**
 
@@ -206,20 +206,19 @@ The ossuary inscribed *Yehuda bar Yeshua* (Judah son of Jesus) presents the most
 
 Kevin Kilty and Mark Elliott performed a rigorous Bayesian analysis of the cluster, beginning from a prior probability of one in a thousand—the reciprocal of the number of likely tombs in the area (Kilty and Elliott 2011).
 
-* **With James:** With the James Ossuary in the tomb, where the geochemical evidence places it, the posterior probability is **92%** (Kilty and Elliott 2011). Kilty, a co-author of the geochemical study, notes that this still leaves odds of about 1 in 11 of an unrelated tomb with similar names (Tabor 2019).  
-* **Without James:** On the six inscriptions found in 1980 it is \~47%.  
-* **The Spelling *Yoseh*:** Both figures take *Yoseh* as a rare name. If the spelling is given no weight and the box is counted as any Joseph, they fall to 32% and 3%. That version treats the brother whom Mark calls *Joses* as no more likely to be written *Yoseh* than any other Joseph in Jerusalem, and so sets aside what the stone shows.  
-* **What the Model Leaves Out:** The words "brother of Jesus," the lead signature shared by the Jesus and James ossuaries, the Mariam of the Greek inscription and the texts that bear on Judah do not enter the calculation. A model treats what it omits as making no difference; the evidence itself remains, and is weighed beside the figure in *The Evidence They Will Not Touch*, §5.2.  
-* **Other Estimates:** Camil Fuchs, who gives *Yoseh* the same weight whether or not the tomb is the family's, estimates the probability at 12% to 38% (Fuchs 2013, 394). The statistician Andrey Feuerverger (University of Toronto), whose analysis of 2008 gave great weight to the Greek inscription as first published, set out the corrected reading in 2013, noted that the outcome of any analysis "is influenced heavily" by it, and concluded that it is "at least a possibility—and one that should be considered seriously—that Tomb 1 is that of a family related to the New Testament" (Feuerverger 2013). He did not consider the James Ossuary's Talpiot provenance established in 2008, but wrote that if it were, "any further statistical efforts would be rendered unnecessary" (Feuerverger 2008, 50).
+* **Result:** The model matches four names to the family: Jesus son of Joseph, Mary, *Yoseh* and James. The James Ossuary is included because the sediment places it in the tomb, and *Yoseh* is counted as the rare form it is. The posterior probability is **92%**. "Assuming there truly is a Jesus family tomb in the Jerusalem area," the authors conclude, the Talpiot Tomb "is a near certainty of being the tomb. A second tomb with such an association of names is not likely" (Kilty and Elliott 2011). Kilty, a co-author of the geochemical study, puts the remaining odds of an unrelated tomb with similar names at about 1 in 11 (Tabor 2019).  
+* **The James Inscription:** Andrey Feuerverger (University of Toronto) wrote in his peer-reviewed study of 2008, before the provenance was established, that with the James Ossuary in the tomb its mention of Jesus would be "sufficiently remarkable that any further statistical efforts would be rendered unnecessary" (Feuerverger 2008, 50).  
+* **Outside the Calculation:** Four names are all that the 92% counts. Not in it are the agreement of two boxes on one father and one brother ("Jesus, son of Joseph"; "James, son of Joseph, brother of Jesus"), the rarity of the whole James inscription, the lead signature shared by the Jesus and James ossuaries (§ 8.2), the separate patina match (§ 2.5), the mid-first-century lettering (§ 1.2) and the Mariam of the Greek inscription (§ 4.4). *The Evidence They Will Not Touch*, §5.2, sets them out.  
+* **Estimates for a Different Set of Evidence:** The literature also contains figures from which part of the evidence has been taken away. Without the James Ossuary, Kilty and Elliott obtain 47%. With *Yoseh* counted as any Joseph, so that its spelling carries no information, they obtain 32% with James and 3% without him. Camil Fuchs, who gives *Yoseh* the same weight whether or not the tomb is the family's, obtains 12% to 38% (Fuchs 2013, 394). Feuerverger, on the six inscriptions alone and after the correction of the Greek reading, on which the outcome "is influenced heavily," calls the identification "at least a possibility—and one that should be considered seriously" (Feuerverger 2013). These figures answer the question of what the names would show if the box or the spelling were not there.  
 
 **Table 2: Statistical Probability Estimates**
 
 | Statistical Model | Key Assumptions | Probability (Likelihood) |
 | :---- | :---- | :---- |
-| **Fuchs (2013)** | Yoseh weighted equally under both hypotheses | **12%–38%** |
-| **Kilty & Elliott (Bayesian)** | Yoseh \= Rare; James Ossuary Included | **92%** |
-| **Kilty & Elliott (Bayesian)** | Yoseh \= Rare; James Excluded | **47%** |
-| **Kilty & Elliott (Bayesian)** | Spelling *Yoseh* given no weight; James Included / Excluded | **32% / 3%** |
+| **Kilty & Elliott (Bayesian)** | James Ossuary in the tomb; Yoseh counted as the rare form it is | **92%** |
+| *The same model, James left out* | Six inscriptions of 1980 | 47% |
+| *The same model, spelling of Yoseh disregarded* | With James / without James | 32% / 3% |
+| *Fuchs (2013)* | Yoseh weighted equally under both hypotheses | 12%–38% |
 
 ## **5\. Forensic Epigraphy: The Authenticity of the Inscription**
 
@@ -265,7 +264,7 @@ This investigation, operating strictly within the bounds of forensic archaeology
 
 1. **Geochemical Provenance:** The sediment of the James Ossuary falls within the distinctive chemical cluster of the Talpiot Tomb ossuaries—the aluminosilicate-rich Pale Rendzina of the Talpiot hill landslide, with the chromium and nickel of the Senonian chalk-flint bedrock—and outside the Random and Eastern Hilltop ossuaries; its lead isotopes match those of the "Jesus son of Joseph" ossuary. The likelihood ratio for a Talpiot origin is about 10,000 to 1, enough to overturn prior odds of 300 to 1 against it (Shimron et al. 2020). **The James Ossuary was, in all likelihood, in the Talpiot Tomb.**  
 2. **Archaeological Reconciliation:** The discrepancy between the 1980 excavation count and the James Ossuary's existence is resolved by the **Early Looting Hypothesis**. The James Ossuary, likely located in a part of the tomb open to the weather, was removed prior to the 1980 excavation, consistent with its extensive weathering and the authenticated 1976 photographs.  
-3. **Statistical Identification:** The forensic reunification of the James Ossuary with the Talpiot cluster creates a genealogical profile—Father (Joseph), Mother (Mary), Brother (Jesus), Brother (Joses/Yoseh), Brother (James)—that matches the New Testament family of Jesus with a posterior probability of **92%** in Kilty and Elliott's Bayesian model, against 47% without it (Kilty and Elliott 2011). The presence of the rare epigraphic form **Yoseh** is therefore the decisive identifier.  
+3. **Statistical Identification:** The forensic reunification of the James Ossuary with the Talpiot cluster creates a genealogical profile—Father (Joseph), Mother (Mary), Brother (Jesus), Brother (Joses/Yoseh), Brother (James)—that matches the New Testament family of Jesus with a posterior probability of **92%** in Kilty and Elliott's Bayesian model (Kilty and Elliott 2011). The presence of the rare epigraphic form **Yoseh** is therefore the decisive identifier.  
 4. **Final Assessment:** The physical and chemical evidence strongly supports the conclusion that the James Ossuary and the Talpiot Tomb represent the burial of the historical family of Jesus of Nazareth.
 
 ## **8\. Detailed Data Appendices**
@@ -279,7 +278,7 @@ This investigation, operating strictly within the bounds of forensic archaeology
 | **Yoseh** | Brother (Mark 6:3) | **One ossuary (Talpiot) among 46 bearing a form of Joseph (Extremely Rare)** | **High (Identifier)** |
 | **Ya'akov (James)** | Brother (Mark 6:3) | \~1.7% of men | Moderate |
 | **Mariam(e) / Mara** | Wife/Disciple? | Mariam: \~23% of women; Mara: 7 of 317 | Counted in the model as a name that matches no one |
-| **Cluster Probability** | **Combined (Kilty and Elliott 2011)** | **With James: 92%; without James: 47% (32% and 3% if the spelling *Yoseh* is given no weight)** | **Strong** |
+| **Cluster Probability** | **Combined (Kilty and Elliott 2011)** | **92%, on four names: Yeshua, Maria, Yoseh, Ya'akov** | **Strong** |
 
 ### **8.2 Table: Lead Isotope Ratios (Ossuary Sediment and Water-Installation Plaster)**
 

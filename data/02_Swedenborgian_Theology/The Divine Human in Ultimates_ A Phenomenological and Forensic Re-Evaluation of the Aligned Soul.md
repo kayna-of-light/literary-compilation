@@ -20,7 +20,7 @@ First-century Galilee was a stratified world of "Honor and Shame." While Jesus m
 
 A critical component of the "Aligned Human" profile is the rejection of biological exceptionalism. The forensic reconstruction of the earliest traditions reveals a Christology that is fierce in its rejection of biological pedigree (*The Jamesian Protograph*). In the primitive "Jamesian" narrative, there is no miraculous conception that exempts him from the human condition.
 
-Crucially, the reconstruction excises the phrase "Is this not Joseph's son?" from the Nazareth pericope (Luke 4:22; *The Jamesian Protograph*). This is not to deny his humanity, but to deny the *authority* of the patriarchal claim. He is not defined by his lineage—neither by a human father nor by a "biological" divine father in the physicalist sense. He stands as a man defined solely by his alignment with the Spirit. This supports a view where the human vessel is filled by the Divine through *choice* and *combat*, rather than being biologically constructed as a "demigod" in the womb.
+Crucially, the reconstruction excises the phrase "Is this not Joseph's son?" from the Nazareth pericope (Luke 4:22; *The Jamesian Protograph*). This is not to deny his humanity, but to deny the *authority* of the patriarchal claim. That he had a human father is not in question: the ossuaries of the family name Jesus and James alike as sons of Joseph (*The Evidence They Will Not Touch*, §5.2). He is not defined by his lineage—neither by a human father nor by a "biological" divine father in the physicalist sense. He stands as a man defined solely by his alignment with the Spirit. This supports a view where the human vessel is filled by the Divine through *choice* and *combat*, rather than being biologically constructed as a "demigod" in the womb.
 
 ### **2.3 The "Bedrock Facts" as Criteria of Temptation**
 
@@ -82,7 +82,7 @@ The struggle of the human soul is most visible in Gethsemane.
 
 ## **V. The Phenomenology of the Being of Light: The Universal Lord and the Cultural Lens**
 
-The thesis under examination distinguishes between the "Being of Light" as a universal reality and "Jesus" as a specific identification. The data supports a view where the Lord clothes Himself in the "vocabulary" of the experiencer.
+The "Being of Light" as a universal reality has to be distinguished from "Jesus" as a specific identification. The data supports a view where the Lord clothes Himself in the "vocabulary" of the experiencer.
 
 ### **5.1 The Being IS the Lord (Universal Reality)**
 
@@ -140,7 +140,8 @@ The "Being of Light" is the Lord. He meets us where we are, wearing the face we 
 
 **Internal Library Documents:**
 
-6. [The Jamesian Protograph: A Forensic Reconstruction of Proto-Luke](../04_Early_Christian_History/The%20Jamesian%20Protograph_%20A%20Forensic%20Reconstruction%20of%20Proto-Luke.md). The *Ebionim* as the community behind the earliest stratum; the excision of "Is this not Joseph's son?" (Luke 4:22) and of the Gethsemane angel and bloody sweat (Luke 22:43–44, §5.3).
-7. [The Divine Bricolage: A Spiritual History of the Word from Influx to Incarnation](../00_Framework/The%20Divine%20Bricolage_%20A%20Spiritual%20History%20of%20the%20Word%20from%20Influx%20to%20Incarnation.md). The "soul from the Father / body from the mother" framing (§6.1) and the bedrock facts read as criteria of temptation (§6.3).
-8. [Epistle — The Divine Marriage and the Expression of the Lord in Ultimates](../00_Framework/Epistle%20%E2%80%94%20The%20Divine%20Marriage%20and%20the%20Expression%20of%20the%20Lord%20in%20Ultimates.md). The self as the obstruction that claims influx as its own.
-9. [The Being of Light: A Statistical Analysis of Near-Death Experience Phenomenology](../01_Consciousness_Studies/The%20Being%20of%20Light_%20A%20Statistical%20Analysis%20of%20Near-Death%20Experience%20Phenomenology.md). The Being of Light as the Divine Human, clothed in the forms of the experiencer's own vocabulary.
+6. [The Evidence They Will Not Touch: Twenty-Six Datapoints, Six Evidence Types, and the Methodological Disgrace of Historical Jesus Scholarship](../04_Early_Christian_History/The%20Evidence%20They%20Will%20Not%20Touch_%20Twenty-Six%20Datapoints%2C%20Six%20Evidence%20Types%2C%20and%20the%20Methodological%20Disgrace%20of%20Historical%20Jesus%20Scholarship.md). The ossuary inscriptions that name Joseph as the father of Jesus and James (§5.2).
+7. [The Jamesian Protograph: A Forensic Reconstruction of Proto-Luke](../04_Early_Christian_History/The%20Jamesian%20Protograph_%20A%20Forensic%20Reconstruction%20of%20Proto-Luke.md). The *Ebionim* as the community behind the earliest stratum; the excision of "Is this not Joseph's son?" (Luke 4:22) and of the Gethsemane angel and bloody sweat (Luke 22:43–44, §5.3).
+8. [The Divine Bricolage: A Spiritual History of the Word from Influx to Incarnation](../00_Framework/The%20Divine%20Bricolage_%20A%20Spiritual%20History%20of%20the%20Word%20from%20Influx%20to%20Incarnation.md). The "soul from the Father / body from the mother" framing (§6.1) and the bedrock facts read as criteria of temptation (§6.3).
+9. [Epistle — The Divine Marriage and the Expression of the Lord in Ultimates](../00_Framework/Epistle%20%E2%80%94%20The%20Divine%20Marriage%20and%20the%20Expression%20of%20the%20Lord%20in%20Ultimates.md). The self as the obstruction that claims influx as its own.
+10. [The Being of Light: A Statistical Analysis of Near-Death Experience Phenomenology](../01_Consciousness_Studies/The%20Being%20of%20Light_%20A%20Statistical%20Analysis%20of%20Near-Death%20Experience%20Phenomenology.md). The Being of Light as the Divine Human, clothed in the forms of the experiencer's own vocabulary.

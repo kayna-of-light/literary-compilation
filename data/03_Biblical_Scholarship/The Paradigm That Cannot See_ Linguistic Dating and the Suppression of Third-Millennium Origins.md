@@ -62,20 +62,17 @@ The river left a paleochannel that satellite images can trace beneath the dunes.
 
 The probability of coincidence—correctly describing the course of a river that had not flowed for 1,500 years—is negligible.
 
-### 2.4 The *Toledot* Colophons
+### 2.4 The *Toledot* and the Written Sources of Genesis
 
 Genesis is structured by a recurring formula: "These are the *toledot* (generations/records) of X" (Gen 2:4, 5:1, 6:9, 10:1, 11:10, 11:27, 25:12, 25:19, 36:1, 36:9, 37:2).
 
-P.J. Wiseman (1936) proposed that these are **colophons**—ownership/authorship tags placed at the *end* of cuneiform tablets, not the beginning. This matches Mesopotamian archival practice: tablets were stored with their edges visible, and the colophon at the bottom identified the contents.
+P.J. Wiseman (1936) concluded from this formula that Genesis is a **compilation of originally separate written documents**. He compared it with the **colophon**, the note at the end of a cuneiform tablet that names its writer or owner. The formula stands at the head of its section, as Numbers 3:1 and Ruth 4:18 show (Harbin 2021, 225), but the conclusion has evidence of its own:
 
-If the *toledot* formulae are colophons, Genesis is a **compilation of originally separate cuneiform documents**, assembled in the order of their colophon attributions.
+- Genesis 5:1 names its source as a written document: "This is the *book* (*sefer*) of the *toledot* of Adam."
+- Hebrew scribes did close records with subscriptions, in the laws of Leviticus (Lev 7:37; 11:46; 27:34) and in the land grants of Joshua (Josh 18:20, 28; 19:8–48).
+- The same construction, town lists closed by a colophon, stands in a treaty from Ebla of about 2300 BCE (Kitchen 2003, 179–182).
 
-This hypothesis:
-- Explains the structural peculiarities of Genesis (repetitions, seams, shifts in divine names)
-- Matches Eblaite archival practice precisely
-- Provides a transmission mechanism for third-millennium traditions reaching the biblical text
-
-The Wiseman Hypothesis has been largely ignored by mainstream scholarship—not refuted, simply not engaged.
+Compilation from written records explains the repetitions and seams of Genesis and provides a transmission mechanism for third-millennium traditions reaching the biblical text. Mainstream scholarship rejected Wiseman's placement of the formula and let the question of the documents fall with it (*The Retreat Pattern* §6.3).
 
 ---
 
@@ -309,18 +306,24 @@ The truth is not determined by consensus. The truth shows itself because it is t
 
 3. El-Baz, Farouk, and Mohammad Al-Sarawi. "Kuwait as an Alluvial Fan of a Paleo-River." *Zeitschrift für Geomorphologie* N.F., Supplementband 103 (1996): 49–59. https://pure.ku.edu.kw/en/publications/kuwait-as-an-alluvial-fan-of-a-paleo-river/.
 
-4. Kuhn, Thomas S. *The Structure of Scientific Revolutions*. Chicago: University of Chicago Press, 1962.
+4. Harbin, Michael A. "The Tôlĕdôt Structure of Genesis." *Creation Research Society Quarterly* 57 (2021): 223–233.
 
-5. Pettinato, Giovanni. *The Archives of Ebla: An Empire Inscribed in Clay*. Garden City, NY: Doubleday, 1981.
+5. Kitchen, Kenneth A. *On the Reliability of the Old Testament*. Grand Rapids: Eerdmans, 2003.
 
-6. Rendsburg, Gary A. "Eblaite and Some Northwest Semitic Lexical Links." In *Eblaitica: Essays on the Ebla Archives and Eblaite Language*, vol. 4, edited by Cyrus H. Gordon and Gary A. Rendsburg. Winona Lake, IN: Eisenbrauns, 2002.
+6. Kuhn, Thomas S. *The Structure of Scientific Revolutions*. Chicago: University of Chicago Press, 1962.
 
-7. Sauer, James A. "The River Runs Dry: Creation Story Preserves Historical Memory." *Biblical Archaeology Review* 22, no. 4 (1996): 52-54, 57, 64.
+7. Pettinato, Giovanni. *The Archives of Ebla: An Empire Inscribed in Clay*. Garden City, NY: Doubleday, 1981.
 
-8. Swedenborg, Emanuel. *Arcana Coelestia*. 12 vols. London: Swedenborg Society, 1749-1756.
+8. Rendsburg, Gary A. "Eblaite and Some Northwest Semitic Lexical Links." In *Eblaitica: Essays on the Ebla Archives and Eblaite Language*, vol. 4, edited by Cyrus H. Gordon and Gary A. Rendsburg. Winona Lake, IN: Eisenbrauns, 2002.
 
-9. Swedenborg, Emanuel. *True Christian Religion*. London: Swedenborg Society, 1771.
+9. Sauer, James A. "The River Runs Dry: Creation Story Preserves Historical Memory." *Biblical Archaeology Review* 22, no. 4 (1996): 52-54, 57, 64.
 
-10. Wiseman, P.J. *New Discoveries in Babylonia about Genesis*. London: Marshall, Morgan & Scott, 1936.
+10. Swedenborg, Emanuel. *Arcana Coelestia*. 12 vols. London: Swedenborg Society, 1749-1756.
 
-11. Young, Ian, Robert Rezetko, and Martin Ehrensvärd. *Linguistic Dating of Biblical Texts*. 2 vols. London: Equinox, 2008.
+11. Swedenborg, Emanuel. *True Christian Religion*. London: Swedenborg Society, 1771.
+
+12. Wiseman, P.J. *New Discoveries in Babylonia about Genesis*. London: Marshall, Morgan & Scott, 1936.
+
+13. Young, Ian, Robert Rezetko, and Martin Ehrensvärd. *Linguistic Dating of Biblical Texts*. 2 vols. London: Equinox, 2008.
+
+14. [The Retreat Pattern: A Meta-Methodological Analysis of Framework Maintenance in Biblical Scholarship](The%20Retreat%20Pattern_%20A%20Meta-Methodological%20Analysis%20of%20Framework%20Maintenance%20in%20Biblical%20Scholarship.md). The reception of the *toledot* hypothesis and of the other findings cited here.

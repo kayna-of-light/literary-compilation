@@ -55,9 +55,11 @@ The strongest single piece of evidence is John 19:26-27:
 
 > When Jesus saw his mother and the disciple whom he loved standing nearby, he said to his mother, "Woman, behold, your son!" Then he said to the disciple, "Behold, your mother!" And from that hour the disciple took her to his own home.
 
-Under Jewish practice, care for a widowed mother passes to her sons. Jesus, as the firstborn, bore primary responsibility. If the BD is a non-family member — a disciple, a friend, an associate — this transfer is inexplicable while Mary's other sons are alive. Mark 6:3 lists them: James, Joses, Simon, Judas. Jesus had *four* brothers.
+Under Jewish practice, care for a widowed mother passes to her sons. Jesus, as the firstborn, bore primary responsibility. If the BD is a non-family member — a disciple, a friend, an associate — this transfer is inexplicable while Mary's other sons are alive. Mark 6:3 names four: James, Joses, Judas and Simon. *The Lost Son* argues that this Judas was the son of Jesus, raised in James's house and counted among the brothers. On that reading three brothers remain, and the difficulty is the same.
 
-If the BD is James — the next eldest son — Jesus is simply doing what any dying firstborn would do: formally acknowledging that responsibility now passes to the next brother. The scene is not theological symbolism. It is a family act.
+The church's most influential opponent of the brothers saw it too. Arguing around 383 that Mary had no other children, Jerome asked why she should be "entrusted to the disciple John … as if upon your own showing, she had not four sons" (*Helv.* 15). He recognized the duty of a son in the scene. He kept the disciple and removed the sons.
+
+If the BD is James — the next eldest son — Jesus is simply doing what any dying firstborn would do: formally acknowledging that responsibility now passes to the next brother. With the mother comes the household, and on the reading of *The Lost Son* (§4.1) that household included a boy: the "Judas of James" of Luke's list (6:16; Acts 1:13), whose father Jesus was and whose guardian James became. The scene is not theological symbolism. It is a family act.
 
 The objection that "his brothers did not believe in him" (John 7:5) refers to an early period of the ministry. James's conversion is one of the most significant events in earliest Christianity. Paul lists James among those who received a resurrection appearance (1 Corinthians 15:7). By the time of the Passion narrative, James's position had changed — or the earlier note reflects the community's awareness of the family's initial hesitation, not a permanent state.
 
@@ -65,9 +67,9 @@ The objection that "his brothers did not believe in him" (John 7:5) refers to an
 
 James the Just — who led the Jerusalem church for thirty years, who is listed first among the "pillars" (Galatians 2:9), who is addressed by Paul, acknowledged by the entire early movement, and whose execution in 62 CE was significant enough that Josephus recorded it — is never named in the Gospel of John.
 
-This is not an accident. The Gospel names many figures: Nathanael, Nicodemus, Thomas, Philip, Lazarus, Mary Magdalene, Mary of Bethany. It identifies the sons of Zebedee. It names Judas "not Iscariot" (14:22). But the most important figure in the early Jerusalem church is absent.
+This is not an accident. The Gospel names many figures: Nathanael, Nicodemus, Thomas, Philip, Lazarus, Mary Magdalene, Mary of Bethany. It identifies the sons of Zebedee. It lets a Judas "not Iscariot" speak at the supper without saying who he is (14:22). But the most important figure in the early Jerusalem church is absent.
 
-(Note on "Martha": The figure of Martha in John 11-12 and Luke 10 likely originates from a conflation of an Aramaic title — *marta* meaning "lady" or "mistress" — with a separate person. The evidence points toward Mariamene/Mary of Bethany bearing this honorific, which was misunderstood by Greek-speaking editors as a distinct individual and elaborated into a character with an independent narrative role. The Lukan Mary-and-Martha episode serves a literary function — contrasting active and contemplative modes — but "Martha" as a historical person is a scribal artifact.)
+(Note on "Martha": The figure of Martha in Luke 10 and John 11-12 likely originates in an Aramaic title, *marta*, "lady" or "mistress," that was taken for the name of a second person (*The Mistress Who Became a Sister*). The evidence points toward Mariamene/Mary of Bethany bearing this honorific, which Greek-speaking editors misunderstood and elaborated into a character with an independent narrative role. The Lukan Mary-and-Martha episode serves a literary function — contrasting active and contemplative modes — but "Martha" as a historical person is a scribal artifact.)
 
 Unless he is present — under a different designation.
 
@@ -134,7 +136,7 @@ A community that understood the difference between spiritual reality and natural
 
 "The disciple whom Jesus loved" is not a code name. It is the only relevant descriptor. It says: this person received from Jesus. That is all you need to know about the vessel. What he received — the signs, the discourses, the Passion — that is the content. The content is what the Gospel transmits.
 
-This is consistent with the community Hegesippus and the Desposyni tradition describe. James did not assert his authority. He prayed in the Temple. He wore linen, not the wool and purple of institutional power. He was called "the Just" — a title describing quality of character, not a title of office. When his grandsons were dragged before Domitian, they showed him their callouses. They were not interested in natural power. The Kingdom they inherited was not the one Rome was worried about.
+This is consistent with the community Hegesippus and the Desposyni tradition describe. James did not assert his authority. He prayed in the Temple. He wore linen, not the wool and purple of institutional power. He was called "the Just" — a title describing quality of character, not a title of office. When the grandsons of Judah were brought before Domitian, they showed him their callouses. They were not interested in natural power. The Kingdom they inherited was not the one Rome was worried about.
 
 ### 3.2 The Natural Mind Reads Everything as Power
 
@@ -260,9 +262,9 @@ The identification of the BD with James has implications that extend beyond Gosp
 ### 7.1 The Family Line After James
 
 - **62 CE**: James executed by order of high priest Ananus son of Ananus. Josephus records that "the most fair-minded" in Jerusalem were outraged (*Antiquities* 20.201).
-- **c. 62-66 CE**: Simeon son of Clopas succeeds James as leader of the Jerusalem church (Eusebius, *HE* 3.11). Clopas is identified by Hegesippus as Joseph's brother — making Simeon a cousin of Jesus. Crucially, a family council was convened to select the successor, and they chose specifically on the basis of **closest blood relation to Jesus** — confirming that the community operated on a hereditary principle rooted in the family, not an apostolic principle rooted in institutional appointment.
+- **c. 62-66 CE**: Simeon son of Clopas succeeds James as leader of the Jerusalem church (Eusebius, *HE* 3.11). Clopas is identified by Hegesippus as Joseph's brother — making Simeon a cousin of Jesus. Crucially, a family council was convened to select the successor, and they chose specifically on the basis of **closest blood relation to Jesus** — confirming that the community operated on a hereditary principle rooted in the family, not an apostolic principle rooted in institutional appointment. That they reached for a cousin is explained by the Talpiot tomb, which holds a *Yose* and a *Yehuda* and went out of use by about 70: the nearer kin were dead (*The Lost Son*, §4.2).
 - **66-70 CE**: First Jewish Revolt. The Jerusalem community reportedly flees to Pella in the Transjordan before the siege (Eusebius, *HE* 3.5.3).
-- **c. 81-96 CE**: Domitian commands "that the descendants of David should be slain" (Eusebius, *HE* 3.19). Jude's grandchildren (Jude was Jesus's brother) are brought before the emperor. They admitted their Davidic lineage but showed their **calloused hands**, proving they were simple farmers. They owned only 39 plethra of land (approximately 9-10 acres), valued at 9,000 denarii, which they worked themselves to pay taxes. They testified that Christ's kingdom was "not a temporal nor an earthly kingdom, but a heavenly and angelic one, which would appear at the end of the world." Domitian, "despising them as of no account," let them go (Eusebius, *HE* 3.19-20). The scene is definitive: these are not political pretenders playing a strategic game. They are exactly what they say they are — farmers who understand that the Kingdom their grandfather announced operates at a different degree than the one Domitian governs.
+- **c. 81-96 CE**: Domitian commands "that the descendants of David should be slain" (Eusebius, *HE* 3.19). The grandsons of Judah, "who is said to have been the Lord's brother according to the flesh" (Hegesippus, in *HE* 3.20.1), are brought before the emperor. If Judah was his son, these men are the great-grandsons of Jesus (*The Lost Son*, §6.2). They admitted their Davidic lineage but showed their **calloused hands**, proving they were simple farmers. They owned only 39 plethra of land (approximately 9-10 acres), valued at 9,000 denarii, which they worked themselves to pay taxes. They testified that Christ's kingdom was "not a temporal nor an earthly kingdom, but a heavenly and angelic one, which would appear at the end of the world." Domitian, "despising them as of no account," let them go (Eusebius, *HE* 3.19-20). The scene is definitive: these are not political pretenders playing a strategic game. They are exactly what they say they are — farmers who understand that the Kingdom their family announced operates at a different degree than the one Domitian governs.
 - **c. 107 CE**: Simeon son of Clopas martyred under Trajan, at age 120 according to tradition (Eusebius, *HE* 3.32).
 - **318 CE (unattested)**: A modern story, first told by Malachi Martin (*The Decline and Fall of the Roman Church*, 1981) with no ancient source, has a delegation of Desposyni appear before Pope Sylvester I demanding the appointment of bishops from the family line and financial support from church revenues, and Sylvester refuse. It is not part of the historical record, from which the family has already disappeared after the third century.
 
@@ -309,7 +311,11 @@ The emphasis is the opposite of Luke's: not seeing-and-touching to verify, but b
 
 ### 8.5 What This Means for Talpiot
 
-If the BD is James — the family member who would have overseen Jesus's burial according to Jewish practice — then the empty tomb narrative is not a physical claim about what happened to the corpse. James knew where the body was buried. The family buried him. The empty tomb is the **correspondential expression of glorification**: the tomb (the natural body as container) is empty (the merely human has been completely put off). The linen remains (the evidence of the process). What emerged is not what went in.
+If the BD is James — the family member who would have overseen Jesus's burial according to Jewish practice — then the empty tomb narrative is not a physical claim about what happened to the corpse. James knew where the body was buried. The family buried him.
+
+The archaeology agrees. The tomb at East Talpiot held an ossuary inscribed "Jesus, son of Joseph." The sediment inside the ossuary of "James, son of Joseph, brother of Jesus" places it in the same tomb (Shimron et al. 2020), and with James among the names the probability that this is the family's tomb is 92% (Kilty and Elliott 2011; *The Evidence They Will Not Touch*, §5.2). The first burial was made in haste, in a garden tomb "close at hand," because of the day of Preparation (John 19:41–42). Jewish custom gathered the bones into an ossuary about a year later. The disciple who found the first tomb empty was, on this reading, the brother who cared for the second, and his own bones were laid in it.
+
+The empty tomb is the **correspondential expression of glorification**: the tomb (the natural body as container) is empty (the merely human has been completely put off). The linen remains (the evidence of the process). What emerged is not what went in.
 
 John's resurrection account and a family tomb are not contradictory. They operate at different degrees. The physical burial is the natural plane. The empty tomb narrative is the spiritual plane expressed in correspondential form — composed by someone who knew both realities and did not confuse them.
 
@@ -380,15 +386,27 @@ The one whom Jesus loved did not need to name himself. The testimony names him.
 
 13\. Witherington, Ben III. "The Lazarus Hypothesis" — argument for Lazarus as the Beloved Disciple. See *What Have They Done with Jesus? Beyond Strange Theories and Bad History*. HarperOne, 2006.
 
+14\. Jerome. *Against Helvidius: The Perpetual Virginity of Blessed Mary*. Translated by W. H. Fremantle. Nicene and Post-Nicene Fathers, 2nd ser., vol. 6. New York: Christian Literature, 1893. Cited as *Helv.*
+
+15\. Kilty, Kevin, and Mark Elliott. "The James Ossuary in Talpiot." *Bible and Interpretation*, May 2011. https://bibleinterp.arizona.edu/articles/kilell358029.
+
+16\. Shimron, Aryeh E., Moshe Shirav, Kevin T. Kilty, Ludwik Halicz, Rolf B. Pedersen, and Harald Furnes. "The Geochemistry of Intrusive Sediment Sampled from the 1st Century CE Inscribed Ossuaries of James and the Talpiot Tomb, Jerusalem." *Archaeological Discovery* 8, no. 1 (2020): 92–115. https://doi.org/10.4236/ad.2020.81006.
+
+17\. [The Evidence They Will Not Touch](The%20Evidence%20They%20Will%20Not%20Touch_%20Twenty-Six%20Datapoints%2C%20Six%20Evidence%20Types%2C%20and%20the%20Methodological%20Disgrace%20of%20Historical%20Jesus%20Scholarship.md). The evidence that identifies the Talpiot tomb.
+
+18\. [The Lost Son](The%20Lost%20Son_%20Yehuda%20bar%20Yeshua%20and%20the%20Evidence%20for%20a%20Jesuine%20Lineage.md). Judah, the son raised in James's house.
+
+19\. [The Mistress Who Became a Sister](The%20Mistress%20Who%20Became%20a%20Sister_%20A%20Forensic%20Deconstruction%20of%20the%20Martha-Mary%20Pericope%20and%20the%20Recovery%20of%20Mariamene%20Marta.md). *Marta* as a title taken for a second woman.
+
 **Primary texts cited:**
 
 - *Genesis* 2:7 LXX (ἐνεφύσησεν — the verb of divine inbreathing, reused in John 20:22)
 - *Numbers* 6 (Nazirite vow)
 - *Ezekiel* 44:17 (priestly linen regulation)
 - *Gospel of Mark* — 3:17, 3:21, 3:31-35, 6:1-6, 6:3
-- *Gospel of Luke* — 9:54, 24:39-43
-- *Gospel of John* — 7:5, 9:22, 11:3-36, 12:42, 13:23-25, 14:22, 16:2, 18:15-16, 19:26-27, 20:2-29, 21:2-24
-- *Acts of the Apostles* — 4:13
+- *Gospel of Luke* — 6:16, 9:54, 24:39-43
+- *Gospel of John* — 7:5, 9:22, 11:3-36, 12:42, 13:23-25, 14:22, 16:2, 18:15-16, 19:26-27, 19:41-42, 20:2-29, 21:2-24
+- *Acts of the Apostles* — 1:13, 4:13
 - *1 Corinthians* — 15:7
 - *Galatians* — 2:9, 2:12
 - *1 John* — 2:19, 4:2

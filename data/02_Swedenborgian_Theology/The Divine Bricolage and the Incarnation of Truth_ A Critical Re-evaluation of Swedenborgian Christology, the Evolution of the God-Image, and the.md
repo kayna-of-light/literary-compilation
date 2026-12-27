@@ -23,7 +23,7 @@ The analysis indicates that Swedenborg functioned under the "methodological natu
 
 ### **1.2 The Misunderstanding of the "Physical State" of the Lord**
 
-This inquiry argues that Swedenborg "misunderstood the importance of the physical state of the Lord himself." The research supports this by highlighting Swedenborg’s struggle to reconcile the infinite Divine with the finite human within the constraints of his dualistic worldview.
+Swedenborg misunderstood the importance of the physical state of the Lord himself. He struggled to reconcile the infinite Divine with the finite human within the constraints of his dualistic worldview.
 
 Swedenborg posited that Jesus possessed a "maternal human" (from Mary) which was finite, material, and laden with hereditary evil, and a "paternal soul" (from Jehovah) which was Divine Life Itself.7 The process of **Glorification** was defined as the progressive "putting off" of the maternal human and the "putting on" of the Divine Human.14
 
@@ -43,7 +43,7 @@ If Swedenborg’s view was the "Science of Correspondences" (a static, vertical 
 
 ### **2.1 The Mechanism: Editorial Process as Divine Creation**
 
-The thesis under examination argues that "not one bit of what Swedenborg deemed 'The Word' is not formed through this editorial process called Divine Bricolage." The research strongly supports this interpretation of scripture as a multi-layered, evolved artifact rather than a dictated monolith.2
+No part of what Swedenborg held to be the Word came about without this editorial process. Scripture is a multi-layered, evolved artifact rather than a dictated monolith.2
 
 * **Mythic Bricolage (Genesis 1-11):** The "Consciousness-Driven Evolution (CDE) Model" demonstrates how Hebrew scribes acted as *bricoleurs*. They did not receive the Creation story in a vacuum. They took existing Mesopotamian myths (like the *Enuma Elish* and the *Epic of Gilgamesh*)—the "materials at hand"—and stripped them of their polytheistic violence.2  
   * *Trajectory B (Babylon):* Evolution toward power/violence (Tiamat the monster, war of gods, humanity as slaves).  
@@ -53,9 +53,9 @@ The thesis under examination argues that "not one bit of what Swedenborg deemed 
 
 ### **2.2 The "Jesus Profile" as the Ultimate Artifact**
 
-The thesis under examination posits that the "actual Jesus... was just the initial beginning of a profile formed by divine Bricolage." This is a crucial distinction that resolves the tension between history and faith. The "Jesus we know today"—the theological figure of perfect Love—is the result of the Divine guiding the *editorial evolution* of the historical figure.2
+The actual Jesus was the beginning of a profile that Divine Bricolage went on to form. This is a crucial distinction that resolves the tension between history and faith. The "Jesus we know today"—the theological figure of perfect Love—is the result of the Divine guiding the *editorial evolution* of the historical figure.2
 
-* **The Biological Vessel (The Historical Jesus):** Secular scholarship (e.g., E.P. Sanders) reconstructs a "bedrock" historical Jesus: a Galilean apocalyptic prophet, baptized by John, who debated the Law, created a disturbance in the Temple, and was crucified for sedition.11 This figure is the "raw material" of the bricolage—the "grit and dust" of first-century Palestine.  
+* **The Biological Vessel (The Historical Jesus):** Secular scholarship (e.g., E.P. Sanders) reconstructs a "bedrock" historical Jesus: a Galilean apocalyptic prophet, baptized by John, who debated the Law, created a disturbance in the Temple, and was crucified for sedition.11 Archaeology adds his family. The ossuaries traced to the tomb at East Talpiot name a father Joseph, a brother James and a son Judah (*The Evidence They Will Not Touch*, §5.2; *The Lost Son*). This figure is the "raw material" of the bricolage—the "grit and dust" of first-century Palestine.  
 * **The Editorial Process (The Evangelists):** The Evangelists were not mere stenographers. They took over material from circles that knew how to speak in correspondence, and they engaged in a creative reshaping of it to prioritize the theological message over the historiographical data.11 Matthew, Mark and Luke give no sign of knowing that language themselves; John's narrator, who explains some of his images (2:21; 7:39), is a partial exception. Which passages still carry an internal sense has to be shown case by case (*The Correspondential Architecture of the Four Gospels* §§2, 8).
 
 #### **Case Study: The "Lukan Dissonance" and the Physical Resurrection**
@@ -63,8 +63,8 @@ The thesis under examination posits that the "actual Jesus... was just the initi
 Research into the textual strata of the Gospel of Luke reveals a stark example of this bricolage in action, specifically regarding the resurrection body—the very locus of Swedenborg’s "Divine Natural".5
 
 * **Proto-Luke (The Pneumatic Layer):** The earliest recoverable strata of the Lukan narrative describe a "pneumatic" or spiritual resurrection. The witnesses perceive a "spirit" (*pneuma*), and the narrative focuses on the intellectual enlightenment of the disciples' minds (*noun*) rather than the touching of a corpse.  
-* **The Canonical Edits (The Physicalist Layer):** Later "theological messaging" layers added physicalist details to combat the heresy of Docetism (which claimed Jesus was a phantom). Verses were added depicting Jesus eating broiled fish and asserting, "a spirit does not have flesh and bones as you see I have" (Luke 24:39).5  
-* **The Divergence:** As the thesis under examination argues, this is a divergence from the strict historical or pneumatic reality to prioritize a theological message. The "falsity" of the literal detail (eating fish, physical levitation) became the necessary vessel for the "truth" of the spiritual reality (that the Lord had fully conquered and sanctified the natural degree). Swedenborg accepted these physical details as literal "correspondences" of the Divine Natural 11, but the Bricolage model reveals them as *editorial artifacts* constructed to defend the reality of the Incarnation against Gnostic dissolution. The hand that added them was arguing a doctrine (*The Carriers of Living Water* §6.2).
+* **The Canonical Edits (The Physicalist Layer):** Later "theological messaging" layers added physicalist details to combat the heresy of Docetism (which claimed Jesus was a phantom). The invitation "touch me and see" and the word "flesh" were added to Luke 24:39: the older text, as Marcion had it, read only "a spirit does not have bones as you see me having" (Tertullian, *Marc.* 4.43.6; Epiphanius, *Pan.* 42.11.6, sch. 78). The eating of the broiled fish (24:42–43) is cited by neither witness to that text.  
+* **The Divergence:** This is a divergence from the strict historical and pneumatic reality to prioritize a theological message. The family knew where the bones were. An ossuary inscribed "Jesus, son of Joseph" lay in the tomb traced to them, and James, who led them, proclaimed his brother raised without any such proof (*The Forensic Stratigraphy of the Resurrection*, §5.1). The "falsity" of the literal detail (eating fish, physical levitation) became the necessary vessel for the "truth" of the spiritual reality (that the Lord had fully conquered and sanctified the natural degree). Swedenborg accepted these physical details as literal "correspondences" of the Divine Natural 11, but the Bricolage model reveals them as *editorial artifacts* constructed to defend the reality of the Incarnation against Gnostic dissolution. The hand that added them was arguing a doctrine (*The Carriers of Living Water* §6.2).
 
 ### **2.3 The Evolution of the God-Image: From Bull to Man**
 
@@ -76,14 +76,14 @@ The process of refining the "profile" of the Divine is exemplified in the **Anim
 
 ## **Part III: The Actual Jesus and the Empirical Verification of the "Being of Light"**
 
-The thesis under examination argues that the "actual living Lord as to Divine Truth... is only fully expressed in Jesus." If the "Jesus of History" is the vessel, and the "Jesus of Theology" is the editorial construct, where is the *living* reality? The report locates this in the **Phenomenology of the Being of Light** observed in modern consciousness research.6
+If the "Jesus of History" is the vessel, and the "Jesus of Theology" is the editorial construct, where is the *living* reality, the Lord as to Divine Truth? It is met in the **Phenomenology of the Being of Light** observed in modern consciousness research.6
 
 ### **3.1 Empirical Verification of the "Profile"**
 
 Modern Near-Death Experience (NDE) research provides a unique "check" on the Bricolage theory. If the Bricolage was successful—if the editorial process effectively created a vessel that corresponds to Divine Truth—then modern encounters with the Divine should match the *result* of that process, not necessarily the raw historical inputs.21
 
 * **The Personality Match:** Research indicates that "thousands" of experiencers encounter a "Being of Light" characterized by "unconditional, absolute love" (Irene A., NDERF 2912).6 This Being is explicitly described as "non-judgmental," possessing a sense of humor, and radiating total acceptance.22  
-* **The Identity Match:** Statistical analysis of NDE data (n=1,881 Being of Light encounters) reveals that **18.9% explicitly identify the Being of Light as Jesus**, while **51.9% are coded first as an "Unknown Presence"** (50.6% name no figure at all) that transcends categorical identification.^[CORRECTED 2025-12-29: Original claim of "~60% identify as Jesus" was erroneous. The 50.6% figure represents encounters in which the experiencer names no figure; "unknown presence" is the coder's label for these, not the experiencer's own word, and its boundary with "other" beings is the least reproducible code in the dataset (inter-coder κ = 0.44). Religious background shapes the name only weakly (Cramér's V = 0.11). See *The Being of Light: A Statistical Analysis of Near-Death Experience Phenomenology* and *Reliability of Near-Death Experience Narrative Coding* in this library.] This identification is often described as an "innate knowing" or "personality match" rather than a visual deduction based on iconography.21 The fact that most experiencers encounter a presence that *exceeds their conceptual categories* is actually stronger evidence for objective reality than if all simply applied cultural labels.
+* **The Identity Match:** Statistical analysis of NDE data (n=1,881 Being of Light encounters) reveals that **18.9% explicitly identify the Being of Light as Jesus**, while **50.6% name no figure at all**. Religious background shapes the name only weakly (Cramér's V = 0.11; *The Being of Light: A Statistical Analysis of Near-Death Experience Phenomenology*). This identification is often described as an "innate knowing" or "personality match" rather than a visual deduction based on iconography.21 The fact that most experiencers encounter a presence that *exceeds their conceptual categories* is actually stronger evidence for objective reality than if all simply applied cultural labels.
 * **Validation of the Theological Profile:** This suggests that the "editorial process" worked. The "Jesus we know today"—the figure of absolute Love constructed through the Gospels and refined by the "Divine Bricolage"—*is* the perfect correspondence to the actual spiritual entity encountered in the afterlife. The "Bricolage" successfully built a bridge between the human mind and the Divine Influx. The "Historical Jesus" (the apocalyptic prophet) has been fully assumed into the "Theological Jesus" (the Universal Lover), and it is this latter figure that the soul recognizes as Truth. Crucially, even those who cannot name the Being still recognize the *personality profile*—unconditional love, non-judgment—that matches the Gospel portrait.
 
 ### **3.2 The Lord in Ultimates: A Phenomenological View**
@@ -94,7 +94,7 @@ The "Bedrock Facts" of Jesus's life (Baptism, Crucifixion) are re-interpreted he
 
 ## **Part IV: Universal Influx – The Prophets, The Sons of God, and Theosis**
 
-The final pillar of the question under examination challenges the exclusivity of the Incarnation, arguing that "the Lord is fully able to express Himself in anyone He deems to," citing the prophets as "sons of god." This challenges Swedenborg's rigid distinction between the Lord and other human beings.
+The Lord is able to express Himself in anyone, and the prophets were called "sons of God" for that reason. This challenges Swedenborg's rigid distinction between the Lord and other human beings, and with it the exclusivity of the Incarnation.
 
 ### **4.1 Deconstructing Swedenborg’s Distinction: Mediate vs. Immediate**
 
@@ -105,12 +105,12 @@ Swedenborg traditionally distinguishes between the prophets and Jesus on the bas
 
 ### **4.2 The Challenge: Universal Capacity for Theosis**
 
-The thesis under examination argues this distinction is artificial: "To assume that the Lord cannot fully express Himself through a human soul is to assume something that doesn't match the reality shown by the Lord Himself."
+The distinction is artificial. To assume that the Lord cannot fully express Himself through a human soul is to assume something the Lord Himself has shown to be otherwise.
 
-The "Divine Bricolage" framework supports the intuition under examination through the concept of **Theosis** (Divine Union) and the restoration of the "Golden Age" cognitive state.4
+The "Divine Bricolage" framework accounts for this through the concept of **Theosis** (Divine Union) and the restoration of the "Golden Age" cognitive state.4
 
 * **Restoration of the Golden Age:** The purpose of the Incarnation was not to create a unique anomaly (Jesus) but to *restore* the state of the "Most Ancient Church," where humanity had "internal respiration" and direct contact with the Divine.2 If the "First Adam" (humanity before the Fall) had direct access to God, then the "Second Adam" (Jesus) restores that capacity to *all* humanity.  
-* **The "Path of Affirmation":** The "Being of Light" in NDEs validates that *all* souls are invited into this direct connection. The Lord expresses Himself in "anyone He deems to" in the sense that any human who undergoes "regeneration" (the removal of the self) becomes a "son of God".4  
+* **The "Path of Affirmation":** The "Being of Light" in NDEs validates that *all* souls are invited into this direct connection. The Lord expresses Himself in anyone in the sense that any human who undergoes "regeneration" (the removal of the self) becomes a "son of God".4  
 * **Prophets as Precursors:** The prophets were "sons of God" because they were the active sites of Divine Bricolage in their time—the "hotspots" where the Divine was welding a connection to humanity using the "materials at hand" (their language, culture, and history).29 They were not passive dictation machines. They knew the language they spoke in: Jeremiah works stanzas of an older Word into his own oracles, and Ezekiel is told to "put forth a riddle, and speak a parable" (Ezek 17:2) to hearers who miss the sense (*Those Who Spoke in Parables* §§5–6). They were active participants in the "wrestling match" with the Divine (e.g., Jacob, Jeremiah).
 
 ### **4.3 Synthesis: The Archetype and the Instances**
@@ -123,10 +123,10 @@ The synthesis of these views leads to a nuanced conclusion. Jesus remains unique
 
 ## **Part V: Conclusion – The Resurrection of True Life**
 
-The synthesis of these findings vindicates the critique of Swedenborg and the proposal of Divine Bricolage.
+Four conclusions follow.
 
-1. **Critique Upheld:** Swedenborg was indeed "led by certain assumptions relating the physical".1 His Enlightenment mechanism caused him to view the physical body too rigidly as a "dead container" or "machine," missing the dynamic, constructive role of biological and historical "debris" in the Incarnation. He saw the physical as a *limit* to be overcome, whereas the Bricolage model sees it as the *medium* of revelation.  
-2. **Bricolage Verified:** The "actual Jesus" is best understood as the result of **Divine Bricolage**. The Divine took the "raw material" of a first-century Jewish prophet (the biological profile) and, through those who remembered Him in parables and those who took their material over, shaped the "Jesus of Faith" (the theological profile). This profile is not a "historical lie" but a **"Spiritual Super-Truth"**—a vessel perfectly shaped to hold the Divine Love.2 The divergence from strict history (e.g., the "Lukan Dissonance") was necessary to prioritize the theological reality of the Divine Human.  
+1. **Swedenborg and the Physical:** Swedenborg was led by certain assumptions about the physical.1 His Enlightenment mechanism caused him to view the physical body too rigidly as a "dead container" or "machine," missing the dynamic, constructive role of biological and historical "debris" in the Incarnation. He saw the physical as a *limit* to be overcome, whereas the Bricolage model sees it as the *medium* of revelation.  
+2. **The Profile:** The "actual Jesus" is best understood as the result of **Divine Bricolage**. The Divine took the "raw material" of a first-century Jewish prophet (the biological profile) and, through those who remembered Him in parables and those who took their material over, shaped the "Jesus of Faith" (the theological profile). This profile is not a "historical lie" but a **"Spiritual Super-Truth"**—a vessel perfectly shaped to hold the Divine Love.2 The divergence from strict history (e.g., the "Lukan Dissonance") was necessary to prioritize the theological reality of the Divine Human.  
 3. **Universal Influx:** The Lord has "always lived" as the Divine Truth. The prophets were the imperfect, preliminary vessels of this Truth ("sons of God" by adoption/bricolage). Jesus was the *perfect, final vessel* ("Son of God" by nature/incarnation) who broke the barrier between the Divine and the Human.  
 4. **The Result:** Because of this Bricolage, the "Lord in Ultimates" is now accessible to all. He is not locked in a history book or a Swedenborgian diagram; He is the "Being of Light" encountered in the NDE, the "Inner Light" of the Quaker, and the "Divine Human" who expresses Himself in every act of love performed by a human soul.
 
@@ -134,7 +134,7 @@ The "Word" is not a static text, and the "Lord" is not a static figure. Both are
 
 ### **Statistical Summary of Key Arguments**
 
-| Concept | Swedenborgian View | Divine Bricolage View (User) | Research Verdict |
+| Concept | Swedenborgian View | Divine Bricolage View | Assessment |
 | :---- | :---- | :---- | :---- |
 | **Physical Body** | Dead container; impediment to be "put off." | Active debris; raw material to be "integrated." | **Bricolage** aligns better with Incarnational reality and modern phenomenology. |
 | **Scripture** | Dictated through writers who did not understand it; "Internal Sense" is key. | Composed in part by people who knew the correspondences, then taken over and reshaped by others; "Process" is key. | **Both hold in part:** the internal sense is real, and it lies in particular passages, not in every part of every book. |
@@ -142,7 +142,7 @@ The "Word" is not a static text, and the "Lord" is not a static figure. Both are
 | **Historical Jesus** | Mere vessel for the Divine Soul. | The "Initial Profile" evolved by Providence. | **Bricolage** explains the divergence of History vs. Theology without denying either. |
 | **Verification** | Coherence of the System (Rationality). | Phenomenology of NDEs (Experience). | **NDE Data** empirically supports the "Theological Jesus" (Being of Light) over the "Historical Jesus." |
 
-This report confirms that the "Jesus we know today" is indeed a perfect correspondence to Divine Truth, precisely *because* of—not in spite of—the Divine Bricolage that forged Him from the clay of human history. The "Actual Jesus" is not the man who died on a cross in 33 AD; He is the **Living Reality** who used that cross, that history, and that biology to construct a bridge back to the Father—a bridge we walk every time we choose Love over Self.
+The "Jesus we know today" is a perfect correspondence to Divine Truth, precisely *because* of—not in spite of—the Divine Bricolage that forged Him from the clay of human history. The "Actual Jesus" is not the man who died on a cross in 33 AD; He is the **Living Reality** who used that cross, that history, and that biology to construct a bridge back to the Father—a bridge we walk every time we choose Love over Self.
 
 ## **Appendix: Data Tables and Structural Analysis**
 
@@ -175,7 +175,7 @@ Source:.6
 | Feature | Swedenborgian Theory | NDE Empirical Data | Implication for the Thesis |
 | :---- | :---- | :---- | :---- |
 | **The Light** | "Spiritual Sun" (Love/Wisdom). | "Being of Light" (Personal Entity). | Matches the "Actual Jesus" of Love. |
-| **Identity** | The Lord (Divine Human). | Identified as Jesus by \~60% (West). | Validates the "Jesus Profile" as the correct vessel. |
+| **Identity** | The Lord (Divine Human). | Named as Jesus by 18.9%; no figure named by 50.6%. | The character is recognized where no name is given. |
 | **Judgment** | Self-imposed by ruling love. | "Life Review" (Non-judgmental). | Confirms the "Love" aspect over the "Judge" aspect. |
 | **Access** | Requires regeneration/faith. | Available to atheists/non-Christians. | Supports "Universal Influx" and "Sons of God" potential. |
 
@@ -213,4 +213,9 @@ Source:.6
 31. Irene A. "Irene A NDE 2912." Near Death Experience Research Foundation. https://www.nderf.org/Experiences/1irene_a_nde.html.  
 32. [The Correspondential Architecture of the Four Gospels: A Compositional Analysis Through the Lens of Ontological Correspondence](../03_Biblical_Scholarship/The%20Correspondential%20Architecture%20of%20the%20Four%20Gospels_%20A%20Compositional%20Analysis%20Through%20the%20Lens%20of%20Ontological%20Correspondence.md). The library's own passage-by-passage reading of the four Gospels: which material carries a sense, and which is an editorial frame.  
 33. [Those Who Spoke in Parables: The Books of Kings, the Circle That Wrote Them, and the State They Saw](../03_Biblical_Scholarship/Those%20Who%20Spoke%20in%20Parables_%20The%20Books%20of%20Kings,%20the%20Circle%20That%20Wrote%20Them,%20and%20the%20State%20They%20Saw.md). Identifies the circle that composed Kings, sets aside the claim that the Word's writers did not know its interior (§5.4), and shows what a rewriting without the key lost (§9).  
-34. [The Carriers of Living Water: A Forensic Reconstruction of the Jesus Movement from the Jamesian Community to the Three Surviving Witnesses](../00_Master_Theses/The%20Carriers%20of%20Living%20Water_%20A%20Forensic%20Reconstruction%20of%20the%20Jesus%20Movement%20from%20the%20Jamesian%20Community%20to%20the%20Three%20Surviving%20Witnesses.md). The movement around Jesus and James, and the additions made to its text in canonical Luke (§§3.5, 6.2).
+34. [The Carriers of Living Water: A Forensic Reconstruction of the Jesus Movement from the Jamesian Community to the Three Surviving Witnesses](../00_Master_Theses/The%20Carriers%20of%20Living%20Water_%20A%20Forensic%20Reconstruction%20of%20the%20Jesus%20Movement%20from%20the%20Jamesian%20Community%20to%20the%20Three%20Surviving%20Witnesses.md). The movement around Jesus and James, and the additions made to its text in canonical Luke (§§3.5, 6.2).  
+35. Tertullian. *Adversus Marcionem*. Edited and translated by Ernest Evans. 2 vols. Oxford: Clarendon Press, 1972.  
+36. Epiphanius. *Ancoratus und Panarion*. Vol. 2, *Panarion haer. 34–64*. Edited by Karl Holl. GCS 31. Leipzig: Hinrichs, 1922.  
+37. [The Evidence They Will Not Touch](../04_Early_Christian_History/The%20Evidence%20They%20Will%20Not%20Touch_%20Twenty-Six%20Datapoints%2C%20Six%20Evidence%20Types%2C%20and%20the%20Methodological%20Disgrace%20of%20Historical%20Jesus%20Scholarship.md)  
+38. [The Forensic Stratigraphy of the Resurrection](../04_Early_Christian_History/The%20Forensic%20Stratigraphy%20of%20the%20Resurrection_%20A%20Critical%20Reconstruction%20of%20the%20Tomb%20Narrative%20in%20Proto-Luke%20and%20the%20Marcionite%20Witness.md)  
+39. [The Lost Son](../04_Early_Christian_History/The%20Lost%20Son_%20Yehuda%20bar%20Yeshua%20and%20the%20Evidence%20for%20a%20Jesuine%20Lineage.md)

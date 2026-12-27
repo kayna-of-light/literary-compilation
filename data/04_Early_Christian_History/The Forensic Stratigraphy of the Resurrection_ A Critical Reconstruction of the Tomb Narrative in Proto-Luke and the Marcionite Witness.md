@@ -146,15 +146,15 @@ In Proto-Luke, the women go to the tomb, find the body missing, are rebuked by a
 
 **5\. Theological Bias and the "Jamesian" Substrate**
 
-This inquiry specifically asks to "watch out for theological bias." The history of this text is a history of theological manipulation. By peeling back the layers, we reveal a struggle between two competing christologies: the **Spiritual Resurrection** (Jamesian/Marcionite) and the **Physical Resuscitation** (Orthodox/Anti-Docetic).
+The history of this text is a history of theological manipulation. By peeling back the layers, we reveal a struggle between two competing christologies: the **Spiritual Resurrection** (Jamesian/Marcionite) and the **Physical Resuscitation** (Orthodox/Anti-Docetic).
 
 ### **5.1 The "Jamesian" Connection: Spiritual Exaltation**
 
-The document \[1\] posits that Proto-Luke was a "Jamesian Protograph," originating from the Jerusalem church of James the Just. How does the empty tomb fit this?
+Proto-Luke was a "Jamesian Protograph," originating from the Jerusalem church of James the Just (*The Jamesian Protograph*). How does the empty tomb fit this?
 
-* **The Problem:** The Jamesian community (Ebionites) and Paul (1 Cor 15\) emphasized a **Spiritual Resurrection** (*soma pneumatikon*). Paul never mentions an empty tomb. The finding of the Talpiot ossuaries (inscribed "Jesus son of Joseph") suggests the earliest family members knew where the bones were and did not view this as contradictory to his exaltation to God's right hand.25  
+* **The Problem:** The Jamesian community (Ebionites) and Paul (1 Cor 15\) emphasized a **Spiritual Resurrection** (*soma pneumatikon*). Paul never mentions an empty tomb. The family knew where the bones were. An ossuary inscribed "Jesus, son of Joseph" lay in the tomb at East Talpiot, and the sediment in the ossuary of "James, son of Joseph, brother of Jesus" places it in the same tomb (Shimron et al. 2020); with these names together, the probability that this is the tomb of Jesus's family is 92% (Kilty and Elliott 2011). James led a community that proclaimed Jesus raised, and was buried beside him. He saw no contradiction between the bones and the exaltation to God's right hand (*The Evidence They Will Not Touch*, §5.2).  
 * **Proto-Luke’s Solution:** The Proto-Lukan narrative (as reconstructed above) is compatible with this view. The women find the *tomb* open and the *body* gone, but the angels ask, *"Why do you seek the living among the dead?"* This can be read not as "He has reanimated," but as "He is not in the realm of the dead; he is Exalted."  
-* **Ambiguity:** By announcing "He has been raised" without "He is not here" (v. 6a), Proto-Luke leaves the mechanics of the disappearance ambiguous. It functions like the translation of Elijah (2 Kings 2\) or the Assumption of Moses—a removal of the body to signal exaltation, not necessarily a resuscitation of flesh to walk around on earth.
+* **Ambiguity:** By announcing "He has been raised" without "He is not here" (v. 6a), Proto-Luke leaves the mechanics of the disappearance ambiguous. A reader who knew the translation of Elijah (2 Kings 2\) could hear exaltation in it, without a resuscitation of flesh to walk around on earth. A family that followed Jewish custom had a plain account of the open tomb as well. The first burial was made in haste before the Sabbath, in a tomb that was "close at hand" (John 19:42); the lasting burial, with the bones gathered into an ossuary, came about a year later in the tomb of the family.
 
 ### **5.2 The "Orthodox" Interpolations: Creating Physical Proof**
 
@@ -195,14 +195,14 @@ The unique elements of Luke 24:1–12 (two men, "bowed faces," "remember Galilee
 
 **7\. Conclusions**
 
-Based on an honest and rigorous scientific analysis of the textual, patristic, and source-critical evidence, we can conclude:
+The textual, patristic, and source-critical evidence leads to four conclusions:
 
 1. **High Probability of Presence:** The empty tomb narrative (Luke 24:1–11) was **present** in Proto-Luke (and Marcion’s *Evangelion*). It was not a later addition. The narrative structure of the Gospel requires the tomb to set up the confusion that is resolved on the road to Emmaus.  
 2. **Textual Nature:** The Proto-Lukan tomb narrative was **shorter** and **theologically different** from the canonical version.  
    * It **lacked Luke 24:12** (Peter’s visit).  
    * It **lacked** the title "Lord Jesus" (v. 3).  
    * It **lacked** "He is not here, but" (v. 6a): the announcement was the single word "He has been raised," followed by the call to remember all that Jesus had said (Epiphanius, sch. 76).  
-3. **Theological Function:** In Proto-Luke, the empty tomb was a sign of **absence**, not presence. It produced confusion ("perplexity"), not faith. Faith in Proto-Luke is generated solely by the **revelation of the Word** (opening the Scriptures) and the **Eucharist** (breaking of bread) in the Emmaus story, not by forensic evidence of a corpse's location.  
+3. **Theological Function:** In Proto-Luke, the empty tomb was a sign of **absence**, not presence. It produced confusion ("perplexity"), not faith. Faith in Proto-Luke is generated solely by the **revelation of the Word** (opening the Scriptures) and the **Eucharist** (breaking of bread) in the Emmaus story, not by forensic evidence of a corpse's location. That is what one would expect of a gospel from James's community, which knew the location and had no reason to make an argument of it.  
 4. **Historical Reconstruction:** The canonical Gospel of Luke represents a later, "orthodox" redaction of this Proto-Lukan material. The redactor added Peter’s verification (v. 12\), the empty place ("He is not here") and the touching and the flesh (v. 39) to counter the very interpretation Marcion held—that the resurrection was the liberation of the Spirit from the flesh.
 
 **Final Verdict:** The empty tomb was in Proto-Luke, but it was a "spiritual" empty tomb—a mystery of absence—that was later concretized into a "physical" empty tomb—a proof of resuscitation—by the emerging orthodox church.
@@ -238,4 +238,7 @@ Based on an honest and rigorous scientific analysis of the textual, patristic, a
 27. THE GOSPEL (PROTO-LUKE): CHAPTER 22 (includes tomb), [https://drive.google.com/open?id=1L2lTw7dh\_GXml5QyKnyKmmFXcw9R1fa14F4eXJTJVnU](https://drive.google.com/open?id=1L2lTw7dh_GXml5QyKnyKmmFXcw9R1fa14F4eXJTJVnU)  
 28. Marcion and the gospel of Luke. \- Page 3 \- Biblical Criticism & History Forum, accessed on December 24, 2025, [https://earlywritings.com/forum/viewtopic.php?t=1742\&start=20](https://earlywritings.com/forum/viewtopic.php?t=1742&start=20)  
 29. Epiphanius. *Ancoratus und Panarion*. Vol. 2, *Panarion haer. 34–64*. Edited by Karl Holl. GCS 31. Leipzig: Hinrichs, 1922.  
-30. Tertullian. *Adversus Marcionem*. Edited and translated by Ernest Evans. 2 vols. Oxford: Clarendon Press, 1972.
+30. Tertullian. *Adversus Marcionem*. Edited and translated by Ernest Evans. 2 vols. Oxford: Clarendon Press, 1972.  
+31. Shimron, Aryeh E., Moshe Shirav, Kevin T. Kilty, Ludwik Halicz, Rolf B. Pedersen, and Harald Furnes. "The Geochemistry of Intrusive Sediment Sampled from the 1st Century CE Inscribed Ossuaries of James and the Talpiot Tomb, Jerusalem." *Archaeological Discovery* 8, no. 1 (2020): 92–115. https://doi.org/10.4236/ad.2020.81006.  
+32. Kilty, Kevin, and Mark Elliott. "The James Ossuary in Talpiot." *Bible and Interpretation*, May 2011. https://bibleinterp.arizona.edu/articles/kilell358029.  
+33. [The Evidence They Will Not Touch](The%20Evidence%20They%20Will%20Not%20Touch_%20Twenty-Six%20Datapoints%2C%20Six%20Evidence%20Types%2C%20and%20the%20Methodological%20Disgrace%20of%20Historical%20Jesus%20Scholarship.md)

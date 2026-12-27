@@ -116,6 +116,7 @@ A significant body of scholarship suggests that Acts (and the final redaction of
 While the Gospel of Luke preserves "Jamesian" ethics, the narrative of Acts systematically marginalizes James the Just to elevate the Peter-Paul dyad.
 
 * **The Missing Dynastic Leadership:** In Galatians and church tradition (Hegesippus, Clement), James is the supreme leader (bishop) of the Jerusalem Church, to whom even Peter answers. In Acts, James makes a brief, authoritative appearance in Chapter 15 and 21, but is otherwise sidelined. The *Desposyni* (family of Jesus) are replaced by the "Twelve" and the "Apostles," shifting authority from a bloodline dynasty (which might have been too "Jewish" or "Ebionite" for the Gentile church) to an institutional office.28  
+* **The Missing Kinship:** Luke–Acts names no brother of Jesus. Where Mark's Nazareth lists James, Joses, Judas and Simon (Mark 6:3), Luke's asks only, "Is not this Joseph's son?" (Luke 4:22). Acts lets James lead (12:17; 15:13; 21:18) without saying whose brother he is, and lists a "Judas of James" (Luke 6:16; Acts 1:13) without saying who either man is. *The Lost Son* (§§3.1, 5) follows both omissions to the tomb of the family at East Talpiot.  
 * **The Fate of James:** Acts records the martyrdom of James the son of Zebedee (Acts 12:2) but is strangely silent on the martyrdom of James the brother of Jesus (c. 62 CE), despite his prominence. This silence allows Luke to avoid the messy reality of the Jewish-Christian leadership's destruction and the subsequent rise of the more radical, anti-Roman Ebionites.28 By ending the narrative before the death of James (and Paul), Luke maintains the illusion of a successful, unbroken apostolic age.
 
 ## ---
@@ -246,4 +247,5 @@ Thus, the "Jamesian view for a Greek-Roman culture" in Luke and the "harmonized 
 38. The Gospel of the Ebionites and the Gospel of Luke \- ResearchGate, accessed on December 21, 2025, [https://www.researchgate.net/publication/231915792\_The\_Gospel\_of\_the\_Ebionites\_and\_the\_Gospel\_of\_Luke](https://www.researchgate.net/publication/231915792_The_Gospel_of_the_Ebionites_and_the_Gospel_of_Luke)  
 39. Gospel of the Ebionites \- Wikipedia, accessed on December 21, 2025, [https://en.wikipedia.org/wiki/Gospel\_of\_the\_Ebionites](https://en.wikipedia.org/wiki/Gospel_of_the_Ebionites)  
 40. Tertullian. *Adversus Marcionem*. Edited and translated by Ernest Evans. 2 vols. Oxford: Clarendon Press, 1972.  
-41. Epiphanius. *Ancoratus und Panarion*. Vol. 2, *Panarion haer. 34–64*. Edited by Karl Holl. GCS 31. Leipzig: Hinrichs, 1922.
+41. Epiphanius. *Ancoratus und Panarion*. Vol. 2, *Panarion haer. 34–64*. Edited by Karl Holl. GCS 31. Leipzig: Hinrichs, 1922.  
+42. [The Lost Son](The%20Lost%20Son_%20Yehuda%20bar%20Yeshua%20and%20the%20Evidence%20for%20a%20Jesuine%20Lineage.md)

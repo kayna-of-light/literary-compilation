@@ -90,7 +90,7 @@ And all bore witness to him, and wondered at the gracious words which proceeded 
 And he said to them, "Doubtless you will quote to me this proverb, 'Physician, heal yourself; what we have heard done in Capernaum, do also here in your hometown.'
 
 Textual Notes:  
-The canonical phrase ouchi huios estin Iōsēph houtos ("Is this not Joseph's son?") 14 creates a jarring conflict with the crowd's "wondering at the gracious words." If they are impressed, why the skepticism? In the reconstructed text, the skepticism arises only after Jesus refuses to perform miracles, citing the proverb. This suggests the "Joseph's son" line may have been a later insertion to reassert Jesus' human lineage against Marcionite Docetism.15 By placing this pericope after Capernaum, the reference in v. 23 ("what we have heard done in Capernaum") becomes chronologically coherent.1
+The canonical phrase ouchi huios estin Iōsēph houtos ("Is this not Joseph's son?") 14 creates a jarring conflict with the crowd's "wondering at the gracious words." If they are impressed, why the skepticism? In the reconstructed text, the skepticism arises only after Jesus refuses to perform miracles, citing the proverb. This suggests the "Joseph's son" line may have been a later insertion to reassert Jesus' human lineage against Marcionite Docetism.15 The shorter text does not deny the lineage. A document from James's community had no need to state what everyone there knew, and the ossuaries of the family state it in stone: "Jesus, son of Joseph" and "James, son of Joseph, brother of Jesus" (*The Evidence They Will Not Touch*, §5.2). By placing this pericope after Capernaum, the reference in v. 23 ("what we have heard done in Capernaum") becomes chronologically coherent.1
 
 #### **3.3 The Call of the Disciples: The Non-Markan Vocation (Luke 5:1-11)**
 
@@ -375,4 +375,5 @@ The forensic reconstruction of Proto-Luke reveals a document strikingly differen
 38. Tertullian. *De oratione*. Latin text. The Tertullian Project. https://www.tertullian.org/latin/de_oratione.htm.  
 39. Epiphanius. *Ancoratus und Panarion*. Vol. 2, *Panarion haer. 34–64*. Edited by Karl Holl. GCS 31. Leipzig: Hinrichs, 1922.  
 40. Origen. *Die Homilien zu Lukas in der Übersetzung des Hieronymus und die griechischen Reste der Homilien und des Lukas-Kommentars*. Edited by Max Rauer. Origenes Werke 9. GCS 35. Leipzig: Hinrichs, 1930.  
-41. Roth, Dieter T. *The Text of Marcion's Gospel*. New Testament Tools, Studies and Documents 49. Leiden: Brill, 2015.
+41. Roth, Dieter T. *The Text of Marcion's Gospel*. New Testament Tools, Studies and Documents 49. Leiden: Brill, 2015.  
+42. [The Evidence They Will Not Touch](The%20Evidence%20They%20Will%20Not%20Touch_%20Twenty-Six%20Datapoints%2C%20Six%20Evidence%20Types%2C%20and%20the%20Methodological%20Disgrace%20of%20Historical%20Jesus%20Scholarship.md)

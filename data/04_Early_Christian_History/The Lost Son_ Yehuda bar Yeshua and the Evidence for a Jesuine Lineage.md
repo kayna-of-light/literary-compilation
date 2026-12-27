@@ -163,9 +163,15 @@ No Gospel gives Judah both places, so no Gospel shows the reader the problem. Ma
 
 One further tradition belongs here. The churches of the Syriac East remembered a Judas whom the Greek Gospels know only by a nickname. The *Gospel of Thomas* opens: "These are the hidden words that the living Jesus spoke, and Didymos Judas Thomas wrote them" (NHC II 32,10–12; Linssen 2024). *Thomas* is Aramaic and *Didymos* Greek for "twin"; the man's name is Judas. The archive of Edessa calls him "Judas, who is also called Thomas" (Eusebius, *Hist. eccl.* 1.13.11). In the *Acts of Thomas* he is "the twin-brother of Christ" (31), and Christ is once taken for him and has to say: "I am not Judas, who also is Thomas; I am his brother" (11).
 
-The tradition says *brother*, and it says *twin*. What it remembers is a Judas of the same blood, so like Jesus that one could be mistaken for the other. A likeness of that kind is what people remark on in a son. The same Gospel sends the disciples, once Jesus has gone, to "James the Just" (saying 12; NHC II 34,25–30). James as the head of the house and Judas as the one who writes: the pairing of Luke's list and of the letter of Jude appears here a third time, outside the New Testament.
+The tradition says *brother*, and it says *twin*. What it remembers is a Judas of the same blood, so like Jesus that one could be mistaken for the other. A likeness of that kind is what people remark on in a son. The *Book of Thomas* passes both words on in the way Hegesippus does, as something said by others. The Savior tells Judas Thomas: "They have said that you are my twin and my true friend," and "they will call you my brother" (NHC II 138,7–10). The *Gospel of Thomas* sends the disciples, once Jesus has gone, to "James the Just" (saying 12; NHC II 34,25–30). James as the head of the house and Judas as the one who writes: the pairing of Luke's list and of the letter of Jude appears here a third time, outside the New Testament.
 
-### 4.5 Three Designations, One Man
+### 4.5 Judas, Matthew and Mariam
+
+Three of the six names in the tomb have no place in the Gospels' lists of the family: Judah the son, *Matya*, and the Mariam of the Greek inscription. The same three stand together in a text from Nag Hammadi. In the *Dialogue of the Savior* the Lord speaks with "his disciples," and only three of them are named: Judas, Matthew and Mariam. Most of the questions are theirs. When, in a damaged passage, he sets his disciples before "the completion of heaven and earth," these are the three (NHC III 134,24–135,2), and of Mariam the text says that she spoke "as a woman who had understood everything" (139,11–13). The *Book of Thomas* opens with a smaller form of the same circle: "The hidden words that the Savior spoke to Judas Thomas, which I myself, Mathaias, wrote down" (NHC II 138,1–3).
+
+These are common names. *Matya* is short for Mattityahu (Feuerverger 2008, 6), which stands behind both *Matthew* and *Matthias*, and the *Dialogue* does not say which Judas it means. The passage identifies no one. What it shows is a circle. The books that preserve James the Just and Judas the Twin remember a Judas, a Matthew and a Mariam as the ones who stood closest to Jesus and understood him, and the tomb holds a Judah, a Matya and a Mariam.
+
+### 4.6 Three Designations, One Man
 
 1. **Judah son of Jesus**: the Talpiot ossuary.
 2. **Judas of James**: Luke 6:16 and Acts 1:13.
@@ -289,6 +295,7 @@ They were telling the truth. They always were.
 | "Brother of James" | Jude 1 |
 | "Said to have been the Lord's brother according to the flesh" | Hegesippus, in Eusebius, *Hist. eccl.* 3.20.1 |
 | "Didymos Judas Thomas"; the twin | *Gospel of Thomas*, opening; *Acts of Thomas* 11, 31 |
+| "They have said that you are my twin"; "they will call you my brother" | *Book of Thomas*, NHC II 138,7–10 |
 | "The brother of James," supplied in translation | King James Version and Douay-Rheims, Luke 6:16 and Acts 1:13 |
 
 ---
@@ -304,7 +311,7 @@ They were telling the truth. They always were.
 5. Holmes, Michael W., ed. *The Greek New Testament: SBL Edition*. Atlanta: Society of Biblical Literature; Bellingham, WA: Logos Bible Software, 2010.
 6. Jerome. *Against Helvidius: The Perpetual Virginity of Blessed Mary*. Translated by W. H. Fremantle. Nicene and Post-Nicene Fathers, 2nd ser., vol. 6. New York: Christian Literature, 1893. Cited as *Helv.*
 7. Josephus. *Jewish Antiquities*. Cited as *Ant.*
-8. Linssen, Martijn. *Nag Hammadi Library Complete Transcription*. 2024. Coptic text of the *Gospel of Thomas* (NHC II,2) and the *First Apocalypse of James* (NHC V,3); translations from the Coptic are this study's own.
+8. Linssen, Martijn. *Nag Hammadi Library Complete Transcription*. 2024. Coptic text of the *Gospel of Thomas* (NHC II,2), the *Book of Thomas* (NHC II,7), the *Dialogue of the Savior* (NHC III,5) and the *First Apocalypse of James* (NHC V,3); translations from the Coptic are this study's own.
 9. Nickelsburg, George W. E., and James C. VanderKam, trans. *1 Enoch: A New Translation*. Minneapolis: Fortress, 2004.
 10. *Protevangelium of James*. Translated by Alexander Walker. In *Ante-Nicene Fathers*, vol. 8. Buffalo, NY: Christian Literature, 1886.
 11. Swedenborg, Emanuel. *True Christian Religion*. Translated by John C. Ager. Standard Edition. 2 vols. West Chester, PA: Swedenborg Foundation, 2009. Cited by section number (§).

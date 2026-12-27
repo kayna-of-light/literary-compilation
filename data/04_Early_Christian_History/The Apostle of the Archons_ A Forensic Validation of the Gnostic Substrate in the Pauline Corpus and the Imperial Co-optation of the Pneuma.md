@@ -1,28 +1,18 @@
 # **The Apostle of the Archons: A Forensic Validation of the Gnostic Substrate in the Pauline Corpus and the Imperial Co-optation of the Pneuma**
 
-> ---
-> **📋 Editorial Notes** | Last reviewed: 2026-04-11
-> 
-> This document reflects **earlier understanding** on:
-> - **#22** The Self and Selfhood — Treats the self as inherently "black" and evil
-> 
-> **Summary**: This document correctly identifies Gnostic structural features in Pauline theology. However, the self is treated as inherently evil rather than as a vessel whose *orientation* determines whether it obstructs. The self is what is one's own — the condition for development, not the enemy.
-> **Established correction (library)**: *The Human Who Showed the Way*
-> ---
-
 ## **Executive Summary**
 
-The history of early Christianity has been inextricably bound to a narrative of "proto-orthodoxy"—a linear progression from the teachings of Jesus to the apostolic deposit of Paul, culminating in the Nicene consensus. This report, however, posits and validates a radically different trajectory: that the Pauline epistles, the foundational documents of the New Testament, are not the bulwark against heresy they have been portrayed to be, but are themselves the primary repository of the "Gnostic Impulse." Through a rigorous cross-referencing of historical-critical scholarship, philological exegesis of the Greek text, and the pneumatological forensic framework provided by the library's documents (specifically the works of Emanuel Swedenborg), this analysis demonstrates that the structural mechanics of Pauline theology are fundamentally Gnostic.
+The history of early Christianity has been inextricably bound to a narrative of "proto-orthodoxy"—a linear progression from the teachings of Jesus to the apostolic deposit of Paul, culminating in the Nicene consensus. This report, however, posits and validates a radically different trajectory: that the Pauline epistles, the foundational documents of the New Testament, are not the bulwark against heresy they have been portrayed to be, but are themselves the primary repository of the "Gnostic Impulse." By cross-referencing historical-critical scholarship, philological exegesis of the Greek text, and the pneumatological framework of Emanuel Swedenborg, this analysis demonstrates that the structural mechanics of Pauline theology are fundamentally Gnostic.
 
-The investigation reveals that the "Young Church" was not a monolithic entity battling external enemies, but a fractured landscape of competing Gnostic movements. The variant that ultimately triumphed—what we now call "Pauline Christianity"—did so not because of its historical fidelity to the Nazarene, but because its specific theological configuration offered a unique utility for power. By domesticating the radical cosmic dualism of Gnosticism into a hierarchical system of "Faith" (*Pistis*) and "Obedience," the emerging orthodoxy provided the Roman Empire with a spiritual technology capable of unifying a fracturing state. The "victory" of Paul was the victory of a specific *kind* of Gnosticism—one that could be weaponized for dominion.
+The investigation reveals that the "Young Church" of the Gentile mission was not a monolithic entity battling external enemies, but a fractured landscape of competing Gnostic movements. The variant that ultimately triumphed—what we now call "Pauline Christianity"—did so not because of its historical fidelity to the Nazarene, but because its specific theological configuration offered a unique utility for power. By domesticating the radical cosmic dualism of Gnosticism into a hierarchical system of "Faith" (*Pistis*) and "Obedience," the emerging orthodoxy provided the Roman Empire with a spiritual technology capable of unifying a fracturing state. The "victory" of Paul was the victory of a specific *kind* of Gnosticism—one that could be weaponized for dominion.
 
-This report is divided into eight comprehensive chapters, providing an exhaustive validation of the thesis that the Pauline corpus shows definitive signs of Gnosticism and that its ascension was a function of political utility.
+Eight chapters set out the evidence that the Pauline corpus carries the marks of Gnosticism and that its ascension was a function of political utility.
 
 ## ---
 
 **Chapter I: The Heuristic of Heresy: Dismantling the Myth of Proto-Orthodoxy**
 
-To validate the assertion that the Pauline epistles "really have gnostic roots," one must first dismantle the anachronistic framework that views "Orthodoxy" and "Gnosticism" as mutually exclusive categories in the first century. The forensic evidence suggests they were intertwined from the inception of the Gentile mission, and that the separation was a later, artificial construct designed to consolidate institutional power.
+To see the Gnostic roots of the Pauline epistles, one must first dismantle the anachronistic framework that views "Orthodoxy" and "Gnosticism" as mutually exclusive categories in the first century. The forensic evidence suggests they were intertwined from the inception of the Gentile mission, and that the separation was a later, artificial construct designed to consolidate institutional power.
 
 ### **1.1 The Anachronism of Orthodoxy and the Bauer Thesis**
 
@@ -34,13 +24,13 @@ In this reconstructed historical landscape, Paul of Tarsus does not appear as th
 
 ### **1.2 The Definition of the Pauline Gnosis**
 
-The "Gnosticism" identified in Paul is defined by three specific theological operations, which the library documents *The Architecture of Hidden Divinity* and *The Architecture of Autonomy* identify as the "Gnostic Impulse." This impulse is not merely a collection of myths about Aeons, but a specific "operational mechanic" of the spirit:
+The "Gnosticism" identified in Paul is defined by three specific theological operations, which *The Architecture of Hidden Divinity* and *The Architecture of Autonomy* identify as the "Gnostic Impulse." This impulse is not merely a collection of myths about Aeons, but a specific "operational mechanic" of the spirit:
 
-1. **Anti-Cosmic Dualism:** A sharp ontological bifurcation between the realm of "Flesh" (*Sarx*), which is subject to sin, death, and the Law, and the realm of "Spirit" (*Pneuma*), which is the sphere of freedom and life. In Paul, the material world is not merely "fallen"; it is actively hostile, ruled by the "god of this world" (2 Cor 4:4). This mirrors the Swedenborgian concept of the *Selfhood* (self-hood) which is inherently "black" and separated from the Divine: "the proprium is black, because it is of the love of self" (*Spiritual Experiences* §5464; *The Architecture of Autonomy*).  
+1. **Anti-Cosmic Dualism:** A sharp ontological bifurcation between the realm of "Flesh" (*Sarx*), which is subject to sin, death, and the Law, and the realm of "Spirit" (*Pneuma*), which is the sphere of freedom and life. In Paul, the material world is not merely "fallen"; it is actively hostile, ruled by the "god of this world" (2 Cor 4:4). What Paul lays on the flesh as such, Swedenborg lays on an orientation: "the proprium is black, because it is of the love of self" (*Spiritual Experiences* §5464). The reason he gives is the love of self. Selfhood is the vessel that has to form before it can receive anything, and it darkens when it claims what it receives as its own (*The Human Who Showed the Way*).  
 2. **Esoteric Anthropology:** The classification of humanity into fixed spiritual categories based on their receptivity to the divine. Paul’s distinction between the *Pneumatikos* (Spiritual) and *Psychikos* (Soulish/Natural) man in 1 Corinthians 2:14 is the architectural blueprint for later Valentinian anthropology (Pagels 1975).  
 3. **Soteriology of Escape:** Salvation is achieved not through the restoration of the earth (the Jewish Apocalyptic hope) or through moral adherence to the Law, but through the extraction of the "Inner Man" from the dominion of the "Rulers of this Age" (*Archons*) (2 Cor 4:16; 1 Cor 2:6–8).
 
-The analysis confirms that the Pauline corpus satisfies these criteria without reason for doubt. The "Christianity" that Paul constructs is built upon the negation of the Jewish Law and the material cosmos, a trajectory that aligns perfectly with the later Marcionite and Gnostic rejection of the Creator-God’s economy (Tertullian, *Marc.* 1.19).
+The Pauline corpus satisfies all three. The "Christianity" that Paul constructs is built upon the negation of the Jewish Law and the material cosmos, a trajectory that aligns perfectly with the later Marcionite and Gnostic rejection of the Creator-God’s economy (Tertullian, *Marc.* 1.19).
 
 ### **1.3 The "Greatest Gnostic": The Earliest Reception of Paul**
 
@@ -50,13 +40,13 @@ The Valentinian school, led by Valentinus (c. 100–160 AD), claimed a direct li
 
 Furthermore, Marcion of Sinope, often termed the "first reformer," built his entire church on the foundation of his Gospel and ten Pauline epistles, rejecting the Old Testament entirely (Tertullian, *Marc.* 1.19; BeDuhn 2013). For Marcion, Paul was the sole possessor of the truth—the truth that the God of Jesus Christ was *not* the Creator of the material world.
 
-This historical data validates the argument under examination: The earliest and most enthusiastic readers of Paul were Gnostics. It was only later, through the efforts of Irenaeus and the authors of the Pastoral Epistles, that Paul was "rescued" from the Gnostics and domesticated for orthodoxy. This suggests that the "Gnostic" reading of Paul is not a later perversion, but arguably the *original* reading, which the institutional church had to suppress and re-interpret to serve its own ends (Pagels 1975; Pagels 1979). By the end of the second century Paul was known as "the apostle of the heretics" (Pagels 1975, 157).
+The earliest and most enthusiastic readers of Paul were Gnostics. It was only later, through the efforts of Irenaeus and the authors of the Pastoral Epistles, that Paul was "rescued" from the Gnostics and domesticated for orthodoxy. This suggests that the "Gnostic" reading of Paul is not a later perversion, but arguably the *original* reading, which the institutional church had to suppress and re-interpret to serve its own ends (Pagels 1975; Pagels 1979). By the end of the second century Paul was known as "the apostle of the heretics" (Pagels 1975, 157).
 
 ## ---
 
 **Chapter II: The Architecture of the Spirit: Terminological Evidence of Gnostic Roots**
 
-The linguistic fabric of the Pauline epistles reveals a conceptual landscape that is deeply Gnostic. This section validates the claim by analyzing key Greek terms that serve as the "code" for Gnostic mechanics within the text. We must move beyond the English translations, which often sanitize these terms (e.g., translating *archons* as "rulers" or *stoicheia* as "principles"), to see the pneumatic reality Paul is describing.
+The linguistic fabric of the Pauline epistles reveals a conceptual landscape that is deeply Gnostic. This section analyzes the key Greek terms that serve as the "code" for Gnostic mechanics within the text. We must move beyond the English translations, which often sanitize these terms (e.g., translating *archons* as "rulers" or *stoicheia* as "principles"), to see the pneumatic reality Paul is describing.
 
 ### **2.1 *Pneumatikos* vs. *Psychikos*: The Caste System of Salvation**
 
@@ -88,7 +78,7 @@ The "Mystery" (*Mysterion*) that Paul claims to reveal (Rom 16:25, Eph 3:3) is a
 
 **Chapter III: The Archons of This Age: Validating the Cosmic Conspiracy**
 
-This inquiry demands a demonstration that the Pauline epistles show "signs of gnosticism" without reason for doubt. The strongest evidence for this lies in Paul’s demonology and his interpretation of the crucifixion. Traditional Christianity views the crucifixion as a propitiatory sacrifice to satisfy the justice of God. Gnostic Christianity views it as a strategic deception to overthrow the devil/demiurge. Paul’s language supports the latter.
+The strongest evidence for the Gnostic character of the epistles lies in Paul’s demonology and his interpretation of the crucifixion. Traditional Christianity views the crucifixion as a propitiatory sacrifice to satisfy the justice of God. Gnostic Christianity views it as a strategic deception to overthrow the devil/demiurge. Paul’s language supports the latter.
 
 ### **3.1 The Crucifixion as a Gnostic War: 1 Corinthians 2:6-8**
 
@@ -127,7 +117,7 @@ This is perhaps the most explicit Gnostic statement in the New Testament. Paul a
 
 **Chapter IV: The Christology of Separation: Dismantling the Incarnation**
 
-The library document *The Architecture of Autonomy* posits that the Gnostic Impulse is characterized by "Separationism"—the splitting of the human Jesus from the divine Christ. The analysis of the Pauline corpus confirms that this Christology is embedded in the text, providing the "winning" theology for later Gnostic movements.
+The Gnostic Impulse is characterized by "Separationism"—the splitting of the human Jesus from the divine Christ (*The Architecture of Autonomy*). This Christology is embedded in the Pauline text, and it gave later Gnostic movements their theology.
 
 ### **4.1 Romans 1:3-4 and Adoptionism**
 
@@ -156,13 +146,15 @@ Paul explicitly disparages knowledge of the historical, fleshly Jesus:
 
 "Yea, though we have known Christ after the flesh (*kata sarka*), yet now henceforth know we him no more" (2 Cor 5:16, KJV).
 
-This validates the argument that the Pauline movement represents a shift *away* from the person of Jesus of Nazareth toward a "Cosmic Christ" principle. For Paul, the biographical details of Jesus (his miracles, parables, kingdom teachings) are irrelevant compared to the cosmic event of the Cross and Resurrection. This erasure of the human biography is a precondition for Gnostic myth-making, where the "Savior" becomes a cipher for the awakening of the self (*The Architecture of Autonomy*). The "Fleshly Jesus" is merely the vehicle; the "Pneumatic Christ" is the reality.
+The Pauline movement represents a shift *away* from the person of Jesus of Nazareth toward a "Cosmic Christ" principle. For Paul, the biographical details of Jesus (his miracles, parables, kingdom teachings) are irrelevant compared to the cosmic event of the Cross and Resurrection. This erasure of the human biography is a precondition for Gnostic myth-making, where the "Savior" becomes a cipher for the awakening of the self (*The Architecture of Autonomy*). The "Fleshly Jesus" is merely the vehicle; the "Pneumatic Christ" is the reality.
+
+This was a choice, not a lack of access. Paul had stayed in Jerusalem and seen "James the Lord's brother" (Gal 1:18–19), and he knew of brothers of the Lord who traveled with their wives (1 Cor 9:5). The Jesus he would no longer know "after the flesh" had a family living in the city, with a tomb there to which his ossuary and his brother's have been traced (*The Evidence They Will Not Touch*, §5.2).
 
 ## ---
 
 **Chapter V: The "Faith" of the Dragon: A Pneumatological Forensic Analysis**
 
-Utilizing the Swedenborgian framework of *Theological Forensic Analysis: The Pauline Corpus and the Consummation of the Age*, we can validate the internal mechanism of Pauline theology as an expression of the "Selfhood" (Self-Love) disguised as piety. This section offers an honest and critical validation using the library's documents.
+In the Swedenborgian framework of *Theological Forensic Analysis: The Pauline Corpus and the Consummation of the Age*, the internal mechanism of Pauline theology appears as self-love disguised as piety.
 
 ### **5.1 The "Faith Alone" Mechanism as Intellectual Selfhood**
 
@@ -170,7 +162,7 @@ Swedenborg identifies the "Dragon" of Revelation with the doctrine of "Faith Alo
 
 Paul’s sharp dichotomy between "Faith" (*Pistis*) and "Works of the Law" (Rom 3:28, Gal 2:16) provides the theological architecture for this mechanism. While historically Paul may have been targeting Jewish ritual markers (circumcision), the *structural effect* of his theology is to detach salvation from life/action and attach it to "belief/gnosis."
 
-This validates the Gnostic trajectory:
+The two run parallel:
 
 * **Gnosticism:** Salvation by *Gnosis* (Knowledge of the self/divine) vs. Works.  
 * **Paul:** Salvation by *Pistis* (Faith/Trust in the event) vs. Works.
@@ -179,7 +171,7 @@ Both systems reject the "Law" (moral effort/obedience) as a means of salvation. 
 
 ### **5.2 The "Dark Chamber": Separation of Divine and Human**
 
-The Swedenborgian critique asserts that the separation of the Divine and Human natures—making "the Lord two"—destroys the church (*The Architecture of Autonomy*; *Apocalypse Revealed* §537). We have already validated that Paul’s Christology (Rom 1:3-4, Phil 2\) relies on this separation (Adoptionism/Kenosis).
+The Swedenborgian critique asserts that the separation of the Divine and Human natures—making "the Lord two"—destroys the church (*The Architecture of Autonomy*; *Apocalypse Revealed* §537). Paul’s Christology (Rom 1:3-4, Phil 2\) relies on this separation (Adoptionism/Kenosis; Chapter IV).
 
 By positing a Christ who is "appointed" or "emptied," the Pauline tradition constructs a "Mediator" figure who stands *between* humanity and God (1 Tim 2:5), rather than a "Divine Human" who *is* God manifested. This theological gap allows for the interpolation of ecclesiastical hierarchy (the Church as the "Body" replacing the Divine Body) and political power (the Emperor as the earthly vice-gerent), serving the "Love of Dominion" (*Theological Forensic Analysis*). The Pauline "Christ" becomes a function of the institutional machinery, rather than the immediate presence of the Divine.
 
@@ -187,7 +179,7 @@ By positing a Christ who is "appointed" or "emptied," the Pauline tradition cons
 
 **Chapter VI: The Battle of the Gnostics: Why Paul "Won"**
 
-The thesis under examination argues that the early church history was a battle between different Gnostic movements, and Pauline Christianity won because of its utility for power. The historical and sociological data strongly supports this conclusion. The "Orthodoxy" that emerged was not a rejection of Gnosticism, but a *successful* Gnosticism that learned to play the game of empire.
+The Jerusalem community of James was destroyed in the decade of the Jewish war (*They Killed His Brother and Took His Name*). What followed in the Gentile churches was a battle between different Gnostic movements, and Pauline Christianity won it because of its utility for power. The "Orthodoxy" that emerged was not a rejection of Gnosticism, but a *successful* Gnosticism that learned to play the game of empire.
 
 ### **6.1 Paul: The Trophy of the Gnostics**
 
@@ -209,9 +201,9 @@ By utilizing these letters, the "Psychic" church (the institutional middle) effe
 
 ### **6.3 The Utility of Power: From Gnosis to Empire**
 
-The thesis under examination posits that Pauline Christianity won because "it filled the need for Christianity to be used for power." This is validated by the specific nature of the Pauline "Faith" mechanism versus the Gnostic "Knowledge" mechanism.
+Pauline Christianity won because it filled the need for a Christianity that could be used for power. The difference lies in the Pauline "Faith" mechanism as against the Gnostic "Knowledge" mechanism.
 
-**Radical Gnosticism** (Thomasine/Sethian) was inherently **anti-political** and **anarchic**. It taught that the material world was a mistake and that the Emperor was a servant of the evil Archons. Such a religion could never serve as the unifying ideology of the Roman Empire (*The Imperial Gnosis*).
+**Radical Gnosticism** (such as the Sethian) was inherently **anti-political** and **anarchic**. It taught that the material world was a mistake and that the Emperor was a servant of the evil Archons. Such a religion could never serve as the unifying ideology of the Roman Empire (*The Imperial Gnosis*).
 
 **Pauline Christianity** (in its domesticated form) offered the perfect tool for Imperial cohesion:
 
@@ -225,7 +217,7 @@ Constantine did not choose "Christianity" over "Paganism" in a vacuum; he select
 
 **Chapter VII: The Sociological Ripple Effects: Fragmentation and the Loss of the Universal**
 
-This inquiry touches upon the sociological impact of the Gnostic Impulse. The analysis of the "Architecture" document and Swedenborgian theory suggests that the Gnostic victory in Paul led to specific sociological outcomes: **Fragmentation** and the loss of the **Universal Human**.
+The Gnostic victory in Paul had sociological consequences: **Fragmentation** and the loss of the **Universal Human** (*The Architecture of Autonomy*).
 
 ### **7.1 The Collapse of Community (Babylon)**
 
@@ -235,7 +227,7 @@ The Pauline trajectory, by prioritizing the "Individual's Faith" (or Gnosis) ove
 
 ### **7.2 The "Love of Dominion" in Spiritual Guise**
 
-The library's analyses warn that the "Love of Self," even when spiritualized, remains a love of dominion. Radical Gnostic sects, while claiming to be "pure spirit," often exhibited rigid hierarchies and authoritarian structures centered around the "Charismatic Leader" (e.g., the Prophet, the Channeler). This is the "Self" projecting its desire for control onto the cosmos (*The Architecture of Autonomy*).
+The love of self, even when spiritualized, remains a love of dominion. Radical Gnostic sects, while claiming to be "pure spirit," often exhibited rigid hierarchies and authoritarian structures centered around the "Charismatic Leader" (e.g., the Prophet, the Channeler). This is self-love projecting its desire for control onto the cosmos (*The Architecture of Autonomy*).
 
 Pauline Christianity, while rejecting the "flesh," built the most powerful "fleshly" institution in history: the Church of Rome. This paradox is explained by the Swedenborgian insight: The "Dragon" (Faith Alone/Gnostic Elitism) always seeks power. It uses the language of "Spirit" to subjugate the "World."
 
@@ -243,7 +235,7 @@ Pauline Christianity, while rejecting the "flesh," built the most powerful "fles
 
 **Chapter VIII: Conclusion: The Triumph of the Domestication**
 
-The forensic analysis of the Pauline corpus and its reception history validates the thesis under examination: The Pauline epistles are rooted in a Gnostic worldview that bifurcates the cosmos, demonizes the material rulers, and seeks salvation through a Pneumatic separation. But the story of the "Victory of Orthodoxy" is not the story of the defeat of Gnosticism; it is the story of its **domestication**.
+The Pauline epistles are rooted in a Gnostic worldview that bifurcates the cosmos, demonizes the material rulers, and seeks salvation through a Pneumatic separation. But the story of the "Victory of Orthodoxy" is not the story of the defeat of Gnosticism; it is the story of its **domestication**.
 
 The church that won—the church of the Empire—did not destroy the Gnostic impulse; it institutionalized it.
 
@@ -264,7 +256,7 @@ The battle was indeed between different Gnostic movements. The "Losers" (Sethian
 
 ### **Table 2: The Political Utility of Pauline vs. Radical Gnosticism**
 
-| Feature | Radical Gnosticism (e.g., Thomas/Sethian) | Pauline Christianity (Domesticated/Orthodox) | Imperial Utility (Roman Empire) |
+| Feature | Radical Gnosticism (e.g., Sethian) | Pauline Christianity (Domesticated/Orthodox) | Imperial Utility (Roman Empire) |
 | :---- | :---- | :---- | :---- |
 | **Attitude to World** | World is evil/illusion; escape is the only goal. | World is fallen but redeemable; maintain order until the End. | **High:** Supports maintaining the status quo and social stability. |
 | **Attitude to State** | Emperors are servants of evil Archons; invalid authority. | "The powers that be are ordained of God" (Rom 13). | **Critical:** Legitimizes Imperial rule as divinely sanctioned. |
@@ -322,12 +314,18 @@ The battle was indeed between different Gnostic movements. The "Losers" (Sethian
 
 21. [The Architecture of Hidden Divinity: A Comprehensive Profile of the Gnostic Impulse and Its Historical Mechanics](../05_The_Self/The%20Architecture%20of%20Hidden%20Divinity_%20A%20Comprehensive%20Profile%20of%20the%20Gnostic%20Impulse%20and%20Its%20Historical%20Mechanics.md). The profile of the "Gnostic Impulse" whose three operations Chapter I tests against the Pauline corpus.
 
-22. [The Imperial Gnosis: A Forensic Validation of the Displacement of Early Heterodoxies by the Roman Ecclesiastical Machine](The%20Imperial%20Gnosis_%20A%20Forensic%20Validation%20of%20the%20Displacement%20of%20Early%20Heterodoxies%20by%20the%20Roman%20Ecclesiastical%20Machine.md). The Roman church's victory as a victory of political utility, on which Chapter VI builds.
+22. [The Evidence They Will Not Touch: Twenty-Six Datapoints, Six Evidence Types, and the Methodological Disgrace of Historical Jesus Scholarship](The%20Evidence%20They%20Will%20Not%20Touch_%20Twenty-Six%20Datapoints%2C%20Six%20Evidence%20Types%2C%20and%20the%20Methodological%20Disgrace%20of%20Historical%20Jesus%20Scholarship.md). The ossuaries of Jesus and James and the evidence that identifies their tomb (Chapter IV.3).
 
-23. [The Pastoral Epistles in Modern Scholarship: A Critical Validation of Authorship and Dating Consensus](../03_Biblical_Scholarship/The%20Pastoral%20Epistles%20in%20Modern%20Scholarship_%20A%20Critical%20Validation%20of%20Authorship%20and%20Dating%20Consensus.md). The pseudonymity and second-century dating of the Pastorals, and the *antitheseis* of 1 Tim 6:20 as the title of Marcion's work (Chapter VI.2).
+23. [The Human Who Showed the Way: The Soul Whose Heart Belonged to the Lord](../02_Swedenborgian_Theology/The%20Human%20Who%20Showed%20the%20Way_%20The%20Soul%20Whose%20Heart%20Belonged%20to%20the%20Lord.md). Selfhood as the vessel that must form before it can receive (Chapter I.2).
 
-24. [Theological Forensic Analysis: The Pauline Corpus and the Consummation of the Age](Theological%20Forensic%20Analysis_%20The%20Pauline%20Corpus%20and%20the%20Consummation%20of%20the%20Age.md). Swedenborg's reading of the Pauline corpus — no internal sense, faith separated from charity, the love of dominion — that Chapter V applies.
+24. [The Imperial Gnosis: A Forensic Validation of the Displacement of Early Heterodoxies by the Roman Ecclesiastical Machine](The%20Imperial%20Gnosis_%20A%20Forensic%20Validation%20of%20the%20Displacement%20of%20Early%20Heterodoxies%20by%20the%20Roman%20Ecclesiastical%20Machine.md). The Roman church's victory as a victory of political utility, on which Chapter VI builds.
+
+25. [The Pastoral Epistles in Modern Scholarship: A Critical Validation of Authorship and Dating Consensus](../03_Biblical_Scholarship/The%20Pastoral%20Epistles%20in%20Modern%20Scholarship_%20A%20Critical%20Validation%20of%20Authorship%20and%20Dating%20Consensus.md). The pseudonymity and second-century dating of the Pastorals, and the *antitheseis* of 1 Tim 6:20 as the title of Marcion's work (Chapter VI.2).
+
+26. [Theological Forensic Analysis: The Pauline Corpus and the Consummation of the Age](Theological%20Forensic%20Analysis_%20The%20Pauline%20Corpus%20and%20the%20Consummation%20of%20the%20Age.md). Swedenborg's reading of the Pauline corpus — no internal sense, faith separated from charity, the love of dominion — that Chapter V applies.
+
+27. [They Killed His Brother and Took His Name: A Forensic Reconstruction of the Suppression of the Jamesian Church and the Editorial Invention of Pauline Christianity](They%20Killed%20His%20Brother%20and%20Took%20His%20Name_%20A%20Forensic%20Reconstruction%20of%20the%20Suppression%20of%20the%20Jamesian%20Church%20and%20the%20Editorial%20Invention%20of%20Pauline%20Christianity.md). The end of the Jerusalem community that preceded the contest Chapter VI describes.
 
 **Web Sources:**
 
-25. Godfrey, Neil. "Are the 'Rulers of the Age' in 1 Cor. 2:6-8 Human or Spiritual? The Sea Change." *Vridar*, 14 June 2018. https://vridar.org/2018/06/14/are-the-rulers-of-the-age-in-1-cor-26-8-human-or-spiritual-the-sea-change/.
+28. Godfrey, Neil. "Are the 'Rulers of the Age' in 1 Cor. 2:6-8 Human or Spiritual? The Sea Change." *Vridar*, 14 June 2018. https://vridar.org/2018/06/14/are-the-rulers-of-the-age-in-1-cor-26-8-human-or-spiritual-the-sea-change/.

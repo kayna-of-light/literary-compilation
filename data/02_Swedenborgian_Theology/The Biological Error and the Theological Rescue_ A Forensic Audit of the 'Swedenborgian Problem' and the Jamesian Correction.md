@@ -6,9 +6,9 @@ The intellectual history of the 18th century is characterized by a profound tens
 
 However, a forensic examination of Swedenborg’s Christology, particularly through the lens of the "Divine Bricolage" framework, reveals a critical dissonance. This dissonance, identified as the "**Swedenborgian Problem**," suggests that the Seer’s theological conclusions regarding the nature of the Incarnation were not derived solely from spiritual observation but were fundamentally conditioned—and ultimately compromised—by the flawed biological paradigms of his era (*The Divine Bricolage and the Incarnation of Truth*). Specifically, Swedenborg’s insistence on the **Virgin Birth** (the biological absence of a human father) appears to be a defensive maneuver necessitated by the 18th-century Aristotelian theory of generation, which posited that the soul is derived exclusively from the father.
 
-This report constitutes a rigorous "Red Team" audit of this theological architecture. It tests the hypothesis that Swedenborg’s adherence to Aristotelian biology forced him into a theological corner, creating a "biological exception" for Jesus that effectively broke the internal logic of his own soteriology. By positing a "Divine Soul" from conception, Swedenborg rendered the mechanics of **Glorification**—the progressive union of the human and the Divine through temptation—mechanically incoherent. A being with an infinite soul cannot genuinely despair, nor can it be truly tempted by the finite allure of self-love.
+This study tests the hypothesis that Swedenborg’s adherence to Aristotelian biology forced him into a theological corner, creating a "biological exception" for Jesus that effectively broke the internal logic of his own soteriology. By positing a "Divine Soul" from conception, Swedenborg rendered the mechanics of **Glorification**—the progressive union of the human and the Divine through temptation—mechanically incoherent. A being with an infinite soul cannot genuinely despair, nor can it be truly tempted by the finite allure of self-love.
 
-Furthermore, this report evaluates the proposed "**Jamesian Correction**"—the integration of the historical "Jamesian Jesus" (born of Joseph, fully finite) into the Swedenborgian system. The analysis posits that removing the "Aristotelian Patch" of the Virgin Birth does not destroy the doctrine of the Divine Human but rather liberates it. By restoring the "Physical Context" of a fully human vessel, the Jamesian model provides the necessary resistance for genuine temptation, thereby validating the reality of the Glorification and securing the universal potential of the Incarnation.
+It then evaluates the "**Jamesian Correction**"—the integration of the historical "Jamesian Jesus" (born of Joseph, fully finite) into the Swedenborgian system. The analysis posits that removing the "Aristotelian Patch" of the Virgin Birth does not destroy the doctrine of the Divine Human but rather liberates it. By restoring the "Physical Context" of a fully human vessel, the Jamesian model provides the necessary resistance for genuine temptation, thereby validating the reality of the Glorification and securing the universal potential of the Incarnation.
 
 This investigation proceeds in three phases:
 
@@ -52,7 +52,7 @@ This construct effectively saved the divinity of Jesus within the constraints of
 
 ### **2.3 The Modern Scientific Rebuttal: The Collapse of the Premises**
 
-The "Red Team" audit must confront this theology with modern biological fact. The discovery of the ovum (by Karl Ernst von Baer in 1827\) and subsequent genetics has obliterated the Aristotelian model.
+This theology has to be confronted with modern biological fact. The discovery of the ovum (by Karl Ernst von Baer in 1827\) and subsequent genetics has obliterated the Aristotelian model.
 
 1. **Genetic Equity:** We now know that the mother contributes 50% of the nuclear DNA. The "blueprint" or "form" of the human being is a fusion of both parents, not a paternal imposition on maternal matter (Woofenden 2025).  
 2. **Mitochondrial DNA:** The mother contributes 100% of the mitochondrial DNA, which powers the cells. In a biological sense, the "active principle" of energy is maternal.  
@@ -115,7 +115,7 @@ By removing the human father, Swedenborg creates a being that is structurally di
 * **The Missing Link:** Since Jesus had no human father, He lacked the "interior" hereditary evil that defines the core of the human condition (the deep-seated love of self). He possessed only the "exterior" hereditary evil of the mother.  
 * **The Consequence:** This makes Jesus a **"Biological Alien."** He did not possess the "plane of contact" necessary to engage the deepest hells, which reside in the interior paternal heredity. He fought only the "surface" evils.
 
-The argument under examination holds: The Virgin Birth creates a "loophole" where the Lord enters humanity without fully *being* human. He becomes a "visitor" rather than a "brother." This invalidates the mechanism of Glorification, which requires a total assumption of the finite state to conquer it.
+The Virgin Birth creates a "loophole" where the Lord enters humanity without fully *being* human. He becomes a "visitor" rather than a "brother." This invalidates the mechanism of Glorification, which requires a total assumption of the finite state to conquer it.
 
 ### **3.4 The Jamesian Solution: Restoring the Finite Vessel**
 
@@ -161,13 +161,13 @@ The forensic reconstruction of the **Jamesian Protograph** (Proto-Luke) validate
 * **Vertical Christology:** This tradition presents a "Vertical Christology" where Jesus is the Son of God by **Power** and **Spirit** (Romans 1:4), not by biological generation.  
 * **Anti-Docetic Interpolation:** The "Divine Bricolage" framework posits that the Virgin Birth and physical resurrection narratives were later additions ("Orthodox Wrapper") designed to fight Docetism (the belief Jesus was a ghost) by anchoring Him in flesh, and to satisfy pagan expectations of "demigod" births (*The Divine Bricolage and the Incarnation of Truth*).
 
-The "Jamesian Jesus" strips away these editorial layers to reveal the "bedrock fact": A man, born of a woman, under the law, who through total self-abnegation became the transparent vessel of the Divine.
+The "Jamesian Jesus" strips away these editorial layers to reveal the "bedrock fact": A man, the son of Joseph, born of a woman, under the law, who through total self-abnegation became the transparent vessel of the Divine.
 
 ## ---
 
 **5\. The Jamesian Correction: Fixing the System**
 
-If the Aristotelian biology is discarded, how does the Swedenborgian system function? The thesis under examination proposes the **Jamesian Correction** as the functional replacement.
+If the Aristotelian biology is discarded, how does the Swedenborgian system function? The **Jamesian Correction** is the functional replacement.
 
 ### **5.1 The "Volunteer Soul" Model vs. The Seed Concept**
 
@@ -183,7 +183,7 @@ The "Divine Bricolage" framework redefines the physical world not as "dead matte
 
 * **The Swedenborgian Error:** Swedenborg viewed the physical body as an impediment—a "dead husk" that had to be "put off" to allow the Divine to shine. This led to the necessity of the "Empty Tomb" (physical dematerialization).  
 * **The Bricolage Correction:** The physical world is the "curated debris" of history. Jesus "curated" the human. He used the resistance of the physical (including Joseph’s DNA) to forge a Divine Character.  
-* **The Talpiot Tomb:** The possibility of Jesus's bones remaining on earth (*The Forensic Stratigraphy of the Resurrection*) does not negate the Resurrection in the Jamesian view. Resurrection is the **Exaltation** of the Spirit to the Divine degree, not the reanimation of the corpse. The "Spirit Body" is the true Ultimate. This removes the need for Swedenborg’s "Limbus" gymnastics.
+* **The Talpiot Tomb:** Archaeology now speaks to both halves of the question. With James among the names, the probability that the tomb at East Talpiot is the family's is 92% (Kilty and Elliott 2011; *The Evidence They Will Not Touch*, §5.2). On paternity, its ossuaries read "Jesus, son of Joseph" and "James, son of Joseph, brother of Jesus": the people who buried them named Joseph as the father. On the body, an ossuary is a box for bones, and a body whose bones were gathered into one was not dematerialized. None of this touches the Resurrection in the Jamesian view. Resurrection is the **Exaltation** of the Spirit to the Divine degree, not the reanimation of the corpse, and it was James, who knew where the bones lay, who led the church that proclaimed it (*The Forensic Stratigraphy of the Resurrection*, §5.1). The "Spirit Body" is the true Ultimate. This removes the need for Swedenborg’s "Limbus" gymnastics.
 
 ### **5.3 The Universal Potential**
 
@@ -196,7 +196,7 @@ The most profound implication of the Jamesian Correction is **Universalism**.
 
 **6\. Conclusion: The Verdict on Consistency**
 
-This forensic audit concludes that the core argument under examination is **theologically and scientifically sound**.
+The Jamesian Correction is **theologically and scientifically sound**.
 
 ### **6.1 Verdict on the "Aristotelian Soul"**
 
@@ -212,7 +212,7 @@ This forensic audit concludes that the core argument under examination is **theo
 
 * It provides the **Resistance** necessary for real temptation.  
 * It ensures the **Adhesion** to the human race necessary for redemption.  
-* It aligns with **Modern Science** (genetics) and **Historical Criticism** (Proto-Luke).
+* It aligns with **Modern Science** (genetics), **Historical Criticism** (Proto-Luke) and **Archaeology** (the ossuaries that name Joseph as the father of Jesus and James).
 
 The "Divine Bricolage" framework does not destroy Swedenborg’s vision; it **rescues it**. By surgically removing the "Aristotelian Patch," it reveals the true power of the Swedenborgian insight: that the Divine does not need to bypass the human to save it; It needs to *inhabit* it. The "Actual Jesus" is not the man without a father, but the man who, having a father, chose the Father of Lights.
 
@@ -241,7 +241,7 @@ The "Divine Bricolage" framework does not destroy Swedenborg’s vision; it **re
 | **Heredity:** Paternal is "Interior," Maternal is "Exterior." | **Heredity:** Genetic traits are mixed and recombined. | Distinction between "interior/exterior" heredity is biologically invalid. |
 | **Conclusion:** Jesus needs no human father to be Divine. | **Conclusion:** Biology cannot exclude finiteness. | Divinity must be defined by **Influx/Alignment**, not biological origin. |
 
-This report serves as the final validation of the "Part 3" Stress Test. The "Swedenborgian Problem" is a scientific artifact. The "Jamesian Jesus" is the theological solution.
+The "Swedenborgian Problem" is a scientific artifact. The "Jamesian Jesus" is the theological solution.
 
 ## 7. Works Cited
 
@@ -259,24 +259,26 @@ This report serves as the final validation of the "Part 3" Stress Test. The "Swe
 **Scholarly Works:**
 
 9. Groll, Ursula. *Swedenborg and New Paradigm Science*. Translated by Nicholas Goodrick-Clarke. Swedenborg Studies 10. West Chester, PA: Swedenborg Foundation, 2000.
-10. Kingslake, Brian. *Inner Light: Swedenborg Explores the Spiritual Dimension*. Boston: J. Appleseed & Co., 1991.
-11. Kirven, Robert H. *A Concise Overview of Swedenborg's Theology*. J. Appleseed & Co., 2003.
-12. Sha, Richard C. "Scientific Forms of Sexual Knowledge in Romanticism." *Romanticism on the Net* 23 (August 2001). https://doi.org/10.7202/005993ar.
-13. Stevenson, Ian. *Reincarnation and Biology: A Contribution to the Etiology of Birthmarks and Birth Defects*. 2 vols. Westport, CT: Praeger, 1997.
-14. Summers, Thomas O. *Systematic Theology: A Complete Body of Wesleyan Arminian Divinity*. Arranged and revised by John J. Tigert. 2 vols. Nashville: Publishing House of the Methodist Episcopal Church, South, 1888.
-15. Tucker, Jim B. *Before: Children's Memories of Previous Lives*. New York: St. Martin's Essentials, 2021.
-16. *New Church Life* (1935 volume). Bryn Athyn, PA: General Church of the New Jerusalem.
+10. Kilty, Kevin, and Mark Elliott. "The James Ossuary in Talpiot." *Bible and Interpretation*, May 2011. https://bibleinterp.arizona.edu/articles/kilell358029.
+11. Kingslake, Brian. *Inner Light: Swedenborg Explores the Spiritual Dimension*. Boston: J. Appleseed & Co., 1991.
+12. Kirven, Robert H. *A Concise Overview of Swedenborg's Theology*. J. Appleseed & Co., 2003.
+13. Sha, Richard C. "Scientific Forms of Sexual Knowledge in Romanticism." *Romanticism on the Net* 23 (August 2001). https://doi.org/10.7202/005993ar.
+14. Stevenson, Ian. *Reincarnation and Biology: A Contribution to the Etiology of Birthmarks and Birth Defects*. 2 vols. Westport, CT: Praeger, 1997.
+15. Summers, Thomas O. *Systematic Theology: A Complete Body of Wesleyan Arminian Divinity*. Arranged and revised by John J. Tigert. 2 vols. Nashville: Publishing House of the Methodist Episcopal Church, South, 1888.
+16. Tucker, Jim B. *Before: Children's Memories of Previous Lives*. New York: St. Martin's Essentials, 2021.
+17. *New Church Life* (1935 volume). Bryn Athyn, PA: General Church of the New Jerusalem.
 
 **Internal Library Documents:**
 
-17. [The Divine Bricolage: A Spiritual History of the Word from Influx to Incarnation](../00_Framework/The%20Divine%20Bricolage_%20A%20Spiritual%20History%20of%20the%20Word%20from%20Influx%20to%20Incarnation.md). The internal Divine soul of the Lord as "Jehovah Himself" in Swedenborg's account (§6.1).
-18. [The Divine Bricolage and the Incarnation of Truth: A Critical Re-evaluation of Swedenborgian Christology, the Evolution of the God-Image, and the Universal Influx](../02_Swedenborgian_Theology/The%20Divine%20Bricolage%20and%20the%20Incarnation%20of%20Truth_%20A%20Critical%20Re-evaluation%20of%20Swedenborgian%20Christology%2C%20the%20Evolution%20of%20the%20God-Image%2C%20and%20the.md). Swedenborg's Christology read against the "methodological naturalism" of his era; the anti-Docetic physicalist layer of the resurrection narratives; the physical world as the "active arena of construction"; the White Bull of 1 Enoch as universal restoration.
-19. [The Seed-State of the Concrete Spirit: A Radical Re-Evaluation of Swedenborgian Ontology and the Illusion of the Limbus](../02_Swedenborgian_Theology/The%20Seed-State%20of%20the%20Concrete%20Spirit_%20A%20Radical%20Re-Evaluation%20of%20Swedenborgian%20Ontology%20and%20the%20Illusion%20of%20the%20Limbus.md). The limbus as a construct the substantial spirit body does not need.
-20. [A Hybrid Model of Post-Mortem Existence: Reconciling Swedenborg's "Seed-State" with Anomalous Evidence for Reincarnation](../01_Consciousness_Studies/A%20Hybrid%20Model%20of%20Post-Mortem%20Existence_%20Reconciling%20Swedenborg's%20Seed-State%20with%20Anomalous%20Evidence%20for%20Reincarnation.md). The Volunteer Soul path of mission-based incarnation.
-21. [The Forensic Stratigraphy of the Resurrection: A Critical Reconstruction of the Tomb Narrative in Proto-Luke and the Marcionite Witness](../04_Early_Christian_History/The%20Forensic%20Stratigraphy%20of%20the%20Resurrection_%20A%20Critical%20Reconstruction%20of%20the%20Tomb%20Narrative%20in%20Proto-Luke%20and%20the%20Marcionite%20Witness.md). The Talpiot ossuaries and a resurrection not contradicted by bones remaining in a family tomb.
+18. [The Divine Bricolage: A Spiritual History of the Word from Influx to Incarnation](../00_Framework/The%20Divine%20Bricolage_%20A%20Spiritual%20History%20of%20the%20Word%20from%20Influx%20to%20Incarnation.md). The internal Divine soul of the Lord as "Jehovah Himself" in Swedenborg's account (§6.1).
+19. [The Divine Bricolage and the Incarnation of Truth: A Critical Re-evaluation of Swedenborgian Christology, the Evolution of the God-Image, and the Universal Influx](../02_Swedenborgian_Theology/The%20Divine%20Bricolage%20and%20the%20Incarnation%20of%20Truth_%20A%20Critical%20Re-evaluation%20of%20Swedenborgian%20Christology%2C%20the%20Evolution%20of%20the%20God-Image%2C%20and%20the.md). Swedenborg's Christology read against the "methodological naturalism" of his era; the anti-Docetic physicalist layer of the resurrection narratives; the physical world as the "active arena of construction"; the White Bull of 1 Enoch as universal restoration.
+20. [The Evidence They Will Not Touch: Twenty-Six Datapoints, Six Evidence Types, and the Methodological Disgrace of Historical Jesus Scholarship](../04_Early_Christian_History/The%20Evidence%20They%20Will%20Not%20Touch_%20Twenty-Six%20Datapoints%2C%20Six%20Evidence%20Types%2C%20and%20the%20Methodological%20Disgrace%20of%20Historical%20Jesus%20Scholarship.md). The ossuary inscriptions that name Joseph as father, and the identification of the tomb (§5.2).
+21. [The Seed-State of the Concrete Spirit: A Radical Re-Evaluation of Swedenborgian Ontology and the Illusion of the Limbus](../02_Swedenborgian_Theology/The%20Seed-State%20of%20the%20Concrete%20Spirit_%20A%20Radical%20Re-Evaluation%20of%20Swedenborgian%20Ontology%20and%20the%20Illusion%20of%20the%20Limbus.md). The limbus as a construct the substantial spirit body does not need.
+22. [A Hybrid Model of Post-Mortem Existence: Reconciling Swedenborg's "Seed-State" with Anomalous Evidence for Reincarnation](../01_Consciousness_Studies/A%20Hybrid%20Model%20of%20Post-Mortem%20Existence_%20Reconciling%20Swedenborg's%20Seed-State%20with%20Anomalous%20Evidence%20for%20Reincarnation.md). The Volunteer Soul path of mission-based incarnation.
+23. [The Forensic Stratigraphy of the Resurrection: A Critical Reconstruction of the Tomb Narrative in Proto-Luke and the Marcionite Witness](../04_Early_Christian_History/The%20Forensic%20Stratigraphy%20of%20the%20Resurrection_%20A%20Critical%20Reconstruction%20of%20the%20Tomb%20Narrative%20in%20Proto-Luke%20and%20the%20Marcionite%20Witness.md). The Talpiot ossuaries and a resurrection not contradicted by bones remaining in a family tomb.
 
 **Web Sources:**
 
-22. de Charms, George. "The Primitive of Man." *Swedenborg Study*, n.d. http://www.swedenborgstudy.com/articles/marriage/gdc75.htm.
-23. Lizorkin-Girzhel, Eli. "Did Isaiah Prophesy the Virgin Birth?" *Jewish Studies for Christians* (Dr. Eli's Blog), n.d. https://drelisblog.com/did-isaiah-really-prophecy-about-virgin-birth/.
-24. Woofenden, Lee. "Where Does Our Soul Come From? When Does It Become Eternal?" *Spiritual Insights for Everyday Life*, 28 June 2025. https://leewoof.org/2025/06/28/where-does-our-soul-come-from-when-does-it-become-eternal/.
+24. de Charms, George. "The Primitive of Man." *Swedenborg Study*, n.d. http://www.swedenborgstudy.com/articles/marriage/gdc75.htm.
+25. Lizorkin-Girzhel, Eli. "Did Isaiah Prophesy the Virgin Birth?" *Jewish Studies for Christians* (Dr. Eli's Blog), n.d. https://drelisblog.com/did-isaiah-really-prophecy-about-virgin-birth/.
+26. Woofenden, Lee. "Where Does Our Soul Come From? When Does It Become Eternal?" *Spiritual Insights for Everyday Life*, 28 June 2025. https://leewoof.org/2025/06/28/where-does-our-soul-come-from-when-does-it-become-eternal/.

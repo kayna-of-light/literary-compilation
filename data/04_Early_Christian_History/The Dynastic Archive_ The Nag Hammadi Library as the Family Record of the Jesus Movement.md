@@ -75,7 +75,7 @@ The center of gravity is unmistakable. Among texts that claim the authority of a
 - **Paul**: **2 texts = 8%**
 - **Family-to-Paul ratio: 8.5 : 1**
 
-Furthermore, within the fourteen Jesus-authority texts, the privileged human recipients of revelation are consistently the inner family circle: James receives secret post-resurrection teaching (Apocryphon of James, First Apocalypse of James); Thomas — the "twin" (*didymos*) — records the "secret sayings" (Gospel of Thomas) and receives direct instruction (Book of Thomas); Mary Magdalene is the companion (*koinōnos*) through whom sacramental theology is transmitted (Gospel of Philip); the Dialogue of the Savior privileges "Judas, Mary, and Matthew" as the three who "understand."
+Furthermore, within the fourteen Jesus-authority texts, the privileged human recipients of revelation are consistently the inner family circle: James receives secret post-resurrection teaching (Apocryphon of James, First Apocalypse of James); Thomas — the "twin" (*didymos*), whose own name is Judas — records the "secret sayings" (Gospel of Thomas) and receives direct instruction (Book of Thomas); Mary Magdalene is the companion (*koinōnos*) through whom sacramental theology is transmitted (Gospel of Philip); the Dialogue of the Savior names only three disciples, Judas, Matthew and Mariam, and says of Mariam that she spoke "as a woman who had understood everything" (NHC III 139,11–13). The family tomb at East Talpiot holds the same three names: a *Yehuda bar Yeshua*, a *Matya* and a Mariam (*The Lost Son*, §§4.4–4.5).
 
 Paul appears in exactly two texts, both of which are examined in detail in Section 7 below. Peter appears in three, but his treatment in the NHL is consistently subversive: the Apocalypse of Peter puts the condemnation of bishops and deacons — the distinctly Pauline institutional offices codified in the Pastoral Epistles — into Peter's own mouth; the Gospel of Mary shows Peter losing the argument to Mary about the legitimacy of female prophetic authority; the Letter of Peter to Philip subordinates Peter to the risen Christ's direct revelation.
 
@@ -267,7 +267,7 @@ The physical evidence proves that Pachomian monks **produced** the codices — b
 
 The intellectual profile of the collection — its family-centered authority structure, its systematic documentation of every faction vying for Jesus's legacy, its preservation of texts being eliminated elsewhere — exceeds what monastic curiosity explains. Monks reading widely would produce a different distribution. The specific pattern visible here — the family at the center, Pauline displacement documented, every transmission line preserved — reflects a *community* that used the Pachomian infrastructure to produce its archive.
 
-Upper Egypt in the mid-fourth century was far from Alexandrian ecclesiastical control, connected by the Nile to trade routes reaching Syria and Palestine. It was precisely where a diaspora community of Jewish-Christians fleeing orthodoxy's consolidation would find refuge. The Desposyni — the blood relatives of Jesus — are documented into the fourth century: Julius Africanus (c. 220 CE) reports they preserved genealogies, based in Nazareth and Kochaba. Eusebius records relatives leading the Jerusalem church after James. Epiphanius places Jewish-Christian groups (Nazoreans, Ebionites) in Egypt.
+Upper Egypt in the mid-fourth century was far from Alexandrian ecclesiastical control, connected by the Nile to trade routes reaching Syria and Palestine. It was precisely where a diaspora community of Jewish-Christians fleeing orthodoxy's consolidation would find refuge. The Desposyni — the blood relatives of Jesus — are documented into the third century: Julius Africanus (c. 220 CE) reports they preserved genealogies, based in Nazareth and Kochaba. Eusebius records relatives leading the Jerusalem church after James. Epiphanius places Jewish-Christian groups (Nazoreans, Ebionites) in Egypt.
 
 The Pachomian monastery provided the physical infrastructure. The dynastic community provided the selection, the motivation, and the urgency.
 
@@ -355,12 +355,12 @@ The dynastic community's core argument — that the message was corrupted after 
 
 ### 8.1 The Desposyni Trail
 
-The Desposyni — the blood relatives of Jesus — are documented across four centuries:
+The Desposyni — the blood relatives of Jesus — are documented from the first century to the third, and the Jewish-Christian groups around them into the fourth:
 
 - **James the Just** leads the Jerusalem church until his martyrdom (c. 62 CE)
 - **Simeon bar Cleophas** (Jesus's cousin) succeeds James and leads until his crucifixion under Trajan (c. 107 CE)
 - **Julius Africanus** (c. 220 CE) reports that the Desposyni preserve genealogies, based in Nazareth and Kochaba in the Golan
-- **Eusebius** (*Church History* III.19–20) records Domitian's interrogation of Jesus's grandnephews, who display calloused hands and describe the coming Kingdom
+- **Eusebius** (*Church History* III.19–20) records Domitian's interrogation of the grandsons of Judah, "said to have been the Lord's brother according to the flesh" and, on the reading of *The Lost Son* (§6.2), his son. They display calloused hands and describe the coming Kingdom
 - **Epiphanius** places Jewish-Christian groups — Nazoreans, Ebionites — in Syria, Transjordan, and **Egypt**
 
 The geographical trajectory is clear: pushed from Jerusalem after 70 CE, from Palestine after Bar Kokhba (135 CE), the Jewish-Christian communities migrated to the margins — Syria, Arabia, Upper Egypt — exactly the regions where their traditions would persist beyond the reach of the Alexandrian and Roman ecclesiastical apparatus.
@@ -471,3 +471,7 @@ The Nag Hammadi Library is the community's record of the war fought over their m
 
 25\. Turner, John D. *Sethian Gnosticism and the Platonic Tradition*. Bibliothèque copte de Nag Hammadi, Section "Études" 6. Québec: Les Presses de l'Université Laval; Louvain: Peeters, 2001.
 26\. Athanasius. *Festal Letter* 39. Translated by R. Payne-Smith. In *Nicene and Post-Nicene Fathers*, Second Series, vol. 4, edited by Philip Schaff and Henry Wace. New York: Christian Literature Company, 1892. The Greek portion; the apocrypha as "an invention of heretics" at §7.
+
+27\. [The Lost Son: The Yehuda bar Yeshua Ossuary and the Textual Traces of Jesus's Child](The%20Lost%20Son_%20Yehuda%20bar%20Yeshua%20and%20the%20Evidence%20for%20a%20Jesuine%20Lineage.md). Judas the twin, and the names shared by the *Dialogue of the Savior* and the Talpiot tomb.
+
+28\. Linssen, Martijn. *Nag Hammadi Library Complete Transcription*. 2024. Coptic text of the *Dialogue of the Savior* (NHC III,5); the translation quoted is from the Coptic.

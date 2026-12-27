@@ -217,9 +217,9 @@ If James is the Beloved Disciple, the community's obsession with "Righteousness"
 
 A crucial piece of the Jamesian puzzle is the **"Reclassification Mechanism"** involving Jude/Judas.
 
-- **The Problem:** The Gospels list "Judas" as a brother of Jesus (Mark 6:3). However, later church tradition needed to minimise the biological family of Jesus to protect the doctrine of the Virgin Birth.
-- **The Mechanism:** The hypothesis proposes that distinct figures — specifically **Yehuda bar Yeshua** (attested in the Talpiot ossuary) — may have been "folded" into the identity of "Jude the Brother" through successive reclassification: son → "of James's house" → "brother of James" → cousin (Jerome).
-- **The Jamesian Link:** The author of the Epistle of Jude identifies himself as "brother of James" (Jude 1:1). This unusual self-designation (defining oneself by a brother rather than a father) signals that **James** was the supreme authority figure for the *Desposyni*.
+- **The Problem:** Mark and Matthew list "Judas" as a brother of Jesus (Mark 6:3; Matt 13:55). Luke has no such brother, but an apostle "Judas of James" (Luke 6:16; Acts 1:13), whom his grammar makes James's son. Later church tradition, for its part, needed to minimise the biological family of Jesus to protect the doctrine of the Virgin Birth.
+- **The Mechanism:** The Talpiot tomb supplies the starting point: an ossuary inscribed ***Yehuda bar Yeshua***, "Judah, son of Jesus." A son left fatherless about 30 CE and raised in James's house would be known as "Judas of James," and in the next generation as one of the brothers. The designations move outward: son → "of James" → "brother of James" → cousin (Jerome). *The Lost Son* sets out the evidence for each step.
+- **The Jamesian Link:** The author of the Epistle of Jude identifies himself as "brother of James" (Jude 1:1). This unusual self-designation (defining oneself by a brother rather than a father) signals that **James** was the supreme authority figure for the *Desposyni*. The letter names Jesus and James in one sentence and states a kinship with only one of them.
 
 The *Desposyni*, led by James and later by Jude's line, preserved the "Heavenly Kingdom" theology. When Jude's grandsons were interrogated by Domitian, they described Christ's kingdom as "not a temporal nor an earthly kingdom, but a heavenly and angelic one" (Eusebius, *HE* III.20.6, trans. McGiffert). This is the political theology of the Johannine Jesus before Pilate: *"My kingdom is not of this world"* (John 18:36). The Johannine corpus preserves the specific political apologetic of the Jamesian family: a claim to Royal (Davidic) status that is spiritualised to avoid Roman sedition charges.
 
@@ -321,3 +321,5 @@ The Johannine writings, therefore, represent the preservation of the Ancient Wor
 16\. Swedenborg, Emanuel. *Arcana Coelestia*, §§ 920–921 (on "Enoch" as collective doctrine); *Apocalypse Revealed*, passim (correspondential exegesis of Revelation).
 
 17\. Charles, R. H., trans. *The Book of Enoch, or 1 Enoch: Translated from the Editor's Ethiopic Text*. Oxford: Clarendon Press, 1912\. Quoted for 1 Enoch 14, 89 and 90.
+
+18\. [The Lost Son](../04_Early_Christian_History/The%20Lost%20Son_%20Yehuda%20bar%20Yeshua%20and%20the%20Evidence%20for%20a%20Jesuine%20Lineage.md). The *Yehuda bar Yeshua* ossuary and the passages it explains (§6.2).

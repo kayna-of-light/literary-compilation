@@ -835,7 +835,7 @@ The knowledge of correspondences belongs to no people and to no office. Someone 
 
 **Most people carry more than they understand**
 
-This is how people work in groups, and nothing suggests that it was otherwise in another trade or century. It is the starting point. Whoever says that a whole priesthood, school or people understood what it handed on has to show it.
+This is how people commonly work in groups. The studies below show it in different trades and among different peoples, and it is the starting point here for any century. Whoever says that a whole priesthood, school or people understood what it handed on has to show it.
 
 - **In a craft.** Skilled bow makers among the Hadza, foragers in Tanzania who live by the bow, "understand some mechanical trade-offs but not others" in the bows they make. Some design choices follow custom. Knowledge of the causes did not grow with age (Harris, Boyd and Wood, *Current Biology* 31, 2021; 64 men in five camps).
 - **In a learned profession.** Of 412 American primary care physicians, 76% said that better survival rates prove that a cancer screening saves lives, which they do not. "Few correctly recognized" what does prove it (Wegwarth et al., *Annals of Internal Medicine* 156, 2012).

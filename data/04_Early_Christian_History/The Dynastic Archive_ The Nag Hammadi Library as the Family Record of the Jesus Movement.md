@@ -81,7 +81,7 @@ Paul appears in exactly two texts, both of which are examined in detail in Secti
 
 The distribution is not what any current hypothesis predicts:
 
-- If the library were a **Valentinian collection**, Paul's presence would be far more prominent — Valentinians built their theology on Pauline categories.
+- If the library were the collection of a **Valentinian circle** alone, the James books would be expected in it, since the school's own rite uses their words (Section 4.1). The eight Sethian treatises, the Hermetic dialogues, and Plato would not.
 - If it were a **monastic devotional library**, we would expect a more even distribution reflecting the canonical tradition where Paul is the dominant epistolary voice.
 - If it were **randomly assembled**, the distribution would reflect the broader literary market of Late Antiquity, where Pauline texts vastly outnumbered Jamesian ones.
 
@@ -131,7 +131,7 @@ The Nag Hammadi collection preserved what was being erased. The question is: **w
 
 Not a random monk with eclectic tastes — a monk might preserve Thomas for its ascetic wisdom, but would have no reason to preserve the anti-institutional polemic of the Apocalypse of Peter or the Jamesian authority claims of the First Apocalypse of James.
 
-Not a Valentinian circle — Valentinians would preserve their own sacramental texts but would have no reason to preserve Sethian mythology or Jamesian traditions that ran counter to their Pauline orientation.
+Not a Valentinian circle alone — such a circle had good reason to keep the books of James, whose answers for the soul stand in its own rite (Section 4.1), but no evident reason to gather Sethian treatises, Hermetic dialogues, and a page of Plato beside them.
 
 Not an antiquarian collector — an antiquarian would not display the specific *pattern* of preservation visible here: the community's founding voice consistently privileged, its opponents consistently documented.
 
@@ -143,13 +143,27 @@ The uniqueness of the collection points to a community for whom *all* of these t
 
 An honest person's library contains writings on things they do not agree with. The presence of a text in a collection does not entail endorsement — it may indicate study, opposition research, or the desire to understand what one is arguing against. The Nag Hammadi collection displays precisely this profile when read not as a theological anthology but as a **dossier of engagements** — a record of the multi-front war being fought over Jesus's legacy.
 
-Each major text-type in the collection represents a distinct front in this war, and the Jamesian community — founded by the family of Jesus and evolving across subsequent generations — was an active combatant on every one:
+Each major text-type in the collection stands in its own relation to that war. Some of these books are the community's inheritance in another form, some it could read because it had the key, and some record what it was up against. The Jamesian community — founded by the family of Jesus and evolving across subsequent generations — had a stake in all of them:
 
-### 4.1 The Valentinian Front
+### 4.1 The Valentinian Books: The Inheritance Written Out
 
-The Valentinian texts (Gospel of Truth, Gospel of Philip, Tripartite Tractate, Treatise on the Resurrection, Valentinian Exposition) represent a sophisticated appropriation of Pauline theological categories — *pleroma*, *pneumatikos* vs. *psychikos*, the Body of Christ — transposed into a sacramental system. Valentinianism grew from communities that claimed secret apostolic transmission, often routing through Paul.
+The Valentinian texts (Gospel of Truth, Gospel of Philip, Tripartite Tractate, Treatise on the Resurrection, Valentinian Exposition) are usually described as Pauline theology turned into a sacramental system. Set beside the literature of James they show something else. *When We Were Hebrews* compares eighteen elements of the school's teaching with what is attested of James and those who looked to him, and each has a witness on that side. Five of them:
 
-The Jamesian community would have had reason to study these texts closely: Valentinians were claiming *Jesus's* authority for a theology that was structurally Pauline. They were using the family's name but filling it with foreign content. The Gospel of Philip's Bridal Chamber sacrament, however, preserves something the Valentinians may have genuinely inherited from the family tradition — the Temple/Holy of Holies typology examined in Section 6.
+| In the Valentinian books and rites | On the side of James |
+|:---|:---|
+| The dying are taught what to answer the powers that would hold them (Irenaeus, *Haer.* 1.21.5) | The Lord teaches James the same answers (First Apocalypse of James, V 33–35) |
+| The high priest alone enters the Holy of Holies, and the others go in behind him (Valentinian Exposition, XI 25; Philip, II 69; 85) | James alone enters the holy place (Hegesippus, in Eusebius, *Hist. eccl.* 2.23.6), and others come in through him as through a door (Second Apocalypse of James, V 55) |
+| The Name is worn and spoken over the initiate (Gospel of Truth, I 38–40; Philip, II 54) | The good name is called over the believers (Jas 2:7) |
+| The lower Wisdom brings forth matter, soul, and demons (Irenaeus, *Haer.* 1.5) | The wisdom not from above is "earthly, soulish, demonic" (Jas 3:15) |
+| The Law is sorted by the words of the Savior (Ptolemy, *To Flora*) | The Law is sorted by the words of the Savior (*Clementine Homilies* 3.47–56, in a book addressed to James) |
+
+The two sides also agree on what James is. In his letter, in the two apocalypses and in the memory of Jerusalem he does one thing. He asks forgiveness for the people, opens the door to others, and calls the love of the neighbor the royal law. By function he is that love, and this is why wisdom is given to him (*When We Were Hebrews* §3.4). *Philip* has the rule: "Faith receives, love gives" (II 61,36).
+
+*Philip* says where this comes from, and says it in the first person: "When we were Hebrews, we were orphans and had our mother" (II 52,21–24).
+
+What is Pauline in these books is the honor paid to an apostle, a number of his phrases, and the image of the body and its members. The words most often counted as his are not his alone. *Plērōma* stands in John's prologue (1:16), and *psychikos*, "soulish", stands in the letters of James (3:15) and Jude (19) as well as in 1 Corinthians. That Valentinus had learned from a pupil of Paul is hearsay reported by an opponent (Clement of Alexandria, *Strom.* 7.17.106).
+
+One teaching has always been held against them, the maker of the world who is not the highest God. Their own books say what he is. The Word uses him "as a hand" and "as a mouth", and he does not know that the movement in him is from the Spirit (Tripartite Tractate, I 100,30–101,5). The rulers thought that they acted by their own power, while the Holy Spirit in secret was working everything through them (Philip, II 55,14–19). This is the natural order of things, which receives all it does from above and takes it for its own, told as a person, and the Second Apocalypse of James knows him too: he who made the heaven and the earth did not see the Lord (V 58,2–6). The *Clementine Homilies* would not have a lawgiver who is not the good God, and here the two disputed. The Valentinians were therefore not the community of James. They were heirs of it, and heirs can quarrel. Their books stand in the archive because they belong to the same inheritance: in Codex I a letter of James is placed before the Gospel of Truth, and in Codex V the First Apocalypse of James contains the words of the Valentinian rite.
 
 ### 4.2 The Sethian Texts: The Egyptian Form of the Fall Narrative
 
@@ -203,7 +217,7 @@ The deeper explanation is that they **recognized** the architecture. A scribal c
 
 They preserved these texts because the **form is evidence**. The fact that the same fall narrative is recognizable in both its Israelite version and its Egyptian version — with the correspondential structure intact beneath the literalization — confirms that both derive from a common source. Swedenborg identified this source as the "Ancient Word" — the pre-Israelite body of correspondential knowledge that Egypt preserved in its cosmological systems after the interior meaning was lost. Egypt is *Mizraim* in correspondence: "scientifics" — memory-knowledge, the natural-degree form of truth. Egypt preserved the skeleton. The community had the key.
 
-This inference has a specific evidential anchor: the collectors of this archive demonstrably possessed correspondential literacy. The Gospel of Philip's Bridal Chamber passage (Section 6) proves that whoever assembled this collection could read through natural forms to spiritual architecture — the Temple's three divisions mapping precisely to three discrete degrees of the soul's return. No other identifiable strain in early Christianity exhibits this literacy. The Valentinians used correspondential forms but filled them with Pauline content. The Pauline institutional church abandoned the method entirely in favor of forensic categories. The Sethians themselves had the architecture but read it inverted. Only the family tradition — rooted in the Temple, inheriting the prophetic heritage, positioned at the intersection of Jewish, Persian, and Hellenistic esoteric streams — demonstrates the capacity to both *possess* the correspondential key and *apply* it correctly.
+This inference has a specific evidential anchor: the collectors of this archive demonstrably possessed correspondential literacy. The Gospel of Philip's Bridal Chamber passage (Section 6) proves that whoever assembled this collection could read through natural forms to spiritual architecture — the Temple's three divisions mapping precisely to three discrete degrees of the soul's return. The Valentinian books share this literacy because they come from the same source, and *Philip* is itself one of them (Section 4.1). The Pauline institutional church abandoned the method entirely in favor of forensic categories. The Sethians themselves had the architecture but read it inverted. The capacity to both *possess* the correspondential key and *apply* it leads back to the family tradition — rooted in the Temple, inheriting the prophetic heritage, positioned at the intersection of Jewish, Persian, and Hellenistic esoteric streams.
 
 This is not forensic proof. It is convergent inference: the same community that Philip identifies as correspondentially literate is the community that would have had reason to preserve the Sethian texts not as threats but as evidence. The collection's profile points to a community that could *read* all of these texts — and the only community we can identify with that capacity is the Jamesian movement and its descendants.
 
@@ -211,7 +225,7 @@ The Sethian texts in the archive are not opposition material. They are the Egypt
 
 ### 4.3 The Pauline Front
 
-Paul appears directly in only two texts — the Prayer of the Apostle Paul and the Apocalypse of Paul — but the Pauline question pervades the entire collection. The "Gnostic Paul" visible in these texts has been stripped of every characteristic that made Paul historically specific: no Jewishness (the name "Saul" is completely absent), no administrative mission (zero mention of the Collection for Jerusalem), no forensic soteriology (Justification by Faith is structurally replaced by Gnosis), no communal ecclesiology. What remains is cosmic rhetoric useful for Gnostic appropriation — a pneumatic shell emptied of Pauline content.
+Paul appears directly in only two texts — the Prayer of the Apostle Paul and the Apocalypse of Paul — but the Pauline question pervades the entire collection. The Paul visible in these texts has been stripped of most of what made him historically specific. The name "Saul" is completely absent, the Collection for Jerusalem is never mentioned, and Justification by Faith is structurally replaced by Gnosis. What remains is the apostle of the ascent. One thing has been put back which Paul himself denies. In Galatians he insists that after his call he did not go up to Jerusalem to those who were apostles before him (Gal 1:17). In the Apocalypse of Paul the Spirit sends him there, to the Twelve (V 18,17–19; 19,15–20).
 
 Simultaneously, the collection contains pointed anti-Pauline polemic:
 
@@ -227,7 +241,7 @@ The inclusion of Hermetic texts (Discourse on the Eighth and Ninth, Asclepius) a
 
 ### 4.5 The Composite Profile
 
-An honest intellectual does not build a library of texts they agree with. They build a library that allows them to understand and respond to every challenge they face. The NHL's profile — family authority at the center, Valentinian appropriation documented, Sethian cosmology studied, Pauline institutional development tracked, anti-Pauline polemic preserved, philosophical resources collected — is the profile of a community that was engaged across the full spectrum of early Christian diversity because they were the center that every faction was orbiting, appealing to, or trying to displace.
+An honest intellectual does not build a library of texts they agree with. They build a library that allows them to understand and respond to every challenge they face. The NHL's profile — family authority at the center, its inheritance kept in the James books and the Valentinian books alike, Sethian cosmology studied, Pauline institutional development tracked, anti-Pauline polemic preserved, philosophical resources collected — is the profile of a community that was engaged across the full spectrum of early Christian diversity because they were the center that every faction was orbiting, appealing to, or trying to displace.
 
 ---
 
@@ -323,11 +337,11 @@ The treatment of Paul within the Nag Hammadi corpus reveals a precise and consis
 
 ### 7.1 What Is Present
 
-The two explicit Paul texts venerate him as a cosmic figure:
+The two explicit Paul texts honor him as the apostle of the ascent:
 
-**The Prayer of the Apostle Paul** (NHC I,1) occupies the flyleaf of Codex I, functioning as a liturgical gateway to the Valentinian collection. It invokes Paul as the "Great Apostle" and weaves together allusions to 1 Corinthians 2:9, Colossians 1:15, and Philippians 2:9, transposing each into Gnostic technical vocabulary: "firstborn of the Pleroma" replaces "firstborn of all creation"; the "psychic God" replaces the God of Israel.
+**The Prayer of the Apostle Paul** (NHC I,1) occupies the flyleaf of Codex I, functioning as a liturgical gateway to a codex in which a letter of James and three Valentinian treatises follow. Its closing title calls it the prayer of "Paul the Apostle" (I B 7–8). It weaves together allusions to 1 Corinthians 2:9, Colossians 1:15, and Philippians 2:9, transposing each into Gnostic technical vocabulary: "firstborn of the Pleroma" replaces "firstborn of all creation"; the "psychic God" replaces the God of Israel.
 
-**The Apocalypse of Paul** (NHC V,2) narrates Paul's ascent to the tenth heaven, expanding 2 Corinthians 12:2–4. The Twelve Apostles are stationed in the lower heavens (fourth and fifth), spatially demoted to the sphere of the Creator God. Paul surpasses them, confronts the "Old Man" (Demiurge) enthroned in the seventh heaven, and ascends beyond — proving his superiority over both the Jewish God and the apostolic church.
+**The Apocalypse of Paul** (NHC V,2) narrates Paul's ascent to the tenth heaven, expanding 2 Corinthians 12:2–4. At first sight he seems to leave the Twelve behind in the lower heavens. The Coptic says something else. The Spirit meets Paul on the way up to Jerusalem and tells him that the Twelve to whom he is going are "elect spirits" and will greet him (V 19,15–18). From the fourth heaven he looks down and sees them at his right and his left in the creation (20,1–4). In the fifth heaven he says, "I saw my fellow apostles walking with me", and in the sixth he says it again (21,29–22,1; 22,14–15). An old man on a bright throne stops him in the seventh and asks where he is going and where he is. Paul's own answers do not open the gate, and he passes only when the Spirit has him give the sign (22,24–23,30). In the eighth the twelve apostles greet him (24,1–3). The one he has to pass is the ruler of the seventh heaven. The apostles are his company, and it is not his own word that lets him through.
 
 Additionally, the **Hypostasis of the Archons** (NHC II,4) opens by citing Ephesians 6:12 and calling Paul "the Great Apostle" — using his warning against "principalities and powers" as the foundational proof-text for the entire Sethian myth of cosmic enslavement.
 
@@ -338,14 +352,14 @@ The forensic absences are more revealing than the presences:
 - **The Collection for Jerusalem**: Paul's consuming project of binding Gentile churches to the Jewish center (Romans 15:25–28, 1 Corinthians 16:1–4, 2 Corinthians 8–9) — **zero mentions** in the entire corpus.
 - **The name "Saul"**: Paul's Jewish identity, prominent in Acts — **virtually nonexistent**. The Gnostic Paul was never the "reformed persecutor." He is always "the Apostle."
 - **Justification by Faith**: The forensic juridical doctrine central to Romans and Galatians — **structurally absent**. Replaced by Gnosis: the problem is not sin (requiring acquittal) but ignorance (requiring awakening).
-- **Communal ecclesiology**: Paul's vision of the church as a Body with interdependent members (1 Corinthians 12) — **transformed** into cosmic ontology. The "Body of Christ" becomes the total collection of pneumatic seeds returning to the Pleroma.
+- **Communal ecclesiology**: Paul's vision of the church as a Body with interdependent members (1 Corinthians 12) — **mostly transformed** into cosmic ontology. The "Body of Christ" becomes the total collection of pneumatic seeds returning to the Pleroma. One Valentinian text keeps Paul's use: the Interpretation of Knowledge (NHC XI,1) reminds a divided congregation of the body and its members, so that they share their gifts.
 - **The Damascus Road as conversion**: The entire narrative of Paul's transformation from persecutor to apostle — **erased**. The Gnostic Paul has no past, no Jewish crisis, no encounter with the Jesus movement he once destroyed.
 
 ### 7.3 What the Pattern Reveals
 
-The Gnostic communities did not preserve "the real Paul." They performed a selective extraction: they took Paul's cosmic language — *pleroma*, *archons*, *pneumatikos* vs. *psychikos*, the body/spirit distinction — and discarded everything else. The result is Paul as pure mystagogue, detached from history, ethnicity, administration, and communal obligation.
+The texts that speak in Paul's name did not preserve "the real Paul." They performed a selective extraction: they took Paul's cosmic language — the *archons*, the ascent through the heavens, the body/spirit distinction — and discarded everything else. The result is Paul as mystagogue, detached from his history and from the churches he governed. He is no longer the man who owes nothing to the others. The Apocalypse sends him to the Twelve and does not let him pass on his own answer, and in this it stands against the Paul of Galatians. The Valentinian treatises stand apart from this. They honor the apostle and quote him, and what carries their teaching comes from elsewhere, from John's prologue and from what the community of James had handed on (Section 4.1).
 
-This appropriation tells us something about the collectors of the NHL. They preserved both the appropriated Paul (the Valentinian texts that built theology on Pauline categories) and the anti-Pauline polemic (the Jamesian texts that closed the timeframe of valid revelation, the Apocalypse of Peter that attacked Pauline institutional offices). They documented both sides of the battle because they were the party being displaced.
+The pattern tells us something about the collectors of the NHL. They preserved both the emptied Paul and the anti-Pauline polemic (the Jamesian texts that closed the timeframe of valid revelation, the Apocalypse of Peter that attacked Pauline institutional offices). They documented both sides of the battle because they were the party being displaced.
 
 ---
 
@@ -397,7 +411,7 @@ The conventional interpretations of the Nag Hammadi Library each explain one or 
 | "Gnostic Library" | Sethian/Valentinian presence | Non-Gnostic texts (Thomas, Silvanus, Sextus, Plato, Hermetic), family-centered authority |
 | Monastic devotional reading | Pachomian production evidence, textual diversity | Why the specific texts that were preserved; the 8.5:1 family-to-Paul ratio |
 | Grave goods of an antiquarian | Funerary context, eclectic tastes | The *systematic* pattern of preservation; the anti-Pauline polemic |
-| Valentinian collection | Codex I coherence | Sethian texts, Jamesian authority claims, anti-Pauline material |
+| Valentinian collection | Codex I coherence; the James books beside the Valentinian ones | Sethian, Hermetic, and Platonic texts; anti-Pauline material |
 
 The dynastic archive hypothesis explains all six independent lines of evidence simultaneously:
 
@@ -405,7 +419,7 @@ The dynastic archive hypothesis explains all six independent lines of evidence s
 
 2. **The uniqueness** (texts surviving nowhere else because they were being actively eliminated) — because this was the community whose voice was being erased and who therefore had the greatest motivation to preserve the record.
 
-3. **The profile of engagements** (Valentinian appropriation documented, Sethian cosmology preserved, Pauline displacement tracked, anti-Pauline polemic maintained) — because the community was actively engaged on every front, being the center that all factions either appealed to or tried to displace.
+3. **The profile of engagements** (the inheritance kept in the James books and the Valentinian books, Sethian cosmology preserved, Pauline displacement tracked, anti-Pauline polemic maintained) — because the community was actively engaged on every front, being the center that all factions either appealed to or tried to displace.
 
 4. **The Sethian texts as recognized architecture** — because the community possessed correspondential literacy (Section 6) and recognized in the Sethian material the Egyptian cosmological form of the fall narrative: the same event that Genesis records anthropologically, preserved in Egypt's native tradition, literalized when the correspondential key was lost. They kept these texts not as opposition research but as evidence — the cosmological form of the narrative they already knew the meaning of.
 
@@ -474,4 +488,6 @@ The Nag Hammadi Library is the community's record of the war fought over their m
 
 27\. [The Lost Son: The Yehuda bar Yeshua Ossuary and the Textual Traces of Jesus's Child](The%20Lost%20Son_%20Yehuda%20bar%20Yeshua%20and%20the%20Evidence%20for%20a%20Jesuine%20Lineage.md). Judas the twin, and the names shared by the *Dialogue of the Savior* and the Talpiot tomb.
 
-28\. Linssen, Martijn. *Nag Hammadi Library Complete Transcription*. 2024. Coptic text of the *Dialogue of the Savior* (NHC III,5); the translation quoted is from the Coptic.
+28\. Linssen, Martijn. *Nag Hammadi Library Complete Transcription*. 2024. Coptic text of the *Dialogue of the Savior* (NHC III,5); in Section 4.1, of the *Tripartite Tractate* (I,5), the *Gospel of Philip* (II,3), and the *Second Apocalypse of James* (V,4); and, in Sections 4.3 and 7, of the *Prayer of the Apostle Paul* (I,1) and the *Apocalypse of Paul* (V,2); the translations quoted there are from the Coptic.
+
+29\. [When We Were Hebrews: The Valentinian Teaching as an Inheritance of the Community of James](When%20We%20Were%20Hebrews_%20The%20Valentinian%20Teaching%20as%20an%20Inheritance%20of%20the%20Community%20of%20James.md). The comparison summarized in Section 4.1, with the editions of Irenaeus, Clement, Hegesippus, Ptolemy, and the *Clementine Homilies*.

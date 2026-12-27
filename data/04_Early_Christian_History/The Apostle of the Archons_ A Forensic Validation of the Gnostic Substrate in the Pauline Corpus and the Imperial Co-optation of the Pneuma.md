@@ -24,7 +24,7 @@ In this reconstructed historical landscape, Paul of Tarsus does not appear as th
 
 ### **1.2 The Definition of the Pauline Gnosis**
 
-The "Gnosticism" identified in Paul is defined by three specific theological operations, which *The Architecture of Hidden Divinity* and *The Architecture of Autonomy* identify as the "Gnostic Impulse." This impulse is not merely a collection of myths about Aeons, but a specific "operational mechanic" of the spirit:
+The "Gnosticism" identified in Paul is defined by three specific theological operations, which this report calls the "Gnostic Impulse." The name belongs to this report. The library's two reports on the self that claims find no single teaching in the ancient books called Gnostic, and they place the claim where it is made, inside the churches as well as outside them (*The Architecture of Hidden Divinity* §§II, IV). The three operations are:
 
 1. **Anti-Cosmic Dualism:** A sharp ontological bifurcation between the realm of "Flesh" (*Sarx*), which is subject to sin, death, and the Law, and the realm of "Spirit" (*Pneuma*), which is the sphere of freedom and life. In Paul, the material world is not merely "fallen"; it is actively hostile, ruled by the "god of this world" (2 Cor 4:4). What Paul lays on the flesh as such, Swedenborg lays on an orientation: "the proprium is black, because it is of the love of self" (*Spiritual Experiences* §5464). The reason he gives is the love of self. Selfhood is the vessel that has to form before it can receive anything, and it darkens when it claims what it receives as its own (*The Human Who Showed the Way*).  
 2. **Esoteric Anthropology:** The classification of humanity into fixed spiritual categories based on their receptivity to the divine. Paul’s distinction between the *Pneumatikos* (Spiritual) and *Psychikos* (Soulish/Natural) man in 1 Corinthians 2:14 is the architectural blueprint for later Valentinian anthropology (Pagels 1975).  
@@ -36,7 +36,7 @@ The Pauline corpus satisfies all three. The "Christianity" that Paul constructs 
 
 A critical piece of evidence often overlooked is the reception history of Paul's letters. Who were the first Christians to comment on, collect, and revere Paul? They were not the proto-orthodox fathers like Justin Martyr (who never mentions Paul by name; Bauer 1971, 213–215), but the Gnostics.
 
-Of the Valentinian school, led by Valentinus (c. 100–160 AD), Clement repeats a report that its founder had heard Theudas, a pupil of Paul (*Strom.* 7.17.106; Pagels 1975, 1–2). They revered Paul as the *pneumatikos* par excellence, "the one of the apostles who — above all others — was himself a gnostic initiate" (Pagels 1975, 1), the one apostle who had truly understood the "Mystery" of the separation between the Pleroma and the Kenoma (void). Elaine Pagels’ research in *The Gnostic Paul* demonstrates that Valentinian exegesis of Paul was not a distortion of his text, but a close, rigorous reading of his pneumatology (Pagels 1975).
+Of the Valentinian school, led by Valentinus (c. 100–160 AD), Clement repeats a report that its founder had heard Theudas, a pupil of Paul (*Strom.* 7.17.106; Pagels 1975, 1–2). They revered Paul as the *pneumatikos* par excellence, "the one of the apostles who — above all others — was himself a gnostic initiate" (Pagels 1975, 1), the one apostle who had truly understood the "Mystery" of the separation between the Pleroma and the Kenoma (void). Elaine Pagels’ research in *The Gnostic Paul* demonstrates that Valentinian exegesis of Paul was not a distortion of his text, but a close, rigorous reading of his pneumatology (Pagels 1975). Reverence is not descent, however. In its main contents the school's own teaching is found on the side of James and those who looked to him (*When We Were Hebrews*).
 
 Furthermore, Marcion of Sinope, often termed the "first reformer," built his entire church on the foundation of his Gospel and ten Pauline epistles, rejecting the Old Testament entirely (Tertullian, *Marc.* 1.19; BeDuhn 2013). For Marcion, Paul was the sole possessor of the truth—the truth that the God of Jesus Christ was *not* the Creator of the material world.
 
@@ -50,7 +50,7 @@ The linguistic fabric of the Pauline epistles reveals a conceptual landscape tha
 
 ### **2.1 *Pneumatikos* vs. *Psychikos*: The Caste System of Salvation**
 
-A defining feature of Gnostic systems, particularly Valentinianism, is the tripartite division of humanity: the *Hylics* (material, doomed), the *Psychics* (soulish, capable of limited salvation through works/faith), and the *Pneumatics* (spiritual, saved by nature/knowledge) (Irenaeus, *Haer.* 1.7.5).
+Irenaeus reports of the Valentinians a tripartite division of humanity: the *Hylics* (material, doomed), the *Psychics* (soulish, capable of limited salvation through works/faith), and the *Pneumatics* (spiritual, saved by nature/knowledge) (*Haer.* 1.7.5). The school's own longest book has the three kinds too, and says that each is known by its fruit, and only since the Savior came (*Tripartite Tractate*, NHC I 118,21–28; *When We Were Hebrews* §10.2).
 
 This specific, technical distinction is not a later invention read back into Paul; it is explicitly present in **1 Corinthians 2:14-15**:
 
@@ -70,7 +70,7 @@ While traditional exegesis views this as a statement of Christ's simple deity, i
 
 ### **2.3 *Gnosis* as the Mechanism of Salvation**
 
-Paul frequently juxtaposes "knowledge" (*gnosis*) with the wisdom of the world. In **2 Corinthians 4:6**, he describes salvation as "the light of the knowledge (*gnosis*) of the glory of God in the face of Jesus Christ." This is not intellectual data; it is illumination. As *The Architecture of Autonomy* documents, this aligns with its "Intellectual Selfhood": what Swedenborg calls the pride of self-intelligence, in which the self seeks validation through internal "fatuous light"—"the light of the confirmation of falsity"—rather than external obedience (*Apocalypse Explained* §714; *Apocalypse Revealed* §566).
+Paul frequently juxtaposes "knowledge" (*gnosis*) with the wisdom of the world. In **2 Corinthians 4:6**, he describes salvation as "the light of the knowledge (*gnosis*) of the glory of God in the face of Jesus Christ." This is not intellectual data; it is illumination. Illumination is received, and it can be claimed. What Swedenborg calls the pride of self-intelligence takes for light what only confirms what it already loves, a "fatuous light" which is "the light of the confirmation of falsity" (*Apocalypse Explained* §714; *Apocalypse Revealed* §566; *The Architecture of Autonomy* §3.1). Which of the two is at work in Paul has to be seen from what he does with it.
 
 The "Mystery" (*Mysterion*) that Paul claims to reveal (Rom 16:25, Eph 3:3) is a "secret wisdom" hidden from the foundation of the world. This structure—truth as a hidden secret revealed only to the elect—is the operational definition of the Gnostic impulse. The fact that Paul considers this knowledge to be *hidden* from the "rulers of this age" (1 Cor 2:8) confirms that his message is an esoteric revelation designed to bypass the cosmic authorities.
 
@@ -103,7 +103,7 @@ Paul explicitly equates the Jewish Law (Torah) with service to these *stoicheia*
 
 By linking the Jewish liturgical calendar (Sabbaths, new moons, festivals) to the worship of "weak and beggarly" cosmic spirits, Paul is articulating a core Gnostic thesis: **The God of the Jews and his Law are instruments of the cosmic Archons designed to enslave the spirit.** In Jonas' account of Gnostic cosmology, the archons' rule "in its psychical aspect, which includes for instance the institution and enforcement of the Mosaic Law, ... aims at the enslavement of man" (Jonas 1958, 43).
 
-This validates the view of Marcion, who read Paul as the revealer of the Alien God who liberates humanity from the legalistic Creator-God (Tertullian, *Marc.* 1.19). The Pauline text itself provides the warrant for this "heretical" reading: to observe the Law is to return to the slavery of the planetary powers. This anti-cosmic, anti-legal stance is the hallmark of the Gnostic Impulse (*The Architecture of Autonomy*).
+This validates the view of Marcion, who read Paul as the revealer of the Alien God who liberates humanity from the legalistic Creator-God (Tertullian, *Marc.* 1.19). The Pauline text itself provides the warrant for this "heretical" reading: to observe the Law is to return to the slavery of the planetary powers. This stance is the first of the three operations of §1.2.
 
 ### **3.3 The "God of This World"**
 
@@ -117,7 +117,7 @@ This is perhaps the most explicit Gnostic statement in the New Testament. Paul a
 
 **Chapter IV: The Christology of Separation: Dismantling the Incarnation**
 
-The Gnostic Impulse is characterized by "Separationism"—the splitting of the human Jesus from the divine Christ (*The Architecture of Autonomy*). This Christology is embedded in the Pauline text, and it gave later Gnostic movements their theology.
+"Separationism" is the splitting of the human Jesus from the divine Christ. Its plainest ancient case is Cerinthus, as Irenaeus reports him (*The Architecture of Autonomy* §2.1). This chapter asks how much of it can be found in the Pauline text.
 
 ### **4.1 Romans 1:3-4 and Adoptionism**
 
@@ -138,7 +138,7 @@ The "Carmen Christi" (Phil 2:5-11) depicts a pre-existent being in the "form of 
 
 Crucially, the Gnostic interpretation highlights the **Docetic potential** of the phrase "likeness of men" (*en homoiomati anthropon*). Paul does not say he *became* a man; he says he was found in the *likeness* and *schema* (appearance/fashion) of a man (Phil 2:7–8).
 
-For the Marcionites and Valentinians, this was proof that Christ was a divine Aeon who donned human nature as a costume or a "psychic" vehicle to deceive the Archons, without becoming substantially material (which would be evil); Marcion read the verse as "the likeness of man, not a man" (Tertullian, *Marc.* 5.20). Paul’s language here is the precise terminology used by later Docetists to deny the fleshly reality of Christ. The "humiliation" is not becoming human, but the very act of entering the lower spheres at all.
+For Marcion this was proof that Christ had put on human nature as a costume, without becoming substantially material. He read the verse as "the likeness of man, not a man" (Tertullian, *Marc.* 5.20). The Valentinian books go the other way. In the longest of them the Savior is conceived and born "in body and soul" and takes upon himself the death of those he saves (*Tripartite Tractate*, NHC I 115,3–11; *When We Were Hebrews* §12.2). Paul’s language here is the precise terminology used by later Docetists to deny the fleshly reality of Christ. The "humiliation" is not becoming human, but the very act of entering the lower spheres at all.
 
 ### **4.3 2 Corinthians 5:16: The Rejection of the Historical Jesus**
 
@@ -146,7 +146,7 @@ Paul explicitly disparages knowledge of the historical, fleshly Jesus:
 
 "Yea, though we have known Christ after the flesh (*kata sarka*), yet now henceforth know we him no more" (2 Cor 5:16, KJV).
 
-The Pauline movement represents a shift *away* from the person of Jesus of Nazareth toward a "Cosmic Christ" principle. For Paul, the biographical details of Jesus (his miracles, parables, kingdom teachings) are irrelevant compared to the cosmic event of the Cross and Resurrection. This erasure of the human biography is a precondition for Gnostic myth-making, where the "Savior" becomes a cipher for the awakening of the self (*The Architecture of Autonomy*). The "Fleshly Jesus" is merely the vehicle; the "Pneumatic Christ" is the reality.
+The Pauline movement represents a shift *away* from the person of Jesus of Nazareth toward a "Cosmic Christ" principle. For Paul, the biographical details of Jesus (his miracles, parables, kingdom teachings) are irrelevant compared to the cosmic event of the Cross and Resurrection. This erasure of the human biography is a precondition for Gnostic myth-making, where the "Savior" becomes a cipher for the awakening of the self. The "Fleshly Jesus" is merely the vehicle; the "Pneumatic Christ" is the reality.
 
 This was a choice, not a lack of access. Paul had stayed in Jerusalem and seen "James the Lord's brother" (Gal 1:18–19), and he knew of brothers of the Lord who traveled with their wives (1 Cor 9:5). The Jesus he would no longer know "after the flesh" had a family living in the city, with a tomb there to which his ossuary and his brother's have been traced (*The Evidence They Will Not Touch*, §5.2).
 
@@ -171,7 +171,7 @@ Both systems reject the "Law" (moral effort/obedience) as a means of salvation. 
 
 ### **5.2 The "Dark Chamber": Separation of Divine and Human**
 
-The Swedenborgian critique asserts that the separation of the Divine and Human natures—making "the Lord two"—destroys the church (*The Architecture of Autonomy*; *Apocalypse Revealed* §537). Paul’s Christology (Rom 1:3-4, Phil 2\) relies on this separation (Adoptionism/Kenosis; Chapter IV).
+The Swedenborgian critique asserts that the separation of the Divine and Human natures—making "the Lord two"—destroys the church (*Apocalypse Revealed* §537). Paul’s Christology (Rom 1:3-4, Phil 2\) relies on this separation (Adoptionism/Kenosis; Chapter IV).
 
 By positing a Christ who is "appointed" or "emptied," the Pauline tradition constructs a "Mediator" figure who stands *between* humanity and God (1 Tim 2:5), rather than a "Divine Human" who *is* God manifested. This theological gap allows for the interpolation of ecclesiastical hierarchy (the Church as the "Body" replacing the Divine Body) and political power (the Emperor as the earthly vice-gerent), serving the "Love of Dominion" (*Theological Forensic Analysis*). The Pauline "Christ" becomes a function of the institutional machinery, rather than the immediate presence of the Divine.
 
@@ -217,17 +217,17 @@ Constantine did not choose "Christianity" over "Paganism" in a vacuum; he select
 
 **Chapter VII: The Sociological Ripple Effects: Fragmentation and the Loss of the Universal**
 
-The Gnostic victory in Paul had sociological consequences: **Fragmentation** and the loss of the **Universal Human** (*The Architecture of Autonomy*).
+The claim to have the truth from oneself has consequences for a community: **Fragmentation** and the loss of the **Universal Human** (*The Architecture of Autonomy* §IV).
 
 ### **7.1 The Collapse of Community (Babylon)**
 
 If truth is privatized—if "my gnosis" or "my faith" is the only valid authority—then there is no mechanism for shared reality. Swedenborg calls the self that would rule by means of religion "Babylon": "all who wish to have dominion by religion," over men's souls, "to the end that they may be worshiped as gods"—and its end is Babel's "confusion of lips" (*Last Judgment* §54; *Apocalypse Revealed* §753).
 
-The Pauline trajectory, by prioritizing the "Individual's Faith" (or Gnosis) over the "Collective's Works" (Charity), set the stage for the endless fragmentation of the West. The Gnostic rejects the "body" of the community in favor of the "spark" of the self (*The Architecture of Autonomy*). This manifests in the modern era as the "Spiritual But Not Religious" movement—a direct descendant of the Gnostic impulse, where the self becomes the arbiter of all truth (*The Architecture of Autonomy*).
+The Pauline trajectory, by prioritizing the "Individual's Faith" (or Gnosis) over the "Collective's Works" (Charity), set the stage for the endless fragmentation of the West. Where each is the source of his own truth, nothing holds the body of the community together (*The Architecture of Autonomy* §4.1). Sociologists describe a modern form of it as "self-spirituality," in which the inner realm alone is the source (*The Architecture of Autonomy* §3.2).
 
 ### **7.2 The "Love of Dominion" in Spiritual Guise**
 
-The love of self, even when spiritualized, remains a love of dominion. Radical Gnostic sects, while claiming to be "pure spirit," often exhibited rigid hierarchies and authoritarian structures centered around the "Charismatic Leader" (e.g., the Prophet, the Channeler). This is self-love projecting its desire for control onto the cosmos (*The Architecture of Autonomy*).
+The love of self, even when spiritualized, remains a love of dominion. Movements that speak of love and light can be organized as strict hierarchies under a single command (*The Architecture of Autonomy* §4.2).
 
 Pauline Christianity, while rejecting the "flesh," built the most powerful "fleshly" institution in history: the Church of Rome. This paradox is explained by the Swedenborgian insight: The "Dragon" (Faith Alone/Gnostic Elitism) always seeks power. It uses the language of "Spirit" to subjugate the "World."
 
@@ -241,7 +241,7 @@ The church that won—the church of the Empire—did not destroy the Gnostic imp
 
 It took the radical, world-denying fire of Gnosticism and built a chimney around it called "The Church." By converting the untamable "inner Gnosis" into the manageable "Rule of Faith," and by transforming the "liberation from Archons" into "obedience to Bishops" (and eventually Emperors), the developing Orthodoxy created a hybrid religion. It was a Trojan Horse: it carried the Gnostic promise of escaping the material world, but it was pulled by the horses of Imperial power.
 
-The battle was indeed between different Gnostic movements. The "Losers" (Sethians, Valentinians, Marcionites) kept the pure, anarchic Gnostic content—the refusal to bow to the "god of this world." For this refusal, they were destroyed. The "Winners" (Pauline Orthodoxy) kept the Gnostic structure—the elitism, the mystery, the separation from the "natural man"—but they made a deal with the world they claimed to despise. They sanctified the state to ensure their own survival. Thus, Pauline Christianity is best understood not as the antithesis of Gnosticism, but as its **State-Approved variant**. It is the Gnostic impulse, tamed, collared, and put to work for the very Archons it once sought to overthrow.
+The battle was indeed between different Gnostic movements. The "Losers" (Sethians, Marcionites) kept the pure, anarchic Gnostic content—the refusal to bow to the "god of this world." For this refusal, they were destroyed. The Valentinians were destroyed with them, though their maker of the world is an image of the Father through whom the Spirit works (*When We Were Hebrews* §10.3). The "Winners" (Pauline Orthodoxy) kept the Gnostic structure—the elitism, the mystery, the separation from the "natural man"—but they made a deal with the world they claimed to despise. They sanctified the state to ensure their own survival. Thus, Pauline Christianity is best understood not as the antithesis of Gnosticism, but as its **State-Approved variant**. It is the Gnostic impulse, tamed, collared, and put to work for the very Archons it once sought to overthrow.
 
 ### **Table 1: The Gnostic Markers in Pauline Theology**
 
@@ -310,9 +310,9 @@ The battle was indeed between different Gnostic movements. The "Losers" (Sethian
 
 **Internal Library Documents:**
 
-20. [The Architecture of Autonomy: A Pneumatological and Historical Validation of the Gnostic Impulse as the Operational Mechanic of Selfhood](../05_The_Self/The%20Architecture%20of%20Autonomy_%20A%20Pneumatological%20and%20Historical%20Validation%20of%20the%20Gnostic%20Impulse%20as%20the%20Operational%20Mechanic%20of%20Selfhood.md). The Gnostic Impulse as the operation of the self — separationism, the "Intellectual Selfhood," the "fundamental error," the self-spirituality that fragments community — on which Chapters I, IV, V and VII draw.
+20. [The Architecture of Autonomy: How the Self That Claims Builds Its World](../05_The_Self/The%20Architecture%20of%20Autonomy_%20How%20the%20Self%20That%20Claims%20Builds%20Its%20World.md). Knowing from oneself (§3.1), Cerinthus (§2.1), self-spirituality (§3.2) and what the claim does to a community (§IV), on which Chapters II, IV and VII draw.
 
-21. [The Architecture of Hidden Divinity: A Comprehensive Profile of the Gnostic Impulse and Its Historical Mechanics](../05_The_Self/The%20Architecture%20of%20Hidden%20Divinity_%20A%20Comprehensive%20Profile%20of%20the%20Gnostic%20Impulse%20and%20Its%20Historical%20Mechanics.md). The profile of the "Gnostic Impulse" whose three operations Chapter I tests against the Pauline corpus.
+21. [The Architecture of Hidden Divinity: What Works in Secret and the Self That Claims It](../05_The_Self/The%20Architecture%20of%20Hidden%20Divinity_%20What%20Works%20in%20Secret%20and%20the%20Self%20That%20Claims%20It.md). The claim in the prophets, in Philo and in the Nag Hammadi books (§II), and its outward and inward forms (§IV).
 
 22. [The Evidence They Will Not Touch: Twenty-Six Datapoints, Six Evidence Types, and the Methodological Disgrace of Historical Jesus Scholarship](The%20Evidence%20They%20Will%20Not%20Touch_%20Twenty-Six%20Datapoints%2C%20Six%20Evidence%20Types%2C%20and%20the%20Methodological%20Disgrace%20of%20Historical%20Jesus%20Scholarship.md). The ossuaries of Jesus and James and the evidence that identifies their tomb (Chapter IV.3).
 
@@ -326,6 +326,8 @@ The battle was indeed between different Gnostic movements. The "Losers" (Sethian
 
 27. [They Killed His Brother and Took His Name: A Forensic Reconstruction of the Suppression of the Jamesian Church and the Editorial Invention of Pauline Christianity](They%20Killed%20His%20Brother%20and%20Took%20His%20Name_%20A%20Forensic%20Reconstruction%20of%20the%20Suppression%20of%20the%20Jamesian%20Church%20and%20the%20Editorial%20Invention%20of%20Pauline%20Christianity.md). The end of the Jerusalem community that preceded the contest Chapter VI describes.
 
+28. [When We Were Hebrews: The Valentinian Teaching as an Inheritance of the Community of James](When%20We%20Were%20Hebrews_%20The%20Valentinian%20Teaching%20as%20an%20Inheritance%20of%20the%20Community%20of%20James.md). The Valentinian teaching set beside the literature of James, element by element.
+
 **Web Sources:**
 
-28. Godfrey, Neil. "Are the 'Rulers of the Age' in 1 Cor. 2:6-8 Human or Spiritual? The Sea Change." *Vridar*, 14 June 2018. https://vridar.org/2018/06/14/are-the-rulers-of-the-age-in-1-cor-26-8-human-or-spiritual-the-sea-change/.
+29. Godfrey, Neil. "Are the 'Rulers of the Age' in 1 Cor. 2:6-8 Human or Spiritual? The Sea Change." *Vridar*, 14 June 2018. https://vridar.org/2018/06/14/are-the-rulers-of-the-age-in-1-cor-26-8-human-or-spiritual-the-sea-change/.

@@ -2614,6 +2614,38 @@ In *Cosmic Cradle* (2013), do the authors or their informants describe pre-birth
 
 ---
 
+### [NLM] Do Paul's letters reject the world? The documents that rest on the "Gnostic Paul"
+
+**Priority**: HIGH
+**Related Documents**: main argument: `The Pauline Matrix` (`04`), `The Apostle of the Archons` (`04`), `Dancing with Fire` §3.2 (`05`), `The Scandal of the Flesh` §3.1.1, `The Correction of the Archons` §§2.1.1, 4.1, `The Carriers of Living Water` §§5.5, 10.2 (`00_Master_Theses`). One or two passages: `Rome's Gravity`, `The Architectural Suppression`, `The Damascus Divergence`, `Speaking in Tongues`, `The Jamesian Protograph`, `A Prophet Mighty in Deed and Word` §5.2
+
+**Context**: These documents hold that Paul's letters contain an anti-cosmic dualism and that Marcion only drew the conclusion. The claim was tested on the Greek letters and on what Marcion's own copy still said according to Tertullian and Epiphanius (`research/valentinians-and-the-family-tradition/store/source_028_paul_and_marcion_tested.md`). It did not hold. One example lies inside *The Pauline Matrix* §2.2: the "god of this age" of 2 Cor 4:4 is read as the maker, while the same section notes that the Father of Christ is the God who said "Let light shine" (4:6), who is the maker of Genesis. The letters set letter against spirit and flesh against spirit under one God. Marcion took the terms at the letter. *The Transmission of the Ancient Word* §VII.H and *When We Were Hebrews* §11.2 now say this. The library's finding that Paul claims for himself what he received was tested as well and is confirmed: 1 Cor 15:3 ("what I also received") against Gal 1:12 ("I did not receive it"), with his words on those who check him (Gal 2:4, 6; 2 Cor 3:1; 11:13–15).
+
+**Research Question**: Which parts of the case for the "Gnostic Paul" stand when the claim to reject the world is taken out, and how should the listed documents be restated? In particular, does the finding about self-sourcing carry their argument by itself?
+
+**Status**: Open. **Set aside for a session of its own**, as the author proposed (2026-12-27). It is not a source audit of one document: Paul is to be read whole first, the seven undisputed letters in the Greek of Nestle-Aland 28 (the author's Drive, `Bible/Books`), beside Marcion's copy, the James literature, the *Homilies*, Acts and the two Nag Hammadi books in his name, and the listed documents are restated after that.
+
+**The term "Gnostic Impulse"** is left only in documents of this group: `The Apostle of the Archons` (which now says that the name is its own), `The Correction of the Archons`, `The Scandal of the Flesh`, `The Damascus Divergence` and `The Paradox of the Pneumatic Ego`. The two *Architecture* documents they took it from no longer use it. In that session it should be replaced by what is found: receiving or claiming, shown from Paul's own sentences. He states the rule himself (1 Cor 4:7).
+
+**Where to begin**: `store/source_028` (the letters and Marcion's copy; what Paul received and claims; how he speaks of those who check him) and *When We Were Hebrews* §3.4 (Paul by function: truth that goes out and takes what it received for its own, marked there as less certain) and §11.2. Neither side of the result is to be dropped: he does not reject the world, and he does claim what he received. *The Dynastic Archive* §7.1 now describes the *Apocalypse of Paul* from the Coptic: he goes up to the Twelve, they walk with him and greet him, and his own answer does not open the seventh gate.
+
+---
+
+### [NLM] Are the Sethian books that *Reversing the Arrow* calls literalized really so?
+
+**Priority**: MEDIUM
+**Related Documents**: `Reversing the Arrow` §§5.1–5.2 and `The Literalized Fall` (`08`); `The Carriers of Living Water` §11; `nag-hammadi-analysis/findings/SYNTHESIS_the_whole_picture.md` §§1–2
+
+**Context**: *Reversing the Arrow* places the *Hypostasis of the Archons*, *On the Origin of the World*, the *Second Treatise of the Great Seth* and the *Paraphrase of Shem* in the group "heavily literalized", and the *Apocryphon of John* in the middle. The Valentinian books stood lower than they should, because their teaching was judged by what their opponents reported; their own books say that the Aeons are names (*Tripartite Tractate* I 73,8–11). The later synthesis in `nag-hammadi-analysis` reads the *Hypostasis* and *On the Origin of the World* as working in correspondence (the two Eves, the snake and the Instructor, Sabaoth's turning) and does not find them literal.
+
+**Research Question**: Does any of these books itself take its figures for beings with a history of their own, or is that again the reading of others? What in the Coptic would decide it?
+
+**Evidence since found** (`research/valentinians-and-the-family-tradition/store/source_031`): the ruler's sentence stands in a false mouth already in Isa 47:8, 10, Zeph 2:15 and Ezek 28:2, where the Greek Bible calls the prince of Tyre *archōn*. In both the *Hypostasis* and *On the Origin of the World* Sabaoth, who bears the name of the God of Israel, hears and turns. The *Apocryphon of John* corrects the letter of Genesis itself (II 22,21–28). *The Architecture of Hidden Divinity* §II uses single passages only; the reading of the three books as wholes is still to be done.
+
+**Status**: Open
+
+---
+
 ## AGENT HANDOFF RECOMMENDATIONS
 
 ### @source-tracer
@@ -2640,6 +2672,3 @@ In *Cosmic Cradle* (2013), do the authors or their informants describe pre-birth
 **When**: Research reveals challenges to framework assumptions  
 **Questions**: All HIGH PRIORITY epistemological questions (#1-6, #12-15)  
 **Action**: Assess whether findings require framework revision, reframing, or falsification
-
----
-

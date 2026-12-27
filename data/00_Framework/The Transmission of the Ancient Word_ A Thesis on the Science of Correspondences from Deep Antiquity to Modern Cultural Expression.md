@@ -73,7 +73,7 @@
 - Hermeticism: "as above, so below" without the detailed correspondences
 - Alchemy: attempting to manipulate rather than read correspondence
 - Kabbalah: parallel development with different organization
-- Gnosticism: inversion into escape-from-matter
+- "Gnosticism": what the texts become when the key is lost downstream
 - The common pattern: sensing something was there, struggling with pieces
 - The quality marker: inability to construct, only partial readings
 - **The anomaly of Jesus: last documented practitioner**
@@ -87,13 +87,14 @@
   - 1 Enoch written entirely in correspondences
   - The Qumran-Jesus connection
   - Why this matters: last to construct before the light goes out
-  - **The catastrophic severance: why the darkness was total**
+  - **The catastrophic severance: why the darkness became total**
     - The double catastrophe: physical destruction + literary displacement
     - Proto-Luke (Jamesian, ~50-65 CE) → Mark (Pauline, ~70 CE) → Matthew/Luke (counter-movement, ~80-90 CE)
     - Mark as Pauline capture of the narrative during the destruction
-    - The gnostic seed in Paul: anti-cosmic dualism, pneumatic hierarchy, salvation as escape
-    - "Orthodoxy" as partial correction of Pauline extremes, but without recovering the method
-    - Why reconstruction was impossible: every link severed simultaneously
+    - The anti-cosmic turn: Paul's oppositions taken at the letter, and Marcion's two gods
+    - The heirs of James at Edessa and in Egypt, among them the Valentinian school
+    - "Orthodoxy" keeps the one God and the good creation, without recovering the method
+    - Why reconstruction was impossible: the center destroyed in the first century, the heirs suppressed in the fourth and fifth
 
 ### VIII. Swedenborg: Restoration via New Channel
 - The nature of Swedenborg's access: direct spiritual instruction
@@ -483,7 +484,7 @@ These survival channels explain the continued existence of correspondential *dat
 
 ## VII. The Fragmentation: Post-Persepolis to Swedenborg
 
-The seventeen centuries between Persepolis (330 BCE) and Swedenborg (1758 CE) constitute a period of **fragmentation**—multiple traditions working with pieces of something they sense was once whole. This period provides the negative evidence for the transmission thesis: if correspondence were independently discoverable like gravity, we would expect these brilliant traditions to reconstruct the complete system. Instead, we see consistent patterns of struggling, partial understanding, and deviation.
+The two thousand years between Persepolis (330 BCE) and Swedenborg (1758 CE) constitute a period of **fragmentation**—multiple traditions working with pieces of something they sense was once whole. This period provides the negative evidence for the transmission thesis: if correspondence were independently discoverable like gravity, we would expect these brilliant traditions to reconstruct the complete system. Instead, we see consistent patterns of struggling, partial understanding, and deviation.
 
 ### A. Neoplatonism: Preserving Structure, Losing the Key
 
@@ -525,15 +526,15 @@ Jewish Kabbalah, emerging in medieval Provence and Spain, developed an elaborate
 
 **The quality marker**: Kabbalah demonstrates that correspondential thinking persisted in Jewish tradition, but the differences from the Magian/Swedenborgian system suggest partial inheritance combined with independent development—not complete transmission.
 
-### E. Gnosticism: Inversion Into Escape-From-Matter
+### E. "Gnosticism": The Key Lost Downstream
 
-Gnosticism represents the most dramatic deviation: the inversion of correspondence into a cosmology of **escape from matter**.^[29] Where the Magian system views *gētīg* as the necessary "ultimate" of *mēnōg*—the natural world as the container and completion of the spiritual—Gnosticism views matter as a prison, the creation of an ignorant or malevolent Demiurge.
+What is called Gnosticism is not one movement or one religion. The writings that were given the name are of two kinds, and they have to be kept apart (*Reversing the Arrow* §§1, 5). Some are composed in correspondence by people who had the key: the Apocalypse of Adam, the Gospel of Thomas, the Gospel of Philip and the other books of the Valentinian school. One of these states the principle in so many words: "Truth did not come into the world naked, but it came in types and images" (NHC II 67,9–11). These belong to the line that runs through Jesus and the community of James (Section H). Others received such compositions and took them at the letter. Only the second kind belongs among the traditions treated here, and it ends in a cosmology of **escape from matter**. Where the Magian system views *gētīg* as the necessary "ultimate" of *mēnōg*—the natural world as the container and completion of the spiritual—the literalized systems view matter as a prison, the creation of an ignorant or malevolent Demiurge.
 
 **What was preserved**: The conviction that the material world is not ultimate reality. The sense that humans contain a "spark" of higher origin.
 
-**What was inverted**: The valuation of the natural world. In the original system, the natural is good—the necessary terminus of spiritual influx. In Gnosticism, the natural is evil—a trap to escape. This inversion transforms correspondence from a method of reading (understanding the spiritual through the natural) into a motivation for rejection (fleeing the natural to reach the spiritual).
+**What was inverted**: The valuation of the natural world. In the original system, the natural is good—the necessary terminus of spiritual influx. In the literalized systems, the natural is evil—a trap to escape. This inversion transforms correspondence from a method of reading (understanding the spiritual through the natural) into a motivation for rejection (fleeing the natural to reach the spiritual).
 
-**The quality marker**: Gnostic cosmology, for all its elaboration, produces no systematic method for reading natural symbols. The natural world is to be escaped, not decoded. This represents a fundamental loss of the original purpose.
+**The quality marker**: The literalized cosmology, for all its elaboration, produces no systematic method for reading natural symbols. The natural world is to be escaped, not decoded. This represents a fundamental loss of the original purpose.
 
 ### F. The Common Pattern: Sensing Something Was There
 
@@ -646,8 +647,11 @@ destroyed)        ↓
 Fragments         ↓
     ↓          Jesus
 (Hermeticism,     ↓
-Neoplatonism, (destroyed 62-70 CE)
-Alchemy, etc.)
+Neoplatonism,  James and Jerusalem
+Alchemy, etc.) (center destroyed 62-70 CE)
+                  ↓
+               The heirs: Edessa and Egypt
+               (suppressed 4th-5th c. CE)
 ```
 
 The Essene branch was the last repository of the complete system—not because they alone survived Persepolis (they predated its destruction), but because they preserved a parallel transmission that remained coherent when the Magian institutional substrate shattered.
@@ -656,7 +660,7 @@ This explains:
 - **Why the Essenes had the knowledge** — They inherited it from the Exile, not from post-Persepolis fragments
 - **Why they could preserve it coherently** — They were a separate branch with their own institutional continuity
 - **Why Jesus could access it** — He emerged from this Essene preservation
-- **Why the knowledge was lost after 70 CE** — The Essene branch itself was destroyed, and with it the last coherent transmission
+- **Why the knowledge lost its center after 70 CE** — Qumran, the Temple, and the Jerusalem community were destroyed within a few years, and what continued was carried by scattered heirs
 
 The library documents establish this chain:^[H2]
 
@@ -680,7 +684,7 @@ This is what **influx meeting a prepared substrate** looks like. The natural bas
 
 The Gospels also document recurring episodes of direct spiritual reception throughout Jesus's life—the Baptism vision, the Transfiguration, the 40 days in the wilderness, Gethsemane. However reliable the specific accounts, the pattern is consistent: not a one-time acquisition but an ongoing relationship between influx and the soul that receives it. Jesus learned, absorbed, and grew—through channels both natural (the Essene tradition, Hebrew Scripture, observation of the world) and spiritual (documented episodes of direct contact). What he received, he made entirely his own—not by constructing a container to fit the influx, but by allowing influx to flow into whatever natural base was available, where it found its expression.
 
-The Science of Correspondences was still operative in the first century CE, transmitted through the Essene community to the last figure who could receive it fully, before entering the darkness of fragmentation.
+The Science of Correspondences was still operative in the first century CE, transmitted through the Essene community to the last figure who could receive it fully. His community and its heirs kept what he taught for some centuries more, before it too entered the darkness of fragmentation.
 
 #### Why This Matters: The Last Practitioner Before Full Darkness
 
@@ -691,19 +695,19 @@ Jesus represents the **last documented figure** between Plato and Swedenborg thr
 - Later Christianity reads the parables as moral lessons or allegories rather than precise correspondences
 - The Neoplatonists, Hermeticists, and others struggle with fragments but cannot receive coherently
 
-The trajectory is clear: **Jesus is the last through whom the light flows before the darkness closes**.
+The trajectory is clear: **Jesus is the last who is known to have built in correspondences out of his own perception**. What he taught did not end with him. The community of his brother kept it, and its heirs wrote it down (*When We Were Hebrews*).
 
 This has significant implications:
 
 **For understanding Jesus**: His teaching method was not incidental but definitive. He spoke in correspondences because correspondence is the structure of reality itself — divine influx taking form through discrete degrees. At the celestial degree, this structure is perceived directly; Jesus's parables are not coded messages but natural expressions of how a celestial mind communicates what it sees. His capacity to generate correspondential structures intuitively rather than institutionally — in real-time response to specific situations rather than by reciting from texts — is itself evidence of what kind of soul he was.
 
-**For understanding the transmission**: The chain runs from the Most Ancient Church through the peoples of the East to the Hebrew prophets, with Iranian teaching entering in the Persian period, through the Essene preservation of Enochic literature, to Jesus as the last full practitioner—and then breaks, entering the centuries of fragmentation until Swedenborg's restoration.
+**For understanding the transmission**: The chain runs from the Most Ancient Church through the peoples of the East to the Hebrew prophets, with Iranian teaching entering in the Persian period, through the Essene preservation of Enochic literature, to Jesus as the last full practitioner. From him it passes to the community of James and to its heirs at Edessa and in Egypt, and it breaks when these are suppressed, entering the centuries of fragmentation until Swedenborg's restoration.
 
 **For understanding the Essene reverence for Enoch**: Scholars have puzzled over why the Qumran community valued 1 Enoch so highly. The answer is now clear: they recognized it as a treasury of the Science of Correspondences—the very system Jesus would demonstrate in his parables.
 
-#### The Catastrophic Severance: Why the Darkness Was Total
+#### The Catastrophic Severance: Why the Darkness Became Total
 
-The loss of the Science of Correspondences after Jesus was not gradual. It was **catastrophic**—a convergence of physical destruction and ideological capture that eliminated both the carriers and the method within a single generation.
+The loss of the Science of Correspondences after Jesus began with a **catastrophe**—a convergence of physical destruction and ideological capture that within a single generation took away the center of the tradition. What survived was carried on at the edges, and there it was removed in its turn.
 
 **The Timeline of Destruction**
 
@@ -719,6 +723,8 @@ The sequence is documented with high confidence:
 | Temple destroyed | 70 CE | Josephus, archaeology | Central institution of Judaism eliminated |
 | Desposyni scattered | 70 CE+ | Eusebius | Davidic lineage carriers dispersed |
 | Matthew & Luke composed | ~80-90 CE | Textual criticism | Partial counter-movement within Markan framework |
+| James's teaching carried to Edessa and Egypt | 1st-2nd c. CE | *First Apocalypse of James* (NHC V 36,13–24); *The Imperial Gnosis* §2.1 | The heirs: the circles of Edessa and the Valentinian school |
+| The heirs suppressed | 4th-5th c. CE | Athanasius, *Festal Letter* 39 (367 CE); *Life of Rabbula* (*The Imperial Gnosis* §3.3) | Books condemned and buried, meeting houses taken |
 
 **The Double Catastrophe: Swords and Texts**
 
@@ -732,41 +738,43 @@ The timing is not coincidental. The Pauline mission saw its opportunity. With th
 
 Matthew and Luke, composed a decade or two later, represent a partial counter-movement. They restore Jamesian material—the detailed ethical teaching, the poverty theology, the correspondential parables that Mark had stripped away. But they work within the Markan framework, accepting its basic structure even while supplementing it. The result is a compromise: Jesus's words preserved, but embedded in a Pauline narrative architecture that loses the key to reading them.
 
-**The Gnostic Capture**
+**The Anti-Cosmic Turn**
 
-This brings us to the deepest layer of the darkness. The Pauline mission was not merely ignorant of the correspondential method. It was actively hostile to the framework that made correspondences meaningful.
+This brings us to the deepest layer of the darkness. The correspondential framework requires that natural objects genuinely correspond to spiritual realities, and that the material world is meaningful, readable, a "theatre representative" of heaven. In the second century a church was built on the opposite view, and the letters it was built on were Paul's.
 
-Paul's theology contains the essential gnostic seed:^[H7]
-- **Anti-cosmic dualism**: flesh versus spirit, with flesh structurally incapable of salvation
-- **Pneumatic hierarchy**: the spiritual (*pneumatikos*) versus the natural (*psychikos*) person
-- **Salvation as escape**: extraction from matter rather than restoration of creation
-- **Forensic categories**: justification, imputation, adoption—legal metaphors without natural correlates
+The letters themselves do not hold that view. God's unseen nature, Paul writes, is "seen, being understood through the things that are made" (Rom 1:20), and this is the principle on which every correspondence rests. There is "one God, the Father, from whom are all things" (1 Cor 8:6). The Law is holy and spiritual (Rom 7:12, 14), and the creation itself will be set free (8:21). The "god of this age" who blinds minds (2 Cor 4:4) is not its maker, for the God who said "light shall shine out of darkness" is the one who has shone in our hearts (4:6). Paul reads the Scriptures by their inner sense as well. Hagar and Sarah are two covenants (Gal 4:24), and the rock in the desert was Christ (1 Cor 10:4).
 
-The correspondential framework requires that natural objects genuinely correspond to spiritual realities—that the material world is meaningful, readable, a "theatre representative" of heaven. Paul's framework inverts this: the material world is a prison, the body a tomb, salvation is escape from matter into pure spirit.
+What the letters contain is a series of sharp oppositions: letter and spirit, law and faith, flesh and spirit, the soulish and the spiritual. They are oppositions of life and not of substance. The works of the flesh are enmity, strife and envy as much as anything done with the body (Gal 5:19–21), and people who are still in their bodies are told that they are no longer in the flesh (Rom 8:9). They are resolved in love, by which the whole Law is fulfilled (Gal 5:14; Rom 13:10). Much of this is argued in the terms of a court, justification and reckoning, which have no counterpart in nature. A reader who set faith apart from love, and the terms apart from the life they describe, was left with two camps and no bridge between them.
 
-The gnostics who flourished in the second century—Valentinus, Marcion, the Sethians—did not corrupt Paul. They were his most faithful readers. They systematized what was already implicit in his letters: the "god of this world" who blinds minds, the "rulers of this age" who crucified Christ in ignorance, the hidden wisdom revealed only to the spiritual elite.
+Marcion read them so. He laid the Creator who says in Isaiah that he creates evil beside the Lord's word about the good tree and the corrupt one, and concluded that there were two gods (Tertullian, *Marc.* 1.2). His own copy of Paul's letters spoke against it. In it the Law was still holy and spiritual, love of the neighbor still fulfilled it, and the God who commanded the light still shone in the hearts, and his opponents refuted him from it (Tertullian, *Marc.* 5.11, 5.13–14; Epiphanius, *Pan.* 42.11.8). Of the passages named above only Romans 1:20 and 8:21 are not attested for his copy. He was not Paul's most faithful reader. He was a man looking for the God of love who took the letter for the whole. Where the natural no longer expresses the spiritual, a harsh letter can only come from a harsh god.
 
-The church fathers who eventually fought the gnostics were not defending Paul's original vision. They were *correcting* it—pulling Christianity back from the logical conclusions of Pauline anti-cosmicism toward a more creation-affirming theology. The "orthodoxy" that emerged from the councils was a compromise formation: Pauline enough to claim apostolic authority, but tempered by the Jamesian material preserved in the later gospels.
+That Marcion misread him does not make Paul a safe guide. What he took from the first community he put forward as his own. To the Corinthians he passes on what he "also received" (1 Cor 15:3), and to the Galatians he denies, with the same verb, that he received it from anyone (Gal 1:12). The pillars "added nothing" to him (2:6), and those who came to look into his teaching were "false brothers" and spies (2:4). A teaching that has been cut off from its source can no longer be tested by it, and the churches he founded had his word in place of the community that could have explained the images to them (*The Beast That Wears the Lamb* §5.3; *When We Were Hebrews* §3.4). This, more than any contempt for the world, is how the key was lost in the Gentile mission.
 
-But by then, the Science of Correspondences was gone. The method that would have made the parables transparent, that would have revealed the spiritual sense of Scripture, that would have connected heaven and earth through systematic knowledge—this was lost. What remained were the words without the key, the symbols without the science.
+The Valentinians honored Paul as well, but their teaching does not come from him. In its main contents it is what the community of James had handed on: the soul's answers on its way, the sanctuary that only the high priest enters, the bridal chamber, the Law sorted by the words of the Savior (*When We Were Hebrews* §11). Their maker of the world is not Marcion's. He is an image of the Father, through whom the Spirit works, and he believes that he acts by his own power (*Philip*, NHC II 55,14–19; *Tripartite Tractate*, NHC I 100,21–101,5). That is the natural degree, which does not see what is above it, told as a person. Nor did the school take its own figures at the letter. "Each one of the Aeons is a name", says its longest book, "each of the virtues and powers of the Father" (*Tripartite Tractate*, NHC I 73,8–11).
 
-**Why the Darkness Was Total**
+The church fathers who fought Marcion kept the one God and the goodness of what he made, and they could do so from Paul as well as from James. They fought the schools with the same weapon, and took for a second god what the Valentinians had told as a figure. The "orthodoxy" that emerged from the councils was a compromise formation: Pauline enough to claim apostolic authority, but tempered by the Jamesian material preserved in the later gospels.
 
-The convergence explains why the loss was so complete:
+But in the church that emerged, the Science of Correspondences was gone. The method that would have made the parables transparent, that would have revealed the spiritual sense of Scripture, that would have connected heaven and earth through systematic knowledge—this was lost. What remained there were the words without the key, the symbols without the science.
 
-1. **Physical destruction eliminated the carriers** — Jesus (30 CE), James (62 CE), Qumran (68 CE), the Temple (70 CE), the Desposyni (scattered). Within 40 years, everyone who knew was dead or dispersed.
+**Why the Darkness Became Total**
 
-2. **Literary displacement captured the narrative** — Mark (~70 CE) overwrote Proto-Luke as the foundational gospel. The Jamesian tradition survived only as fragments embedded in later texts.
+Five things together explain why the loss was so complete:
 
-3. **Theological inversion corrupted the framework** — The Pauline mission, which dominated the Gentile churches, operated from a gnostic metaphysics fundamentally incompatible with correspondential thinking.
+1. **Physical destruction eliminated the center** — Jesus (30 CE), James (62 CE), Qumran (68 CE), the Temple (70 CE), the Desposyni (scattered). Within 40 years, those who had known were dead or dispersed.
 
-4. **No teaching substrate remained** — Reconstruction was impossible because the method required transmission. You cannot independently discover a systematic correspondence between, say, the number seven and states of regeneration. You must be taught.
+2. **Literary displacement captured the narrative** — Mark (~70 CE) overwrote Proto-Luke as the foundational gospel. In the books of the church that won, the Jamesian tradition survived only as fragments embedded in later texts.
 
-This is why Swedenborg needed direct spiritual instruction. There was no human lineage to receive. The chain was not merely broken—it was severed at every link simultaneously. The physical carriers were killed. The textual tradition was displaced. The theological framework was inverted. What remained was people stumbling in darkness, sensing that something had been there, working with fragments that no longer cohered.
+3. **Theological inversion corrupted the framework** — In the Gentile churches faith was set apart from love and works, and in Marcion's the world was taken from the Father altogether. Where the natural is no longer the form of the spiritual, there is nothing left to read.
+
+4. **The heirs were suppressed** — At Edessa and in Egypt the teaching went on for some three centuries: in Bardaisan and the prayers of the *Acts of Thomas*, in the Valentinian school, in the books of Nag Hammadi. Its teachers were measured against lists of bishops and found to have no pedigree. Its books were condemned in 367 and went into the ground, and its meeting houses were taken (*The Imperial Gnosis* §§1.2.3, 2.4, 3.3).
+
+5. **No teaching substrate remained** — Reconstruction was impossible because the method required transmission. You cannot independently discover a systematic correspondence between, say, the number seven and states of regeneration. You must be taught.
+
+This is why Swedenborg needed direct spiritual instruction. There was no human lineage left to receive. The chain had been cut at its center in the first century and at its edges in the fourth and fifth. The physical carriers were killed. The textual tradition was displaced. The theological framework was inverted. The heirs were silenced. What remained was people stumbling in darkness, sensing that something had been there, working with fragments that no longer cohered.
 
 ## VIII. Swedenborg: Restoration via New Channel
 
-Emanuel Swedenborg (1688-1772) represents an anomaly requiring explanation. After seventeen centuries of fragmentation, a Swedish polymath produces works demonstrating **systematic construction ability** equivalent to Plato's—but with even greater scope and detail. How?
+Emanuel Swedenborg (1688-1772) represents an anomaly requiring explanation. After two thousand years of fragmentation, a Swedish polymath produces works demonstrating **systematic construction ability** equivalent to Plato's—but with even greater scope and detail. How?
 
 ### A. The Problem Swedenborg Poses
 
@@ -793,7 +801,7 @@ This account has been dismissed by secular scholars as religious delusion or lit
 3. **Swedenborg could not have reconstructed it** from the fragments available to him
 4. **Therefore, if he possessed it, he must have received it through a different channel**
 
-The only alternative is that Swedenborg independently discovered what no one in seventeen centuries could discover—a claim that violates the principle established by the fragmentation period.
+The only alternative is that Swedenborg independently discovered what no one in two thousand years could discover—a claim that violates the principle established by the fragmentation period.
 
 ### C. The Evidence of Systematic Construction
 
@@ -862,7 +870,7 @@ The nineteenth and twentieth centuries witness a remarkable phenomenon: the Scie
 
 ### A. The Brothers Grimm: Preserving the Ancient Mirror
 
-Jacob and Wilhelm Grimm collected fairy tales in the early nineteenth century, embedded in the intellectual circle of Heidelberg Romanticism—a movement saturated with Swedenborgian influence through Schelling, Oetinger, and the broader theosophical revival.^[36]
+Jacob and Wilhelm Grimm collected fairy tales in the early nineteenth century, embedded in the intellectual circle of Heidelberg Romanticism—a movement saturated with Swedenborgian influence through Schelling, Oetinger, and the broader theosophical revival.^[40]
 
 **The mechanism of transmission**: The Grimms did not know Swedenborg directly, but their philosophical matrix was shaped by thinkers who did. Schelling's *Naturphilosophie*—which rejected Newtonian mechanism for an organic cosmos where "Nature is visible Spirit; Spirit is invisible Nature"—provided the intellectual framework. The Grimms believed folk tales were *Naturpoesie*, shattered fragments of an ancient organic revelation.
 
@@ -876,7 +884,7 @@ Jacob and Wilhelm Grimm collected fairy tales in the early nineteenth century, e
 
 ### B. Hans Christian Andersen: Constructing New Correspondential Structures
 
-Hans Christian Andersen (1805-1875) represents a more direct transmission. Andersen's intellectual circle in Copenhagen included Hans Christian Ørsted (whose *The Spirit in Nature* directly echoes Swedenborgian cosmology) and Bernhard Ingemann (whose correspondence with Andersen engaged "spiritual physics").^[37]
+Hans Christian Andersen (1805-1875) represents a more direct transmission. Andersen's intellectual circle in Copenhagen included Hans Christian Ørsted (whose *The Spirit in Nature* directly echoes Swedenborgian cosmology) and Bernhard Ingemann (whose correspondence with Andersen engaged "spiritual physics").^[41]
 
 **The evidence of systematic application**: Andersen's tales do not merely contain correspondential symbols; they are organized according to Swedenborgian cosmology:
 
@@ -905,7 +913,7 @@ Lewis Carroll (Charles Dodgson, 1832-1898) owned Emerson's *Representative Men*,
 
 ### D. Walt Disney: Mass Cultural Transmission
 
-The Walt Disney Studio represents the most extensive cultural transmission of correspondential content to mass audiences.^[39] The transmission vectors are documented:
+The Walt Disney Studio represents the most extensive cultural transmission of correspondential content to mass audiences.^[43] The transmission vectors are documented:
 
 1. **Source material** — Disney's classic films drew from Grimm, Andersen, and Carroll—all carriers of correspondential content
 2. **Personnel** — Key story department members had documented connections to Swedenborgian circles
@@ -1009,6 +1017,10 @@ Applying these markers across the historical record produces the following gradi
 
 *Quality markers*: Scripture that decodes systematically; consistent internal logic across multiple authors and centuries.
 
+**The community of James and its heirs** — What Jesus taught, kept in Jerusalem under his brother and carried on at Edessa and in Egypt, where the Valentinian school wrote much of it out (*When We Were Hebrews*).
+
+*Quality markers*: Rites and images explained by what they do; a teaching guarded and handed on in trust. States are often told as persons, which a reader without the key can take for beings.
+
 #### Tier 3: Fragmentary Access (Post-Catastrophe)
 
 **Neoplatonism** — Preserves vertical structure (One/Nous/Soul) but loses the specific key. Can comment on inherited correspondential texts but cannot construct new ones with equivalent precision.
@@ -1027,7 +1039,7 @@ Applying these markers across the historical record produces the following gradi
 
 *Quality markers*: Systematic within its own framework; partial overlap with Magian/Swedenborgian system.
 
-**Gnosticism** — Inverts the valuation: matter becomes prison rather than container. Loses the purpose of correspondence (reading nature) by rejecting nature.
+**The literalized systems ("Gnosticism")** — Received correspondential compositions without the key. States become beings, and matter becomes prison rather than container. The purpose of correspondence (reading nature) is lost with the rejection of nature.
 
 *Quality markers*: Fundamental inversion; no systematic method for reading natural symbols.
 
@@ -1066,13 +1078,14 @@ QUALITY OF ACCESS
      │     ○ Bene Qedem
      │     ○ The Iranian tradition
      │     ○ Hebrew Prophets
+     │     ○ The community of James and its heirs
   ━━━┿━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
      │  FRAGMENTARY (Struggling)
      │     ◇ Neoplatonism
      │     ◇ Hermeticism
      │     ◇ Alchemy
      │     ◇ Kabbalah
-     │     ◇ Gnosticism
+     │     ◇ The literalized systems ("Gnosticism")
   ━━━┿━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
      │
   ━━━┷━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -1094,7 +1107,7 @@ The transition from Tier 2 (Transmitted Access) to Tier 3 (Fragmentary) correlat
 
 **3. Swedenborg's restoration is historically anomalous.**
 
-After seventeen centuries of fragmentation, one figure suddenly demonstrates Tier 1 access. This is inexplicable under "gradual reconstruction" models. Something happened—a new channel opened—that bypassed the broken human tradition.
+After two thousand years of fragmentation, one figure suddenly demonstrates Tier 1 access. This is inexplicable under "gradual reconstruction" models. Something happened—a new channel opened—that bypassed the broken human tradition.
 
 **4. The system functions when applied.**
 
@@ -1217,9 +1230,9 @@ The argument has been cumulative:
 
 2. **Access to this knowledge is not automatic** — unlike gravity, which operates whether or not we understand it, correspondence requires a **key** to read. That key must be either intuitively perceived (the lost faculty of deep antiquity) or transmitted (taught by those who possess it) or restored through direct spiritual instruction (the prophetic channel).
 
-3. **The historical pattern confirms this** — Complete access produces construction ability (Plato, Jesus, Swedenborg, Andersen; and Carroll, whose access came through MacDonald and Maurice rather than through Swedenborg's texts). Fragmentary access produces preservation without extension, inconsistent interpretation, and deviation from original logic (Neoplatonism, Hermeticism, Alchemy, Kabbalah, Gnosticism). The transition from complete to fragmentary correlates with a specific historical catastrophe (Persepolis 330 BCE), with Jesus representing the last documented practitioner before the full darkness.
+3. **The historical pattern confirms this** — Complete access produces construction ability (Plato, Jesus, Swedenborg, Andersen; and Carroll, whose access came through MacDonald and Maurice rather than through Swedenborg's texts). Fragmentary access produces preservation without extension, inconsistent interpretation, and deviation from original logic (Neoplatonism, Hermeticism, Alchemy, Kabbalah, the literalized systems called Gnosticism). The transition from complete to fragmentary correlates with a specific historical catastrophe (Persepolis 330 BCE), with Jesus representing the last documented practitioner before the full darkness, and the community of James and its heirs keeping what he taught until they were suppressed.
 
-4. **Swedenborg's restoration is historically anomalous** — After seventeen centuries of fragmentation, one figure demonstrates complete access. This is explicable only if a new channel opened that bypassed the broken tradition.
+4. **Swedenborg's restoration is historically anomalous** — After two thousand years of fragmentation, one figure demonstrates complete access. This is explicable only if a new channel opened that bypassed the broken tradition.
 
 5. **The system functions when applied** — Cultural transmission demonstrates that correspondential structures resonate with audiences who have no conscious knowledge of the theology, because the correspondences map onto reality.
 
@@ -1236,7 +1249,7 @@ This gradient is not merely descriptive; it is explanatory. It answers why Plato
 
 ### The Decisive Evidence
 
-The decisive evidence for the transmission thesis is **negative**: the seventeen-century gap between Persepolis and Swedenborg, during which no tradition reconstructed the complete system despite sustained brilliant effort.
+The decisive evidence for the transmission thesis is **negative**: the two thousand years between Persepolis and Swedenborg, during which no tradition reconstructed the complete system despite sustained brilliant effort.
 
 If correspondence were independently discoverable like gravity, someone would have discovered it. Plotinus, Proclus, the Hermeticists, the alchemists, the Kabbalists—these were not fools. They worked for centuries with the fragments they had inherited. They could not reassemble them.
 
@@ -1302,7 +1315,7 @@ The key is available again. The question is whether we will use it.
 33. [The Bifurcated Gnosis: The Bene Qedem, the Magian Institution, and the Isaac-Ishmael Dialectic in the Transmission of the Ancient Word](../04_Early_Christian_History/The%20Bifurcated%20Gnosis_%20The%20Bene%20Qedem%2C%20the%20Magian%20Institution%2C%20and%20the%20Isaac-Ishmael%20Dialectic%20in%20the%20Transmission%20of%20the%20Ancient%20Word.md)
 34. [The Golden Chain of Prisca Theologia: An Exhaustive Analysis of the Hermetic Framework from the Magian Substrate to Swedenborgian Correspondence](../06_Mythological_Studies/The%20Golden%20Chain%20of%20Prisca%20Theologia_%20An%20Exhaustive%20Analysis%20of%20the%20Hermetic%20Framework%20from%20the%20Magian%20Substrate%20to%20Swedenborgian%20Correspondence.md)
 35. [The Arch-Bricoleur of the Academy: Plato, the Science of Correspondences, and the Reconstruction of the Ancient Word](../06_Mythological_Studies/The%20Arch-Bricoleur%20of%20the%20Academy_%20Plato%2C%20the%20Science%20of%20Correspondences%2C%20and%20the%20Reconstruction%20of%20the%20Ancient%20Word.md)
-36. [The Architecture of Hidden Divinity: A Comprehensive Structural and Historical Profile of the Gnostic Impulse](../05_The_Self/The%20Architecture%20of%20Hidden%20Divinity_%20A%20Comprehensive%20Profile%20of%20the%20Gnostic%20Impulse%20and%20Its%20Historical%20Mechanics.md)
+36. [The Architecture of Hidden Divinity: What Works in Secret and the Self That Claims It](../05_The_Self/The%20Architecture%20of%20Hidden%20Divinity_%20What%20Works%20in%20Secret%20and%20the%20Self%20That%20Claims%20It.md)
 37. [The Cognitive Archaeology of Revelation: A Scientific and Hermeneutic Reclassification of Emanuel Swedenborg's The Word](../02_Swedenborgian_Theology/The%20Cognitive%20Archaeology%20of%20Revelation_%20A%20Scientific%20and%20Hermeneutic%20Reclassification%20of%20Emanuel%20Swedenborg%E2%80%99s%20The%20Word.md)
 38. [The Epistemic Architecture of Post-Materialist Inquiry: A Methodological Thesis on Hypothesis-Testing with the Swedenborgian Framework](../02_Swedenborgian_Theology/The%20Epistemic%20Architecture%20of%20Post-Materialist%20Inquiry_%20A%20Methodological%20Thesis%20on%20Hypothesis-Testing%20with%20the%20Swedenborgian%20Framework.md)
 39. [The Resonant Cosmos: A Historical Reconstruction of the Science of Correspondences from the Magian Archives to the New Jerusalem](../02_Swedenborgian_Theology/The%20Resonant%20Cosmos_%20A%20Historical%20Reconstruction%20of%20the%20Science%20of%20Correspondences%20from%20the%20Magian%20Archives%20to%20the%20New%20Jerusalem.md)
@@ -1326,3 +1339,9 @@ The key is available again. The question is whether we will use it.
 57. Boyce, Mary. "Aməša Spənta." *Encyclopaedia Iranica* I/9, 933–936, 1989. https://www.iranicaonline.org/articles/amesa-spenta-beneficent-divinity/.
 58. Kreyenbroek, Philip G. "Early Zoroastrianism and Orality." *Oral Tradition* 35, no. 2 (2022): 199–210. https://journal.oraltradition.org/wp-content/uploads/OT-Kreyenbroek-Early-Zor-10-2022.pdf.
 59. [The River and the Vessel: Influx, Correspondence, and the Continuous Perception of Spiritual Reality Across All Ages](../00_Master_Theses/The%20River%20and%20the%20Vessel_%20Influx,%20Correspondence,%20and%20the%20Continuous%20Perception%20of%20Spiritual%20Reality%20Across%20All%20Ages.md). How a form is handed on by people who do not perceive its content.
+60. [When We Were Hebrews: The Valentinian Teaching as an Inheritance of the Community of James](../04_Early_Christian_History/When%20We%20Were%20Hebrews_%20The%20Valentinian%20Teaching%20as%20an%20Inheritance%20of%20the%20Community%20of%20James.md). The teaching of the Valentinian school as an inheritance of the community of James, with the sources for it.
+61. [The Imperial Gnosis: A Forensic Validation of the Displacement of Early Heterodoxies by the Roman Ecclesiastical Machine](../04_Early_Christian_History/The%20Imperial%20Gnosis_%20A%20Forensic%20Validation%20of%20the%20Displacement%20of%20Early%20Heterodoxies%20by%20the%20Roman%20Ecclesiastical%20Machine.md). The suppression of the heirs in Egypt and at Edessa.
+62. [Reversing the Arrow: "Gnosticism" as the Downstream Literalization of Correspondential Composition](../08_Correspondential_Texts/Reversing%20the%20Arrow_%20'Gnosticism'%20as%20the%20Downstream%20Literalization%20of%20Correspondential%20Composition.md). The texts composed with the key and the systems that lost it.
+63. Epiphanius of Salamis. *The Panarion of Epiphanius of Salamis, Book I (Sects 1–46)*. Translated by Frank Williams. 2nd ed. Nag Hammadi and Manichaean Studies 63. Leiden: Brill, 2009. Cited as *Pan.*; Marcion's text of Paul at 42.11.8.
+64. Tertullian. *Adversus Marcionem*. Edited and translated by Ernest Evans. 2 vols. Oxford: Clarendon Press, 1972. Cited as *Marc.*; Marcion's text of Paul is examined in book 5.
+65. [The Beast That Wears the Lamb: A History of Truth Captured](../00_Master_Theses/The%20Beast%20That%20Wears%20the%20Lamb_%20A%20History%20of%20Truth%20Captured.md). Paul's claim to a gospel of his own and what it cost the community of James.

@@ -8,7 +8,7 @@ Notes taken while reading, before any conclusion. R = receives, C = claims, B = 
 |---|---|---|
 | 1:6; 2:14 | B | "you became imitators of us and of the Lord"; and also "of the churches of God in Judea", whom he sets up as the model without rivalry |
 | 2:4 | R | speaks "not as pleasing people but God, who tests our hearts" |
-| 2:6–7 | R | "**nor did we seek glory from people**, neither from you nor from others, though as Christ's apostles we could have made our weight felt"; gentle "as a nurse". The terms of John 7:18, applied to himself; the witness is himself and God (2:5, 10) |
+| 2:6–7 | R | "**nor did we seek glory from people**, neither from you nor from others, though as Christ's apostles we could have made our weight felt"; "infants" (νήπιοι, NA28) or "gentle" (ἤπιοι, SBL) among them, "as a nurse". The terms of John 7:18, applied to himself; the witness is himself and God (2:5, 10) |
 | 2:8–9 | R | gave "our own souls"; worked night and day so as not to burden them |
 | 2:13 | C/B | they took his word "not as a word of men but, as it truly is, the word of God" |
 | 2:19–20 | B | "you are our glory and our joy", "crown of boasting" |

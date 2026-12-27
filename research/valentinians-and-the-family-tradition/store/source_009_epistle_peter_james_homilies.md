@@ -1,6 +1,6 @@
 # Source 009: The *Epistle of Peter to James*, the *Adjuration*, and the *Clementine Homilies*
 
-**Read**: *Epistle* and *Adjuration* whole; *Homilies* 2.13–19, 2.37–43; 3.20–28, 3.42–60; 16.11–13; 17.3–10 (ANF 8, newadvent.org/fathers/080800–080820). The *Homilies* reached their form in the fourth century; the *Epistle* and the *Preachings of Peter* are among their older sources.
+**Read**: *Epistle* and *Adjuration* whole; *Homilies* 2.13–19, 2.37–43; 3.20–28, 3.42–60; 16.11–13; 17.3–10; 20.2–4 (ANF 8, newadvent.org/fathers/080800–080820). The *Homilies* reached their form in the fourth century; the *Epistle* and the *Preachings of Peter* are among their older sources.
 
 | Place | What it says |
 |---|---|
@@ -14,6 +14,7 @@
 | 3.47–52 | The Law was given "without writing"; the true Prophet's words tell which things are true: "I am not come to destroy the law", yet he "appeared to be destroying it": what he destroyed "did not belong to the law" |
 | 3.54 | "Moses gave you commandments according to your hard-heartedness; for from the beginning it was not so" |
 | 3.22–27 | Two prophecies, male and female; the soul forsaken through another seed; "every person is a bride, whenever, being sown with the true Prophet's whole word of truth, he is enlightened in his understanding"; "the coming excellent Bridegroom" |
+| **20.2–3** | "God appointed two kingdoms … the present world should be given to the evil one"; the body, "deriving its origin from the female … has lust, anger, and grief", the spirit "derives its origin from the male"; "two kings have been appointed, of whom the one is selected to **rule by law** over the present and transitory world … But the other and good one, who is the King of the age to come, loves the whole nature of man". Both are "the swift hands of God". The first, "**having served God blamelessly to the end of the present world, can become good by a change in his composition**" |
 | 16.12 | "One is He who said to His Wisdom, 'Let us make a man.' But His Wisdom was that with which He Himself always rejoiced as with His own spirit" |
 
 ## Side by side with the Valentinians
@@ -31,4 +32,4 @@
 | The soul a bride | *Hom.* 3.27 | *Excerpta* 63–65; Philip |
 | Books handed down through sons, held till they are of age | *Adjuration* 4.3 | *First Apoc. James* 37 |
 
-**The difference.** The *Homilies* insist, against "Simon", that the one good God made the world, and they put the additions down to those who wrote after Moses. Ptolemy gives the part between good and evil to a maker who is just but not the highest. The library has a name for the step from the first to the second: literalization, a state of selfhood told as a being. That step is the point where the school's telling departs from the James literature, and it is the exact point the *Homilies* attack.
+**The difference.** It is narrower than it looks. The *Homilies* too have a ruler set over the passing world, who rules "by law", does the will of God without being good, and may become good at the end (20.2–3). Irenaeus reports of the Valentinian maker that he learned gladly from the Savior, administers the world "as long as that is fitting and needful", and will attain a better place (1.7.4). Both also give the soul's lower passions, grief among them, to the female side. What the *Homilies* refuse is one thing: that this ruler *made* the world and *gave* the Law. Peter insists against "Simon" that the one good God made all things, and he puts the additions to the Law down to those who wrote after Moses. So does the Letter of James: "One is the lawgiver and judge" (4:12). Ptolemy gives the making and the Law to the ruler. The library has a name for that step: literalization, a state of selfhood told as a being who acts.

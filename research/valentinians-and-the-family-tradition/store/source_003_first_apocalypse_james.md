@@ -6,7 +6,7 @@
 |---|---|
 | V 24,11–18 | "It is the Lord who spoke with me: See now the completion of my redemption (ⲥⲱⲧⲉ) … James my brother; I have not called you 'my brother' without reason, though you are not my brother in matter (ϩⲛ̅ ⲑⲩⲗⲏ)" |
 | 25,7–19 | They will seize (ⲁⲙⲁϩⲧⲉ) the Lord, then James. "But leave Jerusalem; for it is she who always gives the cup of bitterness to the children of light." |
-| 25,20–22; 29,12–13 | "Your redemption (ⲥⲱⲧⲉ) will redeem you from them." The book is about *redemption*, the name of the Valentinian rite |
+| 25,20–21 | "Your redemption (ⲥⲱⲧⲉ) will redeem you from them." The book is about *redemption*, the name of the Valentinian rite |
 | 27,1–10 | James cannot number the powers until he throws off "blind thought, this bond that surrounds you, of the flesh. And then you will reach the One Who Is, and you will no longer be James, but you are that one who is" |
 | 28,1–3 | "Let there be in the heart a silence and a hidden mystery" |
 | 31,14–26 | "Do not be concerned for me, nor for this people. I am the one who was within me … I was not troubled, and **this people did me no harm**. This was laid as a type (ⲧⲩⲡⲟⲥ) of the archons." No blame on the Jews |

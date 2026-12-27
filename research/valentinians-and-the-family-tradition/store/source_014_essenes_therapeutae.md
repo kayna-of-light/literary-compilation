@@ -23,7 +23,7 @@
 
 | Point | Essenes / Therapeutae | James literature | Valentinians |
 |---|---|---|---|
-| Testing over years | 1 + 2 years | "not less than six years" | "when you have been judged worthy" (Ptolemy) |
+| Testing over years | 1 + 2 years | "not less than six years" | "when you are judged worthy" (Ptolemy) |
 | Oath by witnesses; books guarded | Josephus 2.141–142 | *Adjuration* 1–4 | *First Apoc. James* 36; I,2 1,20–25 |
 | Community or person as Holy of Holies | 1QS 8–9 | James (source 013) | Philip 69; *Exposition* 25 |
 | Sacrifice replaced by praise and conduct | 1QS 9; *Free* 75 | *Hom.* 3; Epiphanius 30.16 | Ptolemy, *Flora* |

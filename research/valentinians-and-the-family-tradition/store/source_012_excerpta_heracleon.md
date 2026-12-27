@@ -17,7 +17,7 @@
 
 ## Heracleon
 - Confession is "by faith and conduct" (*Strom.* 4.9.71).
-- The Temple (John 2): the Holy of Holies, "into which the High-Priest alone enters", is where the spiritual go; the court with the Levites is the figure of those outside the fullness who are saved.
+- The Temple (John 2): the Holy of Holies, "into which none but the High-Priest enters", is where the spiritual go; the court with the Levites is the figure of those outside the fullness who are saved.
 - Eating the Passover lamb is a figure of "the rest in the marriage".
 
 **Why it matters**: the questions of § 78 are those the powers ask in the *First Apocalypse of James* (33–34) and Irenaeus 1.21.5; the "Eastern" teaching is the branch to which Hippolytus joins Bardaisan. Name, high priest and veil recur in Philip (54; 69; 85), the *Gospel of Truth* (38–40) and the *Valentinian Exposition* (25).

@@ -10,7 +10,7 @@
 
 | | Essenes | James literature | *First Apoc. James* and the school |
 |---|---|---|---|
-| Test | one year and two | six years | "if you are deemed worthy" (Ptolemy) |
+| Test | one year and two | six years | "when you are judged worthy" (Ptolemy) |
 | Oath or charge | books and angel names; only as received | living water; heaven and earth as witnesses | "hide them within you" |
 | Heir | | a son "when he grows up" | the younger son, at seventeen |
 | First keeper | | James, bishop | James, then Addai |

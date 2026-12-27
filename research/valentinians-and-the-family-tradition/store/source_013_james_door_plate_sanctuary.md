@@ -18,7 +18,7 @@
 | *Excerpta* 27 (Theodotus or Clement: disputed) | "The priest on entering within the second veil removed the plate at the altar of incense, and entered himself in silence with the Name engraved upon his heart" |
 | *Valentinian Exposition* 25 | The Limit as the true High Priest with authority to go in to the Holies of Holies |
 | Philip 69; 85 | "The place where the high priest alone goes in"; the priestly tribe enters the veil with the high priest |
-| Heracleon (Origen, *Comm. John* 10) | The Holy of Holies, "into which the High-Priest alone enters" |
+| Heracleon (Origen, *Comm. John* 10) | The Holy of Holies, "into which none but the High-Priest enters" |
 
 **Why it matters**: four things meet on both sides: the door, entry into the innermost sanctuary by one alone, the priestly plate that bears the Name, and the bringing-in of others. On one side they are told of James as acts; on the other they are told of Christ and the soul as states. This is what correspondence looks like when both the person and the meaning are preserved.
 

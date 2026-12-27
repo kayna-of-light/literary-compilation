@@ -43,3 +43,19 @@ Fixed before the reading of the sources. The claim is tested on the texts.
 - Every text is read itself, in the original where a word carries the claim. An interpreter's conclusion is never given as what the text says.
 - No claim is taken over because it is often repeated, on any side.
 - Findings that count against the hypothesis are recorded with the same care.
+
+## Result (2026-12-27)
+
+The thesis is `data/04_Early_Christian_History/When We Were Hebrews_ The Valentinian Teaching as an Inheritance of the Community of James.md`. The weighing against the criteria above is in `synthesis/theme_005_weighing.md`.
+
+## What the result would change elsewhere in the library
+
+Not changed yet: these are positions of the library, and the thesis has to be read by the author first.
+
+| Document | Place | What would change |
+|---|---|---|
+| *The Dynastic Archive* | §4.1; §4.5; §7.3; the lines on a "Valentinian collection" in §§2–3 and the comparison table | "Structurally Pauline", "foreign content" and "Valentinian appropriation" become inheritance, with the maker as the point of departure. The *First Apocalypse of James* and Addai join the James texts |
+| *Reversing the Arrow* | §5.1; §6.4 ("a later elaboration by affiliated communities") | Philip's bridal chamber counted as inherited |
+| *The Carriers of Living Water* | the three channels; the passage on 1 Cor 2:14–15 | The Valentinians as the place where the three channels meet; *soulish* also in James 3:15 and Jude 19 |
+| *The Pauline Matrix* | the passage on 1 Cor 2:14–15 | The same two verses beside Paul's |
+| *The Living Book* | *Gospel of Truth* | The Name theology and its Jerusalem root |

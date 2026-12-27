@@ -26,7 +26,7 @@
 | Matt 19:8 ("from the beginning it was not so") is the proof | *Hom.* 3.54 | Ptolemy, same text, same use |
 | Matt 5:17 explained by a pure Law | *Hom.* 3.51 | Ptolemy: the pure Law, the Decalogue, fulfilled |
 | Sacrifices never God's true will | *Hom.* 3.45, 3.52, 3.56 | Ptolemy: images of well-doing; Philip 54–55, 62–63 |
-| Teaching given in private after trial | *Ep. Pet.*; *Hom.* 2.39 | Ptolemy to Flora: more "if God permit … when you have been deemed worthy" |
+| Teaching given in private after trial | *Ep. Pet.*; *Hom.* 2.39 | Ptolemy to Flora: more "if God permit … when you are judged worthy" |
 | Reality set out in pairs; Wisdom as God's spirit | *Hom.* 2.15; 16.12 | the *syzygies*; Achamoth called Holy Spirit |
 | From the mother to the father | *Hom.* 2.15 | Philip 52,21–24; *Excerpta* 68, 79 |
 | The soul a bride | *Hom.* 3.27 | *Excerpta* 63–65; Philip |

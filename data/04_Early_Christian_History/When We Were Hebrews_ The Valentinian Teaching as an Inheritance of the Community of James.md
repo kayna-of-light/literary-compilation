@@ -104,7 +104,7 @@ The argument of this thesis is that the Valentinian teaching is, in its main con
 
 The argument is cumulative. No single parallel proves it, and each, taken alone, could be explained in another way. The case rests on their number, on their particularity, on the variety and mutual hostility of the witnesses, and on the fact that they fall into one sequence, from a community to its head and from its head to every person he brings in; from a state of the heart to a story about a being. One supposition covers all of them. The alternative needs a new supposition for each.
 
-The thesis also has a framework to explain what it finds. In this library "Gnosticism" is not a category of analysis. Two things are kept apart that the word confuses: the claim of the self to own what it receives, and the loss of the key by which a text written in correspondence is understood. The second makes sense of the one real break. A self that says "I am God alone" is a state. Told as a story, it is a ruler. Told to people who no longer know what the story describes, it is a second god who made the world. The school kept the inheritance, and in part of its teaching the figure began to stand for itself.
+The thesis also has a framework to explain what it finds. In this library "Gnosticism" is not a category of analysis. Two things are kept apart that the word confuses: the claim of the self to own what it receives, and the loss of the key by which a text written in correspondence is understood. The second makes sense of the one real break. A self that says "I am God" is a state. Told as a story, it is a ruler. Told to people who no longer know what the story describes, it is a second god who made the world. The school kept the inheritance, and in part of its teaching the figure began to stand for itself.
 
 ### 1.5 The Course of the Thesis
 
@@ -134,7 +134,7 @@ Four bodies of literature are compared with the Valentinian texts. The first is 
 
 A teaching about a state can be handed on in two ways. It can be described: *when a person seeks himself, his wisdom turns earthly*. Or it can be told: *Wisdom left her consort, and from her grief the earth came to be*. The second way is the more memorable, and it carries the same content for as long as hearers know what is being told. This thesis speaks of a **state** and of a **person** in that sense, and of **literalization** when the person has come to be taken for a being with a history of its own, and the state has been forgotten. The distinction is a tool for comparison. Where one text describes and another tells, the two can be laid side by side and tested for agreement in cause, content and result. *Reversing the Arrow* has shown that the Nag Hammadi corpus can be ordered along this line.
 
-A second distinction concerns the self. **Selfhood** is what a person has as his own. It is the vessel in which life is received, and it is needed. It becomes an obstacle when it claims what it receives as its property. Statements such as "I am God alone" and "love never says 'this is mine'" are read here with that distinction in view.
+A second distinction concerns the self. **Selfhood** is what a person has as his own. It is the vessel in which life is received, and it is needed. It becomes an obstacle when it claims what it receives as its property. Statements such as "I am God" and "love never says 'this is mine'" are read here with that distinction in view.
 
 ### 2.5 What Would Have Counted Against It
 
@@ -476,7 +476,7 @@ The school stood at various distances from that loss. The *Gospel of Truth* has 
 | Natural object | Correspondence |
 |---|---|
 | The ruler of this world | The natural self, which governs outward life by rule and by fear |
-| "I am God alone" | The self that takes what it receives for its own |
+| "I am God" | The self that takes what it receives for its own |
 | He does not know what is above him | The natural self does not perceive the source of its own life |
 | He gladly joins the Savior | The self that has learned it is a vessel, and serves |
 | He governs as long as is needful | Outward order, which is necessary until inward order replaces it |
@@ -582,7 +582,7 @@ The Valentinians left a sentence about themselves: "When we were Hebrews, we wer
 
 Their prayers were Aramaic. Their dying were taught words that the Lord had given to James. Their high priest entered alone and brought others in, as James was remembered to have done, and the Name he bore was called over them, as James's letter says it was called over his readers. Their fallen Wisdom brought forth what the letter says the lower wisdom is, the earthly, the soulish and the demonic. Their word for a merely natural person stands in the letters of both of the Lord's brothers, and their word for the highest union was the Lord's own. They sorted the Law of Moses by the sayings of the Savior, as Peter does in a book addressed to James, and what they found the Law to mean was praise, sharing and mercy. A book of James on their shelf says that life comes from faith, love and works. They held their teaching in trust under conditions that the Essenes had set before them, and the tradition that passed it from James to Addai, and from Addai to a child who had to grow up, explains how the same teaching could be alive in Alexandria and in Edessa at the same time.
 
-They changed one thing. The self that takes what it has received and says "I am God alone" had been a warning. In part of their teaching it became a ruler who made the world. On that ground others who had received the same inheritance refused them, and the refusal has been read ever since as proof that they had never belonged to the house.
+They changed one thing. The self that takes what it has received and says "I am God" had been a warning. In part of their teaching it became a ruler who made the world. On that ground others who had received the same inheritance refused them, and the refusal has been read ever since as proof that they had never belonged to the house.
 
 In 1758 Swedenborg described the place where the soul arrives after death as a place between, in which nothing is asked but what a person is. He did not know that a book lay buried in Egypt in which the brother of Jesus is taught how to answer. The question at the gate was "Where are you from?", and the Valentinians had been told what to say.
 

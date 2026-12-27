@@ -5,7 +5,7 @@
 **Read whole**: *The Transmission of the Ancient Word* (`00`), *The Living Book* (`00`), *The Garment and What Wears It* (`08`), *The Bifurcated Gnosis* (`04`), *The Book of Zoroaster and the Children of the East* (`08`); strain #18.
 **Read in part**: *The Ancient Word Recovered* (`00`) §§2–3, 9–11; *The River and the Vessel* (`00_Master_Theses`) §§2–3, 6, 8.3, 10; *The Archival Rupture* and *The Lithic Palimpsest* (`06`), first two thirds.
 **Read in part since**: *The Children of the East* §§10–11, *The Bifurcated Inheritance* §§VII and X, *Two Registers* §§6, 8.4, 9, *Perfect in All Its Limbs* §§13, 15.2, *The Golden Chain* (first half).
-**Audit state**: *The Transmission*, *The River and the Vessel*, *The Children of the East*, *The Bifurcated Inheritance*, *The Golden Chain* and *The Archival Rupture* (`06`) have not been audited. The thesis rests no claim on them. It cites *The Bifurcated Gnosis*, *The Ancient Word Recovered*, *The Living Book* and *The Garment*, and names *The Transmission* only where it differs.
+**Audit state**: *The Transmission*, *The Golden Chain* and *The Archival Rupture* (`06`) have not been audited, and *The Bifurcated Inheritance* only in part. The thesis rests no claim on them. It cites *The Bifurcated Gnosis*, *The Ancient Word Recovered*, *The Living Book* and *The Garment*, and names *The Transmission* only where it differs.
 
 ## What the library already holds
 

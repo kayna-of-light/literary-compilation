@@ -22,10 +22,10 @@
 | Heracleon fr. 1 | The Word caused the maker to make the world |
 | *Val. Exp.* XI 35,30–34 | Jesus "created the creation", working it out of the passions around the seeds |
 
-**Reading**: the maker is the natural self that lives from what flows into it and feels it as its own. The school says so itself (*Exc.* 53). The making is not his fault; the claim is.
+**Reading**: the maker is the natural degree, the lowest of the steps by which Love makes through its Wisdom. It feels what moves it as its own, because the higher is not seen from the lower. This holds in a person ("so also do men", *Exc.* 53), in a church and in a world. The making is not his fault; the claim is. (First written here as "the natural self", which kept the figure inside one person's psychology; see source 027.)
 
 **What speaks on the other side**
 - Ptolemy does say that the lawgiver is not the good God, and the *Homilies* argue against that very reasoning (18.1). The dispute was real.
-- *Philip* 54,18–31 and *Second Apoc. James* 53–54 show rulers who enslave: the same self when it holds on.
+- *Philip* 54,18–31 and *Second Apoc. James* 53–54 show rulers who enslave: the same degree turned against what is above it.
 - Hippolytus reports a "silly" maker and prophets who are "fools" (6.28, 30). The *Tripartite Tractate* contradicts him on both.
 - Whether some members took the maker for a second god cannot be known. Ptolemy's letter is for a beginner and postpones the question (33.7.8–9).

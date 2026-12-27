@@ -56,7 +56,7 @@ Applied on 2026-12-27 at the author's request ("You should align these documents
 |---|---|---|
 | *The Dynastic Archive* | §§2, 3, 4 (opening), 4.1, 4.2, 4.5, 7.1–7.3, 9 | §4.1 rewritten: the Valentinian books are the inheritance written out, with five of the eighteen elements in a table, and the maker of the world read from the school's own books (source 026) |
 | *Reversing the Arrow* | §§2.2, 5.1, 5.2, 6.4 | *Philip* moves from the intermediate to the highest group; the school's own books hold the key, and its opponents' reports are taken at the letter |
-| *The Transmission of the Ancient Word* | §VII.E; §VII.H; §X; conclusion | The strain loses its center in 62–70 CE and goes on with the heirs until the fourth and fifth centuries; Marcion alone is Paul's "most faithful reader"; "Gnosticism" is divided into texts with the key and systems that lost it. "Seventeen centuries" from Persepolis to Swedenborg corrected to two thousand years |
+| *The Transmission of the Ancient Word* | §VII.E; §VII.H; §X; conclusion | The strain loses its center in 62–70 CE and goes on with the heirs until the fourth and fifth centuries; "Gnosticism" is divided into texts with the key and systems that lost it. "Seventeen centuries" from Persepolis to Swedenborg corrected to two thousand years |
 | *The Carriers of Living Water* | §§5.5, 8.1, 9.7, 11.2, 11.3, 12.1, Appendix B | The road through Edessa; the school as the place where the three channels meet; *soulish* also in James 3:15 and Jude 19 |
 | *The Pauline Matrix* | abstract, §§1.1, 1.2, 5.1, 5.2, Table 3 | The same two verses beside Paul's; the *First Apocalypse of James* no longer read as Pauline co-option |
 | *The Living Book* | §2.4 | The heirs, the Name, and Roberts on its Jerusalem root |
@@ -64,4 +64,18 @@ Applied on 2026-12-27 at the author's request ("You should align these documents
 
 Found by searching the corpus for the same view, one or two sentences each: *The Architectural Suppression* (the "dossier" passage), *Rome's Gravity* (three passages), *The Apostle of the Archons* (reception of Paul), *The Beast That Wears the Lamb* (two passages), *The Architecture of Autonomy* ("Valentinian heresy"), *A Prophet Mighty in Deed and Word* §6.3, *Dancing with Fire* (one clause).
 
-What was kept: that Paul's letters hold the seed of the anti-cosmic systems, that the Valentinians honored and interpreted him, and that Ptolemy and the *Homilies* disputed over a lawgiver who is not the good God.
+What was kept: that the Valentinians honored and interpreted Paul, and that Ptolemy and the *Homilies* disputed over a lawgiver who is not the good God.
+
+## Read by function (2026-12-27, second correction)
+
+The author pointed out that the persons are functions, that the correspondence maps uniformly into every writing, and that literalization is not found among the Valentinians. Three tests followed: the persons (`store/source_027`), Paul and Marcion (`store/source_028`), and the Aeons (`store/source_029`). The result is drawn together in `synthesis/theme_008_persons_and_love.md`.
+
+| Document | Place | What changed |
+|---|---|---|
+| *When We Were Hebrews* | §§1.3–1.5, 2.1, 2.4, 3.4 (new), 4–8, 8.4 (new), 10.3, 11.2, 12, 13 | Every reading restated by function; the toll-gate as a customs declaration; the maker as the natural degree; the Aeons as names |
+| *The Transmission of the Ancient Word* | §VII.H | Paul's letters do not reject the world; Marcion took their oppositions at the letter |
+| *Reversing the Arrow* | §§5.1, 5.2 | The Valentinian books stand together in the highest group |
+| *The Dynastic Archive* | §4.1 | One sentence on the maker |
+
+**Not changed**: the documents whose main argument is that Paul's letters reject the world. They are listed in `docs/research_questions.md` for the author to decide.
+

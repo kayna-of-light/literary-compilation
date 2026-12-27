@@ -193,7 +193,7 @@ One ossuary in the tomb is inscribed in Greek: ΜΑΡΙΑΜΗΚΑΙΜΑΡΑ, wit
 * **Reading:** Rahmani first published it as Μαριαμηνου (η) Μαρα, "Mariamene who is also called Mara" (Rahmani 1994, 222). Stephen Pfann read ΚΑΙ (Pfann 2006; 2007); the *Corpus Inscriptionum Iudaeae/Palaestinae* confirmed the letters on re-examination, and Rahmani accepted the correction (Cotton et al. 2010, 499).  
 * **Translation:** "Mariam who is also (known as) Mara," one woman, or "Mariame and Mara," two. The *Corpus* finds no "firm criterion for preferring one or the other" (Cotton et al. 2010, 499). Mara is a short form of Martha (Kloner 1996, 17).  
 * **Link to Mary Magdalene:** The inscription establishes a Mariam in the tomb besides *Marya*. *Mariamne*, a Greek form of the same name, is what the *Acts of Philip* calls Philip's sister, an apostle and leader whom François Bovon identifies as Mary Magdalene (Bovon 1984); critics answer that this text is late (4th century) and that some manuscripts seem to understand her as Mary of Bethany (DeConick 2008). The name alone does not identify the woman in the box.  
-* **Statistical Impact:** The cluster does not depend on this ossuary. Kilty and Elliott's model does not use it and reaches 47% without the James Ossuary and 92% with it when *Yoseh* is taken as the rare name it appears to be, or 3% and 32% when it is taken as a variant of Joseph (Kilty and Elliott 2011).
+* **Statistical Impact:** The cluster does not depend on this ossuary. Kilty and Elliott's model counts it as a woman's name that matches no one, and still reaches 92% with the James Ossuary and 47% without it (Kilty and Elliott 2011). The Mariam in the box is evidence that the figure does not yet include.
 
 ### **4.5 The "Judah Son of Jesus" Complication**
 
@@ -206,8 +206,10 @@ The ossuary inscribed *Yehuda bar Yeshua* (Judah son of Jesus) presents the most
 
 Kevin Kilty and Mark Elliott performed a rigorous Bayesian analysis of the cluster, beginning from a prior probability of one in a thousand—the reciprocal of the number of likely tombs in the area (Kilty and Elliott 2011).
 
-* **Scenario A (Without James):** The probability of the Talpiot Tomb being the Jesus family tomb was calculated at \~47% (assuming *Yoseh* is rare), or 3% if *Yoseh* is treated as a variant of Joseph.  
-* **Scenario B (With James):** When the James Ossuary is added to the cluster (as supported by the geochemical evidence), the posterior probability jumps to **92%** (*Yoseh* rare), or 32% (*Yoseh* a variant) (Kilty and Elliott 2011). Kilty, a co-author of the geochemical study, notes that this still leaves odds of about 1 in 11 of an unrelated tomb with similar names (Tabor 2019).  
+* **With James:** With the James Ossuary in the tomb, where the geochemical evidence places it, the posterior probability is **92%** (Kilty and Elliott 2011). Kilty, a co-author of the geochemical study, notes that this still leaves odds of about 1 in 11 of an unrelated tomb with similar names (Tabor 2019).  
+* **Without James:** On the six inscriptions found in 1980 it is \~47%.  
+* **The Spelling *Yoseh*:** Both figures take *Yoseh* as a rare name. If the spelling is given no weight and the box is counted as any Joseph, they fall to 32% and 3%. That version treats the brother whom Mark calls *Joses* as no more likely to be written *Yoseh* than any other Joseph in Jerusalem, and so sets aside what the stone shows.  
+* **What the Model Leaves Out:** The words "brother of Jesus," the lead signature shared by the Jesus and James ossuaries, the Mariam of the Greek inscription and the texts that bear on Judah do not enter the calculation. A model treats what it omits as making no difference; the evidence itself remains, and is weighed beside the figure in *The Evidence They Will Not Touch*, §5.2.  
 * **Other Estimates:** Camil Fuchs, who gives *Yoseh* the same weight whether or not the tomb is the family's, estimates the probability at 12% to 38% (Fuchs 2013, 394). The statistician Andrey Feuerverger (University of Toronto), whose analysis of 2008 gave great weight to the Greek inscription as first published, set out the corrected reading in 2013, noted that the outcome of any analysis "is influenced heavily" by it, and concluded that it is "at least a possibility—and one that should be considered seriously—that Tomb 1 is that of a family related to the New Testament" (Feuerverger 2013). He did not consider the James Ossuary's Talpiot provenance established in 2008, but wrote that if it were, "any further statistical efforts would be rendered unnecessary" (Feuerverger 2008, 50).
 
 **Table 2: Statistical Probability Estimates**
@@ -217,7 +219,7 @@ Kevin Kilty and Mark Elliott performed a rigorous Bayesian analysis of the clust
 | **Fuchs (2013)** | Yoseh weighted equally under both hypotheses | **12%–38%** |
 | **Kilty & Elliott (Bayesian)** | Yoseh \= Rare; James Ossuary Included | **92%** |
 | **Kilty & Elliott (Bayesian)** | Yoseh \= Rare; James Excluded | **47%** |
-| **Conservative Estimate** | Yoseh \= Common (variant of Joseph); James Excluded / Included | **3% / 32%** |
+| **Kilty & Elliott (Bayesian)** | Spelling *Yoseh* given no weight; James Included / Excluded | **32% / 3%** |
 
 ## **5\. Forensic Epigraphy: The Authenticity of the Inscription**
 
@@ -229,12 +231,15 @@ In 2004, Oded Golan was indicted on charges of forging the "Brother of Jesus" po
 
 * **The "James Bond" Theory:** Key prosecution witness Yuval Goren (Tel Aviv University) claimed the inscription was covered in a fake patina he called the "James Bond," a mixture of ground-up limestone and hot water hiding evidence of forgery (Shanks 2012).  
 * **Refutation:** The theory did not survive the trial. The mixture could not have adhered to the stone without an acid, of which no trace was found, and Goren conceded that the "James Bond" could be the result of cleaning. Under cross-examination Goren, who had denied any ancient patina in the inscription, admitted that original ancient patina was present in some of its letters, including one letter of the word "Jesus" (Shanks 2012)—natural biogenic patina in the grooves of the *ayin* and apparently of the *het* and *shin* of "brother of Jesus" (Golan 2012). Wolfgang Krumbein, the defense's expert, found traces of natural patina at no fewer than three places in the inscription, in its first and its last sections, continuous with the patina of the surface; he concluded that this patina required "a period of at least 50-100 years" to form, and that there is "a high probability" that the inscription was produced "many hundred years ago" (Krumbein 2005, 6, 8–9).  
+* **The Stone Itself:** Rosenfeld, Feldman and Krumbein found the patina continuing from the surface of the ossuary into almost every letter, and scratches filled with the same patina crossing the letters. Weathering pits are superimposed on the inscription as well, among them on the *aleph* of *akhui*, the *dalet*, and the *shin* and *ayin* of *Yeshua*, the words alleged to be modern: "The engraving clearly does not cut the patina" (Rosenfeld, Feldman and Krumbein 2014, 75). Under ultraviolet light at the Royal Ontario Museum in 2002 the inscription "showed no suspicious glowing" (2014, 76). The palaeographers André Lemaire and Ada Yardeni authenticated the writing (Shimron et al. 2020, 93).  
+* **The Isotope Objection:** Ayalon, Bar-Matthews and Goren reported that the oxygen isotopes of the patina in the letters could not have formed under natural conditions in Judea in the last 3,000 years (Ayalon, Bar-Matthews and Goren 2004). The inscription had been cleaned chemically and with a sharp tool, which contaminates such samples, and patinas on 56 artifacts from licensed excavations show a wide range of values, so that the method does not separate the forged from the genuine (Rosenfeld, Feldman and Krumbein 2014, 76–77).  
 * **Verdict:** On 14 March 2012, Judge Aharon Farkash of the Jerusalem District Court acquitted Golan of all forgery charges, ruling that the prosecution failed to prove the inscription was not authentic; Golan was convicted only of the minor charge of trading in antiquities without a license (Shanks 2012).
 
 ### **5.2 Epigraphic Implications of Provenance**
 
 The geochemical provenance establishes that the James Ossuary came from a tomb containing a "Jesus son of Joseph" ossuary.
 
+* **Mutual Support:** The photographs place the box, with its whole inscription, in Golan's home by 1976, and the tomb was opened in 1980. If "brother of Jesus" were a modern addition, its maker would have had to choose, by chance, a box from a tomb that turned out four years later to hold a *Jesus son of Joseph*.  
 * **Functional Syntax:** In Second Temple ossuary inscriptions, the designation of the deceased as someone's brother is very rare: before the James Ossuary it was attested only once, on ossuary no. 570 of Rahmani's catalogue. Such a designation suggests that the brother was well known to those who buried the deceased—a kind of byname distinguishing him from namesakes (Lemaire 2003, 306).  
 * **Contextual Validation:** If James is buried in the same tomb as his father Joseph and his brother Jesus, the inscription "James son of Joseph brother of Jesus" serves a specific disambiguating function within that family context. The geochemical link confirms that a "Jesus" was present in the tomb, thereby providing the physical referent for the inscription. Read in that setting, the inscription is what its wording says: a family's own label.
 
@@ -260,7 +265,7 @@ This investigation, operating strictly within the bounds of forensic archaeology
 
 1. **Geochemical Provenance:** The sediment of the James Ossuary falls within the distinctive chemical cluster of the Talpiot Tomb ossuaries—the aluminosilicate-rich Pale Rendzina of the Talpiot hill landslide, with the chromium and nickel of the Senonian chalk-flint bedrock—and outside the Random and Eastern Hilltop ossuaries; its lead isotopes match those of the "Jesus son of Joseph" ossuary. The likelihood ratio for a Talpiot origin is about 10,000 to 1, enough to overturn prior odds of 300 to 1 against it (Shimron et al. 2020). **The James Ossuary was, in all likelihood, in the Talpiot Tomb.**  
 2. **Archaeological Reconciliation:** The discrepancy between the 1980 excavation count and the James Ossuary's existence is resolved by the **Early Looting Hypothesis**. The James Ossuary, likely located in a part of the tomb open to the weather, was removed prior to the 1980 excavation, consistent with its extensive weathering and the authenticated 1976 photographs.  
-3. **Statistical Identification:** The forensic reunification of the James Ossuary with the Talpiot cluster creates a genealogical profile—Father (Joseph), Mother (Mary), Brother (Jesus), Brother (Joses/Yoseh), Brother (James)—that matches the New Testament family of Jesus with a posterior probability of **92%** in Kilty and Elliott's Bayesian model, against 47% without it, if *Yoseh* is rare; if it is a variant of Joseph, the figures are 32% and 3% (Kilty and Elliott 2011). The presence of the rare epigraphic form **Yoseh** is therefore the decisive identifier.  
+3. **Statistical Identification:** The forensic reunification of the James Ossuary with the Talpiot cluster creates a genealogical profile—Father (Joseph), Mother (Mary), Brother (Jesus), Brother (Joses/Yoseh), Brother (James)—that matches the New Testament family of Jesus with a posterior probability of **92%** in Kilty and Elliott's Bayesian model, against 47% without it (Kilty and Elliott 2011). The presence of the rare epigraphic form **Yoseh** is therefore the decisive identifier.  
 4. **Final Assessment:** The physical and chemical evidence strongly supports the conclusion that the James Ossuary and the Talpiot Tomb represent the burial of the historical family of Jesus of Nazareth.
 
 ## **8\. Detailed Data Appendices**
@@ -273,8 +278,8 @@ This investigation, operating strictly within the bounds of forensic archaeology
 | **Maria** | Mother | \~23% of women (Very Common) | Low |
 | **Yoseh** | Brother (Mark 6:3) | **One ossuary (Talpiot) among 46 bearing a form of Joseph (Extremely Rare)** | **High (Identifier)** |
 | **Ya'akov (James)** | Brother (Mark 6:3) | \~1.7% of men | Moderate |
-| **Mariam(e) / Mara** | Wife/Disciple? | Mariam: \~23% of women; Mara: 7 of 317 | Not counted in the model |
-| **Cluster Probability** | **Combined (Kilty and Elliott 2011)** | **With James: 92% (*Yoseh* rare) or 32% (variant of Joseph); without James: 47% or 3%** | **Strong if *Yoseh* is rare** |
+| **Mariam(e) / Mara** | Wife/Disciple? | Mariam: \~23% of women; Mara: 7 of 317 | Counted in the model as a name that matches no one |
+| **Cluster Probability** | **Combined (Kilty and Elliott 2011)** | **With James: 92%; without James: 47% (32% and 3% if the spelling *Yoseh* is given no weight)** | **Strong** |
 
 ### **8.2 Table: Lead Isotope Ratios (Ossuary Sediment and Water-Installation Plaster)**
 
@@ -302,36 +307,37 @@ This investigation, operating strictly within the bounds of forensic archaeology
 
 **Scholarly Works:**
 
-3. Bond, Helen K. Review of *The Tomb of Jesus and His Family? Exploring Ancient Jewish Tombs near Jerusalem's Walls*, edited by James H. Charlesworth. *Journal of Theological Studies* (2014). https://doi.org/10.1093/jts/flu143.
-4. Bovon, François. "Le privilège pascal de Marie-Madeleine." *New Testament Studies* 30, no. 1 (1984): 50–62. https://doi.org/10.1017/S0028688500006998.
-5. Cotton, Hannah M., Leah Di Segni, Werner Eck, Benjamin Isaac, Alla Kushnir-Stein, Haggai Misgav, Jonathan Price, Israel Roll, and Ada Yardeni, eds. *Corpus Inscriptionum Iudaeae/Palaestinae*. Vol. 1, *Jerusalem*, part 1, *1–704*. Berlin: De Gruyter, 2010. Ossuary IAA 80-500 at no. 477 (pp. 499–500, by Jonathan Price).
-6. Feuerverger, Andrey. "Statistical Analysis of an Archeological Find." *Annals of Applied Statistics* 2, no. 1 (2008): 3–54. https://doi.org/10.1214/08-AOAS99. Page references are to the arXiv reprint, arXiv:0804.0079.
-7. Feuerverger, Andrey. "The Tomb Next Door: An Update to 'Statistical Analysis of an Archeological Find.'" *Annals of Applied Statistics* 7, no. 4 (2013): 2081–2105. https://doi.org/10.1214/13-AOAS677.
-8. Fuchs, Camil. "Names, Statistics, and the 'Jesus Family' Tomb Site." In *The Tomb of Jesus and His Family? Exploring Ancient Jewish Tombs near Jerusalem's Walls*, edited by James H. Charlesworth, 375–398. Grand Rapids: Eerdmans, 2013.
-9. Ilan, Tal. *Lexicon of Jewish Names in Late Antiquity, Part I: Palestine 330 BCE–200 CE*. Texts and Studies in Ancient Judaism 91. Tübingen: Mohr Siebeck, 2002.
-10. Keynan, Eldad. "Yoseh/Yosey – Heavyweight Names at Talpiot." *Bible and Interpretation*, October 2012. https://bibleinterp.arizona.edu/articles/key368019.
-11. Kilty, Kevin, and Mark Elliott. "The James Ossuary in Talpiot." *Bible and Interpretation*, May 2011. https://bibleinterp.arizona.edu/articles/kilell358029.
-12. Kloner, Amos. "A Tomb with Inscribed Ossuaries in East Talpiyot, Jerusalem." *'Atiqot* 29 (1996): 15–22.
-13. Krumbein, Wolfgang E. *Preliminary Report: External Expert Opinion on Three Stone Items*. Oldenburg: Carl von Ossietzky University of Oldenburg, September 2005. Expert report for the defense in the Golan trial.
-14. Lemaire, André. "Trois inscriptions araméennes sur ossuaire et leur intérêt historique." *Comptes rendus des séances de l'Académie des Inscriptions et Belles-Lettres* 147, no. 1 (2003): 301–319. https://doi.org/10.3406/crai.2003.22559.
-15. Pfann, Stephen J. "Mary Magdalene Has Left the Room: A Suggested New Reading of Ossuary CJO 701." *Near Eastern Archaeology* 69, nos. 3–4 (2006): 130–131. https://doi.org/10.1086/NEA25067664.
-16. Pfann, Stephen J. "Mary Magdalene Is Now Missing: A Corrected Reading of Ossuaries CJO 701 and CJO 108." Jerusalem: University of the Holy Land, 2007. https://web.archive.org/web/20120322195441/http://www.uhl.ac/MariameAndMartha.pdf.
-17. Rahmani, L. Y. *A Catalogue of Jewish Ossuaries in the Collections of the State of Israel*. Jerusalem: Israel Antiquities Authority and Israel Academy of Sciences and Humanities, 1994.
-18. Rosenfeld, Amnon, Charles Pellegrino, Howard R. Feldman, and Wolfgang E. Krumbein. "The Connection of the James Ossuary to the Talpiot (Jesus Family Tomb) Ossuaries." *Bible and Interpretation*, May 2011. https://bibleinterp.arizona.edu/articles/JOT.
-19. Rosenfeld, Amnon, Howard R. Feldman, and Wolfgang E. Krumbein. "The Authenticity of the James Ossuary." *Open Journal of Geology* 4, no. 3 (2014): 69–78. https://doi.org/10.4236/ojg.2014.43007.
-20. Shimron, Aryeh E., Moshe Shirav, Kevin T. Kilty, Ludwik Halicz, Rolf B. Pedersen, and Harald Furnes. "The Geochemistry of Intrusive Sediment Sampled from the 1st Century CE Inscribed Ossuaries of James and the Talpiot Tomb, Jerusalem." *Archaeological Discovery* 8, no. 1 (2020): 92–115. https://doi.org/10.4236/ad.2020.81006.
-21. Tabor, James D. "New Evidence on the James Ossuary and Its Probable Connection to the Talpiot Jesus Tomb." *Bible and Interpretation*, December 2019. https://bibleinterp.arizona.edu/articles/new-evidence-james-ossuary-and-its-probable-connection-talpiot-jesus-tomb. With Kevin Kilty's replies in the comments (December 2019).
+3. Ayalon, Avner, Miryam Bar-Matthews, and Yuval Goren. "Authenticity Examination of the Inscription on the Ossuary Attributed to James, Brother of Jesus." *Journal of Archaeological Science* 31, no. 8 (2004): 1185–1189. https://doi.org/10.1016/j.jas.2004.03.001.
+4. Bond, Helen K. Review of *The Tomb of Jesus and His Family? Exploring Ancient Jewish Tombs near Jerusalem's Walls*, edited by James H. Charlesworth. *Journal of Theological Studies* (2014). https://doi.org/10.1093/jts/flu143.
+5. Bovon, François. "Le privilège pascal de Marie-Madeleine." *New Testament Studies* 30, no. 1 (1984): 50–62. https://doi.org/10.1017/S0028688500006998.
+6. Cotton, Hannah M., Leah Di Segni, Werner Eck, Benjamin Isaac, Alla Kushnir-Stein, Haggai Misgav, Jonathan Price, Israel Roll, and Ada Yardeni, eds. *Corpus Inscriptionum Iudaeae/Palaestinae*. Vol. 1, *Jerusalem*, part 1, *1–704*. Berlin: De Gruyter, 2010. Ossuary IAA 80-500 at no. 477 (pp. 499–500, by Jonathan Price).
+7. Feuerverger, Andrey. "Statistical Analysis of an Archeological Find." *Annals of Applied Statistics* 2, no. 1 (2008): 3–54. https://doi.org/10.1214/08-AOAS99. Page references are to the arXiv reprint, arXiv:0804.0079.
+8. Feuerverger, Andrey. "The Tomb Next Door: An Update to 'Statistical Analysis of an Archeological Find.'" *Annals of Applied Statistics* 7, no. 4 (2013): 2081–2105. https://doi.org/10.1214/13-AOAS677.
+9. Fuchs, Camil. "Names, Statistics, and the 'Jesus Family' Tomb Site." In *The Tomb of Jesus and His Family? Exploring Ancient Jewish Tombs near Jerusalem's Walls*, edited by James H. Charlesworth, 375–398. Grand Rapids: Eerdmans, 2013.
+10. Ilan, Tal. *Lexicon of Jewish Names in Late Antiquity, Part I: Palestine 330 BCE–200 CE*. Texts and Studies in Ancient Judaism 91. Tübingen: Mohr Siebeck, 2002.
+11. Keynan, Eldad. "Yoseh/Yosey – Heavyweight Names at Talpiot." *Bible and Interpretation*, October 2012. https://bibleinterp.arizona.edu/articles/key368019.
+12. Kilty, Kevin, and Mark Elliott. "The James Ossuary in Talpiot." *Bible and Interpretation*, May 2011. https://bibleinterp.arizona.edu/articles/kilell358029.
+13. Kloner, Amos. "A Tomb with Inscribed Ossuaries in East Talpiyot, Jerusalem." *'Atiqot* 29 (1996): 15–22.
+14. Krumbein, Wolfgang E. *Preliminary Report: External Expert Opinion on Three Stone Items*. Oldenburg: Carl von Ossietzky University of Oldenburg, September 2005. Expert report for the defense in the Golan trial.
+15. Lemaire, André. "Trois inscriptions araméennes sur ossuaire et leur intérêt historique." *Comptes rendus des séances de l'Académie des Inscriptions et Belles-Lettres* 147, no. 1 (2003): 301–319. https://doi.org/10.3406/crai.2003.22559.
+16. Pfann, Stephen J. "Mary Magdalene Has Left the Room: A Suggested New Reading of Ossuary CJO 701." *Near Eastern Archaeology* 69, nos. 3–4 (2006): 130–131. https://doi.org/10.1086/NEA25067664.
+17. Pfann, Stephen J. "Mary Magdalene Is Now Missing: A Corrected Reading of Ossuaries CJO 701 and CJO 108." Jerusalem: University of the Holy Land, 2007. https://web.archive.org/web/20120322195441/http://www.uhl.ac/MariameAndMartha.pdf.
+18. Rahmani, L. Y. *A Catalogue of Jewish Ossuaries in the Collections of the State of Israel*. Jerusalem: Israel Antiquities Authority and Israel Academy of Sciences and Humanities, 1994.
+19. Rosenfeld, Amnon, Charles Pellegrino, Howard R. Feldman, and Wolfgang E. Krumbein. "The Connection of the James Ossuary to the Talpiot (Jesus Family Tomb) Ossuaries." *Bible and Interpretation*, May 2011. https://bibleinterp.arizona.edu/articles/JOT.
+20. Rosenfeld, Amnon, Howard R. Feldman, and Wolfgang E. Krumbein. "The Authenticity of the James Ossuary." *Open Journal of Geology* 4, no. 3 (2014): 69–78. https://doi.org/10.4236/ojg.2014.43007.
+21. Shimron, Aryeh E., Moshe Shirav, Kevin T. Kilty, Ludwik Halicz, Rolf B. Pedersen, and Harald Furnes. "The Geochemistry of Intrusive Sediment Sampled from the 1st Century CE Inscribed Ossuaries of James and the Talpiot Tomb, Jerusalem." *Archaeological Discovery* 8, no. 1 (2020): 92–115. https://doi.org/10.4236/ad.2020.81006.
+22. Tabor, James D. "New Evidence on the James Ossuary and Its Probable Connection to the Talpiot Jesus Tomb." *Bible and Interpretation*, December 2019. https://bibleinterp.arizona.edu/articles/new-evidence-james-ossuary-and-its-probable-connection-talpiot-jesus-tomb. With Kevin Kilty's replies in the comments (December 2019).
 
 **Internal Library Documents:**
 
-22. [The Dynasty of the Branch: An Exhaustive Bio-Archaeological and Historical Reconstruction of the Davidic Lineage in First-Century Judea](The%20Dynasty%20of%20the%20Branch_%20An%20Exhaustive%20Bio-Archaeological%20and%20Historical%20Reconstruction%20of%20the%20Davidic%20Lineage%20in%20First-Century%20Judea.md). The *Desposyni* and Hegesippus's account of the persecution of the Lord's relatives.
-23. [The Lost Son: The Yehuda bar Yeshua Ossuary and the Textual Traces of Jesus's Child](The%20Lost%20Son_%20Yehuda%20bar%20Yeshua%20and%20the%20Evidence%20for%20a%20Jesuine%20Lineage.md). The *Yehuda bar Yeshua* ossuary and Kilty and Elliott's treatment of Judah as a name of unknown relationship.
-24. [The Tower and the Tomb: An Exhaustive Forensic, Philological, and Archaeological Reconstruction of the Historical Mariamene](The%20Tower%20and%20the%20Tomb_%20An%20Exhaustive%20Forensic%2C%20Philological%2C%20and%20Archaeological%20Reconstruction%20of%20the%20Historical%20Mariamene.md). The *Mariamene* ossuary, its readings, and the spousal reading of the mitochondrial DNA result.
+23. [The Dynasty of the Branch: An Exhaustive Bio-Archaeological and Historical Reconstruction of the Davidic Lineage in First-Century Judea](The%20Dynasty%20of%20the%20Branch_%20An%20Exhaustive%20Bio-Archaeological%20and%20Historical%20Reconstruction%20of%20the%20Davidic%20Lineage%20in%20First-Century%20Judea.md). The *Desposyni* and Hegesippus's account of the persecution of the Lord's relatives.
+24. [The Lost Son: The Yehuda bar Yeshua Ossuary and the Textual Traces of Jesus's Child](The%20Lost%20Son_%20Yehuda%20bar%20Yeshua%20and%20the%20Evidence%20for%20a%20Jesuine%20Lineage.md). The *Yehuda bar Yeshua* ossuary and Kilty and Elliott's treatment of Judah as a name of unknown relationship.
+25. [The Tower and the Tomb: An Exhaustive Forensic, Philological, and Archaeological Reconstruction of the Historical Mariamene](The%20Tower%20and%20the%20Tomb_%20An%20Exhaustive%20Forensic%2C%20Philological%2C%20and%20Archaeological%20Reconstruction%20of%20the%20Historical%20Mariamene.md). The *Mariamene* ossuary, its readings, and the spousal reading of the mitochondrial DNA result.
 
 **Web Sources:**
 
-25. DeConick, April. "My Reflections on the Talpiot Tomb Princeton Theological Seminary Conference." Reposted as "Dubious Mary Magdalene Identification." *Bible History Daily*, Biblical Archaeology Society, 17 January 2008. https://www.biblicalarchaeology.org/daily/archaeology-today/biblical-archaeology-topics/dubious-mary-magdalene-identification/.
-26. Golan, Oded. "A Response to Joe Zias in The Bible and Interpretation." *Bible and Interpretation*, December 2012. https://bibleinterp.arizona.edu/articles/gol368018.
-27. Lampman, Jane. "Claims Swirl around 'Tomb of Jesus.'" *Christian Science Monitor*, 1 March 2007. https://www.csmonitor.com/2007/0301/p13s02-lire.html.
-28. Manning, Gary, Jr. "New Claims Regarding the 'Family of Jesus' Tomb." *The Good Book Blog*, Biola University, 13 April 2015. https://www.biola.edu/blogs/good-book-blog/2015/new-claims-regarding-the-family-of-jesus-tomb.
-29. Shanks, Hershel. "Verdict: Not Guilty." *Bible History Daily*, Biblical Archaeology Society, 14 March 2012. https://www.biblicalarchaeology.org/daily/news/verdict-not-guilty/.
+26. DeConick, April. "My Reflections on the Talpiot Tomb Princeton Theological Seminary Conference." Reposted as "Dubious Mary Magdalene Identification." *Bible History Daily*, Biblical Archaeology Society, 17 January 2008. https://www.biblicalarchaeology.org/daily/archaeology-today/biblical-archaeology-topics/dubious-mary-magdalene-identification/.
+27. Golan, Oded. "A Response to Joe Zias in The Bible and Interpretation." *Bible and Interpretation*, December 2012. https://bibleinterp.arizona.edu/articles/gol368018.
+28. Lampman, Jane. "Claims Swirl around 'Tomb of Jesus.'" *Christian Science Monitor*, 1 March 2007. https://www.csmonitor.com/2007/0301/p13s02-lire.html.
+29. Manning, Gary, Jr. "New Claims Regarding the 'Family of Jesus' Tomb." *The Good Book Blog*, Biola University, 13 April 2015. https://www.biola.edu/blogs/good-book-blog/2015/new-claims-regarding-the-family-of-jesus-tomb.
+30. Shanks, Hershel. "Verdict: Not Guilty." *Bible History Daily*, Biblical Archaeology Society, 14 March 2012. https://www.biblicalarchaeology.org/daily/news/verdict-not-guilty/.

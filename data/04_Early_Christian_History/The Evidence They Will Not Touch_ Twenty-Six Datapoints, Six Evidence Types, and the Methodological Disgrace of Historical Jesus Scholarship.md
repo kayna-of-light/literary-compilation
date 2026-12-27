@@ -447,6 +447,8 @@ The standard dismissal of the Talpiot tomb is that its names were common. They w
 
 Andrey Feuerverger, whose peer-reviewed study of 2008 opened this work, had already said what the James Ossuary would add. If it were included, he wrote, the mention of the name Jesus "in this way, would obviously be considered to be sufficiently remarkable that any further statistical efforts would be rendered unnecessary" (Feuerverger 2008, 50). The provenance had not been established when he wrote. The sediment study of 2020 placed the box in the tomb.
 
+**The figures this thesis rejects.** Lower numbers are in circulation: 3%, 32%, 47%, and 12% to 38%. None of them is a result about this tomb. Each is computed on a premise that the evidence contradicts. Either the James Ossuary is left out, although its sediment places it in the tomb, or the spelling *Yoseh* is treated as telling us nothing, although the family had it cut in the stone and Mark calls this brother *Joses*. Kilty and Elliott, who computed the first three, reject the second premise themselves: it "negates the obvious family preference concerning the name inscribed on the ossuary" and "fails to take into account the rare form of Yoseh in the written record" (Kilty and Elliott 2012). A correct sum on a false premise is not a finding, and to cite it as the probability of this tomb is a false claim. The reasons are given figure by figure in *Forensic and Geochemical Investigation*, § 4.6.
+
 **What stands beside the calculation.** Four names are all that the 92% counts. A calculation treats what it does not include as making no difference, and that is a property of the model, not a finding about the tomb. The following evidence comes from the same ossuaries, and none of it is in the figure:
 
 - **Two boxes state one family.** One reads "Jesus, son of Joseph." The other reads "James, son of Joseph, brother of Jesus." They agree on the father and on the brother. The calculation enters them as two names.
@@ -656,7 +658,7 @@ This thesis does not claim certainty on all points. Intellectual honesty require
 
 **The Mariam of the tomb is not identified as Mary Magdalene by the stone.** The inscription gives a Mariam, and either a second name or a second woman, Mara. That she was the Magdalene is an inference from the company she is buried in and from the Gospels, not from the wording. The onomastic case does not need it: Kilty and Elliott's model counts this ossuary as a name that matches no one.
 
-**The 92% rests on its two inputs.** It counts the James Ossuary as part of the tomb, on the evidence of the sediment, and *Yoseh* as a form of its own, on the evidence of the stone. The other published estimates, which take one or both of these inputs away, are set out in *Forensic and Geochemical Investigation*, § 4.6.
+**The 92% rests on its two inputs.** It counts the James Ossuary as part of the tomb, on the evidence of the sediment, and *Yoseh* as a form of its own, on the evidence of the stone. New evidence against either input would change the figure.
 
 **Two questions belong to the texts.** Hegesippus reports that James was buried beside the temple, where his monument still stood (Eusebius, *Hist. eccl.* 2.23.18); an ossuary belongs to a second burial, and he does not mention one. And no ancient writer says in so many words that Jesus had a son, as the ossuary of Judah does. *The Lost Son* takes up both.
 
@@ -777,38 +779,39 @@ The evidence is patient. It will wait for a discipline brave enough to look at i
 27. Ilan, Tal. *Lexicon of Jewish Names in Late Antiquity, Part I: Palestine 330 BCE–200 CE*. Texts and Studies in Ancient Judaism 91. Tübingen: Mohr Siebeck, 2002.
 28. Jacobovici, Simcha, and Charles Pellegrino. *The Jesus Family Tomb: The Discovery, the Investigation, and the Evidence That Could Change History*. San Francisco: HarperSanFrancisco, 2007.
 29. Keith, Chris, and Anthony Le Donne, eds. *Jesus, Criteria, and the Demise of Authenticity*. London: T&T Clark, 2012.
-30. Kilty, Kevin, and Mark Elliott. "The James Ossuary in Talpiot." *Bible and Interpretation*, May 2011. https://bibleinterp.arizona.edu/articles/kilell358029.
-31. Klinghardt, Matthias. *The Oldest Gospel and the Formation of the Canonical Gospels*. 2 vols. Leuven: Peeters, 2021.
-32. Kloner, Amos. "A Tomb with Inscribed Ossuaries in East Talpiyot, Jerusalem." *'Atiqot* 29 (1996): 15–22.
-33. Krumbein, Wolfgang E. *Preliminary Report: External Expert Opinion on Three Stone Items*. Oldenburg: Carl von Ossietzky University of Oldenburg, September 2005. Expert report for the defense in the Golan trial.
-34. Lemaire, André. "Trois inscriptions araméennes sur ossuaire et leur intérêt historique." *Comptes rendus des séances de l'Académie des Inscriptions et Belles-Lettres* 147, no. 1 (2003): 301–319. https://doi.org/10.3406/crai.2003.22559.
-35. Meier, John P. *A Marginal Jew: Rethinking the Historical Jesus*. 5 vols. New Haven: Yale University Press, 1991–2016.
-36. Rahmani, L. Y. *A Catalogue of Jewish Ossuaries in the Collections of the State of Israel*. Jerusalem: Israel Antiquities Authority and Israel Academy of Sciences and Humanities, 1994.
-37. Rosenfeld, Amnon, Charles Pellegrino, Howard R. Feldman, and Wolfgang E. Krumbein. "The Connection of the James Ossuary to the Talpiot (Jesus Family Tomb) Ossuaries." *Bible and Interpretation*, May 2011. https://bibleinterp.arizona.edu/articles/JOT.
-38. Rosenfeld, Amnon, Howard R. Feldman, and Wolfgang E. Krumbein. "The Authenticity of the James Ossuary." *Open Journal of Geology* 4, no. 3 (2014): 69–78. https://doi.org/10.4236/ojg.2014.43007.
-39. Sanders, E. P. *The Historical Figure of Jesus*. London: Allen Lane, 1993.
-40. Schweitzer, Albert. *The Quest of the Historical Jesus*. Translated by W. Montgomery. London: A. & C. Black, 1910.
-41. Shimron, Aryeh E., Moshe Shirav, Kevin T. Kilty, Ludwik Halicz, Rolf B. Pedersen, and Harald Furnes. "The Geochemistry of Intrusive Sediment Sampled from the 1st Century CE Inscribed Ossuaries of James and the Talpiot Tomb, Jerusalem." *Archaeological Discovery* 8, no. 1 (2020): 92–115. https://doi.org/10.4236/ad.2020.81006.
-42. Streeter, B. H. *The Four Gospels: A Study of Origins*. London: Macmillan, 1924.
-43. Tabor, James D. *The Jesus Dynasty: The Hidden History of Jesus, His Royal Family, and the Birth of Christianity*. New York: Simon & Schuster, 2006.
-44. Tabor, James D., and Simcha Jacobovici. *The Jesus Discovery: The New Archaeological Find That Reveals the Birth of Christianity*. New York: Simon & Schuster, 2012.
-45. Taylor, Vincent. *Behind the Third Gospel: A Study of the Proto-Luke Hypothesis*. Oxford: Clarendon Press, 1926.
-46. Vinzent, Markus. *Marcion and the Dating of the Synoptic Gospels*. Studia Patristica Supplements 2. Leuven: Peeters, 2014.
-47. Westcott, Brooke Foss, and Fenton John Anthony Hort. *The New Testament in the Original Greek*. 2 vols. Cambridge: Macmillan, 1881.
+30. Kilty, Kevin, and Mark Elliott. "On Yoseh, Yosi, Joseph, and Judas son of Jesus in Talpiot." *Bible and Interpretation*, April 2012. https://bibleinterp.arizona.edu/articles/kil368024.
+31. Kilty, Kevin, and Mark Elliott. "The James Ossuary in Talpiot." *Bible and Interpretation*, May 2011. https://bibleinterp.arizona.edu/articles/kilell358029.
+32. Klinghardt, Matthias. *The Oldest Gospel and the Formation of the Canonical Gospels*. 2 vols. Leuven: Peeters, 2021.
+33. Kloner, Amos. "A Tomb with Inscribed Ossuaries in East Talpiyot, Jerusalem." *'Atiqot* 29 (1996): 15–22.
+34. Krumbein, Wolfgang E. *Preliminary Report: External Expert Opinion on Three Stone Items*. Oldenburg: Carl von Ossietzky University of Oldenburg, September 2005. Expert report for the defense in the Golan trial.
+35. Lemaire, André. "Trois inscriptions araméennes sur ossuaire et leur intérêt historique." *Comptes rendus des séances de l'Académie des Inscriptions et Belles-Lettres* 147, no. 1 (2003): 301–319. https://doi.org/10.3406/crai.2003.22559.
+36. Meier, John P. *A Marginal Jew: Rethinking the Historical Jesus*. 5 vols. New Haven: Yale University Press, 1991–2016.
+37. Rahmani, L. Y. *A Catalogue of Jewish Ossuaries in the Collections of the State of Israel*. Jerusalem: Israel Antiquities Authority and Israel Academy of Sciences and Humanities, 1994.
+38. Rosenfeld, Amnon, Charles Pellegrino, Howard R. Feldman, and Wolfgang E. Krumbein. "The Connection of the James Ossuary to the Talpiot (Jesus Family Tomb) Ossuaries." *Bible and Interpretation*, May 2011. https://bibleinterp.arizona.edu/articles/JOT.
+39. Rosenfeld, Amnon, Howard R. Feldman, and Wolfgang E. Krumbein. "The Authenticity of the James Ossuary." *Open Journal of Geology* 4, no. 3 (2014): 69–78. https://doi.org/10.4236/ojg.2014.43007.
+40. Sanders, E. P. *The Historical Figure of Jesus*. London: Allen Lane, 1993.
+41. Schweitzer, Albert. *The Quest of the Historical Jesus*. Translated by W. Montgomery. London: A. & C. Black, 1910.
+42. Shimron, Aryeh E., Moshe Shirav, Kevin T. Kilty, Ludwik Halicz, Rolf B. Pedersen, and Harald Furnes. "The Geochemistry of Intrusive Sediment Sampled from the 1st Century CE Inscribed Ossuaries of James and the Talpiot Tomb, Jerusalem." *Archaeological Discovery* 8, no. 1 (2020): 92–115. https://doi.org/10.4236/ad.2020.81006.
+43. Streeter, B. H. *The Four Gospels: A Study of Origins*. London: Macmillan, 1924.
+44. Tabor, James D. *The Jesus Dynasty: The Hidden History of Jesus, His Royal Family, and the Birth of Christianity*. New York: Simon & Schuster, 2006.
+45. Tabor, James D., and Simcha Jacobovici. *The Jesus Discovery: The New Archaeological Find That Reveals the Birth of Christianity*. New York: Simon & Schuster, 2012.
+46. Taylor, Vincent. *Behind the Third Gospel: A Study of the Proto-Luke Hypothesis*. Oxford: Clarendon Press, 1926.
+47. Vinzent, Markus. *Marcion and the Dating of the Synoptic Gospels*. Studia Patristica Supplements 2. Leuven: Peeters, 2014.
+48. Westcott, Brooke Foss, and Fenton John Anthony Hort. *The New Testament in the Original Greek*. 2 vols. Cambridge: Macmillan, 1881.
 
 **Internal Library Documents:**
 
-48. [Forensic and Geochemical Investigation of the James Ossuary and the Talpiot Tomb: An Integrated Analysis of Provenance, Epigraphy, and Statistical Probability](Forensic%20and%20Geochemical%20Investigation%20of%20the%20James%20Ossuary%20and%20the%20Talpiot%20Tomb_%20An%20Integrated%20Analysis%20of%20Provenance%2C%20Epigraphy%2C%20and%20Statistical.md). The full Talpiot and James Ossuary case — find, inscriptions, geochemistry, statistics, trial — on which § 5 draws.
-49. [The Lost Son: The Yehuda bar Yeshua Ossuary and the Textual Traces of Jesus's Child](The%20Lost%20Son_%20Yehuda%20bar%20Yeshua%20and%20the%20Evidence%20for%20a%20Jesuine%20Lineage.md). The ossuary of Judah read against the texts, with the burial of James and the silence about a son.
-50. [The Tower and the Tomb: An Exhaustive Forensic, Philological, and Archaeological Reconstruction of the Historical Mariamene](The%20Tower%20and%20the%20Tomb_%20An%20Exhaustive%20Forensic%2C%20Philological%2C%20and%20Archaeological%20Reconstruction%20of%20the%20Historical%20Mariamene.md). The *Mariamene* ossuary, its readings, Bovon's identification, and the spousal reading of the mitochondrial DNA result.
-51. [They Killed His Brother and Took His Name: A Forensic Reconstruction of the Suppression of the Jamesian Church and the Editorial Invention of Pauline Christianity](They%20Killed%20His%20Brother%20and%20Took%20His%20Name_%20A%20Forensic%20Reconstruction%20of%20the%20Suppression%20of%20the%20Jamesian%20Church%20and%20the%20Editorial%20Invention%20of%20Pauline%20Christianity.md). The companion thesis on the editorial programme of Luke-Acts, the Western Non-Interpolations and the Marcionite witness.
-52. [Truth Does Not Force Its Way: The Desposyni Between Perception and Providence](Truth%20Does%20Not%20Force%20Its%20Way_%20The%20Desposyni%20Between%20Perception%20and%20Providence.md). The companion thesis on the *Desposyni* and the three transmission channels.
+49. [Forensic and Geochemical Investigation of the James Ossuary and the Talpiot Tomb: An Integrated Analysis of Provenance, Epigraphy, and Statistical Probability](Forensic%20and%20Geochemical%20Investigation%20of%20the%20James%20Ossuary%20and%20the%20Talpiot%20Tomb_%20An%20Integrated%20Analysis%20of%20Provenance%2C%20Epigraphy%2C%20and%20Statistical.md). The full Talpiot and James Ossuary case — find, inscriptions, geochemistry, statistics, trial — on which § 5 draws.
+50. [The Lost Son: The Yehuda bar Yeshua Ossuary and the Textual Traces of Jesus's Child](The%20Lost%20Son_%20Yehuda%20bar%20Yeshua%20and%20the%20Evidence%20for%20a%20Jesuine%20Lineage.md). The ossuary of Judah read against the texts, with the burial of James and the silence about a son.
+51. [The Tower and the Tomb: An Exhaustive Forensic, Philological, and Archaeological Reconstruction of the Historical Mariamene](The%20Tower%20and%20the%20Tomb_%20An%20Exhaustive%20Forensic%2C%20Philological%2C%20and%20Archaeological%20Reconstruction%20of%20the%20Historical%20Mariamene.md). The *Mariamene* ossuary, its readings, Bovon's identification, and the spousal reading of the mitochondrial DNA result.
+52. [They Killed His Brother and Took His Name: A Forensic Reconstruction of the Suppression of the Jamesian Church and the Editorial Invention of Pauline Christianity](They%20Killed%20His%20Brother%20and%20Took%20His%20Name_%20A%20Forensic%20Reconstruction%20of%20the%20Suppression%20of%20the%20Jamesian%20Church%20and%20the%20Editorial%20Invention%20of%20Pauline%20Christianity.md). The companion thesis on the editorial programme of Luke-Acts, the Western Non-Interpolations and the Marcionite witness.
+53. [Truth Does Not Force Its Way: The Desposyni Between Perception and Providence](Truth%20Does%20Not%20Force%20Its%20Way_%20The%20Desposyni%20Between%20Perception%20and%20Providence.md). The companion thesis on the *Desposyni* and the three transmission channels.
 
 **Web Sources:**
 
-53. Bovon, François. Letter on *The Lost Tomb of Jesus*. *SBL Forum*, Society of Biblical Literature, March 2007. http://www.sbl-site.org/Article.aspx?ArticleId=656.
-54. Feuerverger, Andrey. "Dear Statistical Colleagues." Version of 4 March 2007. University of Toronto, Department of Statistics. http://fisher.utstat.toronto.edu/andrey/OfficeHrs.txt. Archived at https://web.archive.org/web/20070307095421/http://fisher.utstat.toronto.edu/andrey/OfficeHrs.txt.
-55. Golan, Oded. "A Response to Joe Zias in The Bible and Interpretation." *Bible and Interpretation*, December 2012. https://bibleinterp.arizona.edu/articles/gol368018.
-56. Lampman, Jane. "Claims Swirl around 'Tomb of Jesus.'" *Christian Science Monitor*, 1 March 2007. https://www.csmonitor.com/2007/0301/p13s02-lire.html.
-57. Shanks, Hershel. "Verdict: Not Guilty." *Bible History Daily*, Biblical Archaeology Society, 14 March 2012. https://www.biblicalarchaeology.org/daily/news/verdict-not-guilty/.
-58. Witherington, Ben. "Once More with Feeling— Did the James Ossuary Come Out of the Talpiot Tomb?" *The Bible and Culture*, Patheos, 5 April 2015. https://www.patheos.com/blogs/bibleandculture/?p=13214.
+54. Bovon, François. Letter on *The Lost Tomb of Jesus*. *SBL Forum*, Society of Biblical Literature, March 2007. http://www.sbl-site.org/Article.aspx?ArticleId=656.
+55. Feuerverger, Andrey. "Dear Statistical Colleagues." Version of 4 March 2007. University of Toronto, Department of Statistics. http://fisher.utstat.toronto.edu/andrey/OfficeHrs.txt. Archived at https://web.archive.org/web/20070307095421/http://fisher.utstat.toronto.edu/andrey/OfficeHrs.txt.
+56. Golan, Oded. "A Response to Joe Zias in The Bible and Interpretation." *Bible and Interpretation*, December 2012. https://bibleinterp.arizona.edu/articles/gol368018.
+57. Lampman, Jane. "Claims Swirl around 'Tomb of Jesus.'" *Christian Science Monitor*, 1 March 2007. https://www.csmonitor.com/2007/0301/p13s02-lire.html.
+58. Shanks, Hershel. "Verdict: Not Guilty." *Bible History Daily*, Biblical Archaeology Society, 14 March 2012. https://www.biblicalarchaeology.org/daily/news/verdict-not-guilty/.
+59. Witherington, Ben. "Once More with Feeling— Did the James Ossuary Come Out of the Talpiot Tomb?" *The Bible and Culture*, Patheos, 5 April 2015. https://www.patheos.com/blogs/bibleandculture/?p=13214.

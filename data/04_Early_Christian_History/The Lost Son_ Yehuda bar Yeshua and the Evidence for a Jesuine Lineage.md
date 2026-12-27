@@ -209,7 +209,7 @@ Hegesippus preserves one more scene. The emperor Domitian, who "feared the comin
 
 He asked whether they were of David's line, and they said that they were. He asked what they owned: thirty-nine plethra of land, worth nine thousand denarii, which they worked themselves. They showed him their hands, hard from labor. He asked about Christ and his kingdom. It was "not a temporal nor an earthly kingdom, but a heavenly and angelic one," they said, and would appear at the end of the world. Domitian let them go, despising them as of no account, and stopped the persecution.
 
-They were not playing a survival game. They were describing the kingdom as their family had always described it, a reality of another degree than the one Domitian governed.
+They were describing the kingdom as their family had always described it, a reality of another degree than the one Domitian governed.
 
 ### 6.2 Whose Grandsons
 
@@ -253,7 +253,7 @@ Each clue in § 3 can be explained separately. The case for the son is that one 
 
 ## 9. Conclusion
 
-The tomb was tested here by carrying it back into the texts. It did not have to be defended against them. The passages it touches were difficult already, and each had been managed by supplying an extra person or an extra word. With a son named Judah, raised by James, the extra persons are not needed. "Judas of James" can mean what Luke's grammar says. The disciple at the cross can be the brother whose duty it was. The young man in the linen cloth can be there for the reason anyone would be. A family that honored kinship can have chosen a cousin because it had no one nearer left alive.
+The tomb was tested here by carrying it back into the texts. The passages it touches were difficult already, and each had been managed by supplying an extra person or an extra word. With a son named Judah, raised by James, the extra persons are not needed. "Judas of James" can mean what Luke's grammar says. The disciple at the cross can be the brother whose duty it was. The young man in the linen cloth can be there for the reason anyone would be. A family that honored kinship can have chosen a cousin because it had no one nearer left alive.
 
 This does not prove that Jesus had a son. It shows that the hypothesis does what a good hypothesis should: it makes contact with evidence it was not built from, and the evidence becomes simpler.
 

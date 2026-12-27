@@ -121,7 +121,7 @@ This analysis refutes the "far-fetched" accusation by demonstrating that the ico
 
 ## **IV. The Bicameral Error: Hallucination vs. The Ontology of the Interface**
 
-The original document utilized Julian Jaynes’s hypothesis of the "Bicameral Mind" to explain the transition from the Paleolithic to the modern mind.15 Jaynes argued that early humans were non-conscious automatons who hallucinated the voices of gods due to a lack of integration between the brain's hemispheres—specifically, the right hemisphere generating auditory hallucinations that the left hemisphere obeyed.26
+The original document utilized Julian Jaynes’s hypothesis of the "Bicameral Mind" to explain how the inner life of Paleolithic people passed into the present one.15 Jaynes argued that early humans were non-conscious automatons who hallucinated the voices of gods due to a lack of integration between the brain's hemispheres—specifically, the right hemisphere generating auditory hallucinations that the left hemisphere obeyed.26
 
 While Jaynes correctly identified the *phenomenon* of auditory guidance in antiquity, his materialist explanation (that these were mere hallucinations) is a fabrication that fails to account for the qualitative data. We must critique this using modern consciousness research, specifically Near-Death Experiences (NDEs), and refute the conflation of Jaynesian "voices" with Swedenborg’s "internal respiration."
 

@@ -18,7 +18,7 @@ The central thesis of Swedenborg’s pneumatology is that the human organism pos
 1. **External Respiration (Pulmonary/Atmospheric):** This is the familiar breathing of the body, driven by the diaphragm and intercostal muscles, drawing in atmospheric air through the larynx and trachea. It corresponds to the "natural man," the external senses, and the life of the world. It is voluntary during wakefulness and natural (involuntary) during sleep.  
 2. **Internal Respiration (Spirit/Aural):** This is the respiration of the spirit, independent of atmospheric air. It draws in the "aura" or "ether" of the spiritual world. It corresponds to the "internal man," the soul, and the life of heaven. It is described as "tacit" (silent), "imperceptible," and "interior".
 
-In the modern human condition, these two respirations are asynchronous or fused in a way that obscures the internal. However, in the "Most Ancient Church" (the Golden Age of humanity), they were unified in a unique configuration that allowed for direct perception of the Divine. Swedenborg’s own spiritual capacity was predicated on the miraculous separation of these two systems, allowing him to breathe with his spirit while his body remained suspended in a state of "tacit" existence.
+In the ordinary human condition, these two respirations are asynchronous or fused in a way that obscures the internal. However, in the "Most Ancient Church" (the Golden Age of humanity), they were unified in a unique configuration that allowed for direct perception of the Divine. Swedenborg’s own spiritual capacity was predicated on the miraculous separation of these two systems, allowing him to breathe with his spirit while his body remained suspended in a state of "tacit" existence.
 
 ## **II. The Anatomical Foundation: The Animatory Motion of the Brain**
 
@@ -74,7 +74,7 @@ The upward flow of internal breath passed through a critical anatomical fulcrum:
 From the heart, the breath continued its upward trajectory **"through the lips"**.
 
 * **Silent Articulation:** This internal breath did not pass through the vocal cords (larynx) to generate sound. Instead, it flowed into the muscles of the face and lips. Swedenborg describes this as **"little motions of the lips"** and **"corresponding changes of the face"**.  
-* **The Transparent Face:** Because their voluntary motor fibers were not separated from their involuntary fibers (as they are in modern man), their faces were perfectly transparent to their souls. The internal breath animated the facial muscles to express "innumerable ideas in a minute," far surpassing the clumsy, slow speed of verbal speech.  
+* **The Transparent Face:** Because their voluntary motor fibers were not separated from their involuntary fibers (as they are in people now), their faces were perfectly transparent to their souls. The internal breath animated the facial muscles to express "innumerable ideas in a minute," far surpassing the clumsy, slow speed of verbal speech.  
 * **Abdominal Speech:** Swedenborg also notes that when these spirits attempted to vocalize in a grosser sphere, their voice sounded like "thunder" or an "eructation" (belching) from the abdomen, confirming the abdominal origin of their pneumatic force.
 
 ### **3.4 The Reception: The Eustachian Tube (The Internal Way)**

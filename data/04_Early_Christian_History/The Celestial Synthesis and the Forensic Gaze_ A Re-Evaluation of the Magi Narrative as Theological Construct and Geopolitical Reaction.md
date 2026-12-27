@@ -168,7 +168,7 @@ The "struggle" between history and myth is resolved by recognizing the genre: **
 | Element | Historical Raw Material | Theological/Literary Function | Source/Influence |
 | :---- | :---- | :---- | :---- |
 | **The Magi** | Parthian council of wise men and Magi / Tiridates I (66 CE) | Witnesses from the "East" to validate the Jewish King; Subversion of Roman Imperial Cult. | Roman History / Nero's Court |
-| **The Star** | Jupiter-Saturn Conjunction (7 BCE) | *Angelus Interpres*; The "Science of Correspondences" linking Heaven (*Mēnōg*) and Earth (*Gētīg*). | Zoroastrian Astronomy / Num 24:17 |
+| **The Star** | Balaam's oracle; possible natural occasion in the Jupiter–Saturn conjunction of 7 BCE | *Angelus Interpres*; The "Science of Correspondences" linking Heaven (*Mēnōg*) and Earth (*Gētīg*). | Num 24:17 |
 | **The Gifts** | Eastern Trade Goods (Spices/Gold) | Symbolic Creed: King (Gold), God (Incense), Victim (Myrrh). | Isaiah 60 / Psalm 72 |
 | **Herod/Massacre** | Herod's actual brutality / Dynastic paranoia | "New Pharaoh"; Typological link to Moses (Exodus 1-2); "Judaizing" corrective to Alien Christ. | Exodus / Midrash |
 | **Absence in Luke** | Proto-Luke (Jamesian Protograph) | Narrative originally absent; Matthew adds it to counter Adoptionist Christology. | Synoptic Problem / Marcionite Witness |

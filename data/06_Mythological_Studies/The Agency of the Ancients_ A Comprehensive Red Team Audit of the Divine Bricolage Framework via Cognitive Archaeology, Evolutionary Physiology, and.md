@@ -11,7 +11,7 @@
 
 ## **I. Executive Summary: The Epistemological Fracture and the Audit Scope**
 
-The history of human consciousness is a contested landscape, a terrain scarred by an epistemological fracture that separates the modern, analytical observer from the archaic, participatory subject. Conventional narratives, grounded in the "Gradualist Paradigm," posit a linear ascent from the instinctual darkness of the Middle Paleolithic to the rational light of the Holocene. In this view, early humans—the painters of Lascaux, the builders of Göbekli Tepe—were cognitively modern but culturally nascent, slowly accumulating the "software" of civilization through trial and error. However, this gradualist view is challenged by two radical counter-narratives that offer diametrically opposed interpretations of the prehistoric mind, forcing a re-evaluation of human agency itself.  
+The history of human consciousness is a contested landscape, a terrain scarred by an epistemological fracture that separates the analytical observer from the participatory subject. Conventional narratives, grounded in the "Gradualist Paradigm," posit a linear ascent from the instinctual darkness of the Middle Paleolithic to the rational light of the Holocene. In this view, early humans—the painters of Lascaux, the builders of Göbekli Tepe—were cognitively modern but culturally nascent, slowly accumulating the "software" of civilization through trial and error. However, this gradualist view is challenged by two radical counter-narratives that offer diametrically opposed interpretations of the prehistoric mind, forcing a re-evaluation of human agency itself.  
 On the materialist flank stands the hypothesis of the **Bicameral Mind**, articulated most famously by Julian Jaynes. This framework argues that ancient humans, prior to the second millennium BCE, were effectively non-conscious automatons. Jaynes posited that they lacked an introspective "self" or "ego" and instead operated via a divided neural architecture where the right hemisphere generated auditory hallucinations—vestigial language commands triggered by stress—which the left hemisphere obeyed without question. In this model, agency is an illusion; the builders of the first temples were not architects of their own destiny but "noble automatons" executing the hallucinatory dictates of a "hive mind" hierarchy.  
 Opposing this is the **Divine Bricolage** framework, a synthesis of the 18th-century theological anthropology of Emanuel Swedenborg and modern cognitive archaeology. This framework posits a "Most Ancient Church" or "Golden Age" characterized by **Internal Respiration**—a state of direct, unitive perception where the human will and understanding were fused. This allowed for "tacit" communication and a profound, lived correspondence with the spiritual reality inherent in nature. In this view, the ancient mind possessed *hyper-agency*, operating in a sustained state of "flow" or high-functioning trance that was later lost—a cognitive "Fall" that necessitated the externalization of truth into writing, ritual, and stone to bridge the widening gap between the mundane and the divine.
 
@@ -52,7 +52,7 @@ If the Jaynesian hypothesis were correct, the material culture of the bicameral 
 
 ## **III. The Spiritual Counter-Thesis: Internal Respiration as High-Functioning Agency**
 
-If the ancients were not robots, were they simply modern minds like ours, projected backward in time? The Divine Bricolage framework suggests a third option: they were *more* than modern—or rather, they operated on a different, more integrated operating system.
+If the ancients were not robots, were they simply people in our own ordinary state, projected backward in time? The Divine Bricolage framework suggests a third option: they were people like us, with the same faculties, living in a different and more integrated *state*.
 
 ### **3.1 Defining Internal Respiration**
 
@@ -60,7 +60,7 @@ Swedenborg’s concept of "Internal Respiration" is often dismissed by materiali
 
 * **Tacit Perception:** The immediate grasp of truth without the need for external instruction or logical deduction.  
 * **Silent Communication:** A form of thought-transmission or telepathy enabled by the synchronization of wills.  
-* **Unitive State:** The fusion of the Will (affect/emotion) and the Understanding (intellect), preventing the duplicity (thinking one thing, saying another) that characterizes the modern mind.
+* **Unitive State:** The fusion of the Will (affect/emotion) and the Understanding (intellect), preventing the duplicity (thinking one thing, saying another) that is common where will and understanding are divided.
 
 This is not the "voice" of Jaynes, which implies separation and distance. This is "flow"—a high-bandwidth, low-latency connection between the organism and its environment.
 
@@ -168,7 +168,7 @@ Jaynes argued gods were cultural projections. Yet half (50.6%) of Western NDE en
 The audit suggests Jaynes confused the **mechanism** with the **source**. The brain *does* have bicameral structures that can process "voices" (right-to-left transmission). However, in the "Golden Age" of Internal Respiration, this pathway was not a chaotic feedback loop of hallucinations. It was the "hardware" for a **tuned state of flow**.
 
 * **Internal Respiration:** High-bandwidth, silent, continuous connection (Flow). The "voices" are tacit and integrated.  
-* **Bicameral Hallucination:** The *broken* artifacts of that connection. When the "Flow" (Internal Respiration) collapsed due to the "Fall" (dominance of the self/selfhood), the integrated signal fragmented into sporadic, loud, "hallucinatory" commands. Jaynes studied the *wreckage* of the ancient mind and called it the *origin*. He mistook the noise of the crash for the engine of the car.
+* **Bicameral Hallucination:** The *broken* artifacts of that connection. When the "Flow" (Internal Respiration) collapsed due to the "Fall" (dominance of the self/selfhood), the integrated signal fragmented into sporadic, loud, "hallucinatory" commands. Jaynes studied the *wreckage* of that state and called it the *origin*. He mistook the noise of the crash for the engine of the car.
 
 ## **VII. Synthesis: The Evolution of Agency**
 

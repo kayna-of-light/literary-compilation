@@ -73,7 +73,7 @@ If an Ancient Word existed, later texts should carry its structure beneath their
 
 Who held the science, where it travelled, and what became of it.
 
-- **The Bene Qedem.** The library holds that the Children of the East were the primary carriers and that the Magian institution came later and appropriated the science (strain [#18](docs/EVOLVING_CONCEPTUAL_STRAINS.md#18-bene-qedem-as-true-carriers-not-magi), critical). The supporting evidence is the Ebla lists, Umm el-Marra, the Shasu of Yahweh, Job, and the Levitical taxonomy.
+- **The Bene Qedem and the Magi.** The library holds that the knowledge belongs to no people and no office: it is seen, laid down in a form, and handed on, often by those who no longer see it (strain [#18](docs/EVOLVING_CONCEPTUAL_STRAINS.md#18-how-the-knowledge-was-carried-bene-qedem-magi-and-others), critical). The Children of the East were known for their wisdom (1 Kings 4:30, Job, the book of Balaam, with the Ebla lists for the learning of the region), and Swedenborg finds the last remains of the knowledge among them. The Iranian tradition has a system of its own, already in the Gathas; "Magus" is the title of the priests through whose office it passed. That both go back to one older knowledge is an inference.
 - **The Hebrew Bible's depth.** The library argues that Genesis 1–11 and Job contain third-millennium material, so the Persian period is when the text was redacted, not when it was composed (strain [#20](docs/EVOLVING_CONCEPTUAL_STRAINS.md#20-hebrew-bible-dating-proto-myth-origins-vs-persian-period-composition)).
 - **The sciences of the East and their Greek reception.** This thread covers the Dāmdād Nask and the *Bundahišn*, Enoch's Astronomical Book read as the states of regeneration, the Magi as Swedenborg describes them (*AC* §9293), and the archival rupture at Persepolis. It also covers what Plato, Aristotle and the later "great chain of being" did with what they inherited.
 - **Prehistory, at the resolution its sources support.** The Palaeolithic sign record shows a bounded inventory of marks with a regional structure. That is not a decoded lexicon (strain [#26](docs/EVOLVING_CONCEPTUAL_STRAINS.md#26-paleolithic-geometric-signs-bounded-inventory-is-not-a-decoded-lexicon); [*The Mountain and the Pillar*](data/06_Mythological_Studies/The%20Mountain%20and%20the%20Pillar_%20Externalization%20as%20Compensation%20in%20Paleolithic%20and%20Early%20Neolithic%20Symbolic%20Systems.md)).
@@ -166,7 +166,7 @@ As of 22 November 2026, 96 of the 254 documents have been fully audited. The [le
 The corpus's own positions have moved over time. [`EVOLVING_CONCEPTUAL_STRAINS.md`](docs/EVOLVING_CONCEPTUAL_STRAINS.md) records each move as a numbered strain, giving the earlier position, the refined position and the evidence for it. The strains are the record of the argument's development. Among them:
 
 - correspondence as ontology, not a Magian invention (#11);
-- the Bene Qedem as the primary carriers (#18);
+- how the knowledge was carried: the Bene Qedem, the office of the Magi, and others (#18);
 - the Hebrew Bible's third-millennium depth (#20);
 - eighteenth-century scientific forcing in Swedenborg (#21);
 - selfhood and self-sourcing (#22);

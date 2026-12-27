@@ -47,10 +47,10 @@
 - The interpretation: transmission fidelity, not independent discovery
 
 ### IV. The Carriers: Bene Qedem and the Magian Institution
-- The *Bene Qedem* ("Children of the East") as primary carriers
-- The Magian priesthood as later institutionalizers
+- The *Bene Qedem* ("Children of the East") and the wisdom of the East
+- Iran: the Gathas, the name of Zoroaster, and the office of the Magi
 - The Dāmdād Nask and the complete codified system
-- The distinction: carriers vs. institutionalizers vs. originators
+- The distinction: seeing, carrying, and ordering the knowledge
 
 ### V. Plato: Complete Systematic Access
 - The evidence of precision: myths that translate with the correspondential key
@@ -151,8 +151,8 @@ The evidence resists both dominant framings.
 The evidence reveals a transmission chain with identifiable stages:
 
 1. **Deep Antiquity**: Intuitive perception operative; language carries correspondence naturally; 30,000-year symbol consistency demonstrates faithful transmission from this era
-2. **The Carriers** (*Bene Qedem*): As intuitive access declined, primary carriers preserved correspondential knowledge in lived tradition
-3. **The Institutionalizers** (Magi): Later codification into imperial scholarly systems; the *Dāmdād Nask* and related archives
+2. **The Carriers** (the *Bene Qedem* in the Semitic East; the poets of the Gathas in Iran): As intuitive access declined, correspondential knowledge was kept in lived tradition, in hymn, story, and rite
+3. **The Institutions** (among them the office of the Magi): Later ordering of the knowledge in schools and texts; the *Dāmdād Nask* and related archives
 4. **Complete Access** (Plato): Full systematic knowledge, demonstrated by ability to construct precise correspondential myths
 5. **Catastrophic Loss** (Persepolis, 330 BCE): Destruction of archives; shattering of the complete system
 6. **Fragmentation** (Neoplatonism, Hermeticism, Alchemy, Kabbalah): Traditions working with pieces they sense were once whole
@@ -203,9 +203,9 @@ The transition from intuitive perception to explicit codification follows from t
 
 Words that once carried spiritual meaning become "mere" metaphors. The connection between signifier and spiritual signified weakens. New generations, raised in the drifting language, can no longer absorb correspondence intuitively because the language no longer carries it. At this point, explicit **codification** becomes necessary.
 
-The *Bene Qedem* ("Children of the East"), the Magi, the Egyptian priesthoods—these represent the transition from lived intuitive knowledge to institutionalized doctrinal preservation. They extracted correspondential relationships from the drifting cultural matrix and codified them into transmissible form: texts, rituals, initiatory teachings.
+The sages of the *Bene Qedem* ("Children of the East"), the poets of the Iranian hymns, the priesthoods of Egypt and Persia—among these the knowledge was laid down in transmissible form: speech, hymn, rite, and text.
 
-**Crucially**: The codifiers did not *invent* correspondence. They extracted and preserved what was once perceived intuitively but could no longer be absorbed naturally. The codification was a rescue operation, not a creation.
+**Crucially**: Those who gave it such forms did not *invent* correspondence. They kept what was once perceived intuitively but could no longer be absorbed naturally. And the forms were then handed on by many who no longer saw what they contained (*The River and the Vessel* §6.4). The codification was a rescue operation, not a creation.
 
 ### E. Why the "Gravity Analogy" Fails
 
@@ -274,9 +274,9 @@ The evidence points to a single conclusion: correspondential perception was once
 
 ## IV. The Carriers: Bene Qedem and the Magian Institution
 
-The transmission from deep antiquity did not occur through a single unbroken chain. As intuitive access declined and explicit codification became necessary, different groups served different functions in the preservation of correspondential knowledge. A critical distinction emerges between **carriers** (who preserved lived correspondential tradition) and **institutionalizers** (who codified it into formal systems).
+The transmission from deep antiquity did not occur through a single unbroken chain. As intuitive access declined and explicit codification became necessary, different groups served different functions in the preservation of correspondential knowledge. What matters is what was carried, in what form, and where it was still understood. Two lines can be followed in the sources, one in the Semitic East and one in Iran. The names attached to them, *Bene Qedem* and *Magi*, mark places in this movement: a people as its neighbors named it, and an office.
 
-### A. The *Bene Qedem* ("Children of the East") as Primary Carriers
+### A. The *Bene Qedem* ("Children of the East")
 
 The Hebrew scriptures repeatedly reference the *Bene Qedem*—literally "Children of the East" or "People of the East"—as possessing wisdom that Israel recognized as authoritative.^[10] When Solomon's wisdom is praised, the comparison is telling:
 
@@ -286,51 +286,53 @@ The comparison presupposes that the *Bene Qedem* possessed wisdom worth surpassi
 
 **Who were these "Children of the East"?**
 
-The geographic reference points toward the Syro-Arabian desert and the regions east of Canaan—the zone from which Abraham emerged, the territory of Midian (where Moses received instruction from Jethro), and the homeland of Balaam (the non-Israelite prophet who blesses Israel). These are not Magi in the Persian institutional sense; they predate the Zoroastrian reformation and the Achaemenid empire.
+The geographic reference points toward the Syro-Arabian desert and the regions east of Canaan—the zone from which Abraham emerged, the territory of Midian (where Moses received instruction from Jethro), and the homeland of Balaam (the non-Israelite prophet who blesses Israel). These are not Magi in the Persian institutional sense. They are pastoral peoples of the Semitic world.
 
-The *Bene Qedem* represent **carriers of a lived correspondential tradition**—people for whom the knowledge was not institutional doctrine but embedded practice. They knew the correspondences not because they had studied texts but because their cultural-linguistic matrix still carried the meanings. They are the "Silver Age" figures in Swedenborg's periodization: no longer possessing direct intuitive perception (Golden Age), but still transmitting faithfully what had been perceived.^[11]
+Swedenborg finds "the last remains of the Ancient Church" among them, in Syria (*AC* §3249). Their sages, of whom Job and Balaam are the examples, read the state of the world in its creatures. The *Bene Qedem* represent **carriers of a lived correspondential tradition**, for whom the knowledge was embedded in practice and speech more than in institutional doctrine. They are the "Silver Age" figures in Swedenborg's periodization: no longer possessing direct intuitive perception (Golden Age), but still transmitting faithfully what had been perceived.^[11]
 
-### B. The Magian Priesthood as Later Institutionalizers
+### B. Iran: The Hymns, the Name, and the Office
 
-The Magi—the Zoroastrian priestly caste who rose to prominence under the Achaemenid empire (550-330 BCE)—represent a different stage: **formal institutionalization** of correspondential knowledge.
+Iran had the knowledge by its own road. Its oldest hymns, the Gathas, already join good purpose to cattle, truth to fire, devotion to earth, and wholeness and immortality to water and plants (Boyce 1989; *The Bifurcated Gnosis* §4.1). They come from eastern Iran and are older than the first Magus on record.
 
-The Magi codified the *mēnōg/gētīg* ontology into the systematic treatises of the Avesta, particularly the *Dāmdād Nask* (the lost "Book of Creation" that classified all natural phenomena according to their spiritual causes).^[12] They established priestly schools, initiatory hierarchies, and ritual systems that preserved and transmitted the knowledge through formal education rather than lived cultural absorption.
+The Magi—the priests of the western Iranians, who served the Achaemenid kings (550-330 BCE)—belong to a later stage: **formal institutionalization**. In time the Zoroastrian tradition was handed on through their office.
 
-**The crucial distinction**: The Magi did not **invent** the Science of Correspondences. They **institutionalized** what earlier carriers had preserved. The systematization was genuine and valuable—without it, the knowledge might have been lost entirely as intuitive access continued to decline. But the Magi were not the originators.
+In this tradition the *mēnōg/gētīg* ontology was set out in the systematic treatises of the Avesta, particularly the *Dāmdād Nask* (the lost "Book of Creation" that classified all natural phenomena according to their spiritual causes).^[12] Priestly schools and rites preserved and transmitted it through formal training, which for most meant exact recitation and only for some the study of the meaning (Kreyenbroek 2022).
 
-**The Magi's own tradition confirms this.** The Avestan title *Zarathushtrotema*—"The One Most Like Zarathustra" or "The Highest Zarathustra"—was the official designation of the head of the Magian priestly order.^[H10] This is not the title of a founder's successor; it is the title of a **lineage**—a succession of spiritual masters who embodied the function of the original. The Magi understood their knowledge as inherited from a chain of transmission, not invented by a single genius.
+**The crucial distinction**: The Magi did not **invent** the Science of Correspondences. Through their office it was **institutionalized**. The ordering was genuine and valuable—without it, the hymns and the system might have been lost entirely as intuitive access continued to decline. But the office was not the origin, and the title of Magus does not tell what its holder understood. That Iran's knowledge and that of the *Bene Qedem* go back to one older source is an inference; no record shows the one receiving it from the other.
 
-This explains the irreconcilable dating problem. Ancient sources place "Zoroaster" anywhere from 6000 BCE (Greek sources) to 600 BCE (Parsee tradition of "258 years before Alexander"). These are not errors or legends. They are the signature of a **composite figure**—a title applied to different high priests of the order across millennia. The Greeks encountered different "Zarathustras" and conflated them into a single mythic originator.
+**The Iranian tradition's own usage confirms this.** The Avesta counts "the Zarathushtra" among the chiefs of a land (*Yasna* 19.18), and it honors the *Zarathushtrotemas*—"the ones most like Zarathushtra"—in the plural (*Yasna* 26.1). The name was borne by an **office** with successive holders. The knowledge was understood as something handed on.
 
-The Gathic "Zoroaster"—the reformer of the *Gathas*—was not an originator but a **purifier**. He stripped the nature-gods (*Daevas*) of their divinity, re-centered the system on *Ahura Mazda*, and restored ethical dualism (Truth/Asha vs. Lie/Druj). He reformed a tradition that already existed. The Magian institution eventually absorbed this reform and overlaid it with older ritualistic practices, producing the composite "Zoroaster" known to the West—part Gathic poet, part Babylonian astrologer (*Zaradas*), part Hellenistic sage.
+The dates given in antiquity fit this. Greek writers place "Zoroaster" six thousand years before Xerxes or Plato, others in the sixth century BCE. The first figure reflects the Zoroastrian ages of the world, and the second goes back to a Greek attempt to make him the teacher of Pythagoras (Beck 2002). They place a name at the head of an age. They do not date a man.
 
-This is the same pattern Swedenborg identifies for "Enoch" and "Noah"—community traditions named as individuals. "Zoroaster" is another instance: a living tradition wearing the mask of a single name, stretching back into the same temporal and geographic zone as the *Bene Qedem*.
+The Gathic "Zoroaster"—the reformer of the *Gathas*—was not an originator but a **purifier**. He stripped the nature-gods (*Daevas*) of their divinity, re-centered the system on *Ahura Mazda*, and restored ethical dualism (Truth/Asha vs. Lie/Druj). He reformed a tradition that already existed. Later ages gathered much else under his name: the rites of the priesthood, and in the Greek world a large literature on astrology and magic. The "Zoroaster" known to the West is a composite.
 
-This distinction matters because it resolves a chronological puzzle. The *Dāmdād Nask* cannot be the source of correspondential patterns that appear at Göbekli Tepe 7,000 years before Zoroaster. But if the Magi were **systematizers of earlier tradition**, the puzzle dissolves: Göbekli Tepe and the Avestan classifications both inherit from the same deep tradition, mediated through different channels—the *Bene Qedem* on one hand, the Magian institution on the other.
+This is the same pattern Swedenborg identifies for "Enoch" and "Noah"—community traditions named as individuals. "Zoroaster" is another instance: a living tradition wearing the mask of a single name.
+
+This distinction matters because it resolves a chronological puzzle. The *Dāmdād Nask* cannot be the source of correspondential patterns that appear at Göbekli Tepe 7,000 years before Zoroaster. But if the Iranian texts **set in order an earlier knowledge**, the puzzle dissolves. The peoples of the East and of Iran then stand beside each other as heirs of something older than either.
 
 ### C. The *Dāmdād Nask* and the Complete Codified System
 
 Zoroastrian historiography preserves memory of what was lost. The *Dēnkard* (Book 4) records that Dārāy son of Dārāy ordered two written copies of the whole Avesta and Zand, "one in the treasury of Shapigan, and one in the fortress of written documents"; the *Ardā Wirāz Nāmag* (1.7) that the Avesta and Zand were written "upon prepared cow-skins, and with gold ink" and deposited in the archives at Stakhr.^[13]
 
-The *Dāmdād Nask* specifically dealt with creation—the classification of all phenomena according to the *mēnōg/gētīg* distinction. Every animal, plant, metal, and celestial body was mapped to its spiritual cause. This was the **complete codified system**—the institutional preservation of what the *Bene Qedem* had carried in lived form.
+The *Dāmdād Nask* specifically dealt with creation—the classification of all phenomena according to the *mēnōg/gētīg* distinction. Every animal, plant, metal, and celestial body was mapped to its spiritual cause. This was the Iranian tradition's **codified system**, the scholarly counterpart of what the East carried in lived form.
 
 When Alexander burned Persepolis in 330 BCE, this archive was destroyed. The Zoroastrian sources claim that Alexander selectively translated the scientific portions before the burning—the "Alexandrian Copying" that transferred correspondential data into the Greek intellectual sphere.^[14] Whether or not this specific claim is historical, the pattern is clear: what was once a complete system became fragments after 330 BCE.
 
-### D. The Carrier-Institutionalizer-Originator Distinction
+### D. Seeing, Carrying, and Ordering
 
-The full picture requires distinguishing three roles:
+The full picture requires distinguishing three things that happen to the knowledge. No people has only one of them:
 
-| Role | Function | Example | Period |
+| Moment | What happens | Example | Period |
 |------|----------|---------|--------|
-| **Originators** | First perceived correspondence | "Most Ancient Church" / Golden Age humanity | Deep antiquity (>10,000 BCE) |
-| **Carriers** | Preserved in lived tradition | *Bene Qedem*, Midianites, proto-Israelite wisdom traditions | Silver Age to Bronze Age |
-| **Institutionalizers** | Codified into formal systems | Magi, Egyptian priesthoods, Levitical schools | Iron Age (1000 BCE - 330 BCE) |
+| **Seeing** | Correspondence is perceived | "Most Ancient Church" / Golden Age humanity | Deep antiquity (>10,000 BCE) |
+| **Carrying** | The knowledge is kept in speech, hymn, and custom | The *Bene Qedem*, proto-Israelite wisdom traditions, the Gathas | Silver Age to Iron Age |
+| **Ordering** | It is set out in formal systems and kept by an office | The priesthoods of Egypt and Persia, Levitical schools | Iron Age (1000 BCE - 330 BCE) |
 
-The error of the "Magian invention" model was to conflate institutionalizers with originators. The Magi did not invent correspondence; they inherited it from carriers who inherited it from an era when it was intuited directly.
+The error of the "Magian invention" model was to take the office that kept the knowledge for its origin. The Magi did not invent correspondence. The hymns they recited had it before them, and it was first intuited directly.
 
-The error of the "independent discovery" model was to imagine that anyone could access correspondence without a teaching substrate—ignoring the entire carrier and institutionalizer chain that made articulate knowledge possible.
+The error of the "independent discovery" model was to imagine that anyone could access correspondence without a teaching substrate—ignoring the long chain of carrying and ordering that made articulate knowledge possible.
 
-The evidence supports a more complex picture: **ontological reality** (correspondence exists), **original intuition** (deep antiquity perceived it directly), **carried tradition** (*Bene Qedem* preserved it), **institutional codification** (Magi systematized it), **catastrophic loss** (Persepolis), **fragmentary preservation** (post-330 BCE traditions), **restoration** (Swedenborg).
+The evidence supports a more complex picture: **ontological reality** (correspondence exists), **original intuition** (deep antiquity perceived it directly), **carried tradition** (in the Semitic East and in Iran), **institutional ordering** (temple and priestly schools), **catastrophic loss** (Persepolis), **fragmentary preservation** (post-330 BCE traditions), **restoration** (Swedenborg).
 
 ## V. Plato: Complete Systematic Access
 
@@ -633,7 +635,7 @@ The full picture emerges:
 ```
 Most Ancient Church (deep antiquity)
        ↓
-Bene Qedem / Magi (carriers)
+The East (Bene Qedem) and Iran (Gathas, Avesta, the office of the Magi)
        ↓
     ┌──┴──┐
     ↓     ↓
@@ -695,7 +697,7 @@ This has significant implications:
 
 **For understanding Jesus**: His teaching method was not incidental but definitive. He spoke in correspondences because correspondence is the structure of reality itself — divine influx taking form through discrete degrees. At the celestial degree, this structure is perceived directly; Jesus's parables are not coded messages but natural expressions of how a celestial mind communicates what it sees. His capacity to generate correspondential structures intuitively rather than institutionally — in real-time response to specific situations rather than by reciting from texts — is itself evidence of what kind of soul he was.
 
-**For understanding the transmission**: The chain runs from the Most Ancient Church through the Bene Qedem and Magi to the Hebrew prophets, through the Essene preservation of Enochic literature, to Jesus as the last full practitioner—and then breaks, entering the centuries of fragmentation until Swedenborg's restoration.
+**For understanding the transmission**: The chain runs from the Most Ancient Church through the peoples of the East to the Hebrew prophets, with Iranian teaching entering in the Persian period, through the Essene preservation of Enochic literature, to Jesus as the last full practitioner—and then breaks, entering the centuries of fragmentation until Swedenborg's restoration.
 
 **For understanding the Essene reverence for Enoch**: Scholars have puzzled over why the Qumran community valued 1 Enoch so highly. The answer is now clear: they recognized it as a treasury of the Science of Correspondences—the very system Jesus would demonstrate in his parables.
 
@@ -995,13 +997,13 @@ Applying these markers across the historical record produces the following gradi
 
 #### Tier 2: Complete Access via Transmission
 
-**Bene Qedem / Eastern Sages** — Carriers of the Ancient Word, maintaining the system through oral and written tradition. Not originators but faithful transmitters.
+**The sages of the *Bene Qedem*** — Keepers of the knowledge in the Semitic East, in speech and story (Job, Balaam). Not originators but transmitters.
 
-*Quality markers*: Preservation of the system across centuries; transmission to multiple receiving traditions.
+*Quality markers*: The conduct of the creatures read as the state of the world; a wisdom Israel took as its measure (1 Kings 4:30).
 
-**Persian Magi** — Institutional codifiers who organized and taught the system. The *mēnōg/gētīg* framework and *Dāmdād Nask* classification demonstrate systematic understanding.
+**The Iranian tradition** — The Gathas, the Avesta, and the priesthood through which they were handed on. The *mēnōg/gētīg* framework and the *Dāmdād Nask* classification demonstrate systematic understanding on the part of those who composed them.
 
-*Quality markers*: Institutional preservation; systematic codification; ability to teach the system to others.
+*Quality markers*: Correspondences already in the oldest hymns; systematic ordering; long institutional preservation.
 
 **Hebrew Prophets** — According to Swedenborg, the prophets wrote from influx, encoding correspondential content in Scripture. The Hebrew Bible exhibits correspondential structure that decodes consistently.
 
@@ -1062,7 +1064,7 @@ QUALITY OF ACCESS
   ━━━┿━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
      │  TRANSMITTED (Preservation/Teaching)
      │     ○ Bene Qedem
-     │     ○ Persian Magi
+     │     ○ The Iranian tradition
      │     ○ Hebrew Prophets
   ━━━┿━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
      │  FRAGMENTARY (Struggling)
@@ -1169,7 +1171,7 @@ Swedenborg claimed that the Ancient Word was written in a language where every w
 The transmission thesis proposes a specific mechanism for knowledge preservation across deep time:
 
 1. **Intuitive faculty** → direct perception (deep antiquity)
-2. **Linguistic codification** → teachable system (Bene Qedem, Magi)
+2. **Codification in speech and hymn** → teachable tradition (the East, Iran)
 3. **Institutional preservation** → schools, priesthoods, texts
 4. **Catastrophic loss** → fragmentation into competing traditions
 5. **Prophetic restoration** → new channel bypassing broken tradition
@@ -1205,7 +1207,7 @@ The transmission thesis is, ultimately, a claim that **the key is available agai
 
 ## XII. Conclusion
 
-This thesis has traced the Science of Correspondences across six millennia—from the Paleolithic symbolic systems that suggest deep antiquity access, through the Magian institutional codification that preserved and transmitted the system, to the catastrophic loss at Persepolis that shattered the teaching tradition, through the fragmentary period when brilliant traditions struggled with pieces they could not reassemble, to Swedenborg's restoration via a channel that bypassed the broken human tradition, and finally to the cultural re-emergence in nineteenth and twentieth century art.
+This thesis has traced the Science of Correspondences across six millennia—from the Paleolithic symbolic systems that suggest deep antiquity access, through the peoples of the East and the hymns and priesthood of Iran, which kept and ordered it, to the catastrophic loss at Persepolis that shattered the teaching tradition, through the fragmentary period when brilliant traditions struggled with pieces they could not reassemble, to Swedenborg's restoration via a channel that bypassed the broken human tradition, and finally to the cultural re-emergence in nineteenth and twentieth century art.
 
 ### The Central Argument
 
@@ -1251,7 +1253,7 @@ This thesis claims that the Science of Correspondences is:
 3. **Restored** — made available again through Swedenborg's prophetic channel
 4. **Functional** — demonstrable through cultural transmission that resonates without explicit theological instruction
 
-If this claim is correct, then humanity has regained access to a fundamental truth about the structure of reality—a truth that was intuited in deep antiquity, codified by the Magi, encoded in Scripture by prophets, lost through historical catastrophe, struggled with by medieval traditions, and finally restored for the modern age.
+If this claim is correct, then humanity has regained access to a fundamental truth about the structure of reality—a truth that was intuited in deep antiquity, carried in the East and in Iran, encoded in Scripture by prophets, lost through historical catastrophe, struggled with by medieval traditions, and finally restored for the modern age.
 
 The question is no longer whether the Ancient Word existed. The evidence for deep symbolic systems, for institutional transmission, for catastrophic loss, and for fragmentary preservation is too strong to dismiss.
 
@@ -1319,3 +1321,8 @@ The key is available again. The question is whether we will use it.
 52. [The Genealogy of the Spirit and the Kingdom: An Exhaustive Analysis of Zoroastrian Influence on New Testament Pneumatology and Eschatology](../04_Early_Christian_History/The%20Genealogy%20of%20the%20Spirit%20and%20the%20Kingdom_%20An%20Exhaustive%20Analysis%20of%20Zoroastrian%20Influence%20on%20New%20Testament%20Pneumatology%20and%20Eschatology.md)
 53. Pliny the Elder. *The Natural History.* Translated by John Bostock and H. T. Riley. London: Henry G. Bohn, 1855–1857. Eudoxus and Hermippus on Zoroaster at 30.2.
 54. Proclus. *Procli Diadochi in Platonis Rem publicam commentarii*. Edited by Wilhelm Kroll. 2 vols. Leipzig: Teubner, 1899–1901. Colotes and others on Zoroaster as the father of the Myth of Er at 2.109.7–12.
+55. Mills, L. H., trans. *The Zend-Avesta, Part III: The Yasna, Visparad, Âfrînagân, Gâhs, and Miscellaneous Fragments*. Sacred Books of the East 31. Oxford: Clarendon Press, 1887. Digital edition by Joseph H. Peterson, https://www.avesta.org/yasna/yasna.htm. Cited for *Yasna* 19.18 and 26.1.
+56. Beck, Roger. "Zoroaster v. As Perceived by the Greeks." *Encyclopaedia Iranica*, 2002. https://www.iranicaonline.org/articles/zoroaster-iv-as-perceived-by-the-greeks/.
+57. Boyce, Mary. "Aməša Spənta." *Encyclopaedia Iranica* I/9, 933–936, 1989. https://www.iranicaonline.org/articles/amesa-spenta-beneficent-divinity/.
+58. Kreyenbroek, Philip G. "Early Zoroastrianism and Orality." *Oral Tradition* 35, no. 2 (2022): 199–210. https://journal.oraltradition.org/wp-content/uploads/OT-Kreyenbroek-Early-Zor-10-2022.pdf.
+59. [The River and the Vessel: Influx, Correspondence, and the Continuous Perception of Spiritual Reality Across All Ages](../00_Master_Theses/The%20River%20and%20the%20Vessel_%20Influx,%20Correspondence,%20and%20the%20Continuous%20Perception%20of%20Spiritual%20Reality%20Across%20All%20Ages.md). How a form is handed on by people who do not perceive its content.

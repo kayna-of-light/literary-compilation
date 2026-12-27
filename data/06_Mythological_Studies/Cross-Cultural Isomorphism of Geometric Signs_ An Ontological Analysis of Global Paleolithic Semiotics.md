@@ -261,7 +261,7 @@ To understand *why* these specific signs recur, we must move beyond mere catalog
 
 ### **8.1 The Crosshatch (Grid): The Net of Order**
 
-The appearance of the Grid at Blombos (75ka) marks the true beginning of the modern mind.
+The appearance of the Grid at Blombos (75ka) is an early case of people setting such an order down in a lasting form.
 
 * **Correspondential Meaning:** The Grid corresponds to the **ordering of truths** in the rational mind. It is a "net" that catches and organizes the chaotic influx of sensory experience.  
 * **Global Context:** Its recurrence in Amazonia ("Matrices") and Europe ("Spanish Tectiforms") suggests that the primary anxiety of early behavioral modernity was the **containment of chaos**. The Grid was a psychospiritual technology used to stabilize the world.

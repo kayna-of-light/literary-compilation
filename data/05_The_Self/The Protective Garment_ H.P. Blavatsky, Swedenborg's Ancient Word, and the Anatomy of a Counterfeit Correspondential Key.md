@@ -471,7 +471,7 @@ Selfhood analyses (this volume, `05_The_Self/`):
 
 - [The Architecture of Hidden Divinity: What Works in Secret and the Self That Claims It](./The%20Architecture%20of%20Hidden%20Divinity_%20What%20Works%20in%20Secret%20and%20the%20Self%20That%20Claims%20It.md)
 - [The Architecture of Autonomy: How the Self That Claims Builds Its World](./The%20Architecture%20of%20Autonomy_%20How%20the%20Self%20That%20Claims%20Builds%20Its%20World.md)
-- [The Paradox of the Pneumatic Ego: A Forensic Analysis of Pauline Humility, Rhetorical Strategy, and the Theology of Selfhood](./The%20Paradox%20of%20the%20Pneumatic%20Ego_%20A%20Forensic%20Analysis%20of%20Pauline%20Humility%2C%20Rhetorical%20Strategy%2C%20and%20the%20Theology%20of%20Selfhood.md)
+- [Whoever Speaks from Himself: Paul Between Receiving and Claiming](Whoever%20Speaks%20from%20Himself_%20Paul%20Between%20Receiving%20and%20Claiming.md). The claim and the knowledge of it in the letters of Paul.
 - [Dancing with Fire: Marcion of Sinope and the Correspondential Key He Never Possessed](./Dancing%20with%20Fire_%20Marcion%20of%20Sinope%20and%20the%20Correspondential%20Key%20He%20Never%20Possessed.md)
 
 ---

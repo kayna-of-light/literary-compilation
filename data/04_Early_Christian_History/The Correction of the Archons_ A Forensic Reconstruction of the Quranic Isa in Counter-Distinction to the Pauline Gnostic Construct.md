@@ -216,7 +216,7 @@ The Quran, therefore, does not merely "deny" Christian doctrines; it "corrects" 
 
 **Internal Library Documents:**
 
-16. [The Apostle of the Archons: A Forensic Validation of the Gnostic Substrate in the Pauline Corpus and the Imperial Co-optation of the Pneuma](The%20Apostle%20of%20the%20Archons_%20A%20Forensic%20Validation%20of%20the%20Gnostic%20Substrate%20in%20the%20Pauline%20Corpus%20and%20the%20Imperial%20Co-optation%20of%20the%20Pneuma.md). The profile of the "Gnostic Paul" — anti-cosmic dualism, antinomianism, the *pneumatikoi*, the world-denying asceticism — against which Sections 2 and 4–7 read the Quranic *Isa*.
+16. [The Apostle of the Archons: How an Empire Put Paul to Use](The%20Apostle%20of%20the%20Archons_%20How%20an%20Empire%20Put%20Paul%20to%20Use.md). How the church of the empire used the words of Paul, against which the Quranic Jesus is set.
 
 17. [Chief Messengers, Warrior Princes, and Divine Healers: A Critical Analysis of the Archangels in Abrahamic and Associated Traditions](../06_Mythological_Studies/Chief%20Messengers,%20Warrior%20Princes,%20and%20Divine%20Healers_%20A%20Critical%20Analysis%20of%20the%20Archangels%20in%20Abrahamic%20and%20Associated%20Traditions.md). The Amesha Spentas as scaffolding for Jewish angelology, and Jibril's identification with the *Ruh al-Qudus* in Islam (Sections 4.4 and 6).
 

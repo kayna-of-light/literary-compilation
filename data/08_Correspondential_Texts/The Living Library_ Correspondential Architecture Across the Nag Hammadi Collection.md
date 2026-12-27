@@ -1258,7 +1258,7 @@ The counts are of the 45 unique texts classified in §2.4 (Eugnostos and the Sop
 
 **Internal Library Documents:**
 
-19. [The Apostle of the Archons: A Forensic Validation of the Gnostic Substrate in the Pauline Corpus and the Imperial Co-optation of the Pneuma](../04_Early_Christian_History/The%20Apostle%20of%20the%20Archons_%20A%20Forensic%20Validation%20of%20the%20Gnostic%20Substrate%20in%20the%20Pauline%20Corpus%20and%20the%20Imperial%20Co-optation%20of%20the%20Pneuma.md). The archons as the powers the self serves, traced into the Pauline corpus — background to §6.
+19. [The Apostle of the Archons: How an Empire Put Paul to Use](../04_Early_Christian_History/The%20Apostle%20of%20the%20Archons_%20How%20an%20Empire%20Put%20Paul%20to%20Use.md). How the church of the empire used the words of Paul; background to §6.
 20. [The Architecture of Autonomy: How the Self That Claims Builds Its World](../05_The_Self/The%20Architecture%20of%20Autonomy_%20How%20the%20Self%20That%20Claims%20Builds%20Its%20World.md). The self that takes what it receives for its own, the principle §6 follows through the Demiurge's declaration.
 21. [The Architecture of Hidden Divinity: What Works in Secret and the Self That Claims It](../05_The_Self/The%20Architecture%20of%20Hidden%20Divinity_%20What%20Works%20in%20Secret%20and%20the%20Self%20That%20Claims%20It.md). The Demiurge's declaration in the prophets, in Philo and in three of the Nag Hammadi books (§II).
 22. [The Being of Light: A Statistical Analysis of Near-Death Experience Phenomenology](../01_Consciousness_Studies/The%20Being%20of%20Light_%20A%20Statistical%20Analysis%20of%20Near-Death%20Experience%20Phenomenology.md). The NDE evidence for a constant function under weakly varying cultural names, invoked in §14.2.

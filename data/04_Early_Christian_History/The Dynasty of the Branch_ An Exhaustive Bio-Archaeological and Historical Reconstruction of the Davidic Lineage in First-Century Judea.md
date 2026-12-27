@@ -261,7 +261,7 @@ The "Church of James" was the original trunk of the tree—Torah-observant, dual
 
 **Internal Library Documents:**
 
-21. [A Foundational Divergence: An Argument for the Incompatibility of the Ethos of Jesus and Paul](A%20Foundational%20Divergence_%20An%20Argument%20for%20the%20Incompatibility%20of%20the%20Ethos%20of%20Jesus%20and%20Paul.md). The contrast of ethos—internal purity, proactive reconciliation and gentleness against assertion of independence and inflammatory language—summarized in § 5 and Table 2.
+21. [A Foundational Divergence: Jesus and Paul When They Are Contradicted](A%20Foundational%20Divergence_%20Jesus%20and%20Paul%20When%20They%20Are%20Contradicted.md). How each of them behaves when he is contradicted.
 22. [The Bulwark of the People: An Exhaustive Historical and Theological Profile of James the Brother of Jesus](The%20Bulwark%20of%20the%20People_%20An%20Exhaustive%20Historical%20and%20Theological%20Profile%20of%20James%20the%20Brother%20of%20Jesus.md). The profile of James on which §§ 2–3 and 6–8 here build: kinship theories, the *Desposyni*, the Opposition High Priest and the martyrdom.
 23. [Forensic and Geochemical Investigation of the James Ossuary and the Talpiot Tomb: An Integrated Analysis of Provenance, Epigraphy, and Statistical Probability](Forensic%20and%20Geochemical%20Investigation%20of%20the%20James%20Ossuary%20and%20the%20Talpiot%20Tomb_%20An%20Integrated%20Analysis%20of%20Provenance%2C%20Epigraphy%2C%20and%20Statistical.md). The full evidence for the James Ossuary's authenticity and its Talpiot provenance, summarized in § 6 here.
 

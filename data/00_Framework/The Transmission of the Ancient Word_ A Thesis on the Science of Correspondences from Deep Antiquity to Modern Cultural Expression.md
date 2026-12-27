@@ -870,7 +870,7 @@ The nineteenth and twentieth centuries witness a remarkable phenomenon: the Scie
 
 ### A. The Brothers Grimm: Preserving the Ancient Mirror
 
-Jacob and Wilhelm Grimm collected fairy tales in the early nineteenth century, embedded in the intellectual circle of Heidelberg Romanticism—a movement saturated with Swedenborgian influence through Schelling, Oetinger, and the broader theosophical revival.^[36]
+Jacob and Wilhelm Grimm collected fairy tales in the early nineteenth century, embedded in the intellectual circle of Heidelberg Romanticism—a movement saturated with Swedenborgian influence through Schelling, Oetinger, and the broader theosophical revival.^[40]
 
 **The mechanism of transmission**: The Grimms did not know Swedenborg directly, but their philosophical matrix was shaped by thinkers who did. Schelling's *Naturphilosophie*—which rejected Newtonian mechanism for an organic cosmos where "Nature is visible Spirit; Spirit is invisible Nature"—provided the intellectual framework. The Grimms believed folk tales were *Naturpoesie*, shattered fragments of an ancient organic revelation.
 
@@ -884,7 +884,7 @@ Jacob and Wilhelm Grimm collected fairy tales in the early nineteenth century, e
 
 ### B. Hans Christian Andersen: Constructing New Correspondential Structures
 
-Hans Christian Andersen (1805-1875) represents a more direct transmission. Andersen's intellectual circle in Copenhagen included Hans Christian Ørsted (whose *The Spirit in Nature* directly echoes Swedenborgian cosmology) and Bernhard Ingemann (whose correspondence with Andersen engaged "spiritual physics").^[37]
+Hans Christian Andersen (1805-1875) represents a more direct transmission. Andersen's intellectual circle in Copenhagen included Hans Christian Ørsted (whose *The Spirit in Nature* directly echoes Swedenborgian cosmology) and Bernhard Ingemann (whose correspondence with Andersen engaged "spiritual physics").^[41]
 
 **The evidence of systematic application**: Andersen's tales do not merely contain correspondential symbols; they are organized according to Swedenborgian cosmology:
 
@@ -913,7 +913,7 @@ Lewis Carroll (Charles Dodgson, 1832-1898) owned Emerson's *Representative Men*,
 
 ### D. Walt Disney: Mass Cultural Transmission
 
-The Walt Disney Studio represents the most extensive cultural transmission of correspondential content to mass audiences.^[39] The transmission vectors are documented:
+The Walt Disney Studio represents the most extensive cultural transmission of correspondential content to mass audiences.^[43] The transmission vectors are documented:
 
 1. **Source material** — Disney's classic films drew from Grimm, Andersen, and Carroll—all carriers of correspondential content
 2. **Personnel** — Key story department members had documented connections to Swedenborgian circles
@@ -1315,7 +1315,7 @@ The key is available again. The question is whether we will use it.
 33. [The Bifurcated Gnosis: The Bene Qedem, the Magian Institution, and the Isaac-Ishmael Dialectic in the Transmission of the Ancient Word](../04_Early_Christian_History/The%20Bifurcated%20Gnosis_%20The%20Bene%20Qedem%2C%20the%20Magian%20Institution%2C%20and%20the%20Isaac-Ishmael%20Dialectic%20in%20the%20Transmission%20of%20the%20Ancient%20Word.md)
 34. [The Golden Chain of Prisca Theologia: An Exhaustive Analysis of the Hermetic Framework from the Magian Substrate to Swedenborgian Correspondence](../06_Mythological_Studies/The%20Golden%20Chain%20of%20Prisca%20Theologia_%20An%20Exhaustive%20Analysis%20of%20the%20Hermetic%20Framework%20from%20the%20Magian%20Substrate%20to%20Swedenborgian%20Correspondence.md)
 35. [The Arch-Bricoleur of the Academy: Plato, the Science of Correspondences, and the Reconstruction of the Ancient Word](../06_Mythological_Studies/The%20Arch-Bricoleur%20of%20the%20Academy_%20Plato%2C%20the%20Science%20of%20Correspondences%2C%20and%20the%20Reconstruction%20of%20the%20Ancient%20Word.md)
-36. [The Architecture of Hidden Divinity: A Comprehensive Structural and Historical Profile of the Gnostic Impulse](../05_The_Self/The%20Architecture%20of%20Hidden%20Divinity_%20A%20Comprehensive%20Profile%20of%20the%20Gnostic%20Impulse%20and%20Its%20Historical%20Mechanics.md)
+36. [The Architecture of Hidden Divinity: What Works in Secret and the Self That Claims It](../05_The_Self/The%20Architecture%20of%20Hidden%20Divinity_%20What%20Works%20in%20Secret%20and%20the%20Self%20That%20Claims%20It.md)
 37. [The Cognitive Archaeology of Revelation: A Scientific and Hermeneutic Reclassification of Emanuel Swedenborg's The Word](../02_Swedenborgian_Theology/The%20Cognitive%20Archaeology%20of%20Revelation_%20A%20Scientific%20and%20Hermeneutic%20Reclassification%20of%20Emanuel%20Swedenborg%E2%80%99s%20The%20Word.md)
 38. [The Epistemic Architecture of Post-Materialist Inquiry: A Methodological Thesis on Hypothesis-Testing with the Swedenborgian Framework](../02_Swedenborgian_Theology/The%20Epistemic%20Architecture%20of%20Post-Materialist%20Inquiry_%20A%20Methodological%20Thesis%20on%20Hypothesis-Testing%20with%20the%20Swedenborgian%20Framework.md)
 39. [The Resonant Cosmos: A Historical Reconstruction of the Science of Correspondences from the Magian Archives to the New Jerusalem](../02_Swedenborgian_Theology/The%20Resonant%20Cosmos_%20A%20Historical%20Reconstruction%20of%20the%20Science%20of%20Correspondences%20from%20the%20Magian%20Archives%20to%20the%20New%20Jerusalem.md)

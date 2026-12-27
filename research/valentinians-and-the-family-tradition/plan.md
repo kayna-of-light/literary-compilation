@@ -97,4 +97,16 @@ The author asked that every other document edited in this project be checked aga
 | *Dancing with Fire*, *Asking the Skin to Be the Heart* | one clause each | The school no longer named as the first case; the three kinds |
 | *The Living Book*, *A Prophet Mighty*, *The Architectural Suppression* | — | Read, consistent |
 
+## The three documents rebuilt (2026-12-27, fourth pass)
+
+The author found *Non-Religious Christologies* wrong and asked that it be addressed head on, and then that the two *Architecture* documents be rebuilt in the same way. All three now rest on one question, whether what is given is received or claimed.
+
+| Document | Was | Is |
+|---|---|---|
+| *A Comparative Analysis of Non-Religious Christologies* (`03`) | *The Battle for the "Lord in Ultimates"* | *Receiving and Claiming* |
+| *The Architecture of Hidden Divinity* (`05`) | *A Comprehensive Profile of the Gnostic Impulse and Its Historical Mechanics* | *What Works in Secret and the Self That Claims It* |
+| *The Architecture of Autonomy* (`05`) | *A Pneumatological and Historical Validation of the Gnostic Impulse as the Operational Mechanic of Selfhood* | *How the Self That Claims Builds Its World* |
+
+New evidence: `store/source_031` (the sentence "I am God, and there is no other" in Isaiah, Ezekiel and Philo; the sleep of Adam). It also went into the thesis, §10.3. Aligned with the rebuilt documents: *Dancing with Fire* (§2.3 rewritten), *The Empty Room* §§1, 2.4, *The Protective Garment*, *The Apostle of the Archons* (what it had cited the two for), *The Carriers of Living Water* §§5.5, 12.3, *The Living Library*, *The Beast That Wears the Lamb*, *The Transmission of the Ancient Word* (list entries).
+
 **Paul** is set aside for a session of his own. Where to begin is written in `docs/research_questions.md`.

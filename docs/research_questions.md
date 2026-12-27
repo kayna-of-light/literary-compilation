@@ -2625,6 +2625,8 @@ In *Cosmic Cradle* (2013), do the authors or their informants describe pre-birth
 
 **Status**: Open. **Set aside for a session of its own**, as the author proposed (2026-12-27). It is not a source audit of one document: Paul is to be read whole first, the seven undisputed letters in the Greek of Nestle-Aland 28 (the author's Drive, `Bible/Books`), beside Marcion's copy, the James literature, the *Homilies*, Acts and the two Nag Hammadi books in his name, and the listed documents are restated after that.
 
+**The term "Gnostic Impulse"** is left only in documents of this group: `The Apostle of the Archons` (which now says that the name is its own), `The Correction of the Archons`, `The Scandal of the Flesh`, `The Damascus Divergence` and `The Paradox of the Pneumatic Ego`. The two *Architecture* documents they took it from no longer use it. In that session it should be replaced by what is found: receiving or claiming, shown from Paul's own sentences. He states the rule himself (1 Cor 4:7).
+
 **Where to begin**: `store/source_028` (the letters and Marcion's copy; what Paul received and claims; how he speaks of those who check him) and *When We Were Hebrews* §3.4 (Paul by function: truth that goes out and takes what it received for its own, marked there as less certain) and §11.2. Neither side of the result is to be dropped: he does not reject the world, and he does claim what he received. *The Dynastic Archive* §7.1 now describes the *Apocalypse of Paul* from the Coptic: he goes up to the Twelve, they walk with him and greet him, and his own answer does not open the seventh gate.
 
 ---
@@ -2638,20 +2640,9 @@ In *Cosmic Cradle* (2013), do the authors or their informants describe pre-birth
 
 **Research Question**: Does any of these books itself take its figures for beings with a history of their own, or is that again the reading of others? What in the Coptic would decide it?
 
+**Evidence since found** (`research/valentinians-and-the-family-tradition/store/source_031`): the ruler's sentence stands in a false mouth already in Isa 47:8, 10, Zeph 2:15 and Ezek 28:2, where the Greek Bible calls the prince of Tyre *archōn*. In both the *Hypostasis* and *On the Origin of the World* Sabaoth, who bears the name of the God of Israel, hears and turns. The *Apocryphon of John* corrects the letter of Genesis itself (II 22,21–28). *The Architecture of Hidden Divinity* §II uses single passages only; the reading of the three books as wholes is still to be done.
+
 **Status**: Open
-
----
-
-### [NLM] What do the two *Architecture* documents rest on, once "Gnosis" is no longer a path?
-
-**Priority**: HIGH
-**Related Documents**: `The Architecture of Hidden Divinity` and `The Architecture of Autonomy` (`05`), whole; `The Empty Room` §2.4 (`05`), which cites both for the pattern of the self that claims; `The Apostle of the Archons` (`04`); against `Reversing the Arrow` §§1, 5 and `The Living Library` (`08`)
-
-**Context**: *A Comparative Analysis of Non-Religious Christologies* (`03`) has been rebuilt on one question, whether a teaching receives or claims, with the measure taken from Jesus's own words (John 7:16–18; Matt 7:21–23; 25:37–40; John 14:12). Its ancient examples did not hold. *Philip* 67,26–27 ("no longer a Christian but a Christ") stands in a passage on receiving the names in the anointing, and 61,29–36 goes on: "Faith receives, love gives". *Thomas* 3 speaks of knowing whose child one is. James answers: "I am from the Father" (V 33,16–18). The one ancient case of a divided Christ is Cerinthus, as Irenaeus reports him. The two *Architecture* documents still use "Gnosticism" as the name of one impulse from antiquity to the New Age. The passages that rested on the old *Non-Religious Christologies* were corrected (*Hidden Divinity* Introduction, §§2.2, 4.1, 4.2, 6.1, Table 1; *Autonomy* §§1.2, 2.2, 2.3, 4, Tables 1 and 2); their framing was not.
-
-**Research Question**: What remains of the two documents when the ancient books are taken out of the charge? What they say of the self that claims seems to stand without them, on Swedenborg, on Theosophy and its descendants, and on the measure of John 7:18. Should they be rebuilt on that, and under which titles?
-
-**Status**: Open. The author decides whether they are rebuilt in the same way.
 
 ---
 
@@ -2681,6 +2672,3 @@ In *Cosmic Cradle* (2013), do the authors or their informants describe pre-birth
 **When**: Research reveals challenges to framework assumptions  
 **Questions**: All HIGH PRIORITY epistemological questions (#1-6, #12-15)  
 **Action**: Assess whether findings require framework revision, reframing, or falsification
-
----
-

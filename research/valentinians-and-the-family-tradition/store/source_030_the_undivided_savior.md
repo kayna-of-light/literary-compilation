@@ -19,4 +19,4 @@
 
 **By function**: the Son is wisdom in form, and form has a lowest degree. Wisdom puts it on and does not leave it where it was.
 
-**Used in**: the thesis §12.2; *The Architecture of Autonomy* §§2.1, 2.2, Table 2; *The Architecture of Hidden Divinity* §4.1, Table 1; *Non-Religious Christologies* §III.A; *The Imperial Gnosis* §5.2; *The Apostle of the Archons*; *Reversing the Arrow* §5.2.
+**Used in**: the thesis §12.2; *The Architecture of Autonomy* §2.1; *The Architecture of Hidden Divinity* §III.E; *Non-Religious Christologies* §III.C; *The Imperial Gnosis* §5.2; *The Apostle of the Archons*; *Reversing the Arrow* §5.2.

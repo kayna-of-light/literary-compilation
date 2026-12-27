@@ -2105,21 +2105,36 @@ Identify the publication behind each figure and cite it; if none states it, the 
 
 ---
 
+### [NLM] What do the two *Architecture* documents rest on, once "Gnosis" is no longer a path?
+
+**Priority**: HIGH
+**Related Documents**: `The Architecture of Hidden Divinity` and `The Architecture of Autonomy` (`05`), whole; `The Empty Room` §2.4 (`05`), which cites both for the pattern of the self that claims; `The Apostle of the Archons` (`04`); against `Reversing the Arrow` §§1, 5 and `The Living Library` (`08`)
+
+**Context**: *A Comparative Analysis of Non-Religious Christologies* (`03`) has been rebuilt on one question, whether a teaching receives or claims, with the measure taken from Jesus's own words (John 7:16–18; Matt 7:21–23; 25:37–40; John 14:12). Its ancient examples did not hold. *Philip* 67,26–27 ("no longer a Christian but a Christ") stands in a passage on receiving the names in the anointing, and 61,29–36 goes on: "Faith receives, love gives". *Thomas* 3 speaks of knowing whose child one is. James answers: "I am from the Father" (V 33,16–18). The one ancient case of a divided Christ is Cerinthus, as Irenaeus reports him. The two *Architecture* documents still use "Gnosticism" as the name of one impulse from antiquity to the New Age. The passages that rested on the old *Non-Religious Christologies* were corrected (*Hidden Divinity* Introduction, §§2.2, 4.1, 4.2, 6.1, Table 1; *Autonomy* §§1.2, 2.2, 2.3, 4, Tables 1 and 2); their framing was not.
+
+**Research Question**: What remains of the two documents when the ancient books are taken out of the charge? What they say of the self that claims seems to stand without them, on Swedenborg, on Theosophy and its descendants, and on the measure of John 7:18. Should they be rebuilt on that, and under which titles?
+
+**Status**: ✅ RESOLVED (2026-12-27)
+
+**Resolution**: Both were rebuilt at the author's request, under new subtitles. *The Architecture of Hidden Divinity: What Works in Secret and the Self That Claims It* asks why the giver is hidden (*DLW* §§47, 115–116; *Philip* 55,14–19) and follows the sentence "I am God, and there is no other" through Isaiah, Ezekiel, Zephaniah, Philo and three Nag Hammadi books, which describe the claim and answer it. *The Architecture of Autonomy: How the Self That Claims Builds Its World* sets out Swedenborg's account with its corrections (the self is the vessel, *AC* §§141, 154, 155), keeps the modern movements short, and ends with the sleep of Adam. Neither uses "Gnosticism" as the name of one impulse. Evidence: `research/valentinians-and-the-family-tradition/store/source_031`.
+
+---
+
 ## Statistics
 
 | Category | Count |
 |----------|-------|
-| **Total Resolved** | 55 |
+| **Total Resolved** | 56 |
 | **NDE Domain** | 14 |
 | **BIBL Domain** | 6 |
 | **SWED Domain** | 3 |
 | **CROSS Domain** | 1 |
 | **EARLY Domain** | 2 |
-| **GNOS Domain** | 2 |
+| **GNOS Domain** | 3 |
 | **GDR Domain** | 23 |
 | **Critical Priority** | 3 |
-| **High Priority** | 16 |
+| **High Priority** | 17 |
 | **Medium Priority** | 24 |
 | **Low Priority** | 9 |
 
-**Last Updated**: 2026-12-26
+**Last Updated**: 2026-12-27

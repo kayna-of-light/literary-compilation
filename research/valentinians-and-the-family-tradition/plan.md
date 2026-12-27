@@ -79,3 +79,22 @@ The author pointed out that the persons are functions, that the correspondence m
 
 **Not changed**: the documents whose main argument is that Paul's letters reject the world. They are listed in `docs/research_questions.md` for the author to decide.
 
+## The aligned documents checked against the thesis (2026-12-27, third pass)
+
+The author asked that every other document edited in this project be checked against the thesis as it now stands. All added lines and every remaining mention of the school in the fourteen documents were read again. New evidence: `store/source_030` (the Savior is not divided in the school's own books).
+
+| Document | Place | What changed |
+|---|---|---|
+| *When We Were Hebrews* | §12.2 | The Savior in the school's own books, against Irenaeus 1.7.2 |
+| *The Dynastic Archive* | §§4.1, 4.3, 7.1, 7.3 | James by function; the *Prayer of Paul* and the *Apocalypse of Paul* described from the Coptic |
+| *The Architecture of Autonomy*, *The Architecture of Hidden Divinity*, *Non-Religious Christologies* | §§2.1, 2.2; §4.1; §III.A | The ancient case of the split is Cerinthus; what the Valentinian books say is stated beside it |
+| *The Imperial Gnosis* | §§2.3, 5.2 | James by function; the Aeons as names; the three kinds known by their fruit; the Savior |
+| *Reversing the Arrow* | §5.2 | The school's books stand at the top of the gradient |
+| *The Transmission of the Ancient Word* | §§VII.E, VII.H | The school's books among those with the key; order of two paragraphs |
+| *The Beast That Wears the Lamb*, *Rome's Gravity*, *The Apostle of the Archons* | lists and one paragraph each | The Valentinians are not a group grown from Paul, and do not refuse the world |
+| *The Pauline Matrix* | two passages | *Philip* and the *Tripartite Tractate* quoted for what they say |
+| *The Carriers of Living Water* | §§3.1, 12.1 | James by function |
+| *Dancing with Fire*, *Asking the Skin to Be the Heart* | one clause each | The school no longer named as the first case; the three kinds |
+| *The Living Book*, *A Prophet Mighty*, *The Architectural Suppression* | — | Read, consistent |
+
+**Paul** is set aside for a session of his own. Where to begin is written in `docs/research_questions.md`.

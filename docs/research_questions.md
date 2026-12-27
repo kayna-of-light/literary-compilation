@@ -2623,7 +2623,9 @@ In *Cosmic Cradle* (2013), do the authors or their informants describe pre-birth
 
 **Research Question**: Which parts of the case for the "Gnostic Paul" stand when the claim to reject the world is taken out, and how should the listed documents be restated? In particular, does the finding about self-sourcing carry their argument by itself?
 
-**Status**: Open. The author decides whether these documents are to be reworked.
+**Status**: Open. **Set aside for a session of its own**, as the author proposed (2026-12-27). It is not a source audit of one document: Paul is to be read whole first, the seven undisputed letters in Greek, beside Marcion's copy, the James literature, the *Homilies*, Acts and the two Nag Hammadi books in his name, and the listed documents are restated after that.
+
+**Where to begin**: `store/source_028` (the letters and Marcion's copy; what Paul received and claims; how he speaks of those who check him) and *When We Were Hebrews* §3.4 (Paul by function: truth that goes out and takes what it received for its own, marked there as less certain) and §11.2. Neither side of the result is to be dropped: he does not reject the world, and he does claim what he received. *The Dynastic Archive* §7.1 now describes the *Apocalypse of Paul* from the Coptic: he goes up to the Twelve, they walk with him and greet him, and his own answer does not open the seventh gate.
 
 ---
 
@@ -2635,6 +2637,19 @@ In *Cosmic Cradle* (2013), do the authors or their informants describe pre-birth
 **Context**: *Reversing the Arrow* places the *Hypostasis of the Archons*, *On the Origin of the World*, the *Second Treatise of the Great Seth* and the *Paraphrase of Shem* in the group "heavily literalized", and the *Apocryphon of John* in the middle. The Valentinian books stood lower than they should, because their teaching was judged by what their opponents reported; their own books say that the Aeons are names (*Tripartite Tractate* I 73,8–11). The later synthesis in `nag-hammadi-analysis` reads the *Hypostasis* and *On the Origin of the World* as working in correspondence (the two Eves, the snake and the Instructor, Sabaoth's turning) and does not find them literal.
 
 **Research Question**: Does any of these books itself take its figures for beings with a history of their own, or is that again the reading of others? What in the Coptic would decide it?
+
+**Status**: Open
+
+---
+
+### [NLM] Do the Nag Hammadi books teach the self-deification that the "Gnostic Impulse" documents describe?
+
+**Priority**: MEDIUM
+**Related Documents**: `The Architecture of Hidden Divinity` §§2–3 and `The Architecture of Autonomy` §§1.2, 3.1 (`05`); `A Comparative Analysis of Non-Religious Christologies` §§III–IV (`03`); against `Reversing the Arrow` §§1, 5 and `The Living Library` (`08`)
+
+**Context**: These three documents describe a self that takes the divine for its own, and trace it from antiquity to modern movements. For antiquity they quote *Thomas* 3 (II 32,26–33,2), *Philip* 67,26–27 ("no longer a Christian but a Christ") and the answers of the *First Apocalypse of James* (V 33–34). The library elsewhere reads these books as holding the key. In the Coptic the line from *Philip* stands in a passage on receiving: whoever does not receive the names for himself will have even the name taken from him, and he receives them in the anointing (67,19–27). James's answers declare whose he is. The split of Jesus and Christ, their other ancient example, has been moved from the Valentinians to Cerinthus, because the school's own books do not divide the Savior (`research/valentinians-and-the-family-tradition/store/source_030_the_undivided_savior.md`).
+
+**Research Question**: Do these passages show a self that claims, or a self that receives and is named by what it receives? If the second, which ancient witnesses can the three documents rest on, and does their description of the modern movements need an ancient one at all?
 
 **Status**: Open
 

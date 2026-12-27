@@ -1,251 +1,295 @@
 # The Lost Son: The Yehuda bar Yeshua Ossuary and the Textual Traces of Jesus's Child
 
-## 1. Introduction: The Talpiot Evidence
+## 1. Introduction: Reading the Tomb Back into the Texts
 
-The discovery of a rock-cut tomb in the East Talpiot neighborhood of Jerusalem in 1980 (excavation licence no. 938) has precipitated one of the most significant debates in biblical archaeology. Within this burial chamber, archaeologists recovered ten limestone ossuaries — bone boxes used for secondary burial during the Second Temple period (c. 20 BCE – 70 CE). Six bore inscriptions (Feuerverger 2008, § 2), forming an onomastic cluster that corresponds with remarkable precision to the family of Jesus of Nazareth. Among these inscriptions, one has been largely ignored by scholarship: *Yehuda bar Yeshua* — "Judah, son of Jesus."
+In 1980 a rock-cut tomb was opened in the East Talpiot neighborhood of Jerusalem (excavation licence no. 938). It held ten limestone ossuaries, the bone boxes used for secondary burial in the late Second Temple period, and six of them bore inscriptions (Feuerverger 2008, § 2). The names match the family of Jesus of Nazareth closely enough to have been argued over ever since. One of them has had little attention: *Yehuda bar Yeshua*, "Judah, son of Jesus."
 
-The existence of an ossuary ascribed to a "son of Jesus" implies that the historical Jesus was married — likely to the individual identified in the tomb as *Mariamene* — and that he fathered a child. This is not a sensational claim but a straightforward reading of the archaeological evidence. If the Talpiot tomb belongs to the Jesus family (and the statistical, geochemical, and onomastic evidence strongly supports this), then the *Yehuda* ossuary contains the remains of his son.
+The usual question is whether the texts support the tomb. This study asks the question the other way round. Suppose the tomb is what its names suggest, the burial place of this family, and carry that back into the New Testament and the early church writers. A wrong family should make the texts harder to read. The right one should make them easier, above all in the places where they are already difficult.
 
-This report investigates the textual traces of this figure through the canonical texts and early church traditions, examining four vectors of evidence:
+And they are already difficult. Long before the tomb was opened, readers of the Greek had to deal with:
 
-1. The identity of "Judas not Iscariot" (John 14:22) as an unintroduced family member in the Johannine tradition.
-2. The grammatical ambiguity of the Epistle of Jude, whose author identifies as the "brother of James" rather than claiming a direct relationship to Jesus.
-3. The philological evidence that *Ἰούδαν Ἰακώβου* (Luke 6:16) naturally reads "Judas, son of James" — not "brother of" — and the reclassification mechanism by which a son may have been folded into the brother list of Mark 6:3.
-4. The Desposyni grandsons interrogated by Domitian, and the question of whether they are direct descendants of Jesus rather than collateral relatives.
+1. an apostle called "Judas of James," whom Luke's grammar makes James's son and whom older translators turned into his brother;
+2. a letter from a Jude who names James as his brother and does not say what that makes him to Jesus;
+3. a "Judas, not Iscariot" who speaks at the Last Supper without ever having been introduced;
+4. a mother handed over at the cross to an unnamed disciple, although she has other sons;
+5. a young man in a linen cloth who stays with Jesus when everyone else has fled, and whom nobody explains;
+6. a historian who calls James "the brother of the Lord" and Judah the one "said to have been" his brother;
+7. a succession that passes from James to a cousin, over the heads of the brothers named in Mark 6:3.
 
-The investigation follows the evidence without forcing a conclusion. Where the data support a claim, it is stated. Where they are ambiguous, the ambiguity is preserved.
+Each of these has been given its own explanation, usually by adding a person: a second James, a third Judas, an adopted son, an anonymous boy. The tomb adds one person, and he has a name.
 
 ---
 
 ## 2. The Archaeological Evidence
 
-The foundation of this investigation is material evidence, not textual speculation. The Talpiot tomb offers an unredacted snapshot of a Jewish family burial from the first century, unaffected by the scribal alterations that shaped the manuscript tradition.
+### 2.1 The Names
 
-### 2.1 The Onomastic Cluster and Statistical Analysis
-
-The identification of the tomb relies on the statistical improbability of a random collection of names matching the specific prosopography of the Jesus family. The tomb contained the following inscribed ossuaries:
-
-| Ossuary Inscription | Translation | New Testament/Historical Correlate |
+| Ossuary inscription | Translation | Correlate in the texts |
 | :---- | :---- | :---- |
 | *Yeshua bar Yehosef* | Jesus, son of Joseph | Jesus of Nazareth |
-| *Marya* | Mary | Mary, Mother of Jesus (Hebrew-script form of the Latin *Maria*) |
+| *Marya* | Mary | Mary, the mother of Jesus |
 | *Yose* | Joses | Brother of Jesus (Mark 6:3) |
-| *Mariamene e Mara* | Mariamne the Master/Mistress | Mary Magdalene (Acts of Philip) |
-| *Matya* | Matthew | Family member (possibly Joses' line) |
-| *Yehuda bar Yeshua* | Judah, son of Jesus | **The Lost Son** |
+| ΜΑΡΙΑΜΗΚΑΙΜΑΡΑ | "Mariam who is also (known as) Mara," or "Mariame and Mara" | Mary Magdalene |
+| *Matya* | Matthew | Not identified |
+| *Yehuda bar Yeshua* | Judah, son of Jesus | **The lost son** |
 
-Critics have argued that these names were ubiquitous in Second Temple Judea. While individual names like "Jesus" and "Mary" were indeed common, the specific *cluster* is statistically anomalous. The statistician Andrey Feuerverger found that a cluster as surprising as Talpiot's arises under random naming about once in 1,821,000 tombs, and that the chance of one arising anywhere among the roughly 1,100 tombs of first-century Jerusalem is at most 1 in 1,655 (Feuerverger 2008). A Bayesian analysis by Kevin Kilty, an engineer, and Mark Elliott, editor of *Bible and Interpretation*, begins from a prior of one in a thousand — one tomb among the likely tombs of the area — and finds that the inscriptions alone raise the probability that Talpiot is the Jesus family's tomb to 47% when *Yose* is taken as the rare name it is (Kilty and Elliott 2007; 2011).
+The Greek inscription can be divided in two ways, "without any firm criterion for preferring one or the other" (Cotton et al. 2010, 499, no. 477). On either division a woman named Mariam lay in the box.
 
-Two rare identifiers act as "locking mechanisms":
+The weight of the list lies in its rarest member. Mark calls Jesus's brother *Joses* (Ἰωσῆς). The ossuary's form, *Yoseh*, occurs in Hebrew only three times among 2,826 recorded names of the period, and on a single ossuary, this one (Kilty and Elliott 2012). Kevin Kilty, an engineer, and Mark Elliott, editor of *Bible and Interpretation*, begin from a prior of one in a thousand and count only Jesus son of Joseph, Mary and Yoseh. If Yoseh is the rare name it appears to be, the inscriptions raise the probability that this is the family of Jesus to 47%. If it is only a variant of Joseph, the figure is 3% (Kilty and Elliott 2011). They treat Judah as a man whose relation to the others is unknown, so the son is not used to prove the tomb. He comes with it.
 
-1. **The *Yose* Diminutive:** The Gospel of Mark (6:3) identifies Jesus's brother as *Joses* (Greek: *Iōsēs*). In the Hebrew/Aramaic of the period, the standard form was *Yosef*; the diminutive *Yosi* is attested only in the Mishnah. The form *Yose* (ending in a distinct *He*) found on the ossuary is exceedingly rare: among 2,826 names recorded for the period it occurs only three times in Hebrew, and on only one of the 650-odd inscribed ossuaries of Judea — this one (Kilty and Elliott 2012; Tabor 2018). Its presence in a tomb with a "Jesus son of Joseph" provides a powerful correlation to the specific textual tradition of Mark.  
-2. **The *Mariamene* Connection:** The inscription *Mariamene e Mara* is unique. *Mariamene* is a rare Greek diminutive of Miriam. The apocryphal *Acts of Philip* gives the name *Mariamne* to the apostle's sister, a figure François Bovon identifies as Mary Magdalene (Bovon 2002). The addition of *Mara* (Aramaic for "The Master" or "Mistress") indicates a woman of high status or apostolic authority. Mitochondrial DNA testing conducted on the remains from the *Yeshua* and *Mariamene* ossuaries confirmed they were not maternally related (Jacobovici and Pellegrino 2007; Tabor 2018). In a small, patrilineal family tomb, where a married woman was buried with her husband's family (Feuerverger 2008, 13), a woman who does not share the maternal line of the son of the house is most naturally his wife — and this tomb also holds that son's son, *Yehuda bar Yeshua*.
+### 2.2 The James Ossuary
 
-In the context of this cluster, the presence of *Yehuda bar Yeshua* cannot be dismissed as a random occurrence. If the tomb belongs to Jesus of Nazareth, then the *Yehuda* ossuary contains the remains of his son. Critics argue that the name should count against the identification as a "penalty", because there is no canonical record of a son (Mark Goodacre, quoted in Kilty and Elliott 2012). Kilty and Elliott reject the argument: the Gospels are silent on Jesus's marital status, and silence cannot overturn the cluster. Their calculation treats *Yehuda* as a name whose relationship to the others is unknown, and the matches it does count (Jesus son of Joseph, *Yose*, Mary) carry the result: 47% on the inscriptions alone, rising to 92% when the James Ossuary is included (Kilty and Elliott 2007; 2011; 2012). If the James Ossuary did come from the tomb, they conclude, "scholars will have to face the question of who is Judah, son of Jesus" (Kilty and Elliott 2011).
+The second line of evidence is the ossuary inscribed *Yaʿakov bar Yosef aḥui d'Yeshua*, "James, son of Joseph, brother of Jesus," which reached the public without a findspot. Soil that had settled inside it over the centuries matches the chemistry of the soils flushed into the Talpiot tomb and its ossuaries and differs from that of ossuaries from some 25 other tombs around Jerusalem. The investigators conclude that "the James ossuary is likely a member of the Talpiot group" (Shimron et al. 2020). If it came from the tomb, Kilty and Elliott's 47% becomes 92%, and their 3% becomes 32%. In that case, they write, "scholars will have to face the question of who is Judah, son of Jesus" (Kilty and Elliott 2011).
 
-### 2.2 The James Ossuary Link
+### 2.3 The Son in His Burial Context
 
-The identification is further bolstered by the connection to the unprovenanced "James Ossuary" (*Ya'akov bar Yosef akhui diYeshua*). Geochemical analysis of the sediment that accumulated over the centuries inside the James Ossuary matches the distinctive chemistry of the soils flushed into the Talpiot tomb and its ossuaries, and differs from that of ossuaries from some 25 other tombs in the Jerusalem area; the investigators' conclusion is that "the James ossuary is likely a member of the Talpiot group" (Shimron et al. 2020). This "geochemical fingerprint" suggests the James Ossuary was removed from the Talpiot tomb before the official excavation, placing the "Brother of Jesus" and the "Son of Jesus" in the same family plot.
+Burial of a son with his father is ordinary practice for a family tomb. The box is of standard size, 55 × 23 × 27 cm, and implies an adolescent or an adult (Feuerverger 2008, § 2). The finds date the tomb from about the turn of the era to approximately 70 CE, when ossuary burial in Jerusalem came to an end with the city (Feuerverger 2008, § 2).
 
-### 2.3 The Son in Jewish Burial Context
+That date matters for what follows. Everyone named in the tomb had died by about 70. If this is the family of Jesus, then his brother Joses and his son Judah were both dead by the time Jerusalem fell.
 
-The existence of *Yehuda bar Yeshua* aligns with Jewish burial customs of the period. Secondary burial in ossuaries was reserved for the immediate family. If Jesus died c. 30 CE, and the tomb was in use until 70 CE, a son born around 25-30 CE would have been in his 30s or 40s at the time of death, though some ossuaries suggest child burials. The *Yehuda* ossuary (55 × 23 × 27 cm) is of standard size, implying an adolescent or adult (Feuerverger 2008, § 2).
+### 2.4 The Mother
 
-The interment of the son with the father follows normal Jewish practice for a family tomb. There is nothing unusual about this arrangement — it is what any family would do. The silence of the canonical texts regarding this son is the anomaly that requires explanation, not the burial itself.
+A son has a mother, and a married woman was buried with her husband's family (Feuerverger 2008, 13). The tomb names two women, *Marya* and *Mariam*. If Marya is the mother of Jesus, the candidate for the mother of Judah is the Mariam of the Greek inscription, and the texts know a Mary who travels with Jesus, stands at the cross and comes first to the grave.
 
-## ---
-
-## 3. "Judas not Iscariot": Textual Traces in the Johannine Tradition
-
-If a son named Judah existed, he would not be entirely absent from the collective memory of the early church. We should expect to find him present but obscured — folded into other categories as institutional pressures reshaped the tradition. The Gospel of John, which preserves the testimony of the Beloved Disciple (identified as James the Just, the brother of Jesus; *The Beloved Disciple and the Jamesian Tradition*), provides a specific candidate: the figure identified as "Judas (not Iscariot)."
-
-### 3.1 The Johannine Context
-
-The Fourth Gospel contains a tradition rooted in the Jerusalem community and the family of Jesus. The Beloved Disciple's access to the High Priest's house (John 18:15), his assumption of the duty to care for Mary (John 19:26) under Jewish family law, and his authority exceeding Peter's all point to James the Just.
-
-In a text that foregrounds the testimony rather than the witness's name — referring to James only as "the disciple whom Jesus loved" — the appearance of a "Judas" who requires parenthetical disambiguation is noteworthy.
-
-### 3.2 John 14:22 and the Question
-
-In the Farewell Discourse — an intimate moment reserved for those closest to Jesus — this Judas speaks:
-
-"Judas (not Iscariot) said to him, 'Lord, how is it that you will manifest yourself to us, and not to the world?'" (John 14:22).
-
-The question is revealing. It distinguishes between what the inner circle receives and what the world sees — a distinction consistent with a family member who understands the private nature of what Jesus communicated to those closest to him.
-
-The designation "(not Iscariot)" (*ouch ho Iskariōtēs*) is usually read as simple clarification. But in a text as carefully composed as the Fourth Gospel, where names carry weight ("Thomas called the Twin"), this tag simultaneously *includes* and *diminishes* the figure. He is allowed to speak, but his identity is defined by what he is *not* (the traitor) rather than who he *is*.
-
-### 3.3 The "No Introduction" Phenomenon
-
-Unlike Philip, Nathanael, or Nicodemus, who are introduced with recruitment narratives or backstories, "Judas not Iscariot" simply appears at the table. This lack of introduction implies:
-
-1. **Familiarity:** The figure was so well-known to the original audience (the Johannine community) that no introduction was necessary.
-2. **Family presence:** If the Last Supper is a Passover meal — fundamentally a family ritual — the presence of the host's son is structurally expected. He does not need to be "called" as a disciple; he is present because it is his father's table.
-
-If Judas is the son of Jesus, his presence at the Last Supper is organic. A later editor, writing in an era where the theological category of Jesus's sonship (*Monogenēs*) had become exclusively divine, could not identify him as "Judas the Son." He remains defined only by his name and his non-treasonous status.
-
-### 3.4 The Family at the Table
-
-If the Beloved Disciple is James (the uncle), and Judas (the son) is present, we see a family scene at the Last Supper. James reclines next to his brother; Judas asks about the future. Peter, the representative of the later institutional church, must signal to the family members to get information (John 13:24). The dynamic is not political — it is simply what a family meal looks like when the family happens to be the core of the movement.
+Mitochondrial DNA was recovered from residue in two of the boxes, that of *Yeshua bar Yehosef* and that of the Greek inscription. The two samples were "not maternally related" (Jacobovici and Pellegrino 2007, 172). That excludes a mother, or a sister by the same mother, and it is what one would find for a wife. It does not name the relation, and if two women shared the box the sample may come from either. The strongest evidence in the tomb that Jesus had a wife is the inscription that says he had a son.
 
 ---
 
-## 4. The Epistle of Jude and the Philological Evidence
+## 3. The Difficulties Already in the Texts
 
-The canonical Epistle of Jude presents a philological puzzle. The author identifies himself:
+### 3.1 "Judas of James" and the Translators
 
-"Jude, a servant of Jesus Christ and brother of James" (*Ioudas Iēsou Christou doulos adelphos de Iakōbou*).
+Luke's list of the Twelve ends with two men called Judas: Ἰούδαν Ἰακώβου, "Judas of James," and Judas Iscariot (Luke 6:16). Acts repeats the first at 1:13.
 
-Beyond the self-identification anomaly (see below), the epistle has a striking feature: it is the only New Testament book to explicitly quote 1 Enoch as prophetic scripture. In Jude 14-15, the author writes: *"It was also about these that Enoch, the seventh from Adam, prophesied"* — quoting 1 Enoch 1:9 and treating the Enochic tradition as genuine prophecy, not merely literature. If the author is Yehuda bar Yeshua, this tells us something about the family's scriptural orientation: Jesus's own son regarded the Enochic corpus as authoritative. This is consistent with the broader evidence that the Jesuine family operated within Second Temple Jewish apocalyptic tradition rather than the emerging Gentile church, and it aligns with the Enochic literature's preservation of correspondential knowledge from what Swedenborg identified as the Ancient Word (*True Christian Religion* §279).
+A man's name followed by another man's name in the genitive is the ordinary Greek way of saying "son of": Σώπατρος Πύρρου is "Sopater, son of Pyrrhus" (Acts 20:4). Luke's own list settles the usage. When he means a brother he writes the word: "Andrew *his brother*," Ἀνδρέαν τὸν ἀδελφὸν αὐτοῦ (6:14). He does the same with Philip, brother of Herod (3:1), and with James, "the brother of John" (Acts 12:2). When he writes only the genitive he means the father: Ἰάκωβον Ἁλφαίου, "James, son of Alphaeus" (6:15). "Judas of James" stands in the very next verse.
 
-### 4.1 The Self-Identification Anomaly
+The King James Version prints the two constructions side by side in Acts 1:13 and translates them differently: "James *the son* of Alphaeus … and Judas *the brother* of James." The Douay-Rheims likewise reads "Jude, the brother of James" at Luke 6:16 and again in Acts. Nothing in the Greek changes between the two names. The word "brother" was carried in from Jude 1 and from the list in Mark 6:3, because a son of James fitted no one the translators knew.
 
-In the ancient Near East, identity was strictly patrilineal: "X, son of Y" (*Yehuda ben Yosef*). Identifying oneself as the "brother of X" is exceptionally rare and implies that the brother is a figure of overshadowing authority.
+Later versions, among them the American Standard, the RSV, the NIV, the NRSV and the ESV, restore "the son of James." That removes the mistranslation and leaves the difficulty where it was. A reader is now asked to suppose another James, otherwise unknown, whose only function is to be the father of this Judas. The text that knows one James well enough to name him without explanation (Acts 12:17) is taken to mean a different one here, also without explanation.
 
-But if Jude was the brother of James, he was also the brother of Jesus (Mark 6:3). Why does he not identify as "Brother of Jesus"?
+### 3.2 Jude, "Brother of James"
 
-- **Standard explanation:** Humility — he avoided the title out of reverence.
-- **Alternative reading:** If the author was actually the *son* of Jesus, identifying as "Son of Jesus" would have been impossible by the late first century, when the theological category of divine sonship had become exclusive. However, as a boy raised in his uncle James's household after Jesus's death, he would have been known as "Judas of James" — of James's house. The shift from "son" to "brother" in later tradition would follow naturally as institutional categories reshaped family memory.
+The Epistle of Jude opens: "Jude, a servant of Jesus Christ and brother of James," Ἰούδας Ἰησοῦ Χριστοῦ δοῦλος, ἀδελφὸς δὲ Ἰακώβου. Identity in this world was given through the father. A man who identifies himself through a brother does so because that brother is the one everyone knows, and here he is James of Jerusalem.
 
-### 4.2 *Ἰούδαν Ἰακώβου* in Luke 6:16: The Greek Evidence
+But a brother of that James was a brother of Jesus as well (Mark 6:3). The letter names Jesus and James in one sentence and states a kinship with only one of them. The usual answer is modesty. The silence is still there: the writer had a relation to Jesus that he does not put into words.
 
-Luke and Acts list an apostle named *Ἰούδαν Ἰακώβου* (Luke 6:16; Acts 1:13). The Greek is elliptical: "Judas [of] James."
+The letter also shows what the family read. It quotes 1 Enoch 1:9 as prophecy (Nickelsburg and VanderKam 2004): "It was also about these that Enoch, the seventh from Adam, prophesied" (Jude 14–15). That places it within the Enochic Judaism of the Second Temple period, and it aligns with the Enochic literature's preservation of correspondential knowledge from what Swedenborg identified as the Ancient Word (*True Christian Religion* §279).
 
-- **Greek standard:** The genitive (possessive) following a personal name denotes sonship unless context dictates otherwise. Compare *Σίμων Ἰωάννου* (John 21:15) — "Simon [son] of John." No translator renders this "Simon, brother of John." The natural reading of *Ἰούδαν Ἰακώβου* is therefore "Judas, son of James."
-- **Translation override:** The King James and Douay-Rheims versions supply the word ἀδελφός ("brother"), which is **not in the Greek text**, solely to harmonize with Jude 1:1 and Mark 6:3. This is a theological choice, not a linguistic one. Modern translations (RSV, NIV, NRSV, ESV) render the Greek as it stands: "Judas son of James".
+### 3.3 "Judas, Not Iscariot"
 
-This gives us three designations for what may be one figure:
+At the Last Supper one of those present asks: "Lord, how is it that you will manifest yourself to us, and not to the world?" (John 14:22). He is "Judas (not Iscariot)." The Fourth Gospel introduces Andrew, Philip, Nathanael and Nicodemus. This Judas has not appeared before and does not appear again. He is defined only by what he is not.
 
-1. **Judah son of Jesus** — Talpiot ossuary (archaeological).
-2. **Judas son of James** — literal reading of Luke 6:16 (philological).
-3. **Judas brother of James** — Epistle of Jude / Mark 6:3 (traditional).
+An author who adds "not Iscariot" expects his readers to know that there was another Judas in the room, and does not say who that Judas was. The question itself turns on the difference between those inside and those outside: *to us, and not to the world*.
 
-If Jesus's son was raised in James's household after the crucifixion, all three designations describe the same person at different stages of tradition: the son of Jesus, known as "of James's house," eventually reclassified as James's brother.
+### 3.4 The Mother at the Cross
+
+> When Jesus saw his mother and the disciple whom he loved standing nearby, he said to his mother, "Woman, behold, your son!" Then he said to the disciple, "Behold, your mother!" And from that hour the disciple took her to his own home. (John 19:26–27)
+
+The care of a widowed mother falls to her sons, and when the eldest dies it passes to the next. What is laid on this disciple is the duty of the next of kin. If he is a friend or a pupil, a dying man is passing over his own brothers.
+
+The objection is an ancient one, and the church's most influential opponent of the brothers used it. Arguing around 383 that Mary had no other children, Jerome turned the scene against Helvidius: "you say that she was entrusted to the disciple John on account of her widowhood and solitary condition: as if upon your own showing, she had not four sons, and numerous daughters, with whose solace she might comfort herself?" (*Helv.* 15). Jerome saw correctly what the scene requires. He kept the disciple and removed the sons.
+
+The simpler course is to keep both. If the disciple is James, the next brother, then "behold, your son" is a statement of fact, and nothing has to be removed. James Tabor reached the same identification (Tabor 2006), and the wider case is made in *The Beloved Disciple and the Jamesian Tradition*. He reclines beside Jesus, and Peter has to put his question through him (John 13:23–25). He is known to the high priest (18:15). And the Fourth Gospel, which names a Judas and mentions the brothers of Jesus at 2:12 and 7:3–10, never once names a James.
+
+### 3.5 The Young Man in the Linen Cloth
+
+At the arrest "they all left him and fled" (Mark 14:50). Then:
+
+> And a young man followed him, with nothing but a linen cloth about his body. And they seized him, but he left the linen cloth and ran away naked. (Mark 14:51–52)
+
+Four details stand out in the Greek.
+
+- **He is not one of those who fled.** He is mentioned after the disciples have gone. The verb, συνηκολούθει, "was following along with him," is one Mark uses only once elsewhere, for the three disciples allowed to accompany Jesus into the house of Jairus (5:37).
+- **They try to arrest him.** Mark uses the same verb, κρατεῖν, for seizing Jesus (14:46). No disciple is seized.
+- **He is dressed for the night.** He wears a linen cloth, σινδών, over his bare body, as someone does who has got up from bed, not as someone who has come from a formal supper.
+- **He is a νεανίσκος,** a youth or young man.
+
+Matthew and Luke, who follow Mark closely in this scene, both leave him out. Neither says why. Commentators have proposed the evangelist himself, a symbol of baptism, or a chance bystander. What Mark describes is a youth of the household who will not leave.
+
+The linen adds a small detail. Hegesippus says that James wore no wool, only linen, and his word is the same one: σινδόνας (Eusebius, *Hist. eccl.* 2.23.6). It is also the word for the cloth in which Jesus was buried (Mark 15:46), so it identifies no one. It does put the young man in the dress that the tradition gives to James's house.
+
+### 3.6 Hegesippus and the One "Said to Have Been" a Brother
+
+Hegesippus, writing about 170 CE, is the earliest writer to follow the history of the family. Eusebius quotes him directly on both men.
+
+| Man | Hegesippus's words | Reference |
+| :---- | :---- | :---- |
+| James | "the brother of the Lord," ὁ ἀδελφὸς τοῦ κυρίου | Eusebius, *Hist. eccl.* 2.23.4 |
+| Judah | "who is said to have been the Lord's brother according to the flesh," τοῦ κατὰ σάρκα λεγομένου αὐτοῦ ἀδελφοῦ | Eusebius, *Hist. eccl.* 3.20.1 |
+
+James is the brother. Judah is *called* the brother. Eusebius reports Hegesippus the same way a second time: the family descended from "one of the so-called brothers of the Saviour, whose name was Judas" (3.32.5). Eusebius himself later applies "called" to James too (2.1.2), for doctrinal reasons considered in § 5. In the words quoted from Hegesippus, only Judah receives it.
+
+### 3.7 The Succession That Skipped the Brothers
+
+After the death of James in 62 and the fall of Jerusalem, the surviving disciples met with "those that were related to the Lord according to the flesh," most of whom were still alive, to choose his successor. They chose Symeon, son of Clopas, Joseph's brother (Eusebius, *Hist. eccl.* 3.11). Hegesippus gives the ground: "because he was a cousin of the Lord" (4.22.4).
+
+If kinship was the ground, a cousin is a surprising choice. Mark names three brothers besides James: Joses, Judas and Simon. No source explains why the family went past them.
 
 ---
 
-## 5. The Reclassification Mechanism: Mark 6:3
+## 4. Carrying the Tomb Back
 
-The brother list in Mark 6:3 provides the receptacle into which a son could be absorbed.
+### 4.1 One Boy in James's House
 
-### 5.1 The Text
+Give Jesus a son named Judah and the pieces begin to touch.
 
-"Is not this the carpenter, the son of Mary and brother of James and Joses and Judas and Simon? And are not his sisters here with us?" (Mark 6:3).
+Jesus died about the year 30, in his middle thirties. A son born when he was about twenty would then have been some fifteen years old. By the custom that § 3.4 describes, the household passed to the next brother: the mother, and with her the child. Judah grew up in the house of James, who for thirty years was the best-known man in the Jerusalem community. He would have been known as people are known who grow up under a guardian: *Judas of James*.
 
-This establishes the "Four Brothers." In the Helvidian model (supported by the earliest evidence), these are biological brothers, sons of Joseph and Mary. The presence of a "Judas" in this list provides the category into which a son's identity could be absorbed.
+That is Luke's phrase, and it needs no second James. The grammar makes this Judas a member of James's house in the position of a son. The tomb explains how he came to be there. Luke writes after a generation in which that had been his name, and he uses it for the boy of the supper as he uses "Peter" for Simon.
 
-### 5.2 The Pressures Toward Reclassification
+### 4.2 What Follows
 
-Two developments created pressure to obscure Jesus's son:
+- **"Judas, not Iscariot"** needs no introduction at the supper, because it is his father's table. The writer tells the reader which Judas he does not mean and leaves the other thing unsaid.
+- **The disciple at the cross** receives the family. James takes over the mother and, with her, the house in which the boy will be raised.
+- **The young man** who stays when the disciples run, dressed as if roused from sleep, and whom the arresting party also tries to take, behaves as a son would. The age fits.
+- **Jude's letter** names James and falls silent about Jesus. By the end of the first century "son" was a title that no human being could share with him.
+- **Hegesippus** calls James the brother without qualification, and Judah the one *said to have been* the brother. That is how a careful writer passes on a designation he has received and does not quite vouch for.
+- **The succession** falls to a cousin because the nearer men were dead. The tomb holds *Yose* and it holds *Yehuda*, and it went out of use by about 70. The family did not pass over Joses and Judah. It had buried them. Of Simon, the third name in Mark, nothing further is known.
 
-1. **The celibacy ideal:** As the church, influenced by Hellenistic dualism and Pauline asceticism, increasingly viewed celibacy as spiritually superior, a married Jesus with children became uncomfortable.
-2. **The Virgin Birth and Perpetual Virginity:** These doctrines required progressively "distancing" Jesus from biological family connections.
+### 4.3 Two Lists That Never Meet
 
-### 5.3 The Folding Process
+The books that name a brother Judas and the books that name an apostle "Judas of James" are not the same books.
 
-The church remembered a "Judah" who was close to Jesus and part of the inner circle. If this Judah was actually Jesus's son, admitting it would contradict the developing theology. The solution: the Son is folded into the Brother category. The "Brother" designation is safe — it implies Joseph's offspring, not Jesus's.
+| Book | Judas among the brothers | Judas among the Twelve, besides Iscariot |
+| :---- | :---- | :---- |
+| Mark | Yes (6:3) | No; Thaddaeus stands in the list (3:18) |
+| Matthew | Yes (13:55) | No; Thaddaeus stands in the list (10:3) |
+| Luke–Acts | No; no brother of Jesus is named anywhere | "Judas of James" (Luke 6:16; Acts 1:13) |
+| John | No; the brothers are mentioned without names (2:12; 7:3–10) | "Judas, not Iscariot" (14:22) |
 
-This explains the well-known instability in the apostolic lists (Thaddeus vs. Lebbaeus vs. Judas of James). The lists are unstable precisely because they are managing the presence of a family member whose relationship to Jesus cannot be stated directly.
+No Gospel gives Judah both places, so no Gospel shows the reader the problem. Mark and Matthew have him as a brother and a different name in the Twelve. Luke and John have him in the inner circle and no brother by that name. Readers who combined the four met the conflict that the translators of 1611 resolved by writing "brother" into Luke.
 
-### 5.4 A Note on Mark 14:51
+### 4.4 Judas the Twin
 
-Mark 14:51-52 describes a "young man" (*neaniskos*) who follows Jesus after the arrest, wearing only a linen cloth, and flees naked when seized. Multiple identifications have been proposed (Mark the Evangelist, a symbolic figure, etc.). The age range implied by *neaniskos* (teenager or young adult) is consistent with a son born during Jesus's twenties, but this identification remains speculative. The passage is noted as a possible vestige, not as evidence.
+One further tradition belongs here. The churches of the Syriac East remembered a Judas whom the Greek Gospels know only by a nickname. The *Gospel of Thomas* opens: "These are the hidden words that the living Jesus spoke, and Didymos Judas Thomas wrote them" (NHC II 32,10–12; Linssen 2024). *Thomas* is Aramaic and *Didymos* Greek for "twin"; the man's name is Judas. The archive of Edessa calls him "Judas, who is also called Thomas" (Eusebius, *Hist. eccl.* 1.13.11). In the *Acts of Thomas* he is "the twin-brother of Christ" (31), and Christ is once taken for him and has to say: "I am not Judas, who also is Thomas; I am his brother" (11).
+
+The tradition says *brother*, and it says *twin*. What it remembers is a Judas of the same blood, so like Jesus that one could be mistaken for the other. A likeness of that kind is what people remark on in a son. The same Gospel sends the disciples, once Jesus has gone, to "James the Just" (saying 12; NHC II 34,25–30). James as the head of the house and Judas as the one who writes: the pairing of Luke's list and of the letter of Jude appears here a third time, outside the New Testament.
+
+### 4.5 Three Designations, One Man
+
+1. **Judah son of Jesus**: the Talpiot ossuary.
+2. **Judas of James**: Luke 6:16 and Acts 1:13.
+3. **Jude brother of James**: Jude 1; the brother list of Mark 6:3.
+
+Read in this order, the designations move outward: a son, then a member of his uncle's house, then a brother. The first was cut on a box that was closed in the family's lifetime and not read again until 1980. The other two were copied, translated and explained.
 
 ---
 
-## 6. The Desposyni and the Grandsons of Jude
+## 5. The Same Movement in the Case of James
 
-The final line of evidence concerns the *Desposyni* ("those belonging to the Master") and their encounter with the Roman Empire. The primary source is Hegesippus (c. 170 CE), preserved by Eusebius.
+The outward movement of Judah would be hard to trust if it stood alone. It does not. James went through the same process, and in his case every stage is documented.
 
-### 6.1 The Domitian Incident (c. 95 CE)
+| Witness | What is said of James |
+| :---- | :---- |
+| Paul, 50s CE | "James the Lord's brother" (Gal 1:19), first of the three pillars (Gal 2:9) |
+| Mark | Brother of Jesus (6:3), in a family that thinks Jesus out of his mind (3:21, 31–35) |
+| Luke | The list of brothers is gone. Nazareth asks only, "Is not this Joseph's son?" (4:22) |
+| Acts | James leads the Jerusalem church from 12:17 on. The book never says who he is |
+| John | "Not even his brothers believed in him" (7:5). No James is named |
+| *Protevangelium of James* | Joseph, before he takes Mary, already has children and is an old man (9) |
+| *First Apocalypse of James* | "Not in vain have I called you 'my brother,' though you are not my brother in matter" (NHC V 24,13–16) |
+| Eusebius, 4th century | "called the brother of the Lord because he was known as a son of Joseph" (*Hist. eccl.* 2.1.2) |
+| Jerome, c. 383 | Son of Mary of Clopas; a cousin (*Helv.* 13–15) |
 
-Hegesippus records that Emperor Domitian, who "feared the coming of Christ as Herod also had feared it," had commanded that the descendants of David be slain. The **grandsons of Jude**, "said to have been a brother of the Saviour according to the flesh," were brought before him (Eusebius, *Hist. eccl.* 3.19–20).
+The silence of Acts is the most telling. At 12:2 Herod kills "James the brother of John." Fifteen verses later Peter says, "Tell these things to James and to the brothers," and the reader is given no hint that this is another James, let alone whose brother he is. He presides at the council (15:13) and receives Paul with all the elders (21:18). Luke knows that Jesus had brothers (Acts 1:14). He gives the name and the office and leaves out the relationship.
 
-- **The Interrogation:** Domitian asked if they were of David's line; they confirmed. He asked about their property. They showed their **calloused hands** and stated they possessed only **39 plethra** (about nine acres) of land, valued at **9,000 denarii**, which they farmed themselves.
-- **The Kingdom:** When asked about Christ's kingdom, they replied it was **not *kosmikos* (of this world) nor earthly, but heavenly and angelic**, to appear at the end of the age.
-- **The Verdict:** Domitian dismissed them and ceased the persecution (Eusebius, *Hist. eccl.* 3.20).
+An outsider had no such difficulty. Josephus, reporting the execution, identifies James by the relationship that Acts omits: he was the brother of Jesus (*Ant.* 20.200).
 
-The scene is definitive. These men were not playing a survival game. They were telling the truth. Their kingdom was heavenly. Their hands were calloused. They were exactly what they appeared to be: farmers who understood that the reality their grandfather announced operates at a different degree than the one Domitian governed.
+The steps all go one way. A brother becomes a man without a stated family, then a half-brother, then a "called" brother, then a cousin. Two developments drove it. As virginity came to be ranked above marriage, a household around Jesus became an embarrassment. As Mary's perpetual virginity became doctrine, her other sons had to belong to someone else. Jerome's treatise argues both points together. None of this required a plan. It required only that each generation settle the difficulty it had inherited in the direction its doctrine allowed.
 
-### 6.2 Grandsons of Whom?
+If this is what happened to a brother, a son had no chance of keeping his title. *Brother* was the nearest place where he could be put.
 
-Hegesippus identifies them as grandsons of *Jude, the brother of the Lord*. But if the reclassification hypothesis holds — if "Jude the brother" was originally "Judah the son" — then these men are **direct descendants of Jesus** — his great-grandsons.
+---
 
-Several observations support this:
+## 6. The Grandsons of Judah
 
-1. **Imperial attention:** Why would the Emperor of Rome personally interrogate two peasant farmers if they were merely the great-nephews of a crucified provincial figure? Collateral relatives of dead rebels were not typically hunted sixty years later. Direct descendants are a different matter.
-2. **Chronological fit:** If Jesus was born c. 4 BCE and his son Judah was born c. 25-30 CE, Judah's sons would be born c. 45-55 CE and his grandsons c. 65-75 CE. By 95 CE (Domitian), they would be men in their 20s or 30s, working their own land — a scene Hegesippus describes without giving their ages.
-3. **The kingdom answer:** "Not a temporal nor an earthly kingdom, but a heavenly and angelic one" (Eusebius, *Hist. eccl.* 3.20) — this is not a political deflection. This is the same understanding expressed throughout the Johannine tradition. The family consistently understood the Kingdom as spiritual reality, not political ambition.
+### 6.1 Before Domitian
+
+Hegesippus preserves one more scene. The emperor Domitian, who "feared the coming of Christ as Herod also had feared it," had commanded that the descendants of David be slain. The grandsons of Judah, "of the family of the Lord," were informed against and brought before him (Eusebius, *Hist. eccl.* 3.19–20).
+
+He asked whether they were of David's line, and they said that they were. He asked what they owned: thirty-nine plethra of land, worth nine thousand denarii, which they worked themselves. They showed him their hands, hard from labor. He asked about Christ and his kingdom. It was "not a temporal nor an earthly kingdom, but a heavenly and angelic one," they said, and would appear at the end of the world. Domitian let them go, despising them as of no account, and stopped the persecution.
+
+They were not playing a survival game. They were describing the kingdom as their family had always described it, a reality of another degree than the one Domitian governed.
+
+### 6.2 Whose Grandsons
+
+If Judah was the son of Jesus, these men are his great-grandsons. The years allow it. A Judah born about 15 CE could have had children in the later 30s and 40s and grandchildren from the late 50s to the 70s. Before Domitian (81–96) the grandsons would have been grown men working their own land, which is how Hegesippus shows them.
+
+The office passed to the cousin's line, with Symeon, and the memory of descent stayed with Judah's. Both survived into the reign of Trajan (3.32.5–6). When Rome went looking for the heirs of this family, the men it found were the grandsons of Judah. None of James, Joses or Simon is mentioned.
 
 ### 6.3 The Land
 
-The specific mention of land ownership (39 plethra) is significant. It grounds the family not as itinerant missionaries but as rooted farmers in the land. This is consistent with Jewish *nahala* (ancestral inheritance) practice. The family maintained their home and their land. They were not a political movement waiting for restoration. They were a spiritual family living on the land, working with their hands, understanding the Kingdom as heavenly.
+The thirty-nine plethra place the family where the Gospels place it, on the land and working with its hands. It was not a movement waiting for a throne. Land held in equal halves by two kinsmen looks like an inheritance.
 
 ---
 
-## 7. Synthesis: How the Son Became Invisible
+## 7. Where the Reading Is Strained
 
-The integration of the Talpiot evidence with the textual anomalies reveals a coherent pattern — not a conspiracy, but the natural drift of institutional memory when the facts become inconvenient.
+The test runs both ways. Four points resist, and they should be weighed with the rest.
 
-### The Trajectory
+**Mark 6:3 calls Judas a brother during the ministry.** The people of Nazareth name him in one breath with James, Joses and Simon. On the present reading Mark, writing about 70, may give the family as it was known in his own day, a generation after Judah had come into James's household. It is also the strongest text on the other side, because it is early and does not stand in a doctrinal argument.
 
-**The historical reality (c. 30–70 CE):** The Jerusalem community is led by Jesus's family — James, then Simeon. Jesus's son Judah exists, is known to the community, and is present at significant moments (the Last Supper). He dies and is buried in the family tomb at Talpiot alongside his father and mother.
+**James was buried elsewhere.** Hegesippus says that he was buried on the spot where he fell, beside the temple, and that his monument still stood there (Eusebius, *Hist. eccl.* 2.23.18). An ossuary belongs to a second burial, about a year after the first (Feuerverger 2008, § 2), and a monument may mark the place of a death. The passage does not mention any removal of the bones.
 
-**The post-Temple shift (c. 70–100 CE):** With the destruction of Jerusalem and the displacement of the community, the Gospels are composed. The lineage becomes theologically awkward as celibacy ideals and the Virgin Birth develop:
+**Judah was a common name.** It was the third most frequent man's name of the period, borne by 164 of the 2,625 men in one count of Ilan's data, about one in sixteen (Sills 2013, 442). Finding a Judas in the texts therefore proves nothing. What needs explaining is this Judas, who is tied to James in Luke, in the letter that bears his name and in the *Gospel of Thomas*, and whose relation to Jesus is each time left out or qualified.
 
-- Mark fuses the family into a block of "brothers," providing the category into which a son can be absorbed.
-- Luke preserves "Judas of James" but the genitive is ambiguous enough to be reread.
-- John includes "Judas not Iscariot" at the table but defines him only negatively.
-- The Epistle of Jude identifies through James, not through Jesus.
+**No early writer mentions a son.** Mark Goodacre has pressed the point against the tomb itself (quoted in Kilty and Elliott 2012). The argument from silence is weaker than it looks. The Gospels do not say that Jesus was unmarried either, and Paul, who recommends the single life and offers himself as the example of it (1 Cor 7:7–8), states that he has no command of the Lord on the subject (7:25) and never points to Jesus. The silence covers the whole of his private life, in both directions. It remains a silence.
 
-**The patristic completion (2nd–4th century):** Jerome reclassifies all "brothers" as "cousins" (Jerome, *Helv.*). The Desposyni are marginalized. The family tomb is sealed and forgotten. The son becomes invisible — not through deliberate erasure but through the accumulated weight of institutional preference.
+Each clue in § 3 can be explained separately. The case for the son is that one circumstance explains them together, and that it was not invented for the purpose. It was found cut in stone.
 
 ---
 
-## 8. Conclusion
+## 8. How the Son Became Invisible
 
-The hypothesis that Jesus had a son named Judah rests on the convergence of independent evidence streams: the Talpiot onomastic cluster (archaeology), Bayesian probability analysis (statistics), the *Ἰούδαν Ἰακώβου* grammatical evidence (philology), and the textual anomalies around Judas/Jude (literary criticism).
+**The family's own time (c. 30–70 CE).** Jesus dies. His brother James receives the household and leads the community. Judah grows up in James's house, has children, and dies before the city falls. He is buried in the family tomb under his own name and his father's.
 
-The figure was not "erased" through conspiracy. He became invisible through the natural pressure of institutional theology: as celibacy, the Virgin Birth, and Perpetual Virginity developed, a married Jesus with a son became impossible to acknowledge. The son was folded into the brother category. The brother was folded into the cousin category. The family became collateral. The direct line became invisible.
+**The writing of the Gospels (c. 70–100 CE).** Each book keeps a part. Mark lists him with the brothers. Luke keeps the phrase "Judas of James" and drops the brothers. John lets him speak at the table and says only who he is not. A letter circulates under his name that mentions his uncle and not his father.
 
-What remains is an ossuary that says *Yehuda bar Yeshua*, a Greek text that says *Ἰούδαν Ἰακώβου* ("son of James" by standard grammar), an epistle writer who identifies through his uncle rather than his father, and grandsons who stood before an emperor and said that his kingdom was "not a temporal nor an earthly kingdom, but a heavenly and angelic one."
+**The church historians and theologians (2nd–4th century).** Hegesippus still knows the family and writes "said to have been." Eusebius extends the same caution to James. Jerome makes the brothers cousins. The Eastern churches keep a Judas who looked like Jesus and call him the Twin.
+
+**The translators (17th–18th century).** The one phrase in the Greek that still said something else, Ἰούδαν Ἰακώβου, is brought into line: "the brother of James."
+
+---
+
+## 9. Conclusion
+
+The tomb was tested here by carrying it back into the texts. It did not have to be defended against them. The passages it touches were difficult already, and each had been managed by supplying an extra person or an extra word. With a son named Judah, raised by James, the extra persons are not needed. "Judas of James" can mean what Luke's grammar says. The disciple at the cross can be the brother whose duty it was. The young man in the linen cloth can be there for the reason anyone would be. A family that honored kinship can have chosen a cousin because it had no one nearer left alive.
+
+This does not prove that Jesus had a son. It shows that the hypothesis does what a good hypothesis should: it makes contact with evidence it was not built from, and the evidence becomes simpler.
+
+What remains is an ossuary that says *Yehuda bar Yeshua*, a Greek text that says Ἰούδαν Ἰακώβου, a letter whose writer names his uncle and is silent about his father, and two farmers with hard hands who told an emperor that the kingdom was "not a temporal nor an earthly kingdom, but a heavenly and angelic one."
 
 They were telling the truth. They always were.
 
-### ---
+---
 
 ## Data Appendix
 
-#### Table 1: The Talpiot Onomastic Cluster
+#### Table 1: The Difficulties and the Two Readings
 
-| Ossuary Inscription | Translation | Frequency in Period | Relationship | Statistical Weight |
-| :---- | :---- | :---- | :---- | :---- |
-| *Yeshua bar Yehosef* | Jesus son of Joseph | High | Patriarch | Anchor |
-| *Marya* | Mary | Very High | Mother | Neutral |
-| *Mariamene e Mara* | Mariamne the Mistress | Unique | Wife (mtDNA confirmed non-maternal) | **Very High** |
-| *Yose* | Joses | Very Rare | Brother (Mark 6:3) | **Extremely High** (locking mechanism) |
-| *Yehuda bar Yeshua* | Judah son of Jesus | Low (as son of Jesus) | Son | Penalty (canonical) / Match (archaeological) |
-| *Matya* | Matthew | High | Family member | Neutral |
-
-#### Table 2: The Evolution of "Judah" in Christian Tradition
-
-| Stage | Designation | Source | Mechanism |
-| :---- | :---- | :---- | :---- |
-| **Archaeological** | *Yehuda bar Yeshua* | Talpiot Tomb | Biological son of Jesus |
-| **Johannine tradition** | "Judas not Iscariot" | John 14:22 | Distinguished from traitor; relationship unstated |
-| **Lukan tradition** | *Ἰούδαν Ἰακώβου* | Luke 6:16 / Acts 1:13 | "Judas [son] of James" (genitive = sonship) |
-| **Epistolary** | "Brother of James" | Jude 1:1 | Identifies through uncle, not father |
-| **Synoptic lists** | *Thaddeus* / *Lebbaeus* | Matt 10:3; Mark 3:18 | Alternative names avoid "Judas" entirely |
-| **Patristic** | Cousin | Jerome, *Against Helvidius* | Removes biological link to Jesus |
-
-#### **Table 3: The Reclassification of the Mark 6:3 List**
-
-| Mark 6:3 List | Proposed Historical Reality | Reclassification |
+| Passage | Without a son | With Judah raised by James |
 | :---- | :---- | :---- |
-| **James** | Brother of Jesus | Retained as Brother / later "Cousin" (Jerome) |
-| **Joses** | Brother of Jesus | Retained as Brother (*Yose* ossuary) |
-| **Judas** | **Son of Jesus** (*Yehuda bar Yeshua*) | **Folded into Brother category** |
-| **Simon** | Cousin (Son of Clopas) | Folded into Brother list |
+| Luke 6:16; Acts 1:13 | A second James, otherwise unknown; or "brother" supplied | "Judas of James," of James's house |
+| Jude 1 | Modesty | A relation to Jesus that could no longer be stated |
+| John 14:22 | A disciple who is not introduced | The son at his father's table |
+| John 19:26–27 | The brothers are passed over | The next brother receives the household |
+| Mark 14:51–52 | An unexplained stranger | The youth of the household |
+| Eusebius 2.23.4; 3.20.1 | A chance difference of wording | James is the brother; Judah is called one |
+| Eusebius 3.11; 4.22.4 | The brothers are passed over | Joses and Judah were dead |
+| Mark 6:3 | Four brothers | Three brothers and a ward of the house, listed together |
+
+#### Table 2: The Designations of Judah
+
+| Designation | Source |
+| :---- | :---- |
+| *Yehuda bar Yeshua* | Talpiot ossuary, before c. 70 CE |
+| Judas, brother of Jesus | Mark 6:3; Matt 13:55 |
+| "Judas of James" | Luke 6:16; Acts 1:13 |
+| "Judas, not Iscariot" | John 14:22 |
+| "Brother of James" | Jude 1 |
+| "Said to have been the Lord's brother according to the flesh" | Hegesippus, in Eusebius, *Hist. eccl.* 3.20.1 |
+| "Didymos Judas Thomas"; the twin | *Gospel of Thomas*, opening; *Acts of Thomas* 11, 31 |
+| "The brother of James," supplied in translation | King James Version and Douay-Rheims, Luke 6:16 and Acts 1:13 |
 
 ---
 
@@ -253,48 +297,30 @@ They were telling the truth. They always were.
 
 **Primary Sources:**
 
-1\. Bible. Quotations follow the English Standard Version (Wheaton, IL: Crossway, 2001).
-
-2\. Eusebius. *The Church History*. Translated by Arthur Cushman McGiffert. Nicene and Post-Nicene Fathers, 2nd ser., vol. 1. New York: Christian Literature, 1890. (Simeon son of Clopas as James's successor, 3.11; Domitian and the descendants of David, 3.19; Hegesippus on the grandsons of Jude, 3.20; the martyrdom of Simeon, 3.32.)
-
-3\. Hegesippus. *Hypomnemata* (Memoirs). c. 170 CE. Fragments preserved in Eusebius, *Church History* 3.20 and 3.32.
-
-4\. Holmes, Michael W., ed. *The Greek New Testament: SBL Edition*. Atlanta: Society of Biblical Literature; Bellingham, WA: Logos Bible Software, 2010.
-
-5\. Jerome. *Against Helvidius: The Perpetual Virginity of Blessed Mary*. Translated by W. H. Fremantle. Nicene and Post-Nicene Fathers, 2nd ser., vol. 6. New York: Christian Literature, 1893.
-
-6\. Nickelsburg, George W. E., and James C. VanderKam, trans. *1 Enoch: A New Translation*. Minneapolis: Fortress, 2004.
-
-7\. Swedenborg, Emanuel. *True Christian Religion*. Translated by John C. Ager. Standard Edition. 2 vols. West Chester, PA: Swedenborg Foundation, 2009. Cited by section number (§).
+1. *Acts of Thomas*. Translated by Alexander Walker. In *Ante-Nicene Fathers*, vol. 8. Buffalo, NY: Christian Literature, 1886.
+2. *The Bible*. English quotations follow the English Standard Version (Wheaton, IL: Crossway, 2001) unless another version is named. Other versions cited: Douay-Rheims (Challoner revision), King James Version, American Standard Version, RSV, NIV, NRSV.
+3. Cotton, Hannah M., Leah Di Segni, Werner Eck, Benjamin Isaac, Alla Kushnir-Stein, Haggai Misgav, Jonathan Price, Israel Roll, and Ada Yardeni, eds. *Corpus Inscriptionum Iudaeae/Palaestinae*. Vol. 1, *Jerusalem*, part 1, *1–704*. Berlin: De Gruyter, 2010. Talpiot ossuary IAA 80-500 at no. 477.
+4. Eusebius. *The Church History*. Translated by Arthur Cushman McGiffert. Nicene and Post-Nicene Fathers, 2nd ser., vol. 1. New York: Christian Literature, 1890. Greek text: *Eusebius: The Ecclesiastical History*. Edited by Kirsopp Lake. 2 vols. Loeb Classical Library. London: Heinemann, 1926–1932. Cited as *Hist. eccl.*; the fragments of Hegesippus are quoted from it.
+5. Holmes, Michael W., ed. *The Greek New Testament: SBL Edition*. Atlanta: Society of Biblical Literature; Bellingham, WA: Logos Bible Software, 2010.
+6. Jerome. *Against Helvidius: The Perpetual Virginity of Blessed Mary*. Translated by W. H. Fremantle. Nicene and Post-Nicene Fathers, 2nd ser., vol. 6. New York: Christian Literature, 1893. Cited as *Helv.*
+7. Josephus. *Jewish Antiquities*. Cited as *Ant.*
+8. Linssen, Martijn. *Nag Hammadi Library Complete Transcription*. 2024. Coptic text of the *Gospel of Thomas* (NHC II,2) and the *First Apocalypse of James* (NHC V,3); translations from the Coptic are this study's own.
+9. Nickelsburg, George W. E., and James C. VanderKam, trans. *1 Enoch: A New Translation*. Minneapolis: Fortress, 2004.
+10. *Protevangelium of James*. Translated by Alexander Walker. In *Ante-Nicene Fathers*, vol. 8. Buffalo, NY: Christian Literature, 1886.
+11. Swedenborg, Emanuel. *True Christian Religion*. Translated by John C. Ager. Standard Edition. 2 vols. West Chester, PA: Swedenborg Foundation, 2009. Cited by section number (§).
 
 **Scholarly Works:**
 
-8\. Bovon, François. "Mary Magdalene in the *Acts of Philip*." In *Which Mary? The Marys of Early Christian Tradition*, edited by F. Stanley Jones, 75–89. SBL Symposium Series 19. Atlanta: Society of Biblical Literature, 2002.
-
-9\. Culpepper, R. Alan. *Anatomy of the Fourth Gospel: A Study in Literary Design*. Philadelphia: Fortress, 1983.
-
-10\. Feuerverger, Andrey. "Statistical Analysis of an Archeological Find." *Annals of Applied Statistics* 2, no. 1 (2008): 3–54. https://doi.org/10.1214/08-AOAS99.
-
-11\. Jacobovici, Simcha, and Charles Pellegrino. *The Jesus Family Tomb: The Discovery, the Investigation, and the Evidence That Could Change History*. San Francisco: HarperSanFrancisco, 2007.
-
-12\. Kilty, Kevin, and Mark Elliott. "Probability, Statistics, and the Talpiot Tomb." *Bible and Interpretation*, June 2007. https://bibleinterp.arizona.edu/articles/probability-statistics-and-talpiot-tomb.
-
-13\. Kilty, Kevin, and Mark Elliott. "The James Ossuary in Talpiot." *Bible and Interpretation*, May 2011. https://bibleinterp.arizona.edu/articles/kilell358029.
-
-14\. Kilty, Kevin, and Mark Elliott. "On Yoseh, Yosi, Joseph, and Judas son of Jesus in Talpiot." *Bible and Interpretation*, April 2012. https://bibleinterp.arizona.edu/articles/kil368024.
-
-15\. Shimron, Aryeh E., Moshe Shirav, Kevin T. Kilty, Ludwik Halicz, Rolf B. Pedersen, and Harald Furnes. "The Geochemistry of Intrusive Sediment Sampled from the 1st Century CE Inscribed Ossuaries of James and the Talpiot Tomb, Jerusalem." *Archaeological Discovery* 8, no. 1 (2020): 92–115. https://doi.org/10.4236/ad.2020.81006.
-
-16\. Tabor, James D. *The Jesus Dynasty: The Hidden History of Jesus, His Royal Family, and the Birth of Christianity*. New York: Simon & Schuster, 2006.
+12. Feuerverger, Andrey. "Statistical Analysis of an Archeological Find." *Annals of Applied Statistics* 2, no. 1 (2008): 3–54. https://doi.org/10.1214/08-AOAS99.
+13. Jacobovici, Simcha, and Charles Pellegrino. *The Jesus Family Tomb: The Discovery, the Investigation, and the Evidence That Could Change History*. San Francisco: HarperSanFrancisco, 2007.
+14. Kilty, Kevin, and Mark Elliott. "The James Ossuary in Talpiot." *Bible and Interpretation*, May 2011. https://bibleinterp.arizona.edu/articles/kilell358029.
+15. Kilty, Kevin, and Mark Elliott. "On Yoseh, Yosi, Joseph, and Judas son of Jesus in Talpiot." *Bible and Interpretation*, April 2012. https://bibleinterp.arizona.edu/articles/kil368024.
+16. Shimron, Aryeh E., Moshe Shirav, Kevin T. Kilty, Ludwik Halicz, Rolf B. Pedersen, and Harald Furnes. "The Geochemistry of Intrusive Sediment Sampled from the 1st Century CE Inscribed Ossuaries of James and the Talpiot Tomb, Jerusalem." *Archaeological Discovery* 8, no. 1 (2020): 92–115. https://doi.org/10.4236/ad.2020.81006.
+17. Sills, Andrew V. "The Apostles and Brothers of Jesus." In *The Tomb of Jesus and His Family? Exploring Ancient Jewish Tombs near Jerusalem's Walls*, edited by James H. Charlesworth, 434–446. Grand Rapids: Eerdmans, 2013.
+18. Tabor, James D. *The Jesus Dynasty: The Hidden History of Jesus, His Royal Family, and the Birth of Christianity*. New York: Simon & Schuster, 2006.
 
 **Internal Library Documents:**
 
-17\. [The Beloved Disciple and the Jamesian Tradition: Recovering the Witness Behind the Fourth Gospel](The%20Beloved%20Disciple%20and%20the%20Jamesian%20Tradition_%20Recovering%20the%20Witness%20Behind%20the%20Fourth%20Gospel.md). The case for James the Just as the Beloved Disciple, on which § 3 builds.
-
-18\. [Forensic and Geochemical Investigation of the James Ossuary and the Talpiot Tomb: An Integrated Analysis of Provenance, Epigraphy, and Statistical Probability](Forensic%20and%20Geochemical%20Investigation%20of%20the%20James%20Ossuary%20and%20the%20Talpiot%20Tomb_%20An%20Integrated%20Analysis%20of%20Provenance%2C%20Epigraphy%2C%20and%20Statistical.md). The library's full treatment of the Talpiot evidence summarized in § 2.
-
-19\. [The Tower and the Tomb: An Exhaustive Forensic, Philological, and Archaeological Reconstruction of the Historical Mariamene](The%20Tower%20and%20the%20Tomb_%20An%20Exhaustive%20Forensic%2C%20Philological%2C%20and%20Archaeological%20Reconstruction%20of%20the%20Historical%20Mariamene.md). The *Mariamene e Mara* inscription and its identification with Mary Magdalene.
-
-**Web Sources:**
-
-20\. Tabor, James D. "The Top Twenty Fictions Related to the Talpiot 'Jesus Family' Tomb." *TaborBlog*, February 17, 2018. https://jamestabor.com/the-top-twenty-fictions-related-to-the-talpiot-jesus-family-tomb/.
+19. [The Beloved Disciple and the Jamesian Tradition: Recovering the Witness Behind the Fourth Gospel](The%20Beloved%20Disciple%20and%20the%20Jamesian%20Tradition_%20Recovering%20the%20Witness%20Behind%20the%20Fourth%20Gospel.md). The full case for James the Just as the Beloved Disciple, on which § 3.4 builds.
+20. [Forensic and Geochemical Investigation of the James Ossuary and the Talpiot Tomb: An Integrated Analysis of Provenance, Epigraphy, and Statistical Probability](Forensic%20and%20Geochemical%20Investigation%20of%20the%20James%20Ossuary%20and%20the%20Talpiot%20Tomb_%20An%20Integrated%20Analysis%20of%20Provenance%2C%20Epigraphy%2C%20and%20Statistical.md). The library's full treatment of the Talpiot evidence summarized in § 2.
+21. [The Tower and the Tomb: An Exhaustive Forensic, Philological, and Archaeological Reconstruction of the Historical Mariamene](The%20Tower%20and%20the%20Tomb_%20An%20Exhaustive%20Forensic%2C%20Philological%2C%20and%20Archaeological%20Reconstruction%20of%20the%20Historical%20Mariamene.md). The place of Mary Magdalene in the tomb and in the texts.

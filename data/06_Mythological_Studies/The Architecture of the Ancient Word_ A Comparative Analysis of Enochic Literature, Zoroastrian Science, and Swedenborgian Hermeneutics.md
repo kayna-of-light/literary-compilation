@@ -5,16 +5,15 @@
 > 
 > This document reflects **earlier understanding** on:
 > - **#11** [Correspondence as Ontology (Not Invented, But Transmitted)](../02_Swedenborgian_Theology/The%20Epistemic%20Architecture%20of%20Post-Materialist%20Inquiry_%20A%20Methodological%20Thesis%20on%20Hypothesis-Testing%20with%20the%20Swedenborgian%20Framework.md) — This document frames correspondence as "transmitted" through Enoch→Noah→Magi lineage, which is **correct**. Correspondence is ontological law (the Magi did not invent it), but transmission still occurred. The 30,000-year Paleolithic consistency demonstrates fidelity in transmission chains, not independent discovery.
-> - **#18** [Bene Qedem as True Carriers](../04_Early_Christian_History/The%20Bifurcated%20Gnosis_%20The%20Bene%20Qedem,%20the%20Magian%20Institution,%20and%20the%20Isaac-Ishmael%20Dialectic%20in%20the%20Transmission%20of%20the%20Ancient%20Word.md) — Section II.2-II.3 treat Magi as primary custodians; current position distinguishes the *Bene Qedem* as primary carriers, with Magi as later gatekeepers/institutionalizers.
 > 
-> **Summary**: The correction concerns WHO carried the knowledge from deep antiquity (Bene Qedem, not Magi) vs WHO institutionalized it (Magi). Transmission is real; the question is lineage structure.
+> **Summary**: Correspondence is no one's invention, and its transmission is real.
 > ---
 
 ## **Executive Summary**
 
 The recovery of the Ethiopic Book of Enoch (*1 Enoch*) in 1773 and the subsequent discovery of Aramaic Enochic fragments at Qumran in 1947 precipitated a theological and historiographical crisis. These texts, clearly influential on the New Testament writers, present a cosmology that is neither strictly Mosaic nor Hellenistic, but deeply rooted in the scientific and mythological soil of the Ancient Near East. This report investigates the hypothesis that *1 Enoch* represents a spiritually guided restoration of a primordial "Ancient Word"—a corpus of wisdom preceding the Hebraic canon—rather than a mere literal rediscovery or syncretic invention.
 
-Utilizing the theological framework of Emanuel Swedenborg (1688–1772), we validate the proposition that "Enoch" signifies a collective scribal community tasked with collecting the perceptive wisdom of the "Most Ancient Church," while "Noah" represents the doctrinal vessel constructed to preserve this wisdom through a catastrophic spiritual inundation. We examine the historical transmission of this wisdom through the Zoroastrian Magi and the Aramaic-speaking scribes of the Achaemenid Empire, arguing that the so-called "scientific" texts of the East (such as the *Dāmdād Nask*) constitute the perverted remnants of this Ancient Word.
+Utilizing the theological framework of Emanuel Swedenborg (1688–1772), we validate the proposition that "Enoch" signifies a collective scribal community tasked with collecting the perceptive wisdom of the "Most Ancient Church," while "Noah" represents the doctrinal vessel constructed to preserve this wisdom through a catastrophic spiritual inundation. We examine the historical transmission of this wisdom through the Zoroastrian Magi and the Aramaic-speaking scribes of the Achaemenid Empire, arguing that the so-called "scientific" texts of the East (such as the *Dāmdād Nask*) are a remnant of this knowledge, set in order by a priesthood.
 
 Furthermore, we evaluate the claim that the scribes of *1 Enoch* engaged in a process of "mythic bricolage" guided by spiritual influx. By cross-referencing modern Near-Death Experience (NDE) research—which authenticates the "Divine Human" archetype—with the scribal "correction" of Mesopotamian astronomy, we demonstrate that the Enochic literature functions as a "re-consecrated" vessel. It strips ancient science of its polytheistic determinism to reveal the "Science of Correspondences," the immutable law binding natural effects to spiritual causes.
 
@@ -28,7 +27,7 @@ Swedenborg’s exegesis in *Arcana Coelestia* posits that the earliest phase of 
 
 #### **1.1.1 The Mechanism of Internal Respiration**
 
-The cognitive architecture of this "Golden Age" humanity was fundamentally distinct from modern consciousness. They possessed "internal respiration," a state where their breathing was inextricably linked to the rhythm of their thought and the influx of the Spirit.2 This allowed for a direct, unmediated communication with the spiritual world. They did not require an external, written law because the laws of the universe were inscribed upon their "internal man."
+The state of this "Golden Age" humanity was, on Swedenborg’s account, fundamentally distinct from the ordinary state of people today. They possessed "internal respiration," a state where their breathing was inextricably linked to the rhythm of their thought and the influx of the Spirit.2 This allowed for a direct, unmediated communication with the spiritual world. They did not require an external, written law because the laws of the universe were inscribed upon their "internal man."
 
 When a member of this community observed a natural object—a mountain, a lamb, or the sun—they did not merely categorize it empirically. They instantly perceived its spiritual correspondence. A mountain was not just geology; it was the "elevation of the heart to the Lord" (Celestial Love). The sun was not just a ball of plasma; it was the Divine Love itself in an external form.3 This "representative language" meant that the entire cosmos served as a living Bible. The epistemological structure was "top-down": the spiritual cause was perceived first, and the natural object was understood merely as its effect.
 
@@ -65,13 +64,13 @@ If Enoch is the *collector*, Noah is the *container*. The "Flood" represents the
 
 Thus, the hypothesis that *1 Enoch* represents a restoration of the "Ancient Word" relies on the validation of this specific dynamic: a text that functions as a "life-raft" of celestial wisdom, codified into symbols (correspondences) to survive an age of spiritual darkness.
 
-## **II. The Zoroastrian Lineage: The Perversion of the Scientific Nasks**
+## **II. The Zoroastrian Lineage: The Scientific Nasks**
 
-The "Ancient Word" did not vanish without a trace. Swedenborg locates its remnants in "Great Tartary" (Central Asia/Iran).8 This geographical marker points directly to the Indo-Iranian sphere and the rise of Zoroastrianism. We posit that Zoroastrianism represents the historical institutionalization of the Noachic/Ancient Church, and that its history reveals the "perversion" of the Enochic wisdom.
+The "Ancient Word" did not vanish without a trace. Swedenborg reports that it is still preserved in "Great Tartary" (Central Asia).8 The Avesta comes from eastern Iran, which borders on that region. We read Zoroastrianism as one of the lines in which the knowledge of the Noachic/Ancient Church was kept and set in order. The oldest Iranian hymns already have it (*The Bifurcated Gnosis* §4.1). That they had it from the Ancient Church is an inference.
 
 ### **2.1 The Geography of Wisdom: Great Tartary and the Avesta**
 
-Swedenborg’s assertion that the Ancient Word is preserved among the "Tartars" and "Mogols" 8 aligns with the provenance of the Avesta. The *Vendidad* locates the origin of the faith in *Airyana Vaejah*, a region identified with the steppes of Central Asia.11
+Swedenborg’s report that the Ancient Word is preserved among the "Tartars" and "Mogols" 8 points to a region close to the home of the Avesta. He does not connect the two himself. The *Vendidad* locates the origin of the faith in *Airyana Vaejah*, a region identified with the steppes of Central Asia.11
 
 The Zoroastrian canon, specifically the lost Sasanian Avesta, was divided into three categories: *Gathic* (liturgical), *Dat* (legal), and *Hadha-manthric* (scientific/scholarly).12 This third category, particularly the **Dāmdād Nask**, serves as the primary artifact of the "Enochic" science.
 
@@ -79,18 +78,16 @@ The Zoroastrian canon, specifically the lost Sasanian Avesta, was divided into t
 > **[REFRAMING #11]**: This section's treatment of the *Dāmdād Nask* as repository of correspondential science is **correct**—it represents **codification**, not **invention**. Correspondence is ontological law, but transmission still occurred. In the Adamic/Golden Age, it was intuitively perceived; as ruling love shifted and language drifted, explicit codification became necessary. The 30,000-year consistency (Göbekli Tepe, Paleolithic symbols) shows fidelity of transmission chains extending back to when intuitive perception was operative.
 The *Dāmdād Nask* ("The Nask of the Creation of Creatures") was lost to the West, likely destroyed during Alexander the Great’s conquest of Persepolis (c. 330 BCE).11 However, summaries preserved in the *Bundahishn* and *Denkard* reveal its content, which mirrors the "Science of Correspondences" described by Swedenborg:
 
-* **Taxonomy of Alignment:** The *Dāmdād Nask* classified the natural world not by biological morphology (species/genus) but by spiritual alignment. Creatures were divided into *Gospand* (beneficent/Ahuric) and *Khrafstra* (noxious/Ahrimanic).9 This mirrors the Levitical distinction between "Clean" and "Unclean" animals, which Swedenborg identifies as a derivation from the Ancient Word.7  
+* **Taxonomy of Alignment:** The *Dāmdād Nask* classified the natural world not by biological morphology (species/genus) but by spiritual alignment. Creatures were divided into *Gospand* (beneficent/Ahuric) and *Khrafstra* (noxious/Ahrimanic).9 Leviticus classifies the animals too, as clean and unclean. The judgments differ, for the pig is among the cleansing creatures in the *Bundahišn* (GBd 24.52), but both read an animal by what it does.  
 * **The Ox-Hide Archives:** Tradition holds that these scientific texts were written in gold ink on 12,000 ox-hides.12 This materiality attests to the high value placed on "natural science" as a sacred discipline.  
 * **Microcosm-Macrocosm:** The texts detailed the correspondence between the human body and the cosmos (e.g., bones \= mountains, veins \= rivers).12 This is structurally identical to Swedenborg’s doctrine of the *Maximus Homo* (Grand Man), where the universe is structured in the human form.7
 
-### **2.3 The Perversion: From Wisdom to Magic**
+### **2.3 The Turn: From Wisdom to Magic**
 
 The transition from the "Ancient Church" to idolatry is described by Swedenborg as the perversion of correspondences. As the internal perception faded, men began to worship the *representatives* rather than the *represented*.9
 
-> **[CORRECTION #18]**: This section frames the Magi as originally possessing "the science of reading the heavens" from the Ancient Church. Current synthesis distinguishes the *Bene Qedem* ("Children of the East"—Ishmaelites, Midianites, Edomites, Ketureans) as the primary carriers of living correspondential "nature wisdom," with the Magian priesthood functioning as a later institutional layer that appropriated and codified (and ultimately perverted) that prior lineage. The "Magian Appropriation" is the institutional capture of the Bene Qedem's wisdom.
-
-* **The Magian Shift:** The Magi, originally the "Wise Men" (*Maga*) of the Ancient Church, possessed the science of reading the heavens. However, as self-love (*selfhood*) grew, they utilized this knowledge for power. "Magic" (*mageia*) became the manipulation of spiritual laws for earthly gain.13  
-* **Astrological Determinism:** The Babylonian/Persian compendiums like *Enuma Anu Enlil* (EAE) codified this perversion. In EAE, the stars were not merely signs; they were causal agents of fate. The movement of a planet *caused* the death of a king. This stripped the Divine of its agency, transferring power to the external mechanism of the cosmos.12
+* **From reading to using:** "In course of time this science perished, because when the good of life ceased it was turned into magic" (*Arcana Coelestia* §10252:6). Where self-love grows, a knowledge of correspondences is used for power, and magic is the manipulation of spiritual laws for earthly gain. The Greek word for it, *mageia*, was made from the name of the Persian priests, though Aristotle and Dinon said that they knew nothing of it (Diogenes Laertius 1.8).  
+* **Astrological Determinism:** The Babylonian omen series *Enuma Anu Enlil* (EAE) shows a science of signs on its way to becoming a science of fate. In EAE, the stars were not merely signs; they were causal agents of fate. The movement of a planet *caused* the death of a king. This stripped the Divine of its agency, transferring power to the external mechanism of the cosmos.12
 
 **Table 2: The Trajectory of Correspondence Knowledge**
 
@@ -98,18 +95,18 @@ The transition from the "Ancient Church" to idolatry is described by Swedenborg 
 | :---- | :---- | :---- | :---- |
 | **Most Ancient (Adam)** | Perception | The Symbol *is* the Spiritual Reality. | Wisdom (Eden). |
 | **Ancient (Noah/Enoch)** | Doctrine | The Symbol *teaches* the Spiritual Reality. | Sacred Science (*Damdat Nask*). |
-| **Magian (Perverted)** | Magic | The Symbol *controls* the Reality. | Idolatry/Sorcery (*Enuma Anu Enlil*). |
+| **Turned to power** | Magic | The Symbol *controls* the Reality. | Idolatry/Sorcery (*Enuma Anu Enlil*). |
 
 ### **2.4 The Prophetic Restoration: Zarathushtra and Daniel**
 
-The lineage was not wholly lost. The document 13 and 13 identify two key moments of "correction" within the Magian line itself:
+The lineage was not wholly lost. Two moments of "correction" stand out, one in Iran and one in the Jewish story of the Babylonian court:
 
-1. **Zarathushtra (Zoroaster):** He reformed the "Magic" by restoring monotheism (*Ahura Mazda*) and clarifying the ethical dualism (*Asha* vs. *Druj*). He stripped the nature-gods (*Daevas*) of their divinity, reclassifying them as demons, thus restoring the distinction between the Holy and the Profane.13  
-2. **Daniel:** As a Jewish exile, Daniel was appointed **Rab-signin** ("Chief of the Prefects," Dan. 2:48) and **Rab-chartumayya** ("Chief of the Magicians," Dan. 4:9). While often conflated with the specific title **Rab-mag** (held by Nergal-sharezer in Jer. 39:3), Daniel's functional authority over the Babylonian wise men was absolute. Crucially, this status was not granted based on technical ritual proficiency, but on his superior **pneumatic capacity** (*ruach yattira* or "excellent spirit") found within him (Dan. 5:12). This pneumatic endowment allowed him to resolve "knots" and interpret Divine signs where the standard Magian techniques failed, effectively reintroducing the "true" Science of Correspondences—interpretation via Divine communion rather than technical divination.
+1. **Zarathushtra (Zoroaster):** The voice that speaks in the Gathas under this name called the religion of Iran back to one Lord (*Ahura Mazda*) and clarified the ethical dualism (*Asha* vs. *Druj*). He stripped the nature-gods (*Daevas*) of their divinity, reclassifying them as demons, thus restoring the distinction between the Holy and the Profane.13  
+2. **Daniel:** As a Jewish exile, Daniel was appointed **Rab-signin** ("Chief of the Prefects," Dan. 2:48) and **Rab-chartumayya** ("Chief of the Magicians," Dan. 4:9). While often conflated with the specific title **Rab-mag** (held by Nergal-sharezer in Jer. 39:3), Daniel's functional authority over the Babylonian wise men was absolute. Crucially, this status was not granted based on technical ritual proficiency, but on his superior **pneumatic capacity** (*ruach yattira* or "excellent spirit") found within him (Dan. 5:12). This pneumatic endowment allowed him to resolve "knots" and interpret Divine signs where the techniques of the court diviners failed, effectively reintroducing the "true" Science of Correspondences—interpretation via Divine communion rather than technical divination.
 
 ## **III. The Aramaic Nexus: The Mechanism of Synthesis**
 
-The transmission of this "Ancient Word" (perverted by the Magi, restored by Daniel) to the scribes of *1 Enoch* was facilitated by a specific technological and linguistic infrastructure: the **Imperial Aramaic** administration of the Achaemenid Empire.
+The transmission of this knowledge to the scribes of *1 Enoch* was facilitated by a specific technological and linguistic infrastructure: the **Imperial Aramaic** administration of the Achaemenid Empire.
 
 ### **3.1 Imperial Aramaic as the "Imperial Lattice"**
 
@@ -129,7 +126,7 @@ However, the Jewish scribes did not merely copy; they "corrected."
 
 ## **IV. 1 Enoch as the Restored Vessel: Mythic Bricolage and Correction**
 
-The composition of *1 Enoch* represents a deliberate, spiritually guided program of **"Mythic Bricolage"**.12 The scribes dismantled the "perverted" science of the Magi and reconstructed it within a monotheistic framework, effectively restoring the "Ancient Word" to its original function.
+The composition of *1 Enoch* represents a deliberate, spiritually guided program of **"Mythic Bricolage"**.12 The scribes took apart the astral science of the East and reconstructed it within a monotheistic framework, effectively restoring the "Ancient Word" to its original function.
 
 ### **4.1 The Astronomical Correction: From Fate to Service**
 
@@ -137,7 +134,7 @@ The *Astronomical Book* (1 En 72–82) is often dismissed as "pseudoscientific" 
 
 * **Solar (364) vs. Lunar (354):** The text champions a solar calendar where the year is perfectly divisible by 7 (364 \= 52 x 7). In correspondences, the **Sun** signifies **Divine Love** (Celestial) and the **Number 7** signifies the **Holy State/Sabbath**.3  
 * **The "Lagging" Moon:** The text critiques the lunar calendar for "falling behind" the sun by 10 days. Spiritually, the **Moon** corresponds to **Faith/Truth** (Spiritual). The polemic asserts that a church ruled only by Faith (Lunar/Jewish) "lags behind" the perfect order of a church ruled by Love (Solar/Enochian).3  
-* **The "Correction" of Agency:** Unlike the *Enuma Anu Enlil*, where stars control fate, *1 Enoch* presents the stars as "obedient servants." They follow the "command of the Lord." The scribes stripped the astrological determinism (Magian perversion) and restored the "Science of Correspondences" (the order of nature reflects the Will of God).12
+* **The "Correction" of Agency:** Unlike the *Enuma Anu Enlil*, where stars control fate, *1 Enoch* presents the stars as "obedient servants." They follow the "command of the Lord." The scribes stripped the astrological determinism of the omen series and restored the "Science of Correspondences" (the order of nature reflects the Will of God).12
 
 ### **4.2 The "Son of Man" Controversy: Resolving the Identity**
 
@@ -189,8 +186,8 @@ This was not a "hostile takeover" of the intellectual landscape born of the *sel
 The investigation confirms the hypothesis: **1 Enoch represents a spiritually guided restoration of the Ancient Word.**
 
 1. **Enoch is the Method, Noah is the Vessel:** The Swedenborgian definitions hold. *1 Enoch* functions as the "doctrinal collection" (Enoch) designed to preserve the "Celestial" perception (Solar Calendar/White Bull) within a "Spiritual" era (Lunar/Sheep).  
-2. **Zoroastrianism is the Broken Line:** The *Dāmdād Nask* and the Magian tradition represent the "perverted" preservation of this same Word. They kept the "science" (correspondences) but lost the "soul" (monotheism), devolving into magic and astrological determinism.  
-3. **The Correction was Real:** The Aramaic fragments prove that Jewish scribes accessed this perverted science and rigorously "corrected" it. They stripped the stars of their divinity and restored them as servants of the One God.  
+2. **Iran is a Second Line:** The Gathas and the *Dāmdād Nask* keep the same kind of knowledge, first in hymns and then as an ordered system. The danger that it turns into magic and determinism goes with the knowledge wherever it is held.  
+3. **The Correction was Real:** The Aramaic fragments prove that Jewish scribes had access to the astral science of the East and rigorously "corrected" it. They stripped the stars of their divinity and restored them as servants of the One God.  
 4. **Influx was the Guide:** The consistency of the "correction"—always moving towards the "Divine Human" and the "Science of Correspondences"—indicates a consistent source of Spiritual Influx. The scribes were not merely copying; they were listening.
 
 This synthesis was **"Deep"** because it permanently embedded the "Science of Correspondences" (Angelology, Eschatology, Cosmology) into the DNA of Judaism and Christianity. It was **"Difficult"** because it required a centuries-long struggle to deconstruct the seductive dualism of the Empire and reconstruct it within the fragile framework of the Covenant.12
@@ -216,3 +213,7 @@ This synthesis was **"Deep"** because it permanently embedded the "Science of Co
 16. Iranian Details in the Book of Heavenly Luminaries (1 Enoch 72–82), accessed on January 9, 2026, [https://www.journals.uchicago.edu/doi/10.1086/671461](https://www.journals.uchicago.edu/doi/10.1086/671461)  
 17. The Story of the Watchers as a Counter Narrative: Enochic Responses to the Authority of Mesopotamian Sages \- MDPI, accessed on January 9, 2026, [https://www.mdpi.com/2077-1444/15/9/1024](https://www.mdpi.com/2077-1444/15/9/1024)  
 18. A Coherent Framework for Spiritual History: Weaving the Divine Bricolage, [A Coherent Framework for Spiritual History_ Weaving the Divine Bricolage](../00_Framework/A%20Coherent%20Framework%20for%20Spiritual%20History_%20Weaving%20the%20Divine%20Bricolage.md)
+19. [The Bifurcated Gnosis: The Bene Qedem, the Magian Institution, and the Isaac-Ishmael Dialectic in the Transmission of the Ancient Word](../04_Early_Christian_History/The%20Bifurcated%20Gnosis_%20The%20Bene%20Qedem,%20the%20Magian%20Institution,%20and%20the%20Isaac-Ishmael%20Dialectic%20in%20the%20Transmission%20of%20the%20Ancient%20Word.md). The Iranian tradition and the *Bene Qedem*, and the classification of animals in the two.
+20. Anklesaria, Behramgore Tehmuras, trans. *Zand-Ākāsīh: Iranian or Greater Bundahišn*. Bombay: Rahnumae Mazdayasnan Sabha, 1956. Cited as GBd.
+21. Diogenes Laertius. *Lives of the Eminent Philosophers*. Translated by R. D. Hicks. Loeb Classical Library. London: Heinemann, 1925. https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_I. Cited for 1.8.
+22. Swedenborg, Emanuel. *Arcana Coelestia*. Translated by John Clowes, revised and edited by John Faulkner Potts. Standard Edition. 12 vols. West Chester, PA: Swedenborg Foundation, 2009. Cited for §10252.

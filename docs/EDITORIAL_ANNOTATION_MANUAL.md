@@ -55,11 +55,11 @@ Add immediately after the document title (before any content):
 > **📋 Editorial Notes** | Last reviewed: 2026-01-26
 > 
 > This document reflects **earlier understanding** on the following strains:
-> - **#18** Bene Qedem as True Carriers — **CRITICAL**: Attributes correspondence to Magi rather than Bene Qedem
+> - **#18** The Bene Qedem and the Magi — **CRITICAL**: Presents the Magi as the source of the science of correspondences
 > - **#6** Magi and Daniel Historicity — Treats Daniel's role uncritically
 > 
-> **Summary**: This document correctly describes Magian *institutionalization* of correspondence but incorrectly implies Magi *originated* the wisdom. The true carriers were the Bene Qedem (nomadic “Children of the East”).
-> **Established correction (library)**: The Bifurcated Gnosis_ The Bene Qedem, the Magian Institution, and the Isaac-Ishmael Dialectic in the Transmission of the Ancient Word
+> **Summary**: This document correctly describes the Magi as a priesthood that organized a tradition of correspondence but incorrectly implies that they *originated* it.
+> **Established correction (library)**: The Magian Cosmos_ A Comprehensive Analysis of the Principle of Correspondences in Ancient Iranian Religion and Its Esoteric Legacy
 > ---
 
 ## **First Section of Original Document...**
@@ -83,7 +83,7 @@ For specific passages that require correction, add annotation immediately after 
 ```markdown
 The Magi developed the Science of Correspondences based on their astronomical observations...
 
-> **[CORRECTION #18]**: The Magi did NOT develop correspondence—they **appropriated and institutionalized** it from the Bene Qedem (nomadic “Children of the East”).
+> **[CORRECTION #18]**: The Magi did not develop correspondence. The Iranian tradition they served has it already in the Gathas, and Swedenborg finds its last remains among the Bene Qedem (“Children of the East”).
 ```
 
 ### Inline Annotation Format
@@ -161,10 +161,10 @@ In `EVOLVING_CONCEPTUAL_STRAINS.md`, update the document checklist:
 > **📋 Editorial Notes** | Last reviewed: 2026-01-26
 > 
 > This document reflects **earlier understanding** on:
-> - **#18** Bene Qedem as True Carriers — **CRITICAL**: Attributes correspondence to Magi rather than Bene Qedem
+> - **#18** The Bene Qedem and the Magi — **CRITICAL**: Presents the Magi as the source of the science of correspondences
 > 
-> **Summary**: This document correctly describes Magian political power and their institutionalization of correspondence wisdom, but **incorrectly implies the Magi originated the Science of Correspondences**. Forensic analysis shows the **Bene Qedem** (nomadic "Children of the East"—Ishmaelites, Midianites) were the true carriers. The Magi appropriated and institutionalized this pre-existing wisdom for imperial power. See "The Bifurcated Gnosis" for the corrected transmission chain.
-> **Established correction (library)**: The Bifurcated Gnosis_ The Bene Qedem, the Magian Institution, and the Isaac-Ishmael Dialectic in the Transmission of the Ancient Word
+> **Summary**: This document correctly describes Magian political power and their institutionalization of correspondence wisdom, but **incorrectly implies the Magi originated the Science of Correspondences**. The knowledge is older than they are. See "The Magian Cosmos" §§1 and 5.2.
+> **Established correction (library)**: The Magian Cosmos_ A Comprehensive Analysis of the Principle of Correspondences in Ancient Iranian Religion and Its Esoteric Legacy
 > ---
 ```
 
@@ -174,10 +174,8 @@ In `EVOLVING_CONCEPTUAL_STRAINS.md`, update the document checklist:
 
 The historical intersection of the Jewish exile in Babylon with the rise of Medo-Persian power created a unique and profoundly significant channel for the cross-pollination of religious ideas.
 
-> **[CORRECTION #18]**: While Daniel's role as conduit is valid, the "cross-pollination" 
-> framing implies the Magi contributed correspondence wisdom. In fact, Daniel transmitted 
-> Jewish prophecy TO a priesthood that had already appropriated correspondence from the 
-> Bene Qedem. The influence was primarily one-directional.
+> **[CRITICAL ANALYSIS #6]**: The contact between Judeans and Magi is documented, but no source
+> shows that Daniel taught the Magi or founded a school among them.
 ```
 
 ### Example 2: Reframing (Strain #5)
@@ -239,7 +237,7 @@ From other locations, adjust path accordingly:
 ### Anchor Format
 
 Anchors are auto-generated from headings:
-- `### 18. Bene Qedem as True Carriers (Not Magi)` → `#18-bene-qedem-as-true-carriers-not-magi`
+- `### 18. How the Knowledge Was Carried (Bene Qedem, Magi and Others)` → `#18-how-the-knowledge-was-carried-bene-qedem-magi-and-others`
 - `### 5. The Most Ancient Church` → `#5-the-most-ancient-church`
 
 ---

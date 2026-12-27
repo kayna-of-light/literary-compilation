@@ -14,7 +14,7 @@
 
 **Background**: The Hebrew Bible references lost books—the *Wars of Jehovah*, the *Book of Jashar*, the *Prophecies of Enoch*—as authoritative sources predating the Mosaic canon. Emanuel Swedenborg claimed these belonged to an "Ancient Word" written entirely in correspondences and preserved in "Great Tartary." The question has always been: if such a system existed before writing, how was it encoded and transmitted? Modern archaeology now provides evidence of pre-literate symbolic systems spanning 30,000 years, monumental "Stone Libraries" at Göbekli Tepe (9600 BCE), and nomadic carriers preserving taxonomic wisdom across the Fertile Crescent.
 
-**Thesis**: This paper argues that the Science of Correspondences was externalized in progressive phases—from cave paintings (40,000+ BCE) to stone monuments (9600 BCE) to nomadic oral tradition (Bronze Age)—and that the Abrahamic narrative encodes a **theological historiography** of epistemic bifurcation: Ishmael carrying the Eastern stream (nature-correspondence, eventually appropriated by the Magi) and Isaac carrying the Western stream (covenantal revelation, becoming Torah/Prophecy). The Matthew 2 Magi narrative represents the **re-integration** of these bifurcated streams at Bethlehem, where star-reading (General Revelation) submits to Scripture (Special Revelation) in the presence of the Divine Human.
+**Thesis**: This paper argues that the Science of Correspondences was externalized in progressive phases—from cave paintings (40,000+ BCE) to stone monuments (9600 BCE) to nomadic oral tradition (Bronze Age)—and that the Abrahamic narrative encodes a **theological historiography** of epistemic bifurcation: Ishmael carrying the Eastern stream (nature-correspondence, the wisdom of the sons of the East) and Isaac carrying the Western stream (covenantal revelation, becoming Torah/Prophecy). The Matthew 2 Magi narrative represents the **re-integration** of these bifurcated streams at Bethlehem, where star-reading (General Revelation) submits to Scripture (Special Revelation) in the presence of the Divine Human.
 
 **Method**: Archaeological analysis of Paleolithic symbolic systems (von Petzinger), iconographic decoding of Göbekli Tepe Pillar 43 through Swedenborgian correspondences, triangulation of Egyptian inscriptional evidence (Shasu of Yahweh), zooarchaeological data (pig taboo), and textual analysis of wisdom literature (Job, Proverbs) and Gospel narrative (Matthew 2).
 
@@ -73,16 +73,14 @@
   - Ishmael (*pere adam* = "Wild Ass"): Rational Truth / Nature Science
   - Isaac: Reason Formed from Above / Covenantal Revelation
 - The "casting out" as theological historiography
-- Geographic destinies: East (Arabia/Persia) vs. West (Canaan/Judea)
+- Geographic destinies: East (Arabia and the Syrian steppe) vs. West (Canaan/Judea)
 - The same Ancient Word, two containers, two orientations
 
-### VII. The Eastern Stream: Ishmael → Magi
+### VII. The Eastern Stream: Ishmael and the Sons of the East
 - The Ishmaelite/Bene Qedem continuum
-- Appropriation by the Magian priesthood (c. 550 BCE)
-- The institutionalization: *Damdat Nask* and imperial science
-- The perversion: from elevation to manipulation
-- The degradation into *mageia* (magic)
-- What was preserved, what was lost
+- Iran: a line of its own (the Gathas, the office of the Magi)
+- The turn to magic: from elevation to manipulation
+- What the Eastern stream kept, what it lacked
 
 ### VIII. The Western Stream: Shasu → Israel
 - The Shasu complex: Egyptian evidence
@@ -157,7 +155,7 @@ This paper argues that such a chain is demonstrable—not merely as speculative 
 
 4. **Phase Four** (Abrahamic bifurcation): Abraham's two sons represent an epistemological divergence—Ishmael carrying the Eastern stream (rational/natural correspondence) and Isaac carrying the Western stream (covenantal/revelational faith).
 
-5. **Phase Five** (Iron Age to Second Temple): The streams develop separately—the Ishmaelite/Bene Qedem line eventually appropriated by the Magi; the Isaac/Shasu/Israel line codified into Torah and Prophecy.
+5. **Phase Five** (Iron Age to Second Temple): The streams develop separately—the Ishmaelite/Bene Qedem line in the wisdom of the East; the Isaac/Shasu/Israel line codified into Torah and Prophecy. Iran has a line of its own beside them.
 
 6. **Phase Six** (Bethlehem): The Matthew 2 Magi narrative represents the re-integration—the Eastern method (star-reading) submits to the Western content (Scripture) in the presence of the Divine Human.
 
@@ -469,11 +467,12 @@ These were not separate ethnic groups but overlapping social categories—pastor
 
 ### The *Listenwissenschaft*: Taxonomic Nature-Wisdom
 
-The wisdom of the Bene Qedem was not abstract philosophy. It was **taxonomic science**—the classification of the natural world to discern divine signatures. 1 Kings 4:33 describes Solomon's wisdom as the ability to "speak of" beasts, fowl, creeping things, and fishes—a fourfold classification mirroring:
+The wisdom of the Bene Qedem was not abstract philosophy. It was **taxonomic science**—the classification of the natural world to discern divine signatures. 1 Kings 4:33 describes Solomon's wisdom as the ability to "speak of" beasts, fowl, creeping things, and fishes—a fourfold classification that also orders:
 
-1. The taxonomic structures of **Leviticus 11** (clean/unclean animals)
-2. The **Damdat Nask** of the Avestan tradition (beneficent/noxious creatures)
-3. The classification principles of Mesopotamian *Listenwissenschaft*
+1. The taxonomy of **Leviticus 11** (clean/unclean animals)
+2. The lists of creatures compiled at **Ebla** in northern Syria (c. 2400 BCE)
+
+The Avestan tradition of Iran classifies the creatures too, as beneficent and noxious. It asks another question and reaches judgments of its own, and it shares with the East the attention to what a creature does (*The Bifurcated Gnosis* §4.1).
 
 This was correspondence in practice: observing animals to discern their spiritual alignments. The ant teaches industry (Proverbs 6:6); the rock badger teaches security (Proverbs 30:26); the pig, through its deceptive physiology (cloven hoof but no cud), reveals hypocrisy.
 
@@ -580,7 +579,7 @@ The bifurcation maps onto geography:
 - Geographic destiny: Paran, Arabia, the eastern deserts
 - Biblical associations: Ishmaelites, Midianites, "Children of the East"
 - Epistemological orientation: Reading God through nature
-- Eventually appropriated by: The Magi of Persia
+- Its voices: Job and Balaam
 
 **Western Stream** (Isaac/Israel):
 - Geographic destiny: Canaan, Egypt, eventual return
@@ -599,7 +598,7 @@ Both streams carried the **same fundamental knowledge**—the Science of Corresp
 | **Knowledge type** | General Revelation | Special Revelation |
 | **Preserved in** | Star-lore, nature-taxonomy | Scripture, prophecy |
 | **Exemplar** | Job (nature-wisdom without Torah) | Moses (Torah received at Sinai) |
-| **Danger** | Manipulation (*mageia*) | Legalism (letter without spirit) |
+| **Danger** | Manipulation (magic) | Legalism (letter without spirit) |
 
 The Eastern stream excelled at **reading** the divine in nature—understanding correspondences through observation of beasts, birds, creeping things, and fish. The Western stream excelled at **receiving** the divine in covenant—understanding correspondences through prophetic instruction.
 
@@ -609,71 +608,60 @@ The genealogical facts are textually clear: Ishmael fathered eastern peoples, Is
 
 ---
 
-## VII. The Eastern Stream: Ishmael → Magi
+## VII. The Eastern Stream: Ishmael and the Sons of the East
 
 ### The Ishmaelite/Bene Qedem Continuum
 
-Ishmael's descendants merged into the broader Bene Qedem population of the Syro-Arabian desert. Genesis identifies several peoples descended from Ishmael (Genesis 25:12-18), while also noting Abraham's other "children of the East" through Keturah (Genesis 25:1-6)—all "sent away eastward, to the east country."
+Ishmael's descendants merged into the broader Bene Qedem population of the Syro-Arabian desert. Genesis identifies several peoples descended from Ishmael (Genesis 25:12-18), while also noting Abraham's other sons through Keturah (Genesis 25:1-6), whom he sent "eastward to the east country." The army "of the people of the East" that Gideon defeats (Judges 8:10) are called Ishmaelites (8:24).
 
 These groups—Ishmaelites, Midianites, Ketureans, and the broader Bene Qedem network—formed a cultural continuum:
 
 - **Nomadic pastoralism** across the desert margins
 - **Trade networks** connecting Arabia to Mesopotamia
-- **Nature-wisdom** preserved through oral tradition
-- **Star-lore** for navigation and calendrical reckoning
+- **Nature-wisdom** in speech and story, as in Job and in the book of Balaam
 
-The Joseph narrative shows Ishmaelite traders on the route between Gilead and Egypt (Genesis 37:25-28), demonstrating their role as **carriers**—not merely of goods but of knowledge across the ancient world.
+The Joseph narrative shows Ishmaelite traders on the route between Gilead and Egypt (Genesis 37:25-28). Swedenborg takes "Kedar and the sons of the east" together for the church among the Gentiles, those who do not have the Word and of whom many "from rational light know that there is one God" (*Arcana Coelestia* §§3263, 3268).
 
-### Appropriation by the Magian Priesthood (c. 550 BCE)
+### Iran: A Line of Its Own
 
-The Magi (*Magu*) were originally a Median tribe who became hereditary priests of the Achaemenid Persian Empire. When the Persians conquered Babylon (539 BCE) and established their vast empire, the Magi appropriated the wisdom traditions of their subject peoples—including the correspondential knowledge carried by the Bene Qedem.
+The Magi of Persia are not a later stage of this stream. Their tradition has its own source. The Gathas, hymns from eastern Iran that are usually dated around 1000 BCE, already join good purpose to cattle, truth to fire, devotion to earth, and wholeness and immortality to water and plants (*The Bifurcated Gnosis* §4.1). The first Magus on record belongs to 522 BCE. No record tells of a transfer from the Bene Qedem to the Magi, and no early text makes the Magi descend from Ishmael.
 
-This appropriation transformed the tradition:
+| | The East (Bene Qedem) | Iran |
+|---|---|---|
+| **Known from** | 1 Kings 4:30; Job; Balaam | The Gathas, the Avesta, the Pahlavi books |
+| **Form** | Speech and story out of creation | Hymn, rite, and an ordered system of the creation |
+| **Kept by** | Pastoral peoples and their sages | Poets, then the priesthood of the Magi |
 
-| Original (Bene Qedem) | Appropriated (Magi) |
-|-----------------------|---------------------|
-| Fluid, nomadic transmission | Institutionalized priestly caste |
-| Humility before creation | Imperial science serving power |
-| Nature observation → wisdom | Taxonomy → classification → control |
-| Elevation (seeing sun → thinking Divine Love) | Manipulation (invoking celestial powers) |
+*Magus* is the title of a priestly office. Through it the hymns and the system were kept for many centuries, by some who studied the meaning and by many who had learned to recite (*The Bifurcated Gnosis* §4.2). The *Dāmdād Nask* (a lost book of the Avesta) set out the creation of the creatures, and in the books that draw on it they are divided into beneficent and noxious.
 
-The Magi did not invent the Science of Correspondences; they **inherited and rigidified** it. The *Damdat Nask* (lost encyclopedic text of the Avesta) systematically classified animals, plants, and celestial phenomena according to their spiritual alignments—beneficent (*asha*) or noxious (*druj*). This was *Listenwissenschaft* encoded for imperial administration.
+What the two lines have in common is the way of seeing: a creature is read by what it does. That they go back to one older knowledge is what Swedenborg's account of an Ancient Church in many kingdoms of Asia would lead one to expect (*True Christian Religion* §202). It is an inference, and no record traces it.
 
-### The Degradation into *Mageia*
+### The Turn to Magic
 
-The Greek word *mageia* (μαγεία)—from which we derive "magic"—is simply the Hellenized form of "the practice of the Magi." The term originally carried no negative connotation; it meant the wisdom-practices of the Persian priesthood.
+A knowledge of correspondences can be used in two ways:
 
-But what the Greeks observed was already a **degraded form**:
-
-| Pure Form (Elevation) | Degraded Form (Manipulation) |
+| Elevation | Manipulation |
 |-----------------------|------------------------------|
 | See the sun → contemplate Divine Love | Invoke the sun → command outcomes |
 | Read correspondence → understand providence | Use correspondence → manipulate forces |
 | Humility before the sacred | Power over the sacred |
 
-This is the Swedenborgian analysis of "profanation"—taking what is sacred and using it for selfish ends. The Magi retained the **form** of correspondential knowledge but perverted its **use**. They could still read the stars, classify animals, and trace celestial patterns—but the purpose shifted from **reception** to **manipulation**.
+Swedenborg describes the second as the fate of the science among the nations: "when the good of life ceased it was turned into magic" (*Arcana Coelestia* §10252:6). In his terms it is a profanation, the taking of what is sacred for selfish ends. It can happen to anyone who has the knowledge.
 
-This degradation is why "magic" carries negative connotations: it represents the Science of Correspondences perverted into a technology of control.
+The Greek word for it, *mageia*, comes from the name of the Magi. That is a fact about Greek usage. Aristotle and Dinon still said that the Magi themselves knew nothing of magic (Diogenes Laertius 1.8).
 
-### What Was Preserved, What Was Lost
+### What the Eastern Stream Kept, What It Lacked
 
-Despite the degradation, the Eastern stream preserved critical elements:
+**Kept:**
+- The reading of creation: beasts, birds, and the sky as speech about God
+- A standard of wisdom that Israel itself acknowledged
+- The oracle of a coming king: "a star shall come out of Jacob" (Numbers 24:17), spoken by Balaam of the East
 
-**Preserved:**
-- Star-reading (*astronomy* in its original sense)
-- Nature-taxonomy (animal/plant classifications)
-- Calendrical knowledge (solstices, equinoxes, celestial cycles)
-- Expectation of cosmic signs marking historical transitions
+**Lacked:**
+- The covenant and the law
+- The written prophets, and with them the place where the king would be born
 
-**Lost:**
-- Humility as the orientation toward knowledge
-- Connection to the covenantal dimension
-- Recognition that correspondence serves revelation, not power
-- The prophetic tradition (Scripture as interpretive key)
-
-The Magi who came to Bethlehem (Matthew 2) carried this mixed inheritance: they could read the celestial sign but could not interpret its **covenantal meaning**. They had preserved the Eastern method; they lacked the Western content.
-
-The historical existence of the Magi as Persian priests with astronomical/astrological expertise is well-documented. The trajectory from nature-wisdom to imperial science to magical manipulation is coherent with the Matthew 2 narrative: practitioners who retained the Eastern method but had lost access to the prophetic key.
+The wise men of Matthew 2, whom Swedenborg counts among "the sons of the east" (*Arcana Coelestia* §3762), carry exactly this: they know the sign, and they have to ask for the place.
 
 ---
 
@@ -760,7 +748,7 @@ Unlike the Eastern stream (which developed correspondence as classification), th
 
 Swedenborg's claim that Scripture contains an "internal sense"—spiritual meaning encoded within the literal text—is the assertion that the Western stream preserved correspondence **within narrative and law**. The Torah is not merely history; it is correspondential teaching about spiritual development. The prophets are not merely social critics; they are revealers of correspondential patterns in history.
 
-This is what the Eastern stream lost when it degraded into *mageia*: the prophetic dimension that connects observation to revelation, nature-reading to divine speech.
+This is what the Eastern stream did not have: a written Word in which observation and revelation, nature-reading and divine speech, are joined.
 
 The Western stream has the strongest archaeological corroboration of any phase in the transmission chain. The "Shasu of Yahweh" inscriptions, the Timna shrine, and the zooarchaeological data converge to demonstrate that the pre-Israelite matrix included both Yahwism and correspondential practice.
 
@@ -792,14 +780,14 @@ Each element maps onto the bifurcation:
 
 ### The Magi Bring the Eastern Method
 
-The Magi represent the Eastern stream at its **best**—correspondence practiced with genuine seeking rather than manipulation. They had:
+Matthew calls the visitors *magoi*, by the name of the Persian priests, and gives them the star of Balaam and the gifts of Midian and Sheba (Isaiah 60:6). They represent the Eastern stream at its **best**—correspondence practiced with genuine seeking rather than manipulation. They had:
 
 - **Star-lore**: Astronomical competence to identify unusual celestial phenomena
 - **Correspondential reading**: Understanding that celestial events signal terrestrial realities
 - **Humility to seek**: They traveled great distance to find what the sign indicated
 - **Worship as orientation**: They came to offer homage, not to acquire power
 
-This is the Bene Qedem tradition purified—nature-observation oriented toward reception rather than manipulation. The Magi were not practicing *mageia* (degraded magic); they were practicing **correspondence as it was meant to be practiced**: reading creation to find the Creator.
+This is the tradition of the sons of the East at its best—nature-observation oriented toward reception rather than manipulation. They were not practicing magic; they were practicing **correspondence as it was meant to be practiced**: reading creation to find the Creator.
 
 But their method was incomplete. They could see the sign but could not interpret its **specific meaning**. The star indicated "a king born"—but which king? where? The Eastern method could identify **that** something significant was occurring; it could not determine **what** it was or **where** to find it.
 
@@ -834,14 +822,14 @@ This is the epistemological reunion the framework predicts: **General Revelation
 
 ### The "Wild Ass" Kneels
 
-Remember that Ishmael was characterized as *pere adam*—"wild ass of a man"—corresponding to **Rational Truth** operating freely on natural grounds. The Magi, as inheritors of the Eastern stream, embody this Ishmaelite epistemology: reading nature through observation, ranging freely across intellectual territory, following signs wherever they lead.
+Remember that Ishmael was characterized as *pere adam*—"wild ass of a man"—corresponding to **Rational Truth** operating freely on natural grounds. The wise men, as sons of the East, embody this Ishmaelite epistemology: reading nature through observation, ranging freely across intellectual territory, following signs wherever they lead.
 
 At the manger, the "Wild Ass" kneels. Rationality—which had roamed freely, reading stars and classifying nature—**submits to the Divine Human**. This is not the destruction of reason but its **proper orientation**: rational investigation arriving at the point where it must bow before what it cannot comprehend from below.
 
 The Magi's gifts encode this submission:
-- **Gold**: Kingship (they acknowledge his sovereignty)
-- **Frankincense**: Divinity (they recognize more than human status)
-- **Myrrh**: Mortality/suffering (they anticipate the full incarnational arc)
+- **Gold**: celestial good, the good of love
+- **Frankincense**: spiritual good, the good of faith
+- **Myrrh**: natural good, love and faith in outward things (*Arcana Coelestia* §9293:3)
 
 These are correspondential gifts—objects carrying spiritual significance. The Magi bring the Science of Correspondences itself as offering, submitting the Eastern method to the Western fulfillment.
 
@@ -895,7 +883,8 @@ PHASE FOUR: THE ABRAHAMIC BIFURCATION
     Same tradition, two containers, two orientations
     
 PHASE FIVE: SEPARATE DEVELOPMENTS (Iron Age → Second Temple)
-    Eastern: Ishmaelites → Bene Qedem → Magian appropriation → *Mageia*
+    Eastern: Ishmaelites and Bene Qedem → the wisdom of Job and Balaam
+    Beside them, Iran: the Gathas → the Avesta → the office of the Magi
     Western: Shasu → Israel → Torah/Prophecy codification
     
 PHASE SIX: RE-INTEGRATION (Bethlehem)
@@ -924,7 +913,7 @@ These claims stand on their own evidentiary merit, verifiable independently of a
 | Midianite tent shrine at Timna | Archaeological (12th century BCE) |
 | Copper serpent in Midianite context | Archaeological (Timna) |
 | Pig avoidance from the first highland villages to the law of Judah | Zooarchaeological (Sapir-Hen et al. 2013) |
-| *Damdat Nask* classified nature | Pahlavi textual evidence |
+| The Iranian tradition classified the creatures as beneficent and noxious | Avestan and Pahlavi texts |
 | Magi practiced astronomy | Greco-Roman historical sources |
 
 #### Reconstructive Evidence (Convergent Lines)
@@ -938,7 +927,8 @@ These claims involve historical reconstruction assessed by the convergence of in
 | Job represents pure Bene Qedem wisdom | Textual (no Torah references) |
 | Shasu overlapped with Bene Qedem | Geographic/cultural analysis |
 | Midianite tradition → Mosaic tradition | Jethro narrative, Timna parallels |
-| Magi = inheritors of Eastern stream | Historical inference from geography |
+| The wise men of Matthew 2 = sons of the East | Balaam's star, the gifts of Isaiah 60:6; Swedenborg, *AC* §3762 |
+| Iran's knowledge and that of the East go back to one older source | Inference from the common method; no record |
 | Levitical codes codified earlier practice | Documentary hypothesis + material culture |
 
 #### Framework-Derived Evidence (Correspondential Application)
@@ -986,7 +976,8 @@ Göbekli Tepe (9600 BCE)
     ↓
 Bene Qedem → Abrahamic Bifurcation
     ↓ ↘
-Eastern Stream → Magi    Western Stream → Israel
+Eastern Stream (Job,     Western Stream → Israel
+  Balaam)
          ↘                    ↙
            RE-INTEGRATION AT BETHLEHEM
                     ↓
@@ -1012,7 +1003,7 @@ If this transmission chain is substantially correct, several implications follow
    - Paleolithic symbols (the grammar)
    - Göbekli Tepe iconography (the narrative)
    - Biblical text (the codification)
-   - Magian remnants (the taxonomy)
+   - The Iranian books (an ordered system of the creation)
 
 3. **General and Special Revelation complement**: The Eastern and Western streams are not opposed but complementary. Nature-reading and Scripture-receiving access the same truth from different angles.
 
@@ -1030,7 +1021,7 @@ Numbers 21:14-15 points to a lost book—the *Wars of Jehovah*—that the Mosaic
 
 The answer lies in a transmission chain spanning 40,000 years:
 
-The **32 geometric signs** of the Upper Paleolithic represent the first externalization of correspondential knowledge as internal perception failed. The **Stone Library** at Göbekli Tepe (9600 BCE) monumentalized this encoding, recording the Fall narrative in lithic form. The **Bene Qedem** preserved and transmitted the *Listenwissenschaft* through nomadic oral tradition. **Abraham's bifurcation** split this tradition into Eastern (Ishmael) and Western (Isaac) streams. The Eastern stream was appropriated by the Magi; the Western stream was codified into Torah and Prophecy. At **Bethlehem**, the streams reunited: star-reading met Scripture in the presence of the Divine Human.
+The **32 geometric signs** of the Upper Paleolithic represent the first externalization of correspondential knowledge as internal perception failed. The **Stone Library** at Göbekli Tepe (9600 BCE) monumentalized this encoding, recording the Fall narrative in lithic form. The **Bene Qedem** preserved and transmitted the *Listenwissenschaft* through nomadic oral tradition. **Abraham's bifurcation** split this tradition into Eastern (Ishmael) and Western (Isaac) streams. The Eastern stream lived on in the wisdom of Job and Balaam; the Western stream was codified into Torah and Prophecy. At **Bethlehem**, the streams reunited: star-reading met Scripture in the presence of the Divine Human.
 
 The *Wars of Jehovah* were not lost. They were transformed—from landscape memory to painted sign to carved stone to oral tradition to written text. The content survived the vessels that carried it.
 
@@ -1041,7 +1032,7 @@ The Bethlehem encounter is not incidental decoration on the Nativity story. It i
 - What was **unified** in the Most Ancient Church (perception)
 - Was **externalized** in the Ancient Church (encoding)
 - Was **bifurcated** through Abraham (Eastern/Western)
-- Was **preserved** in separate streams (Magi/Israel)
+- Was **preserved** in separate streams (the East/Israel)
 - Was **reunited** at Bethlehem (star + Scripture)
 
 The Magi kneeling at the manger is the image of **rational science submitting to revealed truth**—not destroyed, not rejected, but properly oriented. The "Wild Ass" arrives at its destination and bows.
@@ -1089,42 +1080,45 @@ The *Wars of Jehovah* were spiritual conflicts—truth against falsity, good aga
 1. Swedenborg, Emanuel. *Arcana Coelestia*. London: 1749–1756.
 2. Swedenborg, Emanuel. *Divine Love and Wisdom*. Amsterdam: 1763.
 3. Swedenborg, Emanuel. *Heaven and Hell*. London: 1758.
-4. *Letter of Aristeas*. Translated by H. T. Andrews. In *The Apocrypha and Pseudepigrapha of the Old Testament in English*, edited by R. H. Charles, vol. 2. Oxford: Clarendon Press, 1913.
-5. Philo of Alexandria. *The Special Laws*, Book IV. Translated by C. D. Yonge. In *The Works of Philo Judaeus*. London: H. G. Bohn, 1854–1855.
-6. *Genesis Rabbah*. In *The Sefaria Midrash Rabbah*, 2022. https://www.sefaria.org/Bereshit_Rabbah.65.1.
+4. Swedenborg, Emanuel. *True Christian Religion*. Amsterdam: 1771.
+5. *Letter of Aristeas*. Translated by H. T. Andrews. In *The Apocrypha and Pseudepigrapha of the Old Testament in English*, edited by R. H. Charles, vol. 2. Oxford: Clarendon Press, 1913.
+6. Philo of Alexandria. *The Special Laws*, Book IV. Translated by C. D. Yonge. In *The Works of Philo Judaeus*. London: H. G. Bohn, 1854–1855.
+7. Diogenes Laertius. *Lives of the Eminent Philosophers*. Translated by R. D. Hicks. Loeb Classical Library. London: Heinemann, 1925. https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_I. Cited for 1.8.
+8. *Genesis Rabbah*. In *The Sefaria Midrash Rabbah*, 2022. https://www.sefaria.org/Bereshit_Rabbah.65.1.
 
 ### Archaeological and Historical Sources
 
-7. Schmidt, Klaus. *Göbekli Tepe: A Stone Age Sanctuary in South-Eastern Anatolia*. Berlin: ex oriente, 2012.
-8. von Petzinger, Genevieve. *The First Signs: Unlocking the Mysteries of the World's Oldest Symbols*. New York: Atria Books, 2016.
-9. Kelly, Lynne. *The Memory Code: The Secrets of Stonehenge, Easter Island and Other Ancient Monuments*. New York: Pegasus Books, 2017.
-10. Nunn, Patrick D., and Nicholas J. Reid. "Aboriginal Memories of Inundation of the Australian Coast Dating from More than 7000 Years Ago." *Australian Geographer* 47, no. 1 (2016): 11–47.
-11. Clark, Ella E. *Indian Legends of the Pacific Northwest*. Berkeley: University of California Press, 1953. "The Origin of Crater Lake" (Klamath).
-12. Boyce, Mary. *A History of Zoroastrianism*. Leiden: Brill, 1975–1991.
-13. Shaked, Shaul. *Dualism in Transformation: Varieties of Religion in Sasanian Iran*. London: SOAS, 1994.
-14. de Jong, Albert. *Traditions of the Magi: Zoroastrianism in Greek and Latin Literature*. Leiden: Brill, 1997.
-15. Redford, Donald B. *Egypt, Canaan, and Israel in Ancient Times*. Princeton: Princeton University Press, 1992.
-16. Finkelstein, Israel, and Neil Asher Silberman. *The Bible Unearthed: Archaeology's New Vision of Ancient Israel*. New York: Free Press, 2001.
-17. Levy, Thomas E., et al. "The Timna Excavations and the Midianite Tent Shrine." *Tel Aviv* 31 (2004): 45–72.
-18. Sapir-Hen, Lidar, et al. "Pig Husbandry in Iron Age Israel and Judah: New Insights Regarding the Origin of the 'Taboo'." *Zeitschrift des Deutschen Palästina-Vereins* 129 (2013): 1–20.
+9. Schmidt, Klaus. *Göbekli Tepe: A Stone Age Sanctuary in South-Eastern Anatolia*. Berlin: ex oriente, 2012.
+10. von Petzinger, Genevieve. *The First Signs: Unlocking the Mysteries of the World's Oldest Symbols*. New York: Atria Books, 2016.
+11. Kelly, Lynne. *The Memory Code: The Secrets of Stonehenge, Easter Island and Other Ancient Monuments*. New York: Pegasus Books, 2017.
+12. Nunn, Patrick D., and Nicholas J. Reid. "Aboriginal Memories of Inundation of the Australian Coast Dating from More than 7000 Years Ago." *Australian Geographer* 47, no. 1 (2016): 11–47.
+13. Clark, Ella E. *Indian Legends of the Pacific Northwest*. Berkeley: University of California Press, 1953. "The Origin of Crater Lake" (Klamath).
+14. Boyce, Mary. *A History of Zoroastrianism*. Leiden: Brill, 1975–1991.
+15. Shaked, Shaul. *Dualism in Transformation: Varieties of Religion in Sasanian Iran*. London: SOAS, 1994.
+16. de Jong, Albert. *Traditions of the Magi: Zoroastrianism in Greek and Latin Literature*. Leiden: Brill, 1997.
+17. Redford, Donald B. *Egypt, Canaan, and Israel in Ancient Times*. Princeton: Princeton University Press, 1992.
+18. Finkelstein, Israel, and Neil Asher Silberman. *The Bible Unearthed: Archaeology's New Vision of Ancient Israel*. New York: Free Press, 2001.
+19. Levy, Thomas E., et al. "The Timna Excavations and the Midianite Tent Shrine." *Tel Aviv* 31 (2004): 45–72.
+20. Sapir-Hen, Lidar, et al. "Pig Husbandry in Iron Age Israel and Judah: New Insights Regarding the Origin of the 'Taboo'." *Zeitschrift des Deutschen Palästina-Vereins* 129 (2013): 1–20.
 
 ### Biblical and Textual Scholarship
 
-19. Wellhausen, Julius. *Prolegomena to the History of Israel*. Berlin: 1878.
-20. Cross, Frank Moore. *Canaanite Myth and Hebrew Epic: Essays in the History of the Religion of Israel*. Cambridge: Harvard University Press, 1973.
-21. Olyan, Saul M., and Mark S. Smith. *Ugarit and the Bible: Proceedings of the International Symposium on Ugarit and the Bible*. Leiden: Brill, 1994.
-22. Hess, Richard S. *Israelite Religions: An Archaeological and Biblical Survey*. Grand Rapids: Baker Academic, 2007.
-23. Gnuse, Robert Karl. "The Emergence of Monotheism in Ancient Israel: A Survey of Recent Scholarship." *Religion* 29 (1999): 315–336.
+21. Wellhausen, Julius. *Prolegomena to the History of Israel*. Berlin: 1878.
+22. Cross, Frank Moore. *Canaanite Myth and Hebrew Epic: Essays in the History of the Religion of Israel*. Cambridge: Harvard University Press, 1973.
+23. Olyan, Saul M., and Mark S. Smith. *Ugarit and the Bible: Proceedings of the International Symposium on Ugarit and the Bible*. Leiden: Brill, 1994.
+24. Hess, Richard S. *Israelite Religions: An Archaeological and Biblical Survey*. Grand Rapids: Baker Academic, 2007.
+25. Gnuse, Robert Karl. "The Emergence of Monotheism in Ancient Israel: A Survey of Recent Scholarship." *Religion* 29 (1999): 315–336.
 
 ### Internal Library Documents
 
-24. [The Epistemic Architecture of Post-Materialist Inquiry: A Methodological Thesis on Hypothesis-Testing with the Swedenborgian Framework](../02_Swedenborgian_Theology/The%20Epistemic%20Architecture%20of%20Post-Materialist%20Inquiry_%20A%20Methodological%20Thesis%20on%20Hypothesis-Testing%20with%20the%20Swedenborgian%20Framework.md)
-25. [The Semiotics of the Spirit: An Empirical and Hermeneutic Validation of Swedenborg's Doctrine of Correspondences Against the Canon of the New Church](../02_Swedenborgian_Theology/The%20Semiotics%20of%20the%20Spirit_%20An%20Empirical%20and%20Hermeneutic%20Validation%20of%20Swedenborg%E2%80%99s%20Doctrine%20of%20Correspondences%20Against%20the%20Canon%20of%20the%20New%20Church.md)
-26. [The Semiotic Architecture of the Ancient Word: An Empirical Validation of 1 Enoch Through Swedenborgian Correspondences](../02_Swedenborgian_Theology/The%20Semiotic%20Architecture%20of%20the%20Ancient%20Word_%20An%20Empirical%20Validation%20of%201%20Enoch%20Through%20Swedenborgian%20Correspondences.md)
-27. [The Architecture of the Ancient Word: A Comparative Analysis of Enochic Literature, Zoroastrian Science, and Swedenborgian Hermeneutics](../06_Mythological_Studies/The%20Architecture%20of%20the%20Ancient%20Word_%20A%20Comparative%20Analysis%20of%20Enochic%20Literature,%20Zoroastrian%20Science,%20and%20Swedenborgian%20Hermeneutics.md)
-28. [The Lithic Archive and the Breath of Life: A Diachronic Re-Evaluation of Prehistoric Semiotics, Cognitive Evolution, and the Doctrine of Correspondences](../06_Mythological_Studies/The%20Lithic%20Archive%20and%20the%20Breath%20of%20Life_%20A%20Diachronic%20Re-Evaluation%20of%20Prehistoric%20Semiotics%2C%20Cognitive%20Evolution%2C%20and%20the%20Doctrine%20of.md)
-29. [The Transmission of the Ancient Word: A Thesis on the Science of Correspondences from Deep Antiquity to Modern Cultural Expression](The%20Transmission%20of%20the%20Ancient%20Word_%20A%20Thesis%20on%20the%20Science%20of%20Correspondences%20from%20Deep%20Antiquity%20to%20Modern%20Cultural%20Expression.md)
+26. [The Bifurcated Gnosis: The Bene Qedem, the Magian Institution, and the Isaac-Ishmael Dialectic in the Transmission of the Ancient Word](../04_Early_Christian_History/The%20Bifurcated%20Gnosis_%20The%20Bene%20Qedem,%20the%20Magian%20Institution,%20and%20the%20Isaac-Ishmael%20Dialectic%20in%20the%20Transmission%20of%20the%20Ancient%20Word.md)
+27. [The Epistemic Architecture of Post-Materialist Inquiry: A Methodological Thesis on Hypothesis-Testing with the Swedenborgian Framework](../02_Swedenborgian_Theology/The%20Epistemic%20Architecture%20of%20Post-Materialist%20Inquiry_%20A%20Methodological%20Thesis%20on%20Hypothesis-Testing%20with%20the%20Swedenborgian%20Framework.md)
+28. [The Semiotics of the Spirit: An Empirical and Hermeneutic Validation of Swedenborg's Doctrine of Correspondences Against the Canon of the New Church](../02_Swedenborgian_Theology/The%20Semiotics%20of%20the%20Spirit_%20An%20Empirical%20and%20Hermeneutic%20Validation%20of%20Swedenborg%E2%80%99s%20Doctrine%20of%20Correspondences%20Against%20the%20Canon%20of%20the%20New%20Church.md)
+29. [The Semiotic Architecture of the Ancient Word: An Empirical Validation of 1 Enoch Through Swedenborgian Correspondences](../02_Swedenborgian_Theology/The%20Semiotic%20Architecture%20of%20the%20Ancient%20Word_%20An%20Empirical%20Validation%20of%201%20Enoch%20Through%20Swedenborgian%20Correspondences.md)
+30. [The Architecture of the Ancient Word: A Comparative Analysis of Enochic Literature, Zoroastrian Science, and Swedenborgian Hermeneutics](../06_Mythological_Studies/The%20Architecture%20of%20the%20Ancient%20Word_%20A%20Comparative%20Analysis%20of%20Enochic%20Literature,%20Zoroastrian%20Science,%20and%20Swedenborgian%20Hermeneutics.md)
+31. [The Lithic Archive and the Breath of Life: A Diachronic Re-Evaluation of Prehistoric Semiotics, Cognitive Evolution, and the Doctrine of Correspondences](../06_Mythological_Studies/The%20Lithic%20Archive%20and%20the%20Breath%20of%20Life_%20A%20Diachronic%20Re-Evaluation%20of%20Prehistoric%20Semiotics%2C%20Cognitive%20Evolution%2C%20and%20the%20Doctrine%20of.md)
+32. [The Transmission of the Ancient Word: A Thesis on the Science of Correspondences from Deep Antiquity to Modern Cultural Expression](The%20Transmission%20of%20the%20Ancient%20Word_%20A%20Thesis%20on%20the%20Science%20of%20Correspondences%20from%20Deep%20Antiquity%20to%20Modern%20Cultural%20Expression.md)
 
 ### Web Sources
 
-30. Nunn, Patrick. "Memories within Myth: The Stories of Oral Societies Are Scientific Records." *Aeon*, 6 April 2023. https://aeon.co/essays/the-stories-of-oral-societies-arent-myths-theyre-records.
+33. Nunn, Patrick. "Memories within Myth: The Stories of Oral Societies Are Scientific Records." *Aeon*, 6 April 2023. https://aeon.co/essays/the-stories-of-oral-societies-arent-myths-theyre-records.

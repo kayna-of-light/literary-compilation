@@ -217,7 +217,7 @@ Pauline Christianity (in its domesticated form) triumphed because it offered a "
 Paul was first the hero of the Valentinians and Marcionites, and the Orthodox "rescued" him (*The Apostle of the Archons*, Chapter VI):
 
 * **First Interpreters:** The earliest sustained interpretation of Paul's letters that survives is Valentinian, and by the end of the second century Paul could be called "the apostle of the heretics" (Pagels 1975, 157).
-* **First Canon:** Marcion is the first person known to have had a collection of Paul's letters as scripture, and for him Paul alone had understood the gospel (BeDuhn 2013).
+* **First Canon:** Marcion is the first person known to have had a collection of Paul's letters as scripture, and his followers held "that Paul alone knew the truth" (Irenaeus, *Haer.* 3.13.1; BeDuhn 2013).
 * **The Counter-Strike:** The **Pastoral Epistles** (1 & 2 Timothy, Titus), written in Paul's name in the early second century, present a Paul who upholds the law, warns against "what is falsely called 'knowledge'" (1 Tim 6:20, ESV), appoints bishops, and insists on marriage and childbearing (*The Pastoral Epistles in Modern Scholarship*). This "Pastoral Paul" was the church's answer to the Paul of Marcion and Valentinus.
 
 ### **6.3 The Final Consolidation: Aurelian and Constantine**
@@ -269,7 +269,7 @@ The "Victory of Orthodoxy" was the victory of an ecclesiastical machine: of stru
 3. *The Book of the Laws of the Countries*. Translated by B. P. Pratten as Bardesan, "The Book of the Laws of Divers Countries." Ante-Nicene Fathers, vol. 8. Buffalo: Christian Literature, 1886.
 4. *Canons of Antioch* and *Canons of Laodicea*. Translated by Henry R. Percival. Nicene and Post-Nicene Fathers, 2nd ser., vol. 14. Buffalo: Christian Literature, 1900. Cited by canon.
 5. Clement of Alexandria. *Excerpta ex Theodoto*. Translated by Robert Pierce Casey. London: Christophers, 1934. Cited by section.
-6. Clement of Alexandria. *The Stromata*. Books 1, 2, and 7 translated by William Wilson. Ante-Nicene Fathers, vol. 2. Buffalo: Christian Literature, 1885. Book 3 translated by John Ernest Leonard Oulton in *Alexandrian Christianity*, edited by Oulton and Henry Chadwick. Library of Christian Classics 2. London: SCM Press, 1954. Cited by book, chapter, and section.
+6. Clement of Alexandria. *The Stromata*. Books 1, 2, and 7 translated by William Wilson. Ante-Nicene Fathers, vol. 2. Buffalo: Christian Literature, 1885. Book 3 in *Alexandrian Christianity*. Translated by John Ernest Leonard Oulton and Henry Chadwick. Library of Christian Classics 2. Philadelphia: Westminster Press, 1954. Cited by book, chapter, and section.
 7. *Codex Theodosianus*. Edited by Theodor Mommsen and Paul M. Meyer. Berlin: Weidmann, 1905. Cited by book, title, and law.
 8. Cowper, B. Harris, trans. "Selections from the Syriac. No. I: The Chronicle of Edessa." *Journal of Sacred Literature*, n.s., 5 (1864): 28–45.
 9. Cyprian. *Epistles*. Translated by Robert Ernest Wallis. Ante-Nicene Fathers, vol. 5. Buffalo: Christian Literature, 1886. Cited by the numbering of this edition.

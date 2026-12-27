@@ -833,13 +833,24 @@ The knowledge of correspondences belongs to no people and to no office. Someone 
 
 "Bene Qedem" and "Magi" are names for places in this movement. The first is Israel's name for the peoples to its east, among whom Swedenborg finds the last who kept the knowledge. The second is the title of an office. Neither is the source, and neither name tells what a given bearer understood.
 
-**The office and the one who holds it**
+**Most people carry more than they understand**
+
+This is how people work in groups, and nothing suggests that it was otherwise in another trade or century. It is the starting point. Whoever says that a whole priesthood, school or people understood what it handed on has to show it.
+
+- **Doing is not explaining, and people do not notice the gap.** Asked how a thing works, people rate their understanding high and lower it once they have to explain. This illusion is "far stronger for explanatory knowledge" than for "facts, procedures or narratives" (Rozenblit and Keil, *Cognitive Science* 26, 2002; twelve studies, mostly students). A procedure is known by doing it. Why it works is another matter.
+- **A group can improve what nobody in it understands.** In chains of five people who each inherited the last trials of the one before, a wheel ran faster with each "generation" while understanding stayed poor. A wrong theory, handed on, kept the next ones from seeing the rest (Derex et al., *Nature Human Behaviour* 3, 2019, as summarized by the CNRS).
+- **Belonging feels like knowing.** People rate their own understanding higher when told that experts understand the thing, with nothing explained to them (Sloman and Rabb, *Psychological Science*, 2016).
+- **A few understand more**, within the knowledge and means of their time. How few is not a settled figure, and these are modern samples.
+
+So the form can travel far with little understanding, and it still reaches the one who sees through it (*The River and the Vessel* §6.4; *The Temple and the Trench* §10.1). This holds for the Magi, for the scribes of Ebla, for the Levites, and for the *Bene Qedem* as well.
+
+**The Magi as one case**
 
 - *Magus* is the title of the priests of the western Iranians, from the Medes to the Sasanians. Whether it began as the name of a tribe (Herodotus 1.101) is disputed (Dandamayev, *Iranica*, "Magi").
 - The records show Magi drawing rations, pouring libations, checking stores, supervising workmen and witnessing contracts. One of them has a second title, *pirramasda*, perhaps "outstanding memorizer", which probably marked those who knew the hymns by heart (Dandamayev). The title of Magus alone did not say so.
 - Later priests kept the scheme and lost its sense in places. When bronze had replaced stone they called crystal both a stone and a metal, to keep the old link between dominion and the stone sky (Boyce, *Iranica*, "Aməša Spənta"). In the body–world map "later theologians (or copyists?) appear to have forgotten the logical correspondences" (Gignoux, *Iranica*, "Microcosm and Macrocosm").
-- Swedenborg states the general law: "there is no reflection upon the person". With priests "the priestly function itself" is what represents, whoever holds it (*AC* §1361). He says the same of Israel's rites, which were correspondences whose meaning the nation did not know (*TCR* §204). The writers of the Word are another matter (strain #27).
-- What a Magus understood is to be shown, not assumed. In any office most people do what they were taught, and a few understand more, within the knowledge of their time. The sources give no reason to think this priesthood an exception, and some to think it was not. It was hereditary, and sons learned early to recite, presumably what the daily ritual needed. Higher study was a separate course of three years. The Avesta's own early teaching stresses exact pronunciation "rather than understanding" (*Yasna* 19.5–6), and this grew as the texts became harder to follow, "particularly when the center of Zoroastrianism shifted to Western Iran" (Kreyenbroek 2022, 204–206). These sources are Avestan and Sasanian; for the Achaemenid and Parthian Magi there is no direct account.
+- Swedenborg states the general law: "there is no reflection upon the person". With priests "the priestly function itself" is what represents, whoever holds it (*AC* §1361). He says the same of Israel's rites, which were correspondences whose meaning the nation did not know (*TCR* §204). The circles who composed the Word are among the few who understood, and for them the case is made separately (strain #27).
+- The sources give no reason to think this priesthood an exception, and some to think it was not. It was hereditary, and sons learned early to recite, presumably what the daily ritual needed. Higher study was a separate course of three years. The Avesta's own early teaching stresses exact pronunciation "rather than understanding" (*Yasna* 19.5–6), and this grew as the texts became harder to follow, "particularly when the center of Zoroastrianism shifted to Western Iran" (Kreyenbroek 2022, 204–206). These sources are Avestan and Sasanian; for the Achaemenid and Parthian Magi there is no direct account.
 - Some did understand more. There were scholar-priests who studied the meaning (Kotwal, *Iranica*, "Hērbedestān"), and what Aristotle and Theopompus report of the Magi is a connected doctrine. A sentence that says "the Magi knew" needs evidence of this kind.
 
 **What we can claim, and on what ground**

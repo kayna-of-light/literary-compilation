@@ -26,7 +26,7 @@ The thesis says that no road from Iran to the school is documented. That was tru
 - Morton Smith denies proven dependence on any Iranian source in the Bible. His objection is to details taken singly.
 - Egypt had a judgment of the dead with a scale, and gates with questioners. It is a second possible source for the Egyptian books.
 
-## Proposed wording for the thesis (not applied)
+## Proposed wording for the thesis (applied in §§8.1–8.3, 9.3–9.5, 11.1, 12.3 and 12.6)
 - **§9.3**: replace "so there were several roads and no single one can be shown" and "The Avestan passages cannot be dated closely" with the stations above in prose; add Zephaniah, *T. Asher*, 4 Ezra and the Gathas to the table; move the maiden to a point of difference.
 - **§8.1**: add Qahat before Josephus.
 - **§8.2–8.3**: add Nisibis and Adiabene.

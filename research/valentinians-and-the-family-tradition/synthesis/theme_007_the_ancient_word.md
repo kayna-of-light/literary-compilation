@@ -4,7 +4,8 @@
 
 **Read whole**: *The Transmission of the Ancient Word* (`00`), *The Living Book* (`00`), *The Garment and What Wears It* (`08`), *The Bifurcated Gnosis* (`04`), *The Book of Zoroaster and the Children of the East* (`08`); strain #18.
 **Read in part**: *The Ancient Word Recovered* (`00`) §§2–3, 9–11; *The River and the Vessel* (`00_Master_Theses`) §§2–3, 6, 8.3, 10; *The Archival Rupture* and *The Lithic Palimpsest* (`06`), first two thirds.
-**Not yet read**: *The Children of the East*, *The Bifurcated Inheritance*, *Perfect in All Its Limbs*, *The Golden Chain*, *Three Witnesses*, *Two Registers*.
+**Read in part since**: *The Children of the East* §§10–11, *The Bifurcated Inheritance* §§VII and X, *Two Registers* §§6, 8.4, 9, *Perfect in All Its Limbs* §§13, 15.2, *The Golden Chain* (first half).
+**Audit state**: *The Transmission*, *The River and the Vessel*, *The Children of the East*, *The Bifurcated Inheritance*, *The Golden Chain* and *The Archival Rupture* (`06`) have not been audited. The thesis rests no claim on them. It cites *The Bifurcated Gnosis*, *The Ancient Word Recovered*, *The Living Book* and *The Garment*, and names *The Transmission* only where it differs.
 
 ## What the library already holds
 
@@ -43,6 +44,8 @@ The library had used the *Kephalaia* for the body, the world and regeneration. I
 **What it does not show**: that Mani's piece is a separate survival from before 330 BCE. He grew up under Persian rule and wrote for a Persian king. The song in the *Acts of Thomas* is set in the Parthian world. Both could have had it from living Iranian religion. *The Garment* §8 states the general rule: agreement through late contact looks the same as agreement through common descent.
 
 **Still open**: the Mandaean books. The library names them as a next step (*Ancient Word Recovered* §10.4) and has not read them.
+
+*Perfect in All Its Limbs* §15.2 already lists the *Light Form* of the *Kephalaia*, the figure who meets the soul, as Dāenā in the library's edition.
 
 ## Limits to keep
 - One older source behind the Iranian **and** the Hebrew line is an inference (strain #18; *Garment* §§7–8, 11.5). That Iranian teaching entered Jewish circles under Persian rule is a smaller claim with documents behind it.

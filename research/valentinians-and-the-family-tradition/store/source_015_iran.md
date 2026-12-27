@@ -12,7 +12,7 @@
 |---|---|
 | A crossing that holds some and lets others over | Bardaisan's *maʿbartā*, where souls were "held back"; Philip's Middle |
 | A fiend who binds | toll-keepers who seize |
-| Questions put to the soul | *First Apoc. James* 33–34; *Exc.* 78 |
+| A question to the soul on arrival (*HN* 2.16; in *Vd.* 19.29 it is the souls who ask, for their reward) | *First Apoc. James* 33–34; *Exc.* 78 |
 | The soul's own other self, a maiden, meets it and leads it up | the angel or bridegroom each spiritual joins (*Exc.* 21, 36, 64; Philip 58, 65) |
 | Fragrance on the way | *Gospel of Truth* 34; Marcosian balsam (Irenaeus 1.21.3) |
 | Thought, word, deed as steps to the Endless Lights | the bridal chamber of light |

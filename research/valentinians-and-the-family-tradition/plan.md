@@ -50,7 +50,9 @@ The thesis is `data/04_Early_Christian_History/When We Were Hebrews_ The Valenti
 
 ## What the result would change elsewhere in the library
 
-Not changed yet: these are positions of the library, and the thesis has to be read by the author first.
+Not changed: these are positions of the library, and the author decides on them.
+
+*The Imperial Gnosis* has been tied to the thesis in both directions: the thesis §12.5 takes from it how the inheritance came to be called foreign, and the document now names what the school and Edessa had received (§§2.3, 3.1.2, 3.4, V, VII).
 
 | Document | Place | What would change |
 |---|---|---|

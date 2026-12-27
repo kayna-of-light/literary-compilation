@@ -157,7 +157,9 @@ The Valentinian texts (Gospel of Truth, Gospel of Philip, Tripartite Tractate, T
 | The lower Wisdom brings forth matter, soul, and demons (Irenaeus, *Haer.* 1.5) | The wisdom not from above is "earthly, soulish, demonic" (Jas 3:15) |
 | The Law is sorted by the words of the Savior (Ptolemy, *To Flora*) | The Law is sorted by the words of the Savior (*Clementine Homilies* 3.47–56, in a book addressed to James) |
 
-*Philip* says it in the first person: "When we were Hebrews, we were orphans and had our mother" (II 52,21–24).
+The two sides also agree on what James is. In his letter, in the two apocalypses and in the memory of Jerusalem he does one thing. He asks forgiveness for the people, opens the door to others, and calls the love of the neighbor the royal law. By function he is that love, and this is why wisdom is given to him (*When We Were Hebrews* §3.4). *Philip* has the rule: "Faith receives, love gives" (II 61,36).
+
+*Philip* says where this comes from, and says it in the first person: "When we were Hebrews, we were orphans and had our mother" (II 52,21–24).
 
 What is Pauline in these books is the honor paid to an apostle, a number of his phrases, and the image of the body and its members. The words most often counted as his are not his alone. *Plērōma* stands in John's prologue (1:16), and *psychikos*, "soulish", stands in the letters of James (3:15) and Jude (19) as well as in 1 Corinthians. That Valentinus had learned from a pupil of Paul is hearsay reported by an opponent (Clement of Alexandria, *Strom.* 7.17.106).
 
@@ -223,7 +225,7 @@ The Sethian texts in the archive are not opposition material. They are the Egypt
 
 ### 4.3 The Pauline Front
 
-Paul appears directly in only two texts — the Prayer of the Apostle Paul and the Apocalypse of Paul — but the Pauline question pervades the entire collection. The "Gnostic Paul" visible in these texts has been stripped of every characteristic that made Paul historically specific: no Jewishness (the name "Saul" is completely absent), no administrative mission (zero mention of the Collection for Jerusalem), no forensic soteriology (Justification by Faith is structurally replaced by Gnosis), no communal ecclesiology. What remains is cosmic rhetoric useful for Gnostic appropriation — a pneumatic shell emptied of Pauline content.
+Paul appears directly in only two texts — the Prayer of the Apostle Paul and the Apocalypse of Paul — but the Pauline question pervades the entire collection. The Paul visible in these texts has been stripped of most of what made him historically specific. The name "Saul" is completely absent, the Collection for Jerusalem is never mentioned, and Justification by Faith is structurally replaced by Gnosis. What remains is the apostle of the ascent. One thing has been put back which Paul himself denies. In Galatians he insists that after his call he did not go up to Jerusalem to those who were apostles before him (Gal 1:17). In the Apocalypse of Paul the Spirit sends him there, to the Twelve (V 18,17–19; 19,15–20).
 
 Simultaneously, the collection contains pointed anti-Pauline polemic:
 
@@ -335,11 +337,11 @@ The treatment of Paul within the Nag Hammadi corpus reveals a precise and consis
 
 ### 7.1 What Is Present
 
-The two explicit Paul texts venerate him as a cosmic figure:
+The two explicit Paul texts honor him as the apostle of the ascent:
 
-**The Prayer of the Apostle Paul** (NHC I,1) occupies the flyleaf of Codex I, functioning as a liturgical gateway to a codex in which a letter of James and three Valentinian treatises follow. It invokes Paul as the "Great Apostle" and weaves together allusions to 1 Corinthians 2:9, Colossians 1:15, and Philippians 2:9, transposing each into Gnostic technical vocabulary: "firstborn of the Pleroma" replaces "firstborn of all creation"; the "psychic God" replaces the God of Israel.
+**The Prayer of the Apostle Paul** (NHC I,1) occupies the flyleaf of Codex I, functioning as a liturgical gateway to a codex in which a letter of James and three Valentinian treatises follow. Its closing title calls it the prayer of "Paul the Apostle" (I B 7–8). It weaves together allusions to 1 Corinthians 2:9, Colossians 1:15, and Philippians 2:9, transposing each into Gnostic technical vocabulary: "firstborn of the Pleroma" replaces "firstborn of all creation"; the "psychic God" replaces the God of Israel.
 
-**The Apocalypse of Paul** (NHC V,2) narrates Paul's ascent to the tenth heaven, expanding 2 Corinthians 12:2–4. The Twelve Apostles are stationed in the lower heavens (fourth and fifth), spatially demoted to the sphere of the Creator God. Paul surpasses them, confronts the "Old Man" (Demiurge) enthroned in the seventh heaven, and ascends beyond — proving his superiority over both the Jewish God and the apostolic church.
+**The Apocalypse of Paul** (NHC V,2) narrates Paul's ascent to the tenth heaven, expanding 2 Corinthians 12:2–4. At first sight he seems to leave the Twelve behind in the lower heavens. The Coptic says something else. The Spirit meets Paul on the way up to Jerusalem and tells him that the Twelve to whom he is going are "elect spirits" and will greet him (V 19,15–18). From the fourth heaven he looks down and sees them at his right and his left in the creation (20,1–4). In the fifth heaven he says, "I saw my fellow apostles walking with me", and in the sixth he says it again (21,29–22,1; 22,14–15). An old man on a bright throne stops him in the seventh and asks where he is going and where he is. Paul's own answers do not open the gate, and he passes only when the Spirit has him give the sign (22,24–23,30). In the eighth the twelve apostles greet him (24,1–3). The one he has to pass is the ruler of the seventh heaven. The apostles are his company, and it is not his own word that lets him through.
 
 Additionally, the **Hypostasis of the Archons** (NHC II,4) opens by citing Ephesians 6:12 and calling Paul "the Great Apostle" — using his warning against "principalities and powers" as the foundational proof-text for the entire Sethian myth of cosmic enslavement.
 
@@ -355,7 +357,7 @@ The forensic absences are more revealing than the presences:
 
 ### 7.3 What the Pattern Reveals
 
-The texts that speak in Paul's name did not preserve "the real Paul." They performed a selective extraction: they took Paul's cosmic language — the *archons*, the ascent through the heavens, the body/spirit distinction — and discarded everything else. The result is Paul as pure mystagogue, detached from history, ethnicity, administration, and communal obligation. The Valentinian treatises stand apart from this. They honor the apostle and quote him, and what carries their teaching comes from elsewhere, from John's prologue and from what the community of James had handed on (Section 4.1).
+The texts that speak in Paul's name did not preserve "the real Paul." They performed a selective extraction: they took Paul's cosmic language — the *archons*, the ascent through the heavens, the body/spirit distinction — and discarded everything else. The result is Paul as mystagogue, detached from his history and from the churches he governed. He is no longer the man who owes nothing to the others. The Apocalypse sends him to the Twelve and does not let him pass on his own answer, and in this it stands against the Paul of Galatians. The Valentinian treatises stand apart from this. They honor the apostle and quote him, and what carries their teaching comes from elsewhere, from John's prologue and from what the community of James had handed on (Section 4.1).
 
 The pattern tells us something about the collectors of the NHL. They preserved both the emptied Paul and the anti-Pauline polemic (the Jamesian texts that closed the timeframe of valid revelation, the Apocalypse of Peter that attacked Pauline institutional offices). They documented both sides of the battle because they were the party being displaced.
 
@@ -486,6 +488,6 @@ The Nag Hammadi Library is the community's record of the war fought over their m
 
 27\. [The Lost Son: The Yehuda bar Yeshua Ossuary and the Textual Traces of Jesus's Child](The%20Lost%20Son_%20Yehuda%20bar%20Yeshua%20and%20the%20Evidence%20for%20a%20Jesuine%20Lineage.md). Judas the twin, and the names shared by the *Dialogue of the Savior* and the Talpiot tomb.
 
-28\. Linssen, Martijn. *Nag Hammadi Library Complete Transcription*. 2024. Coptic text of the *Dialogue of the Savior* (NHC III,5) and, in Section 4.1, of the *Tripartite Tractate* (I,5), the *Gospel of Philip* (II,3), and the *Second Apocalypse of James* (V,4); the translations quoted there are from the Coptic.
+28\. Linssen, Martijn. *Nag Hammadi Library Complete Transcription*. 2024. Coptic text of the *Dialogue of the Savior* (NHC III,5); in Section 4.1, of the *Tripartite Tractate* (I,5), the *Gospel of Philip* (II,3), and the *Second Apocalypse of James* (V,4); and, in Sections 4.3 and 7, of the *Prayer of the Apostle Paul* (I,1) and the *Apocalypse of Paul* (V,2); the translations quoted there are from the Coptic.
 
 29\. [When We Were Hebrews: The Valentinian Teaching as an Inheritance of the Community of James](When%20We%20Were%20Hebrews_%20The%20Valentinian%20Teaching%20as%20an%20Inheritance%20of%20the%20Community%20of%20James.md). The comparison summarized in Section 4.1, with the editions of Irenaeus, Clement, Hegesippus, Ptolemy, and the *Clementine Homilies*.

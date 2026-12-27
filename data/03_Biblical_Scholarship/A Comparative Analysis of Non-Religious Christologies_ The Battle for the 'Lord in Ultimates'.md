@@ -61,7 +61,7 @@ This section maps the frameworks that actively work to *dismantle* the "pure ide
 
 The primary tactic is the *separation* of the fallible human "Jesus" from the divine, impersonal "Christ" aeon or principle.
 
-* **Ancient Gnosticism:** The Valentinian Gnostic model states the divine "Savior" (the Christ aeon) descended upon the human Jesus at his baptism and *withdrew* from him before the crucifixion, leaving the human part to suffer alone (Irenaeus, *Haer.* 1.7.2). This shatters the "Divine Human" correspondence. Jesus is not the Lord, but the "saved savior" (Thomassen 2006, quoted in McCoy n.d.)—a *model* for others to achieve gnosis.  
+* **Ancient separationism:** Cerinthus, as Irenaeus reports him, taught that Christ descended upon the man Jesus after his baptism and *departed* from him before he suffered, "inasmuch as he was a spiritual being" (*Haer.* 1.26.1). This shatters the "Divine Human" correspondence. Jesus is not the Lord, but a man who carried him for a time. Irenaeus reports something like it of some in the Valentinian school (*Haer.* 1.7.2). The school's own books do not divide the Savior. He is born "in body and soul," and he is the first to receive the redemption that he brings, for which scholars call him the "saved savior" (Thomassen 2006, quoted in McCoy n.d.; *When We Were Hebrews* §§11.1, 12.2).  
 * **Theosophy:** This blueprint was modernized by Theosophy. Blavatsky stated that Jesus was a "philosopher and moral reformer" (Blavatsky 1877) but separated this man from the "Christos," the *impersonal* divine principle *indwelling all humans* (Blavatsky 1889). Later Theosophists taught that the "Christ" was a *separate entity* (the Lord Maitreya) who "occupied the body of" the adept Jesus (Leadbeater 1925).  
 * ***The Urantia Book***: This text performs the *exact same* Gnostic "split". It *dismantles* the "Divine Human" correspondence by "splitting the divine itself". It states that the "Eternal Son" is the *actual* second person of the Trinity, but that the man Jesus was the incarnation of "Michael of Nebadon". Crucially, it claims this "Michael" is *not* the "Eternal Son" but just *one of more than 700,000* "Creator Sons" (*Urantia Book* 21:1.4).
 
@@ -163,19 +163,20 @@ This framework also clarifies the NDE data itself. The overwhelmingly positive N
 
 33. [The Being of Light: A Statistical Analysis of Near-Death Experience Phenomenology](../01_Consciousness_Studies/The%20Being%20of%20Light_%20A%20Statistical%20Analysis%20of%20Near-Death%20Experience%20Phenomenology.md). The large-sample test of the constant-state, variable-form reading of identification vocabulary that § II.A rests on.
 34. [Childhood Activation Experiences and Mission-Based NDEs: A Phenomenological Comparison](../01_Consciousness_Studies/Childhood%20Activation%20Experiences%20and%20Mission-Based%20NDEs_%20A%20Phenomenological%20Comparison.md). The mission-based return profile behind the conclusion's reading of the positive NDEs as given to those sent back to carry a message.
+35. [When We Were Hebrews: The Valentinian Teaching as an Inheritance of the Community of James](../04_Early_Christian_History/When%20We%20Were%20Hebrews_%20The%20Valentinian%20Teaching%20as%20an%20Inheritance%20of%20the%20Community%20of%20James.md). What the Valentinian books themselves say of the Savior, against the report of a divided one (§12.2).
 
 **Web Sources:**
 
-35. A Stronger Faith. "Hardcore Atheist Encounters Jesus During Near-Death Experience – #132 Gina Bonomo." Podcast episode, 21 July 2025. https://www.youtube.com/watch?v=X4pYvejM1hU.
-36. Brons, David. "The Role of Jesus in Valentinianism." *Valentinus and the Valentinian Tradition*, The Gnosis Archive, n.d. http://www.gnosis.org/library/valentinus/Jesus_Valentinianism.htm.
-37. Catholic Answers Staff. "Why Wouldn't Jesus Tell a Near-Death Survivor to Become a Catholic?" *Catholic Answers*, 8 February 2024. https://www.catholic.com/qa/why-wouldnt-jesus-tell-a-near-death-survivor-to-become-a-catholic.
-38. Center for A Course in Miracles. "Jesus as the Author of the Course." Question and answer, n.d. https://centerforacourseinmiracles.org/jesus-as-the-author-of-the-course.
-39. Division of Perceptual Studies, University of Virginia School of Medicine. "Near-Death Experiences." n.d. https://med.virginia.edu/perceptual-studies/our-research/near-death-experiences-ndes/.
-40. Krishnadas, Nayaswami. "Unconditional Love: Lessons from a Near Death Experience." Ananda, Sunday service talk, 20 March 2022. https://www.ananda.org/video/unconditional-love-lessons-from-a-near-death-experience/.
-41. Mackie, Greg. "Near-Death Experiences and A Course in Miracles Revisited." *Circle of Atonement*, n.d. https://circleofa.org/library/near-death-experiences/.
-42. McCoy, Daniel. "Jesus Christ in Gnosticism." *Gnosticism Explained*, n.d. https://gnosticismexplained.org/jesus-christ-in-gnosticism/.
-43. Perry, Robert. "A Course in Miracles and Jesus of Nazareth." *Circle of Atonement*, n.d. https://circleofa.org/library/jesus-of-nazareth/.
-44. Rooted In Christ. "Ex Muslim Lady Calls On God & Meets Jesus After Dying – Testimony." Video testimony, n.d. https://www.youtube.com/watch?v=45py-PvWHOw.
-45. Williams, Kevin. "Howard Pittman's Near-Death Experience." *Near-Death Experiences and the Afterlife*, n.d. https://near-death.com/howard-pittman/.
-46. Wise, Talia. "'He Is Real': Her Atheist Dad Told Her Jesus Was a Hoax, Then She Died and Met Him Face to Face." *CBN News*, 24 August 2025. https://cbn.com/news/us/he-real-her-atheist-dad-told-her-jesus-was-hoax-then-she-died-and-met-him-face-face.
-47. Zigarelli, Michael. "Near-Death Experiences and the Emerging Implications for Christian Theology." *Christian Scholar's Review*, 3 March 2024. https://christianscholars.com/near-death-experiences-and-the-emerging-implications-for-christian-theology/.
+36. A Stronger Faith. "Hardcore Atheist Encounters Jesus During Near-Death Experience – #132 Gina Bonomo." Podcast episode, 21 July 2025. https://www.youtube.com/watch?v=X4pYvejM1hU.
+37. Brons, David. "The Role of Jesus in Valentinianism." *Valentinus and the Valentinian Tradition*, The Gnosis Archive, n.d. http://www.gnosis.org/library/valentinus/Jesus_Valentinianism.htm.
+38. Catholic Answers Staff. "Why Wouldn't Jesus Tell a Near-Death Survivor to Become a Catholic?" *Catholic Answers*, 8 February 2024. https://www.catholic.com/qa/why-wouldnt-jesus-tell-a-near-death-survivor-to-become-a-catholic.
+39. Center for A Course in Miracles. "Jesus as the Author of the Course." Question and answer, n.d. https://centerforacourseinmiracles.org/jesus-as-the-author-of-the-course.
+40. Division of Perceptual Studies, University of Virginia School of Medicine. "Near-Death Experiences." n.d. https://med.virginia.edu/perceptual-studies/our-research/near-death-experiences-ndes/.
+41. Krishnadas, Nayaswami. "Unconditional Love: Lessons from a Near Death Experience." Ananda, Sunday service talk, 20 March 2022. https://www.ananda.org/video/unconditional-love-lessons-from-a-near-death-experience/.
+42. Mackie, Greg. "Near-Death Experiences and A Course in Miracles Revisited." *Circle of Atonement*, n.d. https://circleofa.org/library/near-death-experiences/.
+43. McCoy, Daniel. "Jesus Christ in Gnosticism." *Gnosticism Explained*, n.d. https://gnosticismexplained.org/jesus-christ-in-gnosticism/.
+44. Perry, Robert. "A Course in Miracles and Jesus of Nazareth." *Circle of Atonement*, n.d. https://circleofa.org/library/jesus-of-nazareth/.
+45. Rooted In Christ. "Ex Muslim Lady Calls On God & Meets Jesus After Dying – Testimony." Video testimony, n.d. https://www.youtube.com/watch?v=45py-PvWHOw.
+46. Williams, Kevin. "Howard Pittman's Near-Death Experience." *Near-Death Experiences and the Afterlife*, n.d. https://near-death.com/howard-pittman/.
+47. Wise, Talia. "'He Is Real': Her Atheist Dad Told Her Jesus Was a Hoax, Then She Died and Met Him Face to Face." *CBN News*, 24 August 2025. https://cbn.com/news/us/he-real-her-atheist-dad-told-her-jesus-was-hoax-then-she-died-and-met-him-face-face.
+48. Zigarelli, Michael. "Near-Death Experiences and the Emerging Implications for Christian Theology." *Christian Scholar's Review*, 3 March 2024. https://christianscholars.com/near-death-experiences-and-the-emerging-implications-for-christian-theology/.

@@ -116,7 +116,7 @@ The mechanism is not a failure of intelligence. It is the natural degree doing w
 
 ### 2.3 The Gnostic Impulse as the Self's Theology
 
-The companion thesis *The Architecture of Autonomy* identifies the Gnostic Impulse — the recurring structural mechanic that drives all "Gnostic" systems from Valentinus to modern "Spiritual But Not Religious" movements — as the direct operationalization of **selfhood**. Selfhood is Swedenborg's term for the sense of what is one's own that claims to be its own source — the feeling of being a self-originating, autonomous agent. In its unregenerate form, selfhood is "nothing but evil" (*AC* §215) — not because selfhood is evil, but because the self takes the influx that flows through it and says "this is mine."
+The companion thesis *The Architecture of Autonomy* identifies the Gnostic Impulse — the recurring structural mechanic that drives the systems of self-deification, from the first Christian centuries to modern "Spiritual But Not Religious" movements — as the direct operationalization of **selfhood**. Selfhood is Swedenborg's term for the sense of what is one's own that claims to be its own source — the feeling of being a self-originating, autonomous agent. In its unregenerate form, selfhood is "nothing but evil" (*AC* §215) — not because selfhood is evil, but because the self takes the influx that flows through it and says "this is mine."
 
 > **[REFRAMING #22]**: This section conflates the self (selfhood) with the act of self-sourcing (claiming what flows through it). The self is the vessel — *what is one's own*. It is not "nothing but evil"; it is the condition for development. The error this section actually describes is **self-sourcing**: the vessel claiming ownership. See: *The Human Who Showed the Way*
 

@@ -50,7 +50,7 @@ The linguistic fabric of the Pauline epistles reveals a conceptual landscape tha
 
 ### **2.1 *Pneumatikos* vs. *Psychikos*: The Caste System of Salvation**
 
-A defining feature of Gnostic systems, particularly Valentinianism, is the tripartite division of humanity: the *Hylics* (material, doomed), the *Psychics* (soulish, capable of limited salvation through works/faith), and the *Pneumatics* (spiritual, saved by nature/knowledge) (Irenaeus, *Haer.* 1.7.5).
+Irenaeus reports of the Valentinians a tripartite division of humanity: the *Hylics* (material, doomed), the *Psychics* (soulish, capable of limited salvation through works/faith), and the *Pneumatics* (spiritual, saved by nature/knowledge) (*Haer.* 1.7.5). The school's own longest book has the three kinds too, and says that each is known by its fruit, and only since the Savior came (*Tripartite Tractate*, NHC I 118,21–28; *When We Were Hebrews* §10.2).
 
 This specific, technical distinction is not a later invention read back into Paul; it is explicitly present in **1 Corinthians 2:14-15**:
 
@@ -138,7 +138,7 @@ The "Carmen Christi" (Phil 2:5-11) depicts a pre-existent being in the "form of 
 
 Crucially, the Gnostic interpretation highlights the **Docetic potential** of the phrase "likeness of men" (*en homoiomati anthropon*). Paul does not say he *became* a man; he says he was found in the *likeness* and *schema* (appearance/fashion) of a man (Phil 2:7–8).
 
-For the Marcionites and Valentinians, this was proof that Christ was a divine Aeon who donned human nature as a costume or a "psychic" vehicle to deceive the Archons, without becoming substantially material (which would be evil); Marcion read the verse as "the likeness of man, not a man" (Tertullian, *Marc.* 5.20). Paul’s language here is the precise terminology used by later Docetists to deny the fleshly reality of Christ. The "humiliation" is not becoming human, but the very act of entering the lower spheres at all.
+For Marcion this was proof that Christ had put on human nature as a costume, without becoming substantially material. He read the verse as "the likeness of man, not a man" (Tertullian, *Marc.* 5.20). The Valentinian books go the other way. In the longest of them the Savior is conceived and born "in body and soul" and takes upon himself the death of those he saves (*Tripartite Tractate*, NHC I 115,3–11; *When We Were Hebrews* §12.2). Paul’s language here is the precise terminology used by later Docetists to deny the fleshly reality of Christ. The "humiliation" is not becoming human, but the very act of entering the lower spheres at all.
 
 ### **4.3 2 Corinthians 5:16: The Rejection of the Historical Jesus**
 
@@ -241,7 +241,7 @@ The church that won—the church of the Empire—did not destroy the Gnostic imp
 
 It took the radical, world-denying fire of Gnosticism and built a chimney around it called "The Church." By converting the untamable "inner Gnosis" into the manageable "Rule of Faith," and by transforming the "liberation from Archons" into "obedience to Bishops" (and eventually Emperors), the developing Orthodoxy created a hybrid religion. It was a Trojan Horse: it carried the Gnostic promise of escaping the material world, but it was pulled by the horses of Imperial power.
 
-The battle was indeed between different Gnostic movements. The "Losers" (Sethians, Valentinians, Marcionites) kept the pure, anarchic Gnostic content—the refusal to bow to the "god of this world." For this refusal, they were destroyed. The "Winners" (Pauline Orthodoxy) kept the Gnostic structure—the elitism, the mystery, the separation from the "natural man"—but they made a deal with the world they claimed to despise. They sanctified the state to ensure their own survival. Thus, Pauline Christianity is best understood not as the antithesis of Gnosticism, but as its **State-Approved variant**. It is the Gnostic impulse, tamed, collared, and put to work for the very Archons it once sought to overthrow.
+The battle was indeed between different Gnostic movements. The "Losers" (Sethians, Marcionites) kept the pure, anarchic Gnostic content—the refusal to bow to the "god of this world." For this refusal, they were destroyed. The Valentinians were destroyed with them, though their maker of the world is an image of the Father through whom the Spirit works (*When We Were Hebrews* §10.3). The "Winners" (Pauline Orthodoxy) kept the Gnostic structure—the elitism, the mystery, the separation from the "natural man"—but they made a deal with the world they claimed to despise. They sanctified the state to ensure their own survival. Thus, Pauline Christianity is best understood not as the antithesis of Gnosticism, but as its **State-Approved variant**. It is the Gnostic impulse, tamed, collared, and put to work for the very Archons it once sought to overthrow.
 
 ### **Table 1: The Gnostic Markers in Pauline Theology**
 

@@ -117,11 +117,11 @@ The *Gospel of Philip* explicitly calls her the *koinōnos* (companion/partner) 
 
 The interpretation of the resurrection and Mariamene's role within it involves navigating a complex theological conflict. This battle unfolds between the Pauline concept of a *soma pneumatikon* (spiritual body), the "Proto-Lukan" tradition of an empty tomb signifying exaltation, and the later "Anti-Docetic" reaction that demanded physical proof.
 
-### **5.1 Paul's *Soma Pneumatikon* and the Gnostic Stimulus**
+### **5.1 Paul's *Soma Pneumatikon* and Those Who Held the Same**
 
 The earliest witness, Paul (c. 50 CE), presents a resurrection model compatible with physical remains. In 1 Corinthians 15, he asserts, "flesh and blood cannot inherit the kingdom of God" (1 Cor 15:50), describing the resurrection body not as a resuscitated corpse but as a *soma pneumatikon* ("spiritual body") (1 Cor 15:44). For Paul, the "appearance" (*ōphthē*) of Jesus was a revelation of this glorified reality (1 Cor 15:8; Gal 1:16)—in Acts' telling a light and a voice (Acts 9:3–4), not a reanimated body consuming food.
 
-This Pauline theology provided the stimulus for later Gnostic movements, which often claimed Mariamene as their link to the Savior. The *Treatise on the Resurrection* states the view outright: "this is the spiritual resurrection which swallows up the psychic in the same way as the fleshly" (*Treat. Res.* I 45,39–46,2), and the one who is saved, when he leaves his body behind, "will be saved at once" (I 47,33–36). In this framework, the presence of bones in a family tomb (like Talpiot) would be irrelevant to Jesus' spiritual triumph; the "seed" remains in the earth while the "spirit" reigns in the Pleroma. Mariamene, as the pneumatic witness, perceived this spiritual reality.
+Others held the same view, and some of them claimed Mariamene as their link to the Savior. The *Treatise on the Resurrection*, which quotes Paul as "the Apostle" (I 45,24), states it outright: "this is the spiritual resurrection which swallows up the psychic in the same way as the fleshly" (*Treat. Res.* I 45,39–46,2), and the one who is saved, when he leaves his body behind, "will be saved at once" (I 47,33–36). In this framework, the presence of bones in a family tomb (like Talpiot) would be irrelevant to Jesus' spiritual triumph; the "seed" remains in the earth while the "spirit" reigns in the Pleroma. Mariamene, as the pneumatic witness, perceived this spiritual reality.
 
 ### **5.2 Proto-Luke and the "Missing Body" as Exaltation**
 
@@ -133,9 +133,9 @@ In this context, the empty tomb signified that Jesus had been "translated" or as
 
 The Gospel of Mark (c. 70 CE) enters this battleground with a narrative that remains strikingly ambiguous. Mark 16:8 ends with the women fleeing the tomb in terror and silence ("they said nothing to anyone," Mark 16:8). This ending does not provide the physical proofs found in later Gospels. Instead, it highlights the failure of the male leadership and leaves the women's witness in a state of suspended tension.
 
-It is only in the later canonical strata—Matthew and especially the final redaction of Luke—that the narrative is "materialized" to counter the Gnostic/Pauline "Spirit Body" trajectory. To combat the idea that Jesus was merely a spirit or ghost (Docetism), later authors introduced explicit physical proofs: Jesus eating broiled fish (Luke 24:42-43) and inviting Thomas to touch his wounds (John 20:27). These additions were polemical tools designed to root Jesus firmly in physical presence and reject the Gnostic interpretation of the resurrection.
+It is only in the later canonical strata—Matthew and especially the final redaction of Luke—that the narrative is "materialized" to counter the "Spirit Body" of Paul and of those who held the same. To combat the idea that Jesus was merely a spirit or ghost (Docetism), later authors introduced explicit physical proofs: Jesus eating broiled fish (Luke 24:42-43) and inviting Thomas to touch his wounds (John 20:27). These additions were polemical tools designed to root Jesus firmly in physical presence and reject the Gnostic interpretation of the resurrection.
 
-Mariamene's testimony was thus caught in the crossfire. In the Gnostic/Pauline view, she is the revealer of the *soma pneumatikon*; in the Proto-Lukan view, she witnesses the Exaltation/Translation; but in the later "Orthodox" polemic, she becomes a witness to a physical body, her pneumatic authority subordinated to the tangible proofs required by the emerging institutional church.
+Mariamene's testimony was thus caught in the crossfire. In this view, she is the revealer of the *soma pneumatikon*; in the Proto-Lukan view, she witnesses the Exaltation/Translation; but in the later "Orthodox" polemic, she becomes a witness to a physical body, her pneumatic authority subordinated to the tangible proofs required by the emerging institutional church.
 
 ## **Conclusion: The Reconstructed Profile**
 

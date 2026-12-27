@@ -43,7 +43,7 @@ Swedenborg describes the state of evil spirits in the afterlife who "obstinately
 
 The *Architecture* document validates this by profiling the Gnostic mechanic of the "Divine Spark" (*Hidden Divinity* §2.1). By defining the human soul not as a created vessel *receiving* life, but as a "fragment" of the Divine *possessing* life (consubstantial with the Pleroma), the Gnostic architecture legitimizes this spiritual theft. It provides a theological framework where the *Selfhood’s* illusion of autonomy is elevated to a supreme ontological truth: "I am God" (*Hidden Divinity* §2.3).
 
-This mechanic is visible in the selfhood of the intellect: "evils are from the own of man’s will, falsities are from the own of his understanding" (*AC* §878). The self seeks to "establish ourselves as the prime suspects for gnosis" (*Non-Religious Christologies* §I). It rejects the "Path of Influx" (which requires humility and vesselhood) in favor of the "Path of Identity" (which asserts inherent divinity). The Gnostic "redemption" is not being saved from sin (the self); it is the self realizing its own divinity.
+This mechanic is visible in the selfhood of the intellect: "evils are from the own of man’s will, falsities are from the own of his understanding" (*AC* §878). The self seeks to be the source of what it knows, and "whoever speaks from himself seeks his own glory" (John 7:18; *Non-Religious Christologies* §II.A). It rejects the "Path of Influx" (which requires humility and vesselhood) in favor of the "Path of Identity" (which asserts inherent divinity). The Gnostic "redemption" is not being saved from sin (the self); it is the self realizing its own divinity.
 
 ### **1.3 The "Black" Sphere and the Rejection of the Visible God**
 
@@ -62,7 +62,7 @@ The self requires a God that is abstract, invisible, or internal—a "God" that 
 
 > **[REFRAMING #22]**: This table defines the self as "inherently dead/evil." The corrected understanding: the self is the vessel (selfhood) that must form before it can receive. It is not inherently evil — it becomes the obstacle only when it claims ownership of what flows through it (self-sourcing). The "Divine Spark" doctrine is correctly identified as self-sourcing — the self claiming divine influx as its own possession. See: The Human Who Showed the Way
 | **Spiritual Theft** | Claiming Divine Life/Attributes as one's own property (*Doctrine of Life* §80; *AC* §150). | The claim that the soul is *consubstantial* with the Father (*Hidden Divinity* §II). | Gnosis is the legitimization of spiritual theft. |
-| **Rejection of Divine Human** | Dividing "the Lord into two" by making his Human "like the human of another man" (*Conversations with Angels* §2). | The "Splitting" of Jesus and Christ; Docetism (*Non-Religious Christologies* §III.A). | The self cannot tolerate a Visible God who rules. |
+| **Rejection of Divine Human** | Dividing "the Lord into two" by making his Human "like the human of another man" (*Conversations with Angels* §2). | The "Splitting" of Jesus and Christ; Docetism (*Non-Religious Christologies* §III.C). | The self cannot tolerate a Visible God who rules. |
 | **The Dragon** | Those who "think to be saved by knowledge alone apart from life" (*AE* §714). | Salvation by *Gnosis* (knowledge) rather than regeneration (*Hidden Divinity* §3.3). | Gnosticism is the ancient form of the "Dragon" dynamic. |
 
 ## ---
@@ -93,7 +93,7 @@ The *Architecture* traces this "Splitting" tactic into the modern era through Th
 
 Blavatsky’s distinction is a perfect modernization of the Gnostic split. She argued that *Christos* is not a person but a principle in man—"Atma-Buddhi-Manas, the 'SELF'" (Blavatsky 1889)—present in *every* human being. Jesus was an initiate, adept, or Master who had fully realized this principle within himself.
 
-This "Democratization of Divinity" is the key strategic goal of the self. As the *Architecture* argues (*Hidden Divinity* §4.1), by defining Christ as a principle rather than a person, Theosophy effectively states that "Christ" is not unique to Jesus. It is a potential inherent in everyone. Blavatsky writes, "Christ—the true esoteric Saviour—is no man, but the Divine Principle in every human being" (Blavatsky 1887–1888, quoted in Smoley 2023). This validates the *Architecture's* diagnosis: the Gnostic Impulse lowers Jesus to the status of a peer—an elder brother—to elevate the Self to the status of God.
+As the *Architecture* argues (*Hidden Divinity* §4.1), by defining Christ as a principle rather than a person, Theosophy makes it a possession inherent in everyone. Blavatsky writes, "Christ—the true esoteric Saviour—is no man, but the Divine Principle in every human being" (Blavatsky 1887–1888, quoted in Smoley 2023). That the path is open to everyone is not the fault in this, for Jesus promises it himself (John 14:12). The fault is that nothing is received. The principle is already in everyone as his own, and the Self has only to find out that it is God.
 
 Later Theosophy, particularly under Alice Bailey, introduced the "overshadowing" doctrine. Bailey taught that the Christ, "known also in the Orient as the Bodhisattva, and as the Lord Maitreya" (Bailey 1951, 43), "two thousand years ago overshadowed or worked through the Master Jesus" (Bailey 1948, 74), who is himself "an adept on the sixth ray" (Bailey 1951, 47). Leadbeater had put it more bluntly: the Christ "occupied the body of Jesus two thousand years ago" (Leadbeater 1925). It is what Irenaeus reports of Cerinthus: a Christ who descended on Jesus after his baptism and left him before he suffered (*Haer.* 1.26.1). Two beings are placed in one body, with the Divine using the human as a mouthpiece. It reinforces the *Selfhood's* refusal to accept that the *Human* can be *Divine*.
 
@@ -101,7 +101,7 @@ Later Theosophy, particularly under Alice Bailey, introduced the "overshadowing"
 
 The *Architecture* identifies "Cosmological Demotion" and "Renaming" as secondary tactics to reinforce this separation (*Hidden Divinity* §4.2 and Table). The research strongly supports these categories.
 
-**The Urantia Book:** The research validates the specific claim that *The Urantia Book* performs a "Cosmological Demotion" (*Non-Religious Christologies* §III.A). It identifies Jesus not as the Second Person of the Trinity, but as "Michael of Nebadon," a "Creator Son." Crucially, the text states there are "more than seven hundred thousand" such Creator Sons (*Urantia Book* 21:1.4). It explicitly distinguishes Michael, the sovereign of "your universe of Nebadon," from the "Eternal Son," of whom the Creator Sons are offspring (*Urantia Book* 21:0.3, 21:1.1–1.3). This is a sophisticated "Gnostic split" that retains the language of divinity while dismantling the uniqueness of the Incarnation. Jesus becomes a departmental manager of a local universe—a high-ranking bureaucrat in a cosmic hierarchy—not the Infinite God in human form. This serves the self by placing the Supreme God at an infinite distance, safe from the need for direct submission.
+**The Urantia Book:** The research validates the specific claim that *The Urantia Book* performs a "Cosmological Demotion" (*Non-Religious Christologies* §V). It identifies Jesus not as the Second Person of the Trinity, but as "Michael of Nebadon," a "Creator Son." Crucially, the text states there are "more than seven hundred thousand" such Creator Sons (*Urantia Book* 21:1.4). It explicitly distinguishes Michael, the sovereign of "your universe of Nebadon," from the "Eternal Son," of whom the Creator Sons are offspring (*Urantia Book* 21:0.3, 21:1.1–1.3). This is a sophisticated "Gnostic split" that retains the language of divinity while dismantling the uniqueness of the Incarnation. Jesus becomes a departmental manager of a local universe—a high-ranking bureaucrat in a cosmic hierarchy—not the Infinite God in human form. This serves the self by placing the Supreme God at an infinite distance, safe from the need for direct submission.
 
 **Renaming (Sananda):** The *Architecture* cites the renaming of Jesus to "Sananda" in UFO religions (*Hidden Divinity* §4.2). The Ashtar Command literature confirms this: "Jesus-Sananda" is the "Commander-in-Chief" of the space fleets, whose "Word is my Law," as Ashtar puts it; Ashtar leads "the winged commands of the Great Brotherhood" under him (Tuella 1985). This "Renaming" tactic severs the psychological link to the biblical Jesus—the "Man of Sorrows"—replacing him with a technologically advanced, powerful figure. This appeals to the "Love of the World"—the love of wealth and of "honors and dignities" (*HH* §565)— and further degrades the concept of the Divine Human into a biological entity (an extraterrestrial) rather than the Source of Life.
 
@@ -137,9 +137,9 @@ As the *Architecture* argues using the Daniel 2 metaphor, these are "clay and ir
 
 ## ---
 
-**Section IV: The Sophisticated Hybrid – A Course in Miracles as Modern Gnosis**
+**Section IV: A Hybrid – A Course in Miracles**
 
-The *Architecture* document categorizes *A Course in Miracles* (ACIM) as a "sophisticated" or "hybrid" Gnosis that utilizes Christian language to deliver a Gnostic message (*Non-Religious Christologies* §IV). This section validates this classification, demonstrating how ACIM acts as a bridge for the self to enter the Gnostic worldview under the guise of Christian devotion.
+*A Course in Miracles* (ACIM) uses Christian language and gives it another meaning. It is not a plain case of the self that claims. It knows from whom it has what it has, and loses the place where that should arrive (*Non-Religious Christologies* §V).
 
 ### **4.1 Redefining the Lexicon: The Strategy of Semantic Subversion**
 
@@ -149,16 +149,16 @@ Research confirms that ACIM systematically redefines core Christian terminology 
 * **Atonement:** In Christianity, Atonement is the reconciliation of God and man through the work of Christ. In ACIM, "the full awareness of the Atonement" is "the recognition that the separation never occurred" (*ACIM*, Text, ch. 6).  
 * **Forgiveness:** In Christianity, forgiveness is pardoning an offense. In ACIM, forgiveness is recognizing that *there was no offense*: it asks "that you respond appropriately to what is not real by not perceiving what has not occurred" (*ACIM*, Text, ch. 30).
 
-This semantic subversion serves the self perfectly. By denying the reality of sin, ACIM removes the need for repentance and the need for a Savior who saves *from* sin. It validates the *Architecture's* claim that the Gnostic Impulse seeks to bypass the "Lord in Ultimates" (who deals with the reality of sin and evil) in favor of a "mind-cure" that denies evil's existence.
+Here is the fault of the book. By denying the reality of sin, ACIM removes the need for repentance and the need for a Savior who saves *from* sin. It bypasses the "Lord in Ultimates" (who deals with the reality of sin and evil) in favor of a "mind-cure" that denies evil's existence. The same holds for the world and for need. "There is no world!" (*ACIM*, Workbook, lesson 132), and where people are poor or starving, strength "overlooks these things by seeing past appearances" (*ACIM*, Workbook, lesson 92).
 
-### **4.2 The Dismantling of the Unique Sonship**
+### **4.2 What It Says of Jesus**
 
-The most significant Gnostic mechanic in ACIM is its Christology. While purportedly dictated by Jesus, the text explicitly denies his unique status.
+The Christology of ACIM is usually given as its plainest sign of self-deification. Read whole, the passages do not show that.
 
-* **The Collective Christ:** ACIM teaches that "Christ" is not Jesus alone, but the shared identity of the entire Sonship (*Non-Religious Christologies* §IV.A). Jesus is an "elder brother" who is not "in any way separate or different from you except in time" (*ACIM*, Text, ch. 1).  
-* **Equality with Jesus:** The text encourages the student to realize their equality with Jesus: "There is nothing about me that you cannot attain" (*ACIM*, Text, ch. 1).
+* **The Collective Christ:** ACIM teaches that "Christ" is not Jesus alone, but the shared identity of the entire Sonship. Jesus is an "elder brother" who is not "in any way separate or different from you except in time" (*ACIM*, Text, ch. 1).  
+* **Equality with Jesus:** "There is nothing about me that you cannot attain. I have nothing that does not come from God. The difference between us now is that I have nothing else" (*ACIM*, Text, ch. 1). The belief that one is "the author of yourself" is for this book the root of all evil (*ACIM*, Text, ch. 3).
 
-This validates the *Architecture's* analysis of the "Splitting" tactic (*Hidden Divinity* §4.1). ACIM uses the *authority* of the name "Jesus" to dismantle the *exclusivity* of Jesus. It is a "Trojan Horse" for the self. It flatters the self by elevating it to the status of the Savior, reinforcing the "I am God" mechanic while using the comforting language of Christian devotion.
+On this point the book says what Jesus says of himself: "The Son can do nothing from himself" (John 5:19; *Non-Religious Christologies* §II.A). That others can become what he was does not make them their own source. What ACIM lacks is the last step, in which what is received becomes something that another person can eat and wear (Matt 25:35–36; *Non-Religious Christologies* §§II, V).
 
 ### **Table 2: Comparative Christologies of Separation**
 
@@ -168,7 +168,7 @@ This validates the *Architecture's* analysis of the "Splitting" tactic (*Hidden 
 | **Theosophy** | "Philosopher and moral reformer"; Initiate/Master. | "Christos"; Impersonal Divine Principle. | Jesus realized the Principle; he is not the Principle (Blavatsky 1877; 1889). |
 | **Alice Bailey** | Disciple Jesus; Master of the Sixth Ray. | Lord Maitreya (World Teacher). | Maitreya "overshadowed" Jesus; two beings, one body (Bailey 1951, 43, 47; 1948, 74). |
 | **Urantia Book** | Incarnation of Michael (1 of 700k). | Eternal Son (2nd Person of Trinity). | Michael is *not* the Eternal Son; Jesus is a "Creator Son" (*Urantia Book* 21:0.3, 21:1.4). |
-| **A Course in Miracles** | "Elder brother"; Teacher; Illusion-buster. | Collective Sonship (All of us). | Jesus is just the first to wake up; we are all Christ (*ACIM*, Text, ch. 1). |
+| **A Course in Miracles** | "Elder brother," who has nothing that does not come from God (*ACIM*, Text, ch. 1). | Shared identity of the whole Sonship. | No split between Jesus and Christ; the split is between God and the world, which is held to be unreal (*ACIM*, Workbook, lesson 132). |
 | **Ashtar Command** | "Jesus-Sananda"; "Commander-in-Chief." | Cosmic Consciousness. | Renaming breaks the historical link; militarizes/technologizes the Savior (Tuella 1985). |
 
 ## ---
@@ -212,7 +212,7 @@ The report confirms that the "Incarnational" and "Gnostic" paths are indeed "Cla
 
 **Primary Sources:**
 
-1. *A Course in Miracles.* Combined volume, 3rd ed. Mill Valley, CA: Foundation for Inner Peace, 2007. Cited by chapter of the Text.
+1. *A Course in Miracles.* Combined volume, 3rd ed. Mill Valley, CA: Foundation for Inner Peace, 2007. Cited by chapter of the Text and lesson of the Workbook.
 2. Bailey, Alice A. *Initiation, Human and Solar.* New York: Lucis Trust, 1951. First published 1922.
 3. Bailey, Alice A. *The Reappearance of the Christ.* Index edition. New York: Lucis Publishing, 2018. First published 1948.
 4. Blavatsky, H. P. "The Esoteric Character of the Gospels." *Lucifer* 1 (1887–1888).
@@ -248,6 +248,6 @@ The report confirms that the "Incarnational" and "Gnostic" paths are indeed "Cla
 
 **Internal Library Documents:**
 
-31. [A Comparative Analysis of Non-Religious Christologies: The Battle for the 'Lord in Ultimates'](../03_Biblical_Scholarship/A%20Comparative%20Analysis%20of%20Non-Religious%20Christologies_%20The%20Battle%20for%20the%20'Lord%20in%20Ultimates'.md). The Path of Gnosis and its tactics of splitting, renaming and demotion, with the *Urantia* and *A Course in Miracles* material this report validates.
+31. [A Comparative Analysis of Non-Religious Christologies: Receiving and Claiming](../03_Biblical_Scholarship/A%20Comparative%20Analysis%20of%20Non-Religious%20Christologies_%20Receiving%20and%20Claiming.md). The measure taken from the Gospels, and Theosophy, *Urantia* and *A Course in Miracles* read by it.
 32. [The Architecture of Hidden Divinity: A Comprehensive Profile of the Gnostic Impulse and Its Historical Mechanics](The%20Architecture%20of%20Hidden%20Divinity_%20A%20Comprehensive%20Profile%20of%20the%20Gnostic%20Impulse%20and%20Its%20Historical%20Mechanics.md). The profile of the Gnostic Impulse whose theses this report tests section by section.
 33. [When We Were Hebrews: The Valentinian Teaching as an Inheritance of the Community of James](../04_Early_Christian_History/When%20We%20Were%20Hebrews_%20The%20Valentinian%20Teaching%20as%20an%20Inheritance%20of%20the%20Community%20of%20James.md). What the Valentinian books themselves say of the Savior, with the translations from the Coptic and from the *Excerpts of Theodotus* quoted in §2.1.

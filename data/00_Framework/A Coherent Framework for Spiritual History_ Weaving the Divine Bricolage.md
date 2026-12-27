@@ -183,7 +183,7 @@ This framework reinterprets the "Criterion of Embarrassment" used by biblical sc
 
 ### **5.2. The Two Paths: Reception vs. Self-Appropriation (The Clay and Iron)**
 
-Following the Incarnation, spiritual history split into two irreconcilable orientations: the "Path of Affirmation" (Trajectory A), which receives good and truth from the Lord, and the "Path of Self-Appropriation" (Trajectory B), which claims the encounter as the self's own possession, status or elevation. They are described as "clay and iron" because they cannot mingle (Dan 2:43; *Non-Religious Christologies* §I). The criterion is structural, not nominal: what marks each path is the direction of what the encounter produces—love flowing outward from the Lord, or the self's claim on what it receives—and either can operate under any name, the name of Jesus included (*Non-Religious Christologies* §I). Neither path is a verdict on the self as such. The self is the vessel that must form before it can receive; it becomes the obstacle only when it claims as its own what flows through it—self-sourcing (*The Empty Room and the Self That Filled It*).
+Following the Incarnation, spiritual history split into two irreconcilable orientations: the "Path of Affirmation" (Trajectory A), which receives good and truth from the Lord, and the "Path of Self-Appropriation" (Trajectory B), which claims the encounter as the self's own possession, status or elevation. They are described as "clay and iron" because they cannot mingle (Dan 2:43). The criterion is structural, not nominal: what marks each path is the direction of what the encounter produces—love flowing outward from the Lord, or the self's claim on what it receives—and either can operate under any name, the name of Jesus included. Jesus gives the criterion himself: "Whoever speaks from himself seeks his own glory; but he who seeks the glory of him who sent him is true" (John 7:18; *Non-Religious Christologies* §§I, II). Neither path is a verdict on the self as such. The self is the vessel that must form before it can receive; it becomes the obstacle only when it claims as its own what flows through it—self-sourcing (*The Empty Room and the Self That Filled It*).
 
 #### **The Path of Affirmation (The Path of Love)**
 
@@ -194,16 +194,16 @@ This path is defined by the direct *reception* of the Divine Human. It is experi
 
 #### **The Path of Self-Appropriation (Self-Sourcing)**
 
-This path is the self's claim on what it receives. Its signature is cosmological scaffolding built around the self's special role or knowledge, and its one consistent strategy is to *dismantle* the Divine Human—the Lord as the sole source of good and truth (*Non-Religious Christologies* §I). It works in three ways:
+This path is the self's claim on what it receives. What marks it is that it no longer knows from whom it has what it has, or keeps it for its own rank (*Non-Religious Christologies* §§II, VI). A new name for Jesus is not the mark, and neither is the teaching that others can become what he was, for he promises that himself (John 14:12). In the modern movements it can be seen in these forms:
 
 1. **Splitting the Divine from the Human:** Separating the man "Jesus" from an impersonal "Christ" or a separate divine being.
    * *Theosophy:* Claims Jesus was merely a vehicle for the "Lord Maitreya" or an impersonal "Christos" principle (Blavatsky 1889; Leadbeater 1925)—the reception turned into self-deification that *The Empty Room* traces from Blavatsky to the New Age.
    * *The Urantia Book:* Claims Jesus was "Michael of Nebadon," one of "more than seven hundred thousand" "Creator Sons," and explicitly *not* the Eternal Son (*Urantia Book* 21:1.4).
 2. **Hierarchies of Special Knowledge:** Placing the figure inside a system administered by initiates or contactees.
    * *Ascended Masters:* Rebrands Jesus as "Sananda," the "Commander-in-Chief" of a flying saucer fleet (Tuella 1985).
-   * *Billy Meier:* Claims the true prophet was "Jmmanuel, who has wrongly been called Jesus Christ" (Osborn 2009), within a line of prophets in which Meier presents himself as the seventh (*Non-Religious Christologies* §III.B).
-3. **Self-Deification in Christian Language:** Using the language of reception to deliver a message of self-glorification.
-   * *A Course in Miracles:* Uses the voice of "Jesus" to teach that there is no separation and that "Christ" is the shared identity of all—the "totality of the Sonship"—effectively dissolving the unique Savior into a collective concept (Center for A Course in Miracles n.d.; *Non-Religious Christologies* §IV.A).
+   * *Billy Meier:* Claims the true prophet was "Jmmanuel, who has wrongly been called Jesus Christ" (Osborn 2009), within a line of prophets in which Meier presents himself as the seventh (*Non-Religious Christologies* §V).
+3. **Reception Without a Place to Arrive:** Knowing the source, and losing the neighbor.
+   * *A Course in Miracles:* Its Jesus says, "I have nothing that does not come from God," which is reception. But the world is held to be unreal, so that the hungry are not seen and love has nowhere to become an act (*Non-Religious Christologies* §V).
 
 The following table summarizes this comparative Christology:
 
@@ -212,7 +212,7 @@ The following table summarizes this comparative Christology:
 | **NDE** | The Light / "Being of Light" (named Jesus by some) | Love Itself | Unconditional Love | **Affirmation** |
 | **Theosophy** | Adept / Vehicle | Maitreya / Principle | Esoteric Wisdom | **Self-Appropriation** |
 | **Urantia** | Michael of Nebadon | Eternal Son (Separate) | Cosmic Hierarchy | **Self-Appropriation** |
-| **ACIM** | First Son / Guide | Shared Identity | Self-Realization | **Self-Appropriation** |
+| **ACIM** | Elder brother / Guide | Shared Identity | Forgiveness; the world unreal | **Receives, but does not arrive** |
 
 ### **5.3. The Self in the 21st Century: A Sociological Analysis**
 
@@ -361,7 +361,7 @@ The directive for future inquiry is clear. We must abandon the horizontal confli
 **Internal Library Documents:**
 
 47. [The Bridge That Became the Path: The Lord's Operation Through the Vessel, and the Error of Making One Soul the Exception](../02_Swedenborgian_Theology/The%20Bridge%20That%20Became%20the%20Path_%20The%20Lord%27s%20Operation%20Through%20the%20Vessel%2C%20and%20the%20Error%20of%20Making%20One%20Soul%20the%20Exception.md). Glorification as the mechanics of regeneration walked to completion by a human soul; the self oriented, not removed.
-48. [A Comparative Analysis of Non-Religious Christologies: The Battle for the 'Lord in Ultimates'](../03_Biblical_Scholarship/A%20Comparative%20Analysis%20of%20Non-Religious%20Christologies_%20The%20Battle%20for%20the%20'Lord%20in%20Ultimates'.md). The two paths of affirmation and self-appropriation and their structural criterion, the "clay and iron" reading, the name as the receiver's vocabulary, and the traced Christologies of Theosophy, Urantia, the Ascended Masters, Meier and *A Course in Miracles* summarized in §5.2.
+48. [A Comparative Analysis of Non-Religious Christologies: Receiving and Claiming](../03_Biblical_Scholarship/A%20Comparative%20Analysis%20of%20Non-Religious%20Christologies_%20Receiving%20and%20Claiming.md). Receiving and claiming and the measure for them in the Gospels, the name as the receiver's vocabulary, and the Christologies of Theosophy, Urantia, the Ascended Masters, Meier and *A Course in Miracles* summarized in §5.2.
 49. [Epistle — The Divine Marriage and the Expression of the Lord in Ultimates](Epistle%20%E2%80%94%20The%20Divine%20Marriage%20and%20the%20Expression%20of%20the%20Lord%20in%20Ultimates.md). Jesus as the soul in whom the Lord's flow met no obstruction, and such a soul as the Lord in ultimates.
 50. [A Validation Analysis of Claims Concerning the Most Ancient Church](../02_Swedenborgian_Theology/A%20Validation%20Analysis%20of%20Claims%20Concerning%20the%20Most%20Ancient%20Church.md). The Fall as the long externalization that produced articulate speech, and the Upper Paleolithic as the Ancient Church after it.
 51. [Consciousness as a Selective Pressure: A Scientific and Philosophical Analysis of the Consciousness-Driven Evolution Hypothesis](../01_Consciousness_Studies/Consciousness%20as%20a%20Selective%20Pressure_%20A%20Scientific%20and%20Philosophical%20Analysis%20of%20the%20Consciousness-Driven%20Evolution%20Hypothesis.md). The CDE hypothesis: the two trajectories, memetic niche construction, their sociological reading as cohesion and fragmentation, and the restorative and volunteer paths.
@@ -392,6 +392,5 @@ The directive for future inquiry is clear. We must abandon the horizontal confli
 
 **Web Sources:**
 
-73. Center for A Course in Miracles. "Jesus as the Author of the Course." Question and answer, n.d. https://centerforacourseinmiracles.org/jesus-as-the-author-of-the-course.
-74. English Heritage. "Description of Stonehenge." *English Heritage*, n.d. https://www.english-heritage.org.uk/visit/places/stonehenge/history-and-stories/history/description/.
-75. Nunn, Patrick. "Memories within Myth: The Stories of Oral Societies Are Scientific Records." *Aeon*, 6 April 2023. https://aeon.co/essays/the-stories-of-oral-societies-arent-myths-theyre-records.
+73. English Heritage. "Description of Stonehenge." *English Heritage*, n.d. https://www.english-heritage.org.uk/visit/places/stonehenge/history-and-stories/history/description/.
+74. Nunn, Patrick. "Memories within Myth: The Stories of Oral Societies Are Scientific Records." *Aeon*, 6 April 2023. https://aeon.co/essays/the-stories-of-oral-societies-arent-myths-theyre-records.

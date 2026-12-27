@@ -36,7 +36,7 @@ The Pauline corpus satisfies all three. The "Christianity" that Paul constructs 
 
 A critical piece of evidence often overlooked is the reception history of Paul's letters. Who were the first Christians to comment on, collect, and revere Paul? They were not the proto-orthodox fathers like Justin Martyr (who never mentions Paul by name; Bauer 1971, 213–215), but the Gnostics.
 
-The Valentinian school, led by Valentinus (c. 100–160 AD), claimed a direct lineage from Paul through a disciple named Theudas (Clement of Alexandria, *Strom.* 7.17.106; Pagels 1975, 1–2). They revered Paul as the *pneumatikos* par excellence, "the one of the apostles who — above all others — was himself a gnostic initiate" (Pagels 1975, 1), the one apostle who had truly understood the "Mystery" of the separation between the Pleroma and the Kenoma (void). Elaine Pagels’ research in *The Gnostic Paul* demonstrates that Valentinian exegesis of Paul was not a distortion of his text, but a close, rigorous reading of his pneumatology (Pagels 1975).
+Of the Valentinian school, led by Valentinus (c. 100–160 AD), Clement repeats a report that its founder had heard Theudas, a pupil of Paul (*Strom.* 7.17.106; Pagels 1975, 1–2). They revered Paul as the *pneumatikos* par excellence, "the one of the apostles who — above all others — was himself a gnostic initiate" (Pagels 1975, 1), the one apostle who had truly understood the "Mystery" of the separation between the Pleroma and the Kenoma (void). Elaine Pagels’ research in *The Gnostic Paul* demonstrates that Valentinian exegesis of Paul was not a distortion of his text, but a close, rigorous reading of his pneumatology (Pagels 1975).
 
 Furthermore, Marcion of Sinope, often termed the "first reformer," built his entire church on the foundation of his Gospel and ten Pauline epistles, rejecting the Old Testament entirely (Tertullian, *Marc.* 1.19; BeDuhn 2013). For Marcion, Paul was the sole possessor of the truth—the truth that the God of Jesus Christ was *not* the Creator of the material world.
 
@@ -183,7 +183,7 @@ The Jerusalem community of James was destroyed in the decade of the Jewish war (
 
 ### **6.1 Paul: The Trophy of the Gnostics**
 
-It is a historical fact that the earliest commentaries on Paul came from the Gnostics, not the "Orthodox." The Valentinians and Marcionites were the first to collect and canonize Paul’s letters (Pagels 1975; BeDuhn 2013). Valentinus claimed a direct lineage from Paul via Theudas (Clement of Alexandria, *Strom.* 7.17.106). Marcion built his entire church on the foundation of his Gospel and ten Pauline epistles, rejecting the Old Testament (Tertullian, *Marc.* 1.19; BeDuhn 2013).
+The earliest sustained interpretation of Paul's letters that survives is Valentinian, not "Orthodox" (Pagels 1975), and Marcion is the first person known to have gathered them as scripture (BeDuhn 2013). Valentinus was said to have heard Theudas, a pupil of Paul (Clement of Alexandria, *Strom.* 7.17.106). Marcion built his entire church on the foundation of his Gospel and ten Pauline epistles, rejecting the Old Testament (Tertullian, *Marc.* 1.19; BeDuhn 2013).
 
 This proves that in the 2nd century, Paul was widely viewed as the **Greatest Gnostic**. His letters were the primary weapon used *against* the developing proto-orthodox focus on the Hebrew Scriptures and apostolic tradition. The battle for the "Soul of Christianity" was effectively a battle for the interpretation of Paul.
 

@@ -38,7 +38,7 @@ The *Bene Qedem* appear in the Hebrew Bible as the people of the East, proverbia
 
 "The Bifurcated Gnosis" (§5) shows that the name reaches further than one man. The Avesta counts "the Zarathushtra" among the chiefs of a land (*Yasna* 19.18), and it honors the *Zarathushtrotemas*, "the ones most like Zarathushtra", in the plural (*Yasna* 26.1). The dates the Greeks give him, such as six thousand years before Plato (Pliny, *Nat.* 30.3, cited in Colpe 1981, 544), reflect the ages of the world and not the life of a man (Beck 2002).
 
-"The Transmission of the Ancient Word" identified the critical pattern: "This is the same pattern Swedenborg identifies for 'Enoch' and 'Noah' — community traditions named as individuals. 'Zoroaster' is another instance: a living tradition wearing the mask of a single name, stretching back into the same temporal and geographic zone as the *Bene Qedem*."
+"The Transmission of the Ancient Word" identified the critical pattern: "This is the same pattern Swedenborg identifies for 'Enoch' and 'Noah' — community traditions named as individuals. 'Zoroaster' is another instance: a living tradition wearing the mask of a single name."
 
 At the time these hypotheses were formulated, direct material evidence was limited. If "Zoroaster" is the label of a tradition that handed on the knowledge of correspondences, a text that cites him should show that knowledge at work.
 

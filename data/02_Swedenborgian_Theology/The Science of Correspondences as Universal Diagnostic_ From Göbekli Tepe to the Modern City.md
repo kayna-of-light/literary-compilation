@@ -416,7 +416,7 @@ The pattern across all these sources:
 - Systematic organization that preserves what direct perception had grasped intuitively
 - Transmission pathways that carry the classifications forward into later traditions
 
-The Hebrew categories (Levitical clean/unclean), the Persian classifications (beneficent/noxious), the Greek differentiations—all draw from this Uruk/Ebla codification moment. The Ancient Word was not a single text but a tradition of systematic codification that occurred when humanity was positioned precisely at the point where writing was possible and direct perception was still available.
+The Hebrew categories (Levitical clean/unclean) stand close to this Uruk/Ebla codification moment. The Persian classifications (beneficent/noxious) follow the same method and reach judgments of their own; no record joins them to it. The Ancient Word was not a single text but a tradition of systematic codification that occurred when humanity was positioned precisely at the point where writing was possible and direct perception was still available.
 
 ## VI. The Modern City as Correspondential Text
 

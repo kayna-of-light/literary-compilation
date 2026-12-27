@@ -27,7 +27,7 @@ Swedenborg’s exegesis in *Arcana Coelestia* posits that the earliest phase of 
 
 #### **1.1.1 The Mechanism of Internal Respiration**
 
-The cognitive architecture of this "Golden Age" humanity was fundamentally distinct from modern consciousness. They possessed "internal respiration," a state where their breathing was inextricably linked to the rhythm of their thought and the influx of the Spirit.2 This allowed for a direct, unmediated communication with the spiritual world. They did not require an external, written law because the laws of the universe were inscribed upon their "internal man."
+The state of this "Golden Age" humanity was, on Swedenborg’s account, fundamentally distinct from the ordinary state of people today. They possessed "internal respiration," a state where their breathing was inextricably linked to the rhythm of their thought and the influx of the Spirit.2 This allowed for a direct, unmediated communication with the spiritual world. They did not require an external, written law because the laws of the universe were inscribed upon their "internal man."
 
 When a member of this community observed a natural object—a mountain, a lamb, or the sun—they did not merely categorize it empirically. They instantly perceived its spiritual correspondence. A mountain was not just geology; it was the "elevation of the heart to the Lord" (Celestial Love). The sun was not just a ball of plasma; it was the Divine Love itself in an external form.3 This "representative language" meant that the entire cosmos served as a living Bible. The epistemological structure was "top-down": the spiritual cause was perceived first, and the natural object was understood merely as its effect.
 

@@ -926,18 +926,18 @@ Genesis describes a real parting of ways: one household, and two sons who go on 
 
 The scene is the evangelist's composition (strain #15). In it, wise men from the East know the sign and learn the place from Israel's Scripture (Mic 5:2). Swedenborg counts them among the sons of the east (*AC* §3762:5). The library reads the scene as a meeting of two streams, the East that reads creation and Israel that keeps the Word (*The Bifurcated Gnosis* §7). It is not evidence for how the knowledge reached the Magi.
 
-**Documents that state this position**:
+**Documents that state this position** (2026-12-27):
+- [x] `data/04_Early_Christian_History/The Bifurcated Gnosis...md` — **PRIMARY**: the East and Israel as one family that parted (§6), Iran as a line of its own (§4), "Zoroaster" as name, office and voice (§5)
 - [x] `data/02_Swedenborgian_Theology/The Magian Cosmos...md`
 - [x] `data/02_Swedenborgian_Theology/The Science of Correspondences... Magi...md`
+- [x] `data/00_Master_Theses/The Children of the East...md` — the evidence for the Bene Qedem (§3), Ishmael and Isaac (§6), and the limits (§10.5)
+- [x] `data/08_Correspondential_Texts/The Garment and What Wears It...md` — the Uruk–Ebla matrix as the root of the Hebrew strain; its link with the Iranian strain as inference (§§7–8)
+- [x] `data/08_Correspondential_Texts/The Book of Zoroaster and the Children of the East...md` — the list took its present shape in Egypt; the name is that of a tradition (§§4.2–4.5)
+- [x] `data/00_Framework/The Transmission of the Ancient Word...md` — §IV
+- [x] `data/00_Framework/The Bifurcated Inheritance...md` — §VII
+- [x] The twelve documents that carried an inline `[CORRECTION #18]` since January 2026 now state the position in their own text, and the notes are removed: *The Aramaic Nexus*, *The Cycle of Celestial Knowledge*, *The Luminous Science*, *The Celestial Scribe*, *The Persian Architecture of a New Faith*, *The Celestial Synthesis* (`04`); *The Divine Bricolage* (`00_Framework`); *The Resonant Cosmos* (`02`); *The Arch-Bricoleur of the Academy*, *The Lithic Palimpsest*, *The Archival Rupture*, *The Architecture of the Ancient Word* (`06`)
 
-**Documents that support it, with parts in the older, stronger form** (to be restated at their next audit):
-- [ ] `data/00_Master_Theses/The Children of the East...md` — the evidence for the Bene Qedem in §3, Ishmael and Isaac in §6, and the limits in §10 stand; older form in §1 and §3.2 ("point for point", "the same intellectual reservoir") and in the last paragraph of §6.2 (appropriation c. 550 BCE)
-- [ ] `data/04_Early_Christian_History/The Bifurcated Gnosis...md` — Ishmael and Isaac in §6 stand for the East and Israel; older form in §§2.3, 3.3, 4 and 8, and wherever the line of Ishmael is carried on to the Magi
-- [ ] `data/08_Correspondential_Texts/The Garment and What Wears It...md` — §7 ("point for point", "one taxonomy, two national codifications"); its limits in §11.5 stand
-- [ ] `data/08_Correspondential_Texts/The Book of Zoroaster and the Children of the East...md` — §4.5
-- [ ] `data/00_Framework/The Transmission of the Ancient Word...md` — §IV B–D distinguishes carriers and institutionalizers without a theft; the Magi "inherited it from carriers" is inference
-- [ ] `data/00_Framework/The Bifurcated Inheritance...md` — §VII; §VI where it leads from Ishmael to the Magi
-- [ ] The inline `[CORRECTION #18]` notes in the documents annotated in January 2026. That the Magi did not originate the science stands; "appropriated" and "true carriers" do not
+**Zoroaster.** The library's point is settled and nothing stands open in it. The name is that of a tradition and of an office (*Yasna* 19.18, 26.1), as "Enoch" and "Noah" are the names of communities, and the voice of the Gathas is that of a purifier, who did not originate the knowledge (*The Transmission of the Ancient Word* §IV.B; *The Bifurcated Gnosis* §5). Scholarship agrees on both halves: a great reformer composed the Gathas, and his name became that of the movement (Malandra, *Iranica*, "Zoroaster ii"). Do not argue from the conflicting ancient dates. They come from the Zoroastrian ages of the world and from a Greek attempt to make him the teacher of Pythagoras (Beck, *Iranica*, "Zoroaster v").
 
 #### Annotation Template
 ```markdown

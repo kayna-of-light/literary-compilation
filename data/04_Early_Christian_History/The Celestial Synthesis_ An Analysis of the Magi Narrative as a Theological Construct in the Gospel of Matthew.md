@@ -47,8 +47,8 @@ This historical reality fundamentally reframes the narrative in Matthew 2\. The 
 ### **The Zoroastrian Cosmic Plan**
 
 The intellectual framework that motivated the Magi's journey was the Zoroastrian religion. The theological bedrock of this faith is a cosmic dualism, positing a universe defined by a primordial struggle between the wholly good Creator, Ahura Mazda, and the destructive spirit, Angra Mainyu. All of cosmic history is the battlefield for this conflict between *Asha* (order, truth, righteousness) and *Druj* (chaos, falsehood, deceit). This worldview is fundamentally eschatological, asserting the ultimate and inevitable triumph of good over evil.  
-This dualistic framework underpins what can be termed a "Science of Correspondences." Within this paradigm, the physical cosmos is not a neutral space but a symbolic text written by a divine author. Every phenomenon, from the turning of the seasons to the movement of the stars, is a meaningful sign revealing the progress of the cosmic battle. The role of the Magian priest-scholar was that of an exegete, trained to interpret this cosmic text. Their expertise in astronomy—which in the ancient world was inseparable from astrology—was legendary. For them, the regular, predictable motions of the heavens were the ultimate expression of Ahura Mazda's divine order (*Asha*). In the *Greater Bundahišn* the constellations are soldiers of the good creation, each "posted for battle" (GBd 2.2), while the planets broke in with the Adversary to fight them (GBd 4.27) and are demons, "producing decrepitude and injury" (GBd 5A.9). In such a sky it is a star, and not a meeting of planets, that brings good news.  
-The entire system of Magian cosmology pointed toward a final, climactic event: the renovation of the world, known as the *Frashokereti*. This ultimate victory was to be inaugurated by a messianic figure, a world savior called the *Saoshyant* ("one who will bring benefit"). Zoroastrian tradition, carried from the Avesta (*Yt* 13.142) into the Pahlavi *Dēnkard*, developed a detailed prophetic framework for his arrival. Its most important features were a miraculous virgin birth—his mother "has not associated with men" before she gives birth—and a great celestial sign: when he is thirty years old, "the sun stands still in the zenith of the sky for the duration of thirty days and nights" (Dk 7.10.18–19; West 1897, 115–116). This hope gave Matthew priests of a people who, of all the nations, already awaited a savior born of a virgin and announced by a sign in the sky.
+This dualistic framework underpins what can be termed a "Science of Correspondences." Within this paradigm, the physical cosmos is not a neutral space but a symbolic text written by a divine author. Every phenomenon, from the turning of the seasons to the movement of the stars, is a meaningful sign revealing the progress of the cosmic battle. The role of the Magian priest-scholar was that of an exegete, trained to interpret this cosmic text. Their expertise in astronomy—which in the ancient world was inseparable from astrology—was legendary. For them, the regular, predictable motions of the heavens were the ultimate expression of Ahura Mazda's divine order (*Asha*). Among the stars one leads. The Avestan hymn to Tishtrya, who is Sirius, calls him the star established "as a lord and overseer above all stars, in the same way as he has established Zarathushtra above men" (*Yt* 8.44), and Plutarch, writing within a generation of Matthew, reports from the Magi that Horomazes set this star "as a kind of sentinel or scout before all the rest" (*Of Isis and Osiris* 47).  
+The entire system of Magian cosmology pointed toward a final, climactic event: the renovation of the world, known as the *Frashokereti*. This ultimate victory was to be inaugurated by a messianic figure, a world savior called the *Saoshyant* ("one who will bring benefit"). Zoroastrian tradition, carried from the Avesta (*Yt* 13.142) into the Pahlavi *Dēnkard*, developed a detailed prophetic framework for his arrival. Its most important features were a miraculous virgin birth—his mother "has not associated with men" before she gives birth—and a great celestial sign: when he is thirty years old, "the sun stands still in the zenith of the sky for the duration of thirty days and nights" (Dk 7.10.18–19; West 1897, 115–116). The sign is written down only in the ninth-century *Dēnkard*; the lake, the guarded seed of the prophet, and the named mother are Avestan (*Yt* 13.142; 19.92). This hope gave Matthew priests of a people who, of all the nations, already awaited a savior of a promised line and a miraculous birth.
 
 ## **Part III: The Jewish Matrix: Apocalyptic Hope and the Enochic Worldview**
 
@@ -122,31 +122,32 @@ The Magi's quest, therefore, is the ultimate validation of the evangelist's worl
 
 **Primary Sources:**
 
-1. Anklesaria, Behramgore Tehmuras, trans. *Zand-Ākāsīh: Iranian or Greater Bundahišn*. Bombay: Rahnumae Mazdayasnan Sabha, 1956. Cited as GBd by chapter and section.
-2. Charles, R. H., trans. *The Book of Enoch, or 1 Enoch*. Oxford: Clarendon Press, 1912.
+1. Charles, R. H., trans. *The Book of Enoch, or 1 Enoch*. Oxford: Clarendon Press, 1912.
+2. Darmesteter, James, trans. *The Zend-Avesta, Part II: The Sîrôzahs, Yasts and Nyâyis*. Sacred Books of the East 23. Oxford: Clarendon Press, 1883. Cited as *Yašt* (Yt) 8.44, 13.142, and 19.92.
 3. Herodotus. *Herodotus*. Translated by A. D. Godley. 4 vols. Loeb Classical Library. Cambridge, MA: Harvard University Press, 1920–1925. Cited for *Histories* 1.101, 1.107–108, 1.120, 1.132, and 7.37.
 4. *The Holy Bible, English Standard Version*. Wheaton, IL: Crossway, 2001. Cited for all scripture quotations.
 5. Irenaeus. *Against Heresies*. In *The Ante-Nicene Fathers*, vol. 1, edited by Alexander Roberts and James Donaldson. Buffalo, NY: Christian Literature Publishing, 1885. Cited for 3.9.2.
 6. Josephus, Flavius. *The Antiquities of the Jews*. Translated by William Whiston. Cited for book 14, chapter 14.
 7. King, L. W., and R. Campbell Thompson. *The Sculptures and Inscription of Darius the Great on the Rock of Behistûn in Persia*. London: British Museum, 1907. Cited for the Behistun inscription (DB) §11.
-8. Strabo. *The Geography of Strabo*. Translated by Horace Leonard Jones. Vol. 5. Loeb Classical Library. Cambridge, MA: Harvard University Press, 1928. Cited for 11.9.3.
-9. Swedenborg, Emanuel. *Arcana Coelestia*. Translated by John Clowes, revised and edited by John Faulkner Potts. Standard Edition. 12 vols. West Chester, PA: Swedenborg Foundation, 2009. Cited by section number (§).
-10. Swedenborg, Emanuel. *True Christian Religion*. Translated by John C. Ager. Standard Edition. 2 vols. West Chester, PA: Swedenborg Foundation, 2009. Cited by section number (§).
-11. Tacitus. *The Histories*. Cited for 5.4.
-12. West, E. W., trans. *Pahlavi Texts, Part V: Marvels of Zoroastrianism*. Sacred Books of the East 47. Oxford: Clarendon Press, 1897. Cited for *Dēnkard* 7.10.
+8. Plutarch. *Of Isis and Osiris*. In *Plutarch's Morals*, vol. 4, corrected and revised by William W. Goodwin. Boston: Little, Brown, 1874. Cited for section 47.
+9. Strabo. *The Geography of Strabo*. Translated by Horace Leonard Jones. Vol. 5. Loeb Classical Library. Cambridge, MA: Harvard University Press, 1928. Cited for 11.9.3.
+10. Swedenborg, Emanuel. *Arcana Coelestia*. Translated by John Clowes, revised and edited by John Faulkner Potts. Standard Edition. 12 vols. West Chester, PA: Swedenborg Foundation, 2009. Cited by section number (§).
+11. Swedenborg, Emanuel. *True Christian Religion*. Translated by John C. Ager. Standard Edition. 2 vols. West Chester, PA: Swedenborg Foundation, 2009. Cited by section number (§).
+12. Tacitus. *The Histories*. Cited for 5.4.
+13. West, E. W., trans. *Pahlavi Texts, Part V: Marvels of Zoroastrianism*. Sacred Books of the East 47. Oxford: Clarendon Press, 1897. Cited for *Dēnkard* 7.10.
 
 **Scholarly Works:**
 
-13. Garrison, Mark B. *The Ritual Landscape at Persepolis: Glyptic Imagery from the Persepolis Fortification and Treasury Archives*. Studies in Ancient Oriental Civilization 72. Chicago: Oriental Institute of the University of Chicago, 2017.
-14. Kirk, J. R. Daniel. "Conceptualising Fulfilment in Matthew." *Tyndale Bulletin* 59, no. 1 (2008): 77–98. https://doi.org/10.53751/001c.29249.
-15. Phillips, Zack Christopher. "Filling Up the Word: The Fulfillment Citations in Matthew's Gospel." PhD diss., Duke University, 2017.
-16. Piotrowski, Nicholas G. Review of *Israel, Church, and the Gentiles in the Gospel of Matthew*, by Matthias Konradt. *Themelios* 41, no. 1 (2016).
-17. Shaked, Shaul. "Eschatology i. In Zoroastrianism and Zoroastrian Influence." *Encyclopaedia Iranica* VIII/6, 565–569, 1998. https://www.iranicaonline.org/articles/eschatology-i/.
-18. Silverman, Jason M. "Iranian Influence on Judaism." *The Bible and Interpretation*, October 2011. https://bibleinterp.arizona.edu/articles/sil358017.
-19. Viljoen, F. P. "Fulfilment in Matthew." *Verbum et Ecclesia* 28, no. 1 (2007): 301–324. https://doi.org/10.4102/ve.v28i1.109.
+14. Garrison, Mark B. *The Ritual Landscape at Persepolis: Glyptic Imagery from the Persepolis Fortification and Treasury Archives*. Studies in Ancient Oriental Civilization 72. Chicago: Oriental Institute of the University of Chicago, 2017.
+15. Kirk, J. R. Daniel. "Conceptualising Fulfilment in Matthew." *Tyndale Bulletin* 59, no. 1 (2008): 77–98. https://doi.org/10.53751/001c.29249.
+16. Phillips, Zack Christopher. "Filling Up the Word: The Fulfillment Citations in Matthew's Gospel." PhD diss., Duke University, 2017.
+17. Piotrowski, Nicholas G. Review of *Israel, Church, and the Gentiles in the Gospel of Matthew*, by Matthias Konradt. *Themelios* 41, no. 1 (2016).
+18. Shaked, Shaul. "Eschatology i. In Zoroastrianism and Zoroastrian Influence." *Encyclopaedia Iranica* VIII/6, 565–569, 1998. https://www.iranicaonline.org/articles/eschatology-i/.
+19. Silverman, Jason M. "Iranian Influence on Judaism." *The Bible and Interpretation*, October 2011. https://bibleinterp.arizona.edu/articles/sil358017.
+20. Viljoen, F. P. "Fulfilment in Matthew." *Verbum et Ecclesia* 28, no. 1 (2007): 301–324. https://doi.org/10.4102/ve.v28i1.109.
 
 **Web Sources:**
 
-20. Betz, Eric. "The Star of Bethlehem: Can Science Explain What It Really Was?" *Astronomy*, December 24, 2023. https://www.astronomy.com/science/the-star-of-bethlehem-can-science-explain-what-it-was/.
-21. Brown, Jeremy. "The Conjunction of Saturn and Jupiter in Medieval Jewish Thought." *Tradition Online*, December 15, 2020. https://traditiononline.org/the-conjunction-of-saturn-and-jupiter-in-medieval-jewish-thought/.
-22. United States Conference of Catholic Bishops. "Introduction to the Gospel According to Matthew." *New American Bible, Revised Edition*. https://bible.usccb.org/bible/matthew/0.
+21. Betz, Eric. "The Star of Bethlehem: Can Science Explain What It Really Was?" *Astronomy*, December 24, 2023. https://www.astronomy.com/science/the-star-of-bethlehem-can-science-explain-what-it-was/.
+22. Brown, Jeremy. "The Conjunction of Saturn and Jupiter in Medieval Jewish Thought." *Tradition Online*, December 15, 2020. https://traditiononline.org/the-conjunction-of-saturn-and-jupiter-in-medieval-jewish-thought/.
+23. United States Conference of Catholic Bishops. "Introduction to the Gospel According to Matthew." *New American Bible, Revised Edition*. https://bible.usccb.org/bible/matthew/0.

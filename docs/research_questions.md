@@ -2646,6 +2646,21 @@ In *Cosmic Cradle* (2013), do the authors or their informants describe pre-birth
 
 ---
 
+### [GDR] Has any scholar compared the white bull of 1 Enoch 85–90 with the Iranian bull?
+
+**Priority**: LOW
+**Related Documents**: `data/06_Mythological_Studies/Bovine Eschatology and the Iranian Horizon_ …` (§§IV, VI)
+
+**Context**: The *Animal Apocalypse* begins with Adam as a white bull that comes forth from the earth and ends with the birth of a white bull into whose form the creatures are changed (1 En. 85:3; 90:37–38). The Avesta knows an "only-created Bull" at the beginning (*Yasht* 7), and the *Bundahišn* (ninth century CE) a second bull, *Hadhayans*, slain at the end for the drink of immortality (GBd 34.23). An earlier version of the report said that Anders Hultgård "specifically cites" this parallel. That could not be confirmed. Checked without result: Boyce, *A History of Zoroastrianism* 1 and 3; Shaked, "Eschatology i" (*Encyclopaedia Iranica*); Cohn, *Cosmos, Chaos and the World to Come*; Nickelsburg 2001; the part of Tiller 1993 that is online (pp. 14–61); the open preview of Dobroruka 2022; an archive.org full-text search and two web searches. The report no longer names Hultgård, and no claim in it waits on the answer.
+
+**Where to look**: Anders Hultgård, *L'eschatologie des Testaments des Douze Patriarches*, vol. 1 (Uppsala, 1977), on *Testament of Joseph* 19; his chapter on Persian apocalypticism in *The Encyclopedia of Apocalypticism*, vol. 1 (1998); David Bryan, *Cosmos, Chaos and the Kosher Mentality* (1995); Vicente Dobroruka, *Persian Influence on Daniel and Jewish Apocalyptic Literature* (2022); Reuven Kiperwasser and Dan Shapira, "Irano-Talmudica II" (in *Shoshannat Yaakov*, 2012, 203–35), on Behemoth and the Iranian ox.
+
+**Research Question**: Does any of these works, or another, connect the white bull of 1 Enoch 85–90 with the only-created Bull or with *Hadhayans*? If so, on what page, and on what evidence?
+
+**Status**: Open
+
+---
+
 ## AGENT HANDOFF RECOMMENDATIONS
 
 ### @source-tracer

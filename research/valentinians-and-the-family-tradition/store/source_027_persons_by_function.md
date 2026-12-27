@@ -30,4 +30,4 @@ V 33,9–11 and 34,23–24 say the powers take the souls ⲥⲧⲉⲣⲉⲥⲓ�
 - Peter in four (*Apocryphon*, Acts, Galatians, *Homilies*): holds. The Nag Hammadi synthesis adds *Gospel of Mary*, *Thomas* 114, *Apocalypse of Peter*, *Letter of Peter to Philip*.
 - Swedenborg has the same pair (*AC* §10087), of James the son of Zebedee and not of James the Just.
 
-**Not resolved or not read**: Paul (see source 028); the numbers 550, ten and seventeen; Levi, the woman and the two sons of V 37 (damaged); the seven women of V 38–40.
+**With reserve**: Paul (source 028 (c)). **Not read**: the numbers 550, ten and seventeen; Levi, the woman and the two sons of V 37 (damaged); the seven women of V 38–40.

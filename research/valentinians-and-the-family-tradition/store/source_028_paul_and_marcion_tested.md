@@ -24,6 +24,24 @@ Not attested for it: Abraham in Gal 3:6–9 and Rom 4; Rom 1:19–2:1; Rom 8:19�
 
 **Result**: he had to read against his own text. He took the opposed terms at the letter and gave each a god (Tert. 1.2: Isa 45:7 beside the two trees). This is the same operation by which the school's opponents read the school.
 
+## (c) What the test does not say: Paul claims what he received
+
+The author asked for care here (2026-12-27): Paul was revered and a great influence, but his own letters show him constantly appropriating what is not his, and his conflict with James and his words about those who check on him belong to the picture.
+
+| | Loci (Greek, SBL edition) |
+|---|---|
+| Received, and denied | "I handed on to you what I also received (παρέλαβον)" (1 Cor 15:3), a tradition that names Cephas and James (15:5, 7); "I did not receive (παρέλαβον) it from a human being, nor was I taught it" (Gal 1:12); fifteen days with Cephas, saw James, and an oath that he saw no other (1:18–20) |
+| Made his own | "my gospel" (Rom 2:16); "I begot you … be imitators of me" (1 Cor 4:15–16); "you are the seal of my apostleship" (9:2); the Supper "received from the Lord" (11:23) |
+| On those who check him | "what they were makes no difference to me … they added nothing to me" (Gal 2:6); "false brothers … slipped in to spy" (2:4); a curse on any other gospel, even from an angel (1:8); "would that they cut themselves off" (5:12); "it is a very small thing that I should be examined by you" (1 Cor 4:3); "my defense to those who examine me" (9:3); letters of recommendation (2 Cor 3:1); "super-apostles", "false apostles, deceitful workers", servants of Satan (11:5, 13–15) |
+| Both voices | "What do you have that you did not receive?" (1 Cor 4:7); "I labored more than all of them, yet not I" (15:10); "what I say I do not say according to the Lord, but as in foolishness" (2 Cor 11:17) |
+| In fairness | He marks his own opinion off from the Lord's command (1 Cor 7:10, 12, 25), and says that he does not boast in others' labors (2 Cor 10:15) or build on another's foundation (Rom 15:20) |
+
+**The James literature**: the *Epistle of Peter* 2 complains of "certain lawless and trifling preaching of the man who is my enemy"; *Hom.* 11.35 requires that every teacher compare his preaching with James; *Hom.* 17.13–20 answers a man who relies on a vision, contradicts Peter and calls him "condemned" (cf. Gal 2:11): "learn first of all from us what we have learned from Him". The speaker there is Simon, and Paul is not named.
+
+**Nag Hammadi**: the *Prayer of the Apostle Paul* (I,1) and the title "the Apostle" (I 45,24) revere him. The *Apocalypse of Paul* (V,2; read whole in Coptic) sends him up to Jerusalem to the Twelve, "elect spirits" who greet him (18,17–19; 19,15–20), which Galatians 1:17 denies for the time after his call. At the sixth heaven he says "open to me" and the Spirit opens (22,19–23). At the seventh the old man asks "Where are you going?" ("to the place from which I came") and "Where are you?" (ⲉⲕⲧⲱⲛ), and he answers with what he will do, to lead captivity captive; "How will you be able to get away from me?"; the Spirit has him give the sign (23,1–28). In V,3, the next book, James answers the like question with his origin and passes. *Apocalypse of Peter* VII 74,16–22 has "an evil, cunning man and a manifold doctrine"; some take him for Paul, the text does not say so, and nothing is built on it.
+
+**Reading**: truth that goes out and is taught, and that takes what it received for its own. It is the pattern of the maker (source 026), in a man through whom real things passed. Less certain than the other functions.
+
 ## Reach
 
-The library's other findings on Paul, the claim to an independent gospel above all, are not touched by this. Documents whose main argument rests on claim (a) or (b) were not rewritten; they are listed in `docs/research_questions.md`.
+The library's other findings on Paul, the claim to an independent gospel above all, are confirmed by (c). Documents whose main argument rests on claim (a) or (b) were not rewritten; they are listed in `docs/research_questions.md`.

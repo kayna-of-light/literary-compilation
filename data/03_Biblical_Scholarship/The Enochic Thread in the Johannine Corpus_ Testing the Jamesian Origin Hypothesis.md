@@ -129,10 +129,10 @@ The central image of Revelation, the **Lamb (*Arnion*)**, finds its closest ante
 
 | Feature | 1 Enoch 90 (Animal Apocalypse) | Revelation 5 |
 | :---- | :---- | :---- |
-| **The Figure** | Horns grow on the lambs, and **"a great horn of one of those sheep"** sprouts (1 En 90:9); at the consummation a lamb becomes "a great animal" with "great black horns on its head" (90:38). | A Lamb (*Arnion*) standing as if slain, having **"seven horns"** (Rev 5:6). |
+| **The Figure** | Horns grow on the lambs, and **"a great horn of one of those sheep"** sprouts (1 En 90:9); at the consummation the first among the changed animals is "the word", which "became a great animal, and had great black horns on its head" (90:38, in Dugan 2021, 183; the "lamb" of Charles's edition is a conjecture that no manuscript has). | A Lamb (*Arnion*) standing as if slain, having **"seven horns"** (Rev 5:6). |
 | **Function** | The sheep with the great horn becomes a warrior-leader (often identified as Judas Maccabeus) who fights the "ravaging birds." | It opens the seals and conquers (Rev 5:5), leading the battle against the Beast. |
 | **Transformation** | Before this, in the history of David, a lamb is raised to be a ram (*Krios*), prince and leader of the sheep (1 En 89:45–46). | The Lion of Judah is revealed as a Lamb; the Lamb acts with the power of the Lion. |
-| **Interaction** | The Lord of the Sheep rejoices over the final lamb and all the oxen (90:38). | The Lamb stands in the midst of the Throne; receives worship. |
+| **Interaction** | The Lord of the Sheep rejoices over this animal and all the oxen (90:38). | The Lamb stands in the midst of the Throne; receives worship. |
 
 The juxtaposition of "slain" (sacrificial vulnerability) and "seven horns" (omnipotent power) fuses the Johannine sacrificial theology with the Enochic militant messianism. The Enochic "horned lamb" conquers through force; the Johannine Lamb conquers through death.
 
@@ -323,3 +323,5 @@ The Johannine writings, therefore, represent the preservation of the Ancient Wor
 17\. Charles, R. H., trans. *The Book of Enoch, or 1 Enoch: Translated from the Editor's Ethiopic Text*. Oxford: Clarendon Press, 1912\. Quoted for 1 Enoch 14, 89 and 90.
 
 18\. [The Lost Son](../04_Early_Christian_History/The%20Lost%20Son_%20Yehuda%20bar%20Yeshua%20and%20the%20Evidence%20for%20a%20Jesuine%20Lineage.md). The *Yehuda bar Yeshua* ossuary and the passages it explains (§6.2).
+
+19\. Dugan, Elena. "The Nature of the Beast: The Animal Apocalypse(s) of Enoch." PhD diss., Princeton University, 2021\. http://arks.princeton.edu/ark:/88435/dsp01sx61dq363. Quoted for 1 Enoch 90:38 as the manuscripts have it.

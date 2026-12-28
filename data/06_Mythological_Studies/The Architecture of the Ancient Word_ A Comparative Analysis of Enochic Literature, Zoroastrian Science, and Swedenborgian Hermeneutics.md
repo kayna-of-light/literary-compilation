@@ -148,7 +148,7 @@ A central theological tension in *1 Enoch* is the identification of Enoch himsel
 
 The *Animal Apocalypse* (1 En 85–90) retells history using animal symbols (Bulls and Sheep). This is not arbitrary allegory but a rigorous application of correspondences.3
 
-* **White Bull (Adam/Enoch):** Represents the **Celestial State** (Innocence/Will) of the Most Ancient Church.  
+* **White Bull (Adam to Isaac):** Represents the **Celestial State** (Innocence/Will) of the Most Ancient Church.  
 * **Sheep (Jacob/Israel):** Represents the **Spiritual State** (Charity/Faith) of the Ancient/Jewish Church.  
 * **New White Bull (Messiah):** The eschaton brings a return to the "White Bull," signifying the restoration of the Celestial State (the New Jerusalem).
 

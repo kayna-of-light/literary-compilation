@@ -8,6 +8,29 @@ This document archives research questions that have been successfully investigat
 
 ## Resolution Archive
 
+### [GDR] Has any scholar compared the white bull of 1 Enoch 85–90 with the Iranian bull?
+
+**Target**: `[GDR]`
+**Priority**: LOW
+**Logged**: 2026-12-28 (nightly source audit)
+**Status**: ✅ RESOLVED (2026-12-28, after the author asked why it had been left open): none was found; what scholars compare is the other bull, with Behemoth
+**Related Documents**: `data/06_Mythological_Studies/Bovine Eschatology and the Iranian Horizon_ …` (§§2.4, 5.1, VI)
+
+**Research Question**: Does any work connect the white bull of 1 Enoch 85–90 (Adam, 85:3; the last bull, 90:37–38) with the only-created Bull of *Yasht* 7 or with *Hadhayans*, the bull of the end in the Pahlavi books? An earlier version of the report said that Anders Hultgård "specifically cites" the parallel.
+
+**Resolution**:
+- **The bull of the end is compared with Behemoth.** Read at the pages named: Ernst Böklen, *Die Verwandtschaft der jüdisch-christlichen mit der parsischen Eschatologie* (1902), 114; Wilhelm Bousset, *Die Religion des Judentums*, 2nd ed. (1906), 327 and 585 note; Reuven Kiperwasser and Dan Shapira, "Irano-Talmudica II" (*Shoshannat Yaakov*, 2012), 213–14, who go back to Windischmann (1863) and Kohut (1867).
+- **None of them brings in the white bull of Enoch.** Word searches in the full texts of Böklen, Bousset and *Shoshannat Yaakov*, and of Eduard Meyer, *Ursprung und Anfänge des Christentums* 2 (1921), gave nothing on it. Searches inside two closed books on archive.org gave nothing Iranian beside the white bull either: Tiller 1993 whole, and David Bryan, *Cosmos, Chaos and the Kosher Mentality* (1995).
+- **Hultgård** (*L'eschatologie des Testaments des Douze Patriarches*, 1977, read only in search excerpts): the "influence iranienne précise" he finds is the savior's victory over the chief of evil and the demons. No excerpt gives the bull parallel.
+- **New for the report**: the Pahlavi books do not all slaughter *Hadhayans*. *Zādspram* 35.15 has his milk (Kiperwasser and Shapira 2012, 216 n. 54).
+
+**Limits**: scanned text can hide a word, and the closed books were searched, not read. The report says "no study traced for this report" and no more. Still to be seen in full:
+- Vicente Dobroruka, *Persian Influence on Daniel and Jewish Apocalyptic Literature*, Jewish and Christian Texts in Contexts and Related Studies 19 (London: T&T Clark, 2022). ISBN 978-0-567-20505-6; paperback 2023, 978-0-567-70529-7. https://doi.org/10.5040/9780567705303. Only the preview was read. Look for: 1 Enoch 85–90 and the Iranian bull in the index.
+- B. Murmelstein, "Das Lamm in Test. Jos. 19, 8," *Zeitschrift für die neutestamentliche Wissenschaft* 58, no. 3–4 (1967): 273 and following. https://doi.org/10.1515/zntw.1967.58.3-4.273. On the bull, the virgin and the lamb in the *Testament of Joseph*. Look for: any mention of 1 Enoch 90:37–38 or of an Iranian bull.
+- Anders Hultgård, "Persian Apocalypticism," in *The Encyclopedia of Apocalypticism*, vol. 1, *The Origins of Apocalypticism in Judaism and Christianity*, edited by John J. Collins (New York: Continuum, 1998), from p. 39. ISBN 978-0-8264-1071-9. Searched, not read: it quotes the slaying of the bull Hadayos from the *Bundahišn*, and the search shows the white bull of Enoch only in the chapters on Jewish texts.
+
+---
+
 ### [GDR] *Job vs. Proverbs* §5.1 — the Eblaite cognates for Job 9:30 *mw*, Job 15:29 *minlām* and the root *mšl*
 
 **Target**: `[GDR]`
@@ -2170,17 +2193,17 @@ Critical analysis Section 8 and Action 2.3 in improvement plan. High priority—
 
 | Category | Count |
 |----------|-------|
-| **Total Resolved** | 58 |
+| **Total Resolved** | 59 |
 | **NDE Domain** | 14 |
 | **BIBL Domain** | 6 |
 | **SWED Domain** | 3 |
 | **CROSS Domain** | 1 |
 | **EARLY Domain** | 2 |
 | **GNOS Domain** | 5 |
-| **GDR Domain** | 23 |
+| **GDR Domain** | 24 |
 | **Critical Priority** | 3 |
 | **High Priority** | 19 |
 | **Medium Priority** | 24 |
-| **Low Priority** | 9 |
+| **Low Priority** | 10 |
 
-**Last Updated**: 2026-12-27
+**Last Updated**: 2026-12-28

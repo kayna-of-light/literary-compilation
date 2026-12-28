@@ -585,6 +585,7 @@ Everything we have ever needed was flowing through us the entire time. The only 
 
 ### Primary Sources
 
+- Linssen, Martijn A. T. *Nag Hammadi Library Complete Transcription*. Thomas Miscellaneous, Part X. 2024. The Coptic of the *Interpretation of Knowledge* (XI,1) is quoted from it, in this document's own translation, by codex page and line.
 - Swedenborg, Emanuel. *Arcana Coelestia*. 1749-1756.
 - Swedenborg, Emanuel. *Divine Love and Wisdom*. 1763.
 - Swedenborg, Emanuel. *Heaven and Hell*. 1758.

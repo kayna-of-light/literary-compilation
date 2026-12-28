@@ -4,7 +4,7 @@
 
 ---
 
-> **Abstract.** The Animal Apocalypse (1 Enoch 85–90) tells the history of the world with animals for people. The library reads it as a text composed in correspondence, in which the animal is the quality it shows. If that is so, the details have to carry meaning as well as the outline: which animal has eyes, who cries and who answers, what is born and what is changed, what has horns and of what color. This report follows those details through the whole vision and reads each by its function. Eight patterns appear. The animals fall into two classes, those that live by their affection and those that belong to knowledge, and the offspring of the fallen stars are all of the second class, which puts back into the vision the teaching of Asael that commentators have found absent from it. The cattle of the first age are never said to see, and the last cattle come only after every eye is open, so that the end is the first innocence with sight added. Help comes when the sufferer cries, and pleading on the sufferer's behalf is met with silence. Creatures come down in kind by birth and rise in kind during their lives. The final fire receives only those who had been given light. The word that is taught to Noah, spoken to Moses and brought in secret to David becomes at the end a living creature, the first among them, and it carries on its head the color of the first murderer. Read by the four axes of number, the seventy shepherds have everything except height, and they are called when the Lord has left the tower. The two measures that lie on no axis, thirty-seven and twenty-three, stand where no answer comes from above. And the outlived house is folded and kept in the south. Other witnesses to the same knowledge show the same relations: the *Gospel of Philip*, the *Exegesis on the Soul* and the *Apocalypse of Adam* from Nag Hammadi, the *Kephalaia*, the hymns of Iran, and Swedenborg, who could not have known the vision.
+> **Abstract.** The Animal Apocalypse (1 Enoch 85–90) tells the history of the world with animals for people. The library reads it as a text composed in correspondence, in which the animal is the quality it shows. If that is so, the details have to carry meaning as well as the outline: which animal has eyes, who cries and who answers, what is born and what is changed, what has horns and of what color. This report follows those details through the whole vision and reads each by its function. Eight patterns appear. The animals fall into two classes, those that live by their affection and those that belong to knowledge, and the offspring of the fallen stars are all of the second class, which puts back into the vision the teaching of Asael that commentators have found absent from it. The cattle of the first age are never said to see, and the last cattle come only after every eye is open, so that the end is the first innocence with sight added. Help comes when the sufferer cries, and pleading on the sufferer's behalf is met with silence. Creatures come down in kind by birth and rise in kind during their lives. The final fire receives only those who had been given light. The word that is taught to Noah, spoken to Moses and brought in secret to David becomes at the end a living creature, the first among them, and it carries on its head the color of the first murderer. The numbers are qualities of the states they are said of. The time of the shepherds, the darkest of all, bears the number of fulfilment. And the love and wisdom that became two in the first brothers are one living creature at the end. And the outlived house is folded and kept in the south. Other witnesses to the same knowledge show the same relations: the *Gospel of Philip*, the *Exegesis on the Soul* and the *Apocalypse of Adam* from Nag Hammadi, the *Kephalaia*, the hymns of Iran, and Swedenborg, who could not have known the vision.
 
 > **Keywords.** Animal Apocalypse, 1 Enoch 85–90, correspondence, Asael, black horns, eyes, innocence, selfhood, the cry, regeneration, *Gospel of Philip*, *Exegesis on the Soul*
 
@@ -227,80 +227,73 @@ So the end of the vision does not wipe out what Cain was. Selfhood, which once w
 
 ## 8. The Numbers
 
-### 8.1 The Key
+### 8.1 A Number Is a Quality
 
-The library has an account of what number is. A finite mind cannot take in at once what is one, so it makes cuts, and four of these cannot be reduced to each other (*The Resolution of the Finite Mind* §§2.4, 4.4, 7.1).
+In correspondence a number is not an amount, and it says nothing about place or size. It is a quality of the state it is said of. The library has described the four qualities from which the others come (*The Resolution of the Finite Mind* §§2.4, 4–6).
 
-| Number | Axis | What it distinguishes |
+* **Two** is the quality of love and wisdom, of good and truth. In life they are one. A finite mind holds them apart, and they can also come apart in fact.
+* **Three** is one and the same thing in the qualities in which it exists: celestial, spiritual and natural. It is whole in each of them, and in the last it comes to expression.
+* **Five** is the way a thing exists as a whole. The faculties are present everywhere in a living mind, as skin, flesh, vein, sinew and bone are present everywhere in a body.
+* **Seven** is the way regeneration is fulfilled. No step of it can be left out, and in the last the Lord rests in the one who has been formed. So it is also the quality of what is holy.
+
+Each of these is undivided. None can be put together from others, and none can take another's place. In this they are what the primes are in arithmetic, and it is not because the spirit does sums. Numbers behave outwardly as these qualities behave inwardly. To read a number is therefore to ask what quality it gives to the state in which it stands.
+
+### 8.2 The States Before the Shepherds
+
+**One.** A white bull comes forth (85:3). In him nothing is yet two.
+
+**Two.** Then there are a black one and a red. Love and wisdom have become two, and what stands by itself strikes what is gentle. The red one is not seen again (85:3–4). The whole sorrow of the vision begins with this quality.
+
+**Four.** Light comes down and joins itself to desire, and what is born of the union devours (§3.1). That is a false marriage of the two. The four white men who come from heaven (87:2) have the same quality in its truth, good and truth together. Where they come, the false union is undone. The stars are bound, and one bull is taught and receives what he is taught (88:1–89:1).
+
+**Three.** The three who come with them take the seer out of "the generations of the earth" and let him see all that happens, to the end (87:3–4). What he is shown is the same life he was in. He sees it now in its inner quality. When all is accomplished they set him down in the midst of the flock (90:31), and what he saw within and the life on earth are no longer apart. The three bulls in the vessel show the quality most simply (89:1, 9). All three are bulls. One is white, one is red and one is black. It is one humanity in three qualities, and every kind that follows comes from them.
+
+**Seven.** Seven torrents fall from the roof of heaven (89:2). What is holy comes in its fullness, and the same water drowns those who cannot receive it and carries the vessel of the one who was taught. The seven are present again when all is judged (90:21).
+
+**Twelve.** From one sheep come twelve (89:12): good and truth in every quality in which they live, a whole people. When one is given away, the eleven are not merely fewer. The one through whom they will live is missing. The Lord brings the eleven to him, and among the wolves they become many flocks (89:13–14).
+
+### 8.3 The Seventy
+
+In seventy are the qualities of two, of five and of seven: love and wisdom, in a whole people with all its faculties, brought through every step to its fulfilment. This cannot describe the shepherds, who are condemned. It describes the time that is put into their hands. The darkest part of the vision bears the number of what is fulfilled and holy.
+
+So it is said, before the darkness begins, that all of it belongs to regeneration and that it will be completed. Jeremiah says this of the same number. "After seventy years be accomplished at Babylon I will visit you", and then: "For I know the thoughts that I think toward you, saith the LORD, thoughts of peace, and not of evil, to give you an expected end" (Jer 29:10–11). The silence of the Lord in these chapters (§5.3) is to be heard with this number in mind.
+
+Within the seventy the text names four states, one after the other.
+
+| Named | What happens | The state |
 | :---- | :---- | :---- |
-| Two | The two sides | Love and wisdom, good and truth |
-| Three | The height | The degrees, from the highest to the outermost |
-| Five | The depth of a faculty | Mind, thought, teaching, counsel, consideration, from the core to the surface |
-| Seven | The process | Preparation, bringing forth, rest |
+| Twelve hours (89:65–72) | The flock is devoured, the tower burned, the house torn down | All that was good and true in the flock comes to its evening |
+| Thirty-seven (89:72–90:1) | Three return and build "as before". The table is set, the bread on it is unclean, and sheep and shepherds are blind | The outward is kept, without sight |
+| Twenty-three (90:2–5) | The birds take the eyes, the flesh, the skin and the sinew, until only bones are left | What is one's own is taken away |
+| The last twelve (90:6–17) | Lambs are born and see. They cry, and in the end help comes | The same whole begins again, from within |
 
-A composite number engages the axes it is made of, and only those (§7.2 there). So a number says which dimensions are at work in the thing it counts, and also which are not. That can be tried on the vision, because the text shows independently what goes on wherever it counts.
+### 8.4 Thirty-Seven and Twenty-Three
 
-### 8.2 The Numbers up to Seventy
+These two cannot be explained by taking them apart. Each is a quality of its own, as undivided as the four. Such a quality can only be known from the state it belongs to, and from the states before and after it.
 
-The vision begins with one white bull (85:3). Then it counts.
+**Thirty-seven.** Everything has been lost, and some come back. They work, they are hindered and they do not give up. The house stands again and there is bread on the table. Nobody sees that it is unclean, not even those who lead. The good and the bad in this cannot be separated from each other. It is faithfulness, and it is blind. It keeps a form for something that has not yet come.
 
-| Number | What is counted | What it does in the text |
-| :---- | :---- | :---- |
-| Two | The black bull and the red (85:3–4) | The first division. The two sides come apart, and one strikes the other |
-| Four | White men from heaven (87:2; 88:1–89:1) | They separate. The stars are bound, and one bull is taught |
-| Three | White men with them (87:2–3) | They take the seer by the hand, lift him to a high place, and show him "a tower high above the earth" |
-| Seven | Torrents from the high roof (89:2) | They bring an age to its end |
-| Twelve | Sheep, sons of one sheep (89:12) | A people complete in its order, before it has gone through anything |
+**Twenty-three.** What was kept without sight is taken, and with it every strength that seemed to belong to the flock. The members in which the faculties of the soul live go one after the other (§9). Nothing remains that anyone could call his own work. In the next verse lambs are born, and they see.
 
-The two sides meet again in the two sheep who go together to speak to the wolves (89:18), and there they stand side by side. Four is two times two, and the four divide. Three is the height, and the three raise. They come again at the end and set the seer down among the sheep (90:31). When the flock comes back from exile it is three sheep who return, and what they raise is the tower (89:72–73). Seven is a process at its close, and the seven are called together once more when the judgment begins (90:21). The tradition gave the seer his seven angels, and four of them already had their work in the older story (1 En 9–10; 20). That it is the three who lift, and who set down again, is his own.
+Neither state could have been left out. Without the first there would have been no flock for the lambs to be born into, and without the second it would have gone on without seeing. Both have been given their measure within the seventy, and both are completed. What single word belongs to each of them is not known, and it is better to leave this open than to fill it.
 
-The three bulls in Noah's vessel, white, red and black (89:9), show the axis less clearly.
+Editors print thirty-five in 90:1, so that the figures make a sum of seventy (Charles 1912, 204; Nickelsburg 2001, 389). Thirty-five has the qualities of five and seven, the fulfilment of all the faculties, and it would stand where the text says that nobody sees. The manuscripts have thirty-seven (Dugan 2021, 138 n. 269).
 
-### 8.3 What Seventy Lacks
+### 8.5 The Two Made One
 
-The shepherds are seventy, two times five times seven. The library reads this as "both aspects, all faculties, full process" (*The Resolution of the Finite Mind* §12 D). It is everything a people can go through, and one axis is missing. There is no three in it. The seventy have no height.
+When the seventy are fulfilled, the seven are called, the three set the seer among the flock, and one white bull is born. The two of the beginning does not return.
 
-The vision says the same in its own way. In the days of the flock's strength the house was low and the tower was high, and the Lord of the sheep stood on the tower (89:50). Then he left the house and the tower (89:56). Only after that does he call the seventy (89:59), and the tower is burned (89:66).
+What has become of it stands in the last line. A word is wisdom. An animal is affection, what a living being loves and lives by. "The word became a great animal" (90:38). At the beginning love and wisdom were two bulls, and one struck the other. At the end they are one living creature. This is the celestial state, in which love and wisdom are not perceived as two at all (*The Resolution of the Finite Mind* §4.2). The black that once was a whole animal, standing by itself, is now on its horns.
 
-Within the seventy the text gives four measures. Two of them contain a three.
+After this the vision counts nothing. Numbers belong to a mind that receives by distinguishing. They are "a scaffold — necessary during construction, removed when the building stands" (*The Resolution of the Finite Mind* §7.3). Where the word is written within and nobody has to teach his neighbor (§7.2), there is nothing left to count.
 
-| Measure | Axes | What happens | Between above and below |
-| :---- | :---- | :---- | :---- |
-| Twelve hours (89:65–72) | Sides, height | The house is torn down | The scribe carries the book up. The Lord takes it from his hand, reads it and seals it (89:70–71) |
-| Thirty-seven (89:72–90:1) | None | The house and the tower are rebuilt, the bread is unclean, all are blind | The scribe carries the book up and pleads. The Lord is silent (89:75–77) |
-| Twenty-three (90:2–5) | None | The birds take the eyes and the flesh, down to the bone | No one goes up, and no one comes down |
-| The last twelve (90:6–17) | Sides, height | Lambs are born who see, and a horn grows | The scribe brings the names up, help comes down to the ram, and then the Lord himself (90:14–18) |
-
-Where the measure has height in it, what goes up is received, and in the end help comes down. Where it has none, no answer comes.
-
-### 8.4 Two Numbers Outside the Axes
-
-Thirty-seven and twenty-three can be divided by nothing. They lie on none of the four axes. In the two stretches they measure, the text shows each of the four out of work.
-
-| Axis | In the thirty-seven | In the twenty-three |
-| :---- | :---- | :---- |
-| The two sides | Clean and unclean are not kept apart: the bread is polluted, and the flock is mingled with the beasts (89:73, 75) | The dogs feed together with the birds (90:4) |
-| The height | The tower is raised from below, and above there is silence (89:73–77) | No one goes up, and no one comes down |
-| The faculties | The eyes of the sheep and of their shepherds are blind (89:74) | Eyes, flesh, skin and sinew are taken, one layer after another, and the bones fall to the ground (90:2–4) |
-| The process | They build again "as before" (89:73) | Nothing is built, and the flock becomes few |
-
-In the first stretch everything is there in outward form: a house with its order, a tower for height, a table for nourishment, work that goes forward. None of it is alive. In the second even the form is taken. The order makes sense. What was put up without sight has to fall before something can be born that sees.
-
-Editors print thirty-five in 90:1, so that the figures make a sum of seventy (Charles 1912, 204; Nickelsburg 2001, 389). By the key, thirty-five is five times seven, "all faculties through full process" (*The Resolution of the Finite Mind* §12 D). It would stand at the point where nobody sees. The manuscripts have thirty-seven (Dugan 2021, 138 n. 269), and the key agrees with them.
-
-A prime number is not an empty place. In the key each prime is an axis of its own, something that the others together cannot give, and the study leaves open that there are more than four (§10.5 there). It can be asked where such a quality would lie. The four describe how what is received is arranged. None of them says whether it is received at all, or claimed. This is the one thing the vision counts separately all through the shepherds' time: how many are destroyed "at my command", and how many "on their own" (89:62). A house is put up without a word from the Lord, and then everything the flock has of its own is taken from it. The gap points in that direction. What thirty-seven is and what twenty-three is, each by itself, the vision does not say, and here it is left open.
-
-### 8.5 The Way Back to One
-
-When the seventy are complete the numbers go back. Seven are called to the judgment (90:21). Three set the seer down among the flock (90:31). Then one white bull is born (90:37). The two of the beginning does not return. There is no black bull beside a red one any more, and what was black is on the horns of the first among the white. After that the vision counts nothing.
-
-In the key, all numbers come from one and lead back to it. They are "a scaffold — necessary during construction, removed when the building stands" (*The Resolution of the Finite Mind* §7.3). A mind that receives as a whole has no need to count. That is the state in which the word is written within and no one has to teach his neighbor (§7.2).
+The *Gospel of Thomas* says the same in a saying about children. Jesus sees little ones taking milk and says that those who go into the kingdom are like them. The disciples ask whether they are to go in as little ones. "When you make the two one", he answers, "and when you make the inside like the outside and the outside like the inside, and the above like the below" (Saying 22, II 37,20–28). The two is made one, and within and without have become one life. That is the last scene of the vision, and there too it is a childhood which has been entered knowingly.
 
 ### 8.6 Two Witnesses
 
 **Jeremiah.** Commentators derive the seventy from his prophecy (Nickelsburg 2001, 391). The other two numbers stand in his account of the exile as well, in states like those of the vision. For twenty-three years the prophet has spoken, "but ye have not hearkened, nor inclined your ear to hear" (Jer 25:3–4), and in the twenty-third year of the king of Babylon the last captives are led away (52:30). In the vision the flock that is left after the twenty-three is "extremely deaf" (90:7). In the thirty-seventh year of the captivity the king of Judah is brought out of prison. His clothes are changed, and he eats his bread before the king of Babylon until the day of his death (52:31–34). It is a relief within the captivity, and not its end, like the rebuilt house and its table. In the parts of Charles, Tiller, Nickelsburg and Dugan read for this report none was found that names these two. With the cry that is heard after the seventy (§5.3) and the law that is written in the heart (§7.2), much of the last part of the vision can be followed in that one book.
 
-**Swedenborg.** He names the four numbers from which the others "derive their significations" (*AE* §430a), and he reads numbers outside them by the whole beside which they stand. "Eleven" is "a state not yet full, and yet a receptive state such as there is with well-disposed children and infants", and twelve is the fullness (*AE* §194). In the vision the eleven sheep are the twelve without the one that was given away (89:13–14), and with them the flock's childhood among the wolves begins. The thirty-seven and the twenty-three also stand beside a whole that has been named first, the seventy. Each has run its course while the whole has not.
+**Swedenborg.** He names the four numbers from which the others "derive their significations" (*AE* §430a), and he reads numbers outside them by the state in which they stand. "Eleven", beside the fullness of twelve, is "a state not yet full, and yet a receptive state such as there is with well-disposed children and infants" (*AE* §194). With the eleven, in the vision, the flock's childhood among the wolves begins.
 
 ## 9. Four Smaller Observations
 
@@ -340,14 +333,16 @@ The seer slept among them and woke up weeping (90:39–41).
 | The cry | Is followed by a coming | The opening of the one who receives |
 | The rock | Where the flock turns from its Lord to its leader | The turn from direct to mediated reception |
 | Killing "on their own" | Is counted apart | What selfhood adds to what is given |
-| Three | Lift up, set down, raise the tower | The height, the degrees |
-| Seventy | Are called when the Lord has left the tower | The whole human process without its height |
-| Thirty-seven, twenty-three | Complete their time while no answer comes from above | States in which none of the four axes is at work |
+| Two bulls, black and red | Come apart, and one strikes the other | Love and wisdom become two |
+| Three bulls, white, red and black | Are all bulls, and differ in color | One humanity in three qualities |
+| Seventy | Is said of the darkest time | Regeneration, brought through every step to its end |
+| Thirty-seven | Rebuilds, and does not see | The outward kept without sight |
+| Twenty-three | Takes everything down to the bone | What is one's own is taken away |
 | Bones | Remain when all else is gone | What is one's own, without life from itself |
 | Lambs that see | Are born when only bone is left | New innocence, in which sight begins |
 | The old house, folded | Is laid in the south | An outlived form kept in the light |
 | White cattle, last age | Come after every eye is open | Innocence that sees |
-| The word that becomes an animal | Comes to no one any more; is the first among them | Truth that has become life |
+| The word that becomes an animal | Comes to no one any more; is the first among them | Wisdom and love made one: truth that has become life |
 | Black horns | Strength at the outermost edge, striking no one | Selfhood in its place |
 
 ## 11. What Remains Open
@@ -355,15 +350,15 @@ The seer slept among them and woke up weeping (90:39–41).
 Not everything in the vision has yielded.
 
 * **Egypt.** In Swedenborg Egypt is memory-knowledge. By the rule of §3 one would expect a bearer. The vision gives wolves, and in the Aramaic bears (Tiller 1993, 28 n. 20). It has kept Egypt's cruelty and left its learning aside.
-* **The dogs among the birds.** In 90:4 dogs devour the sheep together with eagles and kites, at a time when only birds should be at work. The dogs are the Philistines. It may belong to a time in which nothing is kept apart any more (§8.4), but the text does not say so.
+* **The dogs among the birds.** In 90:4 dogs devour the sheep together with eagles and kites, at a time when only birds should be at work. The dogs are the Philistines, and here the history of the nations seems to be stronger than the pattern.
 * **The one cry without an answer.** The sheep under the birds cry out and no one comes (90:3). They call on no one, and they are blind and soon said to be deaf. Whether that is the reason, the text does not say.
 * **The witnesses.** The Nag Hammadi texts are later than the vision. Their agreement shows how the tradition used such images. It does not prove what this seer had in mind.
-* **The numbers thirty-seven and twenty-three.** The key shows where they stand and what is missing there (§8.4). It does not yet say what each of them is. The vision has few numbers, and some of what they do could be read in other ways. In the rest of the Bible twenty-three does not always count a state like the one in the vision: on the twenty-third day of the seventh month Solomon sends the people home "glad and merry in heart" (2 Chr 7:10). Swedenborg explains neither number.
+* **The numbers thirty-seven and twenty-three.** The states they are said of can be read (§8.4). The quality that each of them names has no word yet. Swedenborg explains neither. In the rest of the Bible twenty-three does not always stand in a state like the one in the vision: on the twenty-third day of the seventh month Solomon sends the people home "glad and merry in heart" (2 Chr 7:10).
 * **The text.** Chapter 90 exists only in Ethiopic, a translation of a translation, and slips in it are possible. So is the hand of Christian readers in the line about the word, which is close to John 1:14. Dugan leaves open where that line began (2021, 186). Where the wording is strange, this report has preferred to read it.
 
 ## 12. Conclusion
 
-The vision has been read as history in costume, and it is history. The details followed here were not needed for that. Nobody has to know, in order to recognize Adam or the Seleucids, that the first cattle are never said to see, that the star's children are all beasts of burden, that pleading goes unanswered while the sufferer's own cry brings help, that kinds are lost by birth and regained in life, that no wolf is thrown into the fire, that the first among the changed is a word, that the shepherds are called when the height is gone, and that their number has no three in it, or that the last horns are black. These things are consistent from one end of the vision to the other, and they say something the history alone does not say.
+The vision has been read as history in costume, and it is history. The details followed here were not needed for that. Nobody has to know, in order to recognize Adam or the Seleucids, that the first cattle are never said to see, that the star's children are all beasts of burden, that pleading goes unanswered while the sufferer's own cry brings help, that kinds are lost by birth and regained in life, that no wolf is thrown into the fire, that the first among the changed is a word, that the darkest time bears the number of fulfilment, or that the last horns are black. These things are consistent from one end of the vision to the other, and they say something the history alone does not say.
 
 They say that light can be taken or received, and that everything after depends on which. They say that the way back runs through sight, and that it opens from the side of the one who cries. They say that no one is lost through what he was born as. And they say that selfhood, which did the first harm, has a place in the end: small, at the edge, strong, and black, on the head of a white bull.
 
@@ -393,7 +388,7 @@ They say that light can be taken or received, and that everything after depends 
 14. [Bovine Eschatology and the Iranian Horizon: A Comparative Analysis of the Enochic White Bull and Zoroastrian Protology](../06_Mythological_Studies/Bovine%20Eschatology%20and%20the%20Iranian%20Horizon_%20A%20Comparative%20Analysis%20of%20the%20Enochic%20White%20Bull%20and%20Zoroastrian%20Protology.md). The Enochic and the Iranian bull, and the savior whose look heals (§9).
 15. [The Bridge That Became the Path: The Lord's Operation Through the Vessel, and the Error of Making One Soul the Exception](../02_Swedenborgian_Theology/The%20Bridge%20That%20Became%20the%20Path_%20The%20Lord%27s%20Operation%20Through%20the%20Vessel,%20and%20the%20Error%20of%20Making%20One%20Soul%20the%20Exception.md). Continuous influx and varying reception (§3.1), the self that orients and does not disappear (§4.3), and the break under Alexander (§5.1).
 16. [The Living Book: The Ancient Word as Correspondential Knowledge Preserved in Form](../00_Framework/The%20Living%20Book_%20The%20Ancient%20Word%20as%20Correspondential%20Knowledge%20Preserved%20in%20Form.md). The vision as composition in correspondence (§2.3), the Ancient Word as knowledge preserved in form (§1.1), and the key as an act of reading (§5.2).
-17. [The Resolution of the Finite Mind: Celestial Perception, Numerical Architecture, and the Limit of Spiritual Analysis](../02_Swedenborgian_Theology/The%20Resolution%20of%20the%20Finite%20Mind_%20Celestial%20Perception,%20Numerical%20Architecture,%20and%20the%20Limit%20of%20Spiritual%20Analysis.md). The key to §8: number as a property of the perceiver (§2.4), the four primes as axes (§§4.4, 7.1), composites (§7.2, §12 D), the return to one (§7.3), the order of the fall (§12 B), and the open question of further primes (§10.5).
+17. [The Resolution of the Finite Mind: Celestial Perception, Numerical Architecture, and the Limit of Spiritual Analysis](../02_Swedenborgian_Theology/The%20Resolution%20of%20the%20Finite%20Mind_%20Celestial%20Perception,%20Numerical%20Architecture,%20and%20the%20Limit%20of%20Spiritual%20Analysis.md). The key to §8: number as it arises in a finite mind (§2.4), the four undivided qualities (§§4–6), love and wisdom perceived as one (§4.2), the return to one (§7.3), and the order of the fall (§12 B).
 18. [Reversing the Arrow: "Gnosticism" as the Downstream Literalization of Correspondential Composition](Reversing%20the%20Arrow_%20%27Gnosticism%27%20as%20the%20Downstream%20Literalization%20of%20Correspondential%20Composition.md). The vision beside the Apocalypse of Adam, with the last bull as the celestial state restored (§3.2), and the line from the Enochic books to Nag Hammadi (§3.3).
 19. [The Semiotic Architecture of the Ancient Word: An Empirical Validation of 1 Enoch Through Swedenborgian Correspondences](../02_Swedenborgian_Theology/The%20Semiotic%20Architecture%20of%20the%20Ancient%20Word_%20An%20Empirical%20Validation%20of%201%20Enoch%20Through%20Swedenborgian%20Correspondences.md). The sequence of bull, sheep and bull as a sequence of states (§4).
 20. [Whoever Speaks from Himself: Paul Between Receiving and Claiming](../05_The_Self/Whoever%20Speaks%20from%20Himself_%20Paul%20Between%20Receiving%20and%20Claiming.md). The distinction between receiving and claiming.

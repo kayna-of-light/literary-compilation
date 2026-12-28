@@ -1,0 +1,268 @@
+# Black Horns on a White Bull: The Animal Apocalypse of Enoch Read in Correspondence
+
+## What the Animals Do, from the First Bull to the Last
+
+---
+
+> **Abstract.** The Animal Apocalypse (1 Enoch 85–90) tells the history of the world with animals for people. The library reads it as a text composed in correspondence, in which the animal is the quality it shows. If that is so, the details have to carry meaning as well as the outline: which animal has eyes, who cries and who answers, what is born and what is changed, what has horns and of what color. This report follows those details through the whole vision and reads each by its function. Seven patterns appear. The animals fall into two classes, those that live by their affection and those that belong to knowledge, and the offspring of the fallen stars are all of the second class, which puts back into the vision the teaching of Asael that commentators have found absent from it. The cattle of the first age are never said to see, and the last cattle come only after every eye is open, so that the end is the first innocence with sight added. Help comes when the sufferer cries, and pleading on the sufferer's behalf is met with silence. Creatures come down in kind by birth and rise in kind during their lives. The final fire receives only those who had been given light. The seer's last figure, over whom the Lord rejoices, carries on its head the color of the first murderer. And the outlived house is folded and kept in the south. Swedenborg, who could not have known the vision, describes the same relations in the *Arcana Coelestia*.
+
+> **Keywords.** Animal Apocalypse, 1 Enoch 85–90, correspondence, Asael, black horns, eyes, innocence, selfhood, the cry, regeneration, Swedenborg
+
+---
+
+## 1. Introduction
+
+The Animal Apocalypse opens with a white bull that comes forth from the earth and closes with a white bull that is born. Between them lie the fall of the stars, the flood, the long history of a flock among beasts, and a judgment. The library has set out its course and its date (*The Animal Apocalypse of 1 Enoch*), and it reads the vision as a work composed in correspondence, in which "the animal IS the quality, not a symbol assigned to it" (*The Living Book* §2.3). It has also described the large movement from bull to sheep and back to bull as a movement through the states of humanity (*The Semiotic Architecture of the Ancient Word* §4).
+
+This report goes a step further into the text. A writer who composes in correspondence does not choose the species and leave the rest to chance. What an animal does, what it lacks, how it comes to be and what becomes of it all belong to the same expression. So the reading below asks one question of every detail: what does this do? The answers are then compared across the vision, because a detail that carries meaning will behave in the same way each time it returns.
+
+## 2. How the Reading Is Done
+
+A correspondence rests on function. A wolf tears, a sheep follows, an eye tells one thing from another, and the inner quality is read from the act. The act must be there in the text. For that reason each section below first says what stands in the vision, and only then what it expresses.
+
+Quotations follow the translation of George Nickelsburg (2001, 364–402). Chapter 90 is preserved only in Ethiopic, and for the earlier chapters the Aramaic fragments from Qumran are named where they differ.
+
+Swedenborg serves as a second witness. He finished the *Arcana Coelestia* in 1756, and the Book of Enoch came to Europe in 1773, the year after his death. Where his account of an animal or an organ agrees with what it does in this vision, the agreement was not taken from it. The readings do not rest on him. They rest on the acts in the text, and he is quoted for what he saw independently.
+
+## 3. Light That Came Down to Eat
+
+### 3.1 The Bearers
+
+The people of the vision are cattle, and after Jacob they are sheep, with their lambs and rams. These graze. They live from what grows, and they give milk, wool and young.
+
+The first creatures of another kind are the children of the stars. A star falls from heaven, "and it arose and was eating and pasturing among those cattle" (86:1). Many follow it. They become bulls, they let out their organs "like horses", and the cows bear "elephants and camels and asses" (86:3–4).
+
+Commentators explain the three animals by wordplay. In Aramaic their names sound like the names of the three classes of giants (Nickelsburg 2001, 373). They are also unclean by the law, as the giants should be. Both explanations are good, and they leave one question open. What have these three in common that suits children of *light*?
+
+They are the great bearers. The elephant, the camel and the ass are the animals that human beings load. They carry goods, water and riders over long roads. They are strong and they serve. In the vision they stop serving. All the cattle fear them, and "they began to devour those bulls" (86:5–6).
+
+A star gives light and shows the way at night. When it leaves its place in order to eat, what should have shone becomes an appetite among appetites. What it begets on the cows is neither light nor cattle. It is strong and it can carry a great deal, and it consumes the life it was fit to serve. That is what knowledge becomes when it is joined to desire and serves it.
+
+### 3.2 The Teaching of Asael
+
+The older Enochic book says this without images. The first of the fallen angels sinned by teaching. Asael "hath taught all unrighteousness on earth and revealed the eternal secrets which were (preserved) in heaven" (9:6). "The whole earth has been corrupted through the works that were taught by Azâzêl" (10:8; Asael and Azâzêl are one figure). The giants "consumed all the acquisitions of men", and when there was no more they turned on men themselves (7:3–4; all in Charles 1912).
+
+The vision appears to leave the teaching out. Nickelsburg remarks that Asael's revelations "are not explicitly referred to" here (2001, 373). In correspondence they are. The writer had no need to say that the star taught, because he showed what its children were.
+
+Swedenborg divides the animals of Scripture at the same line. "There are various kinds of beasts by which the things of the will, or those of good, are signified; such as lambs, sheep, kids, goats, bullocks, oxen", and there are others "by which intellectual things, or those of truth, are signified, namely, horses, mules, wild-asses, camels, asses, and also birds" (*AC* §2781). The camel is memory-knowledge in general and the ass memory-knowledge in particular. The cattle, sheep and lambs of the vision are in his first list. The camel, the ass, and the horse to which the stars are likened are in his second.
+
+### 3.3 Taught and Taken
+
+Light comes from heaven a second time in the same chapters. Four figures like white men come out of heaven, and one of them goes to one of the white bulls "and taught it a mystery". The bull builds a vessel, and life is carried in it over the water (89:1). In the Ethiopic the bull itself becomes a man. The Aramaic says only that he was instructed and made the ship (Milik 1976, 238).
+
+The two scenes answer each other. Heaven touches the cattle twice. The stars take, and what comes of it is a bearer that devours. The white man teaches, and what comes of it is a vessel that bears. The difference is in how the light is received.
+
+### 3.4 First the Teeth, Then the Beaks
+
+After the flood the three bulls beget the beasts that tear, and birds with them (89:10). The beasts act at once. From Egypt to the return from exile it is they who bite, tear and trample the flock. The birds are named at the beginning and then do nothing until 90:2. On the usual reading they come with the Greeks. They do something that no beast has done: they "peck out their eyes and devour their flesh".
+
+Nickelsburg notes the change from beasts to birds of prey and calls it no less disastrous (2001, 395). By function it is a change in the place of the attack. The beast works with its teeth on the flesh. The bird comes from above, sees far, and goes for the sight. Swedenborg writes that the people of the earliest church "likened man's thoughts to birds" (*AC* §776), and that when Scripture gives the wicked as food "to the fowls of heaven and to the wild beasts" it means "phantasies and cupidities" (*AC* §778). The vision has the same two powers, and it has them in order: first desire that tears, then reasoning that blinds.
+
+The history fits. Assyria and Babylon broke Judah's walls. The Greek age brought its armies as well, and with them schools and arguments. The library dates from Alexander the moment at which the older way of knowing was cut off (*The Bridge That Became the Path* §5.1).
+
+## 4. The Cattle That Were Never Said to See
+
+### 4.1 What the Text Does with Eyes
+
+The flock's story is told by its eyes. They open in the wilderness (89:28) and are blinded at the foot of the rock (89:32–33). They open and close under the judges (89:41), and are blinded when the house is forsaken (89:54) and again after the return (89:74). The birds pick them out (90:2). The lambs open theirs (90:6). In the new house "the eyes of all were opened, and they saw good things; and there was none among them that did not see" (90:35). Scholars have studied this and explain blindness as Israel's apostasy (Nickelsburg 2001, 380–81; Dugan 2021, 279).
+
+What has drawn less notice is where eyes are missing. From Adam to the flood no animal is said to see, and none is said to be blind. Neither is any white bull after the flood. The only eyes in the first age are Enoch's own (86:1; 87:2; 89:2). The cattle live by likeness. The white ones "were like it", like the first, "and each one followed the other" (85:9–10). No way is shown to them, and no one strays from one. Their Lord is not named, for he is first mentioned when the sheep are in Egypt (Nickelsburg 2001, 356).
+
+### 4.2 Two Innocences
+
+A bull is strength that lives and works by nature. A sheep follows a voice, and for that it needs to hear, to see, and to know whom it follows. When the white line passes from bull to sheep, sight begins to matter.
+
+The first cattle were good, and they did not know it. The vision shows the cost. When the star has come, the cattle "exchanged their pens and their pastures and their calves" (86:2). White and black run together and nobody sees that it happens. An innocence that does not see cannot tell what comes to pasture beside it, and of the whole white line one bull and his sons come through the water.
+
+Swedenborg knows two innocences. The bullock is "the good of innocence and of charity in the external or natural man" (*AC* §9391). A person who is being reborn is led first "into a state of external innocence, almost like that of little children, whose innocence is external innocence that dwells in ignorance". He is brought through truths to "the good of internal innocence, which innocence dwells in wisdom" (*AC* §10021). In old age, when all goes well, "the first state and the last are united; and man when old, being again a little child, but wise, is introduced into the Lord's kingdom" (*AC* §3183).
+
+### 4.3 The Order at the End
+
+The vision closes in that order. First every eye is opened (90:35). Two verses later the white bull is born, and then all become white cattle (90:37–38).
+
+The commentaries speak of a return. The end "indicates a return to the beginning" (Nickelsburg 2001, 407). It is the first age restored (Tiller 1993, 19), or repeated, "completely perfect this time" (Milik 1976, 45). The library too has called it the celestial state restored (*Reversing the Arrow* §3.2). The eyes show what this return contains. The form is the first form. The ones who wear it have been led, have gone blind, have been torn, and have been made to see. The flock's whole history lies between the first innocence and the last, and it is the way from the one to the other.
+
+There is a second side to this. In Swedenborg's usage the herd is good in the outer, natural person and the flock is good in the inner (*AC* §5913). The vision begins in the outer, goes inward, and ends in the outer again. Its last scene is neither in heaven nor among angels. It stands on the earth, among animals, and what has become good there is nature itself, wolves and ravens included.
+
+## 5. Who Cries, and Who Comes
+
+### 5.1 The Series
+
+Voices are heard all through the vision. Set side by side, they follow a rule.
+
+| Who cries | To whom | What follows |
+| :---- | :---- | :---- |
+| The first cow, for the red calf (85:6–7) | No one is named | The first bull "came to her and quieted her" |
+| The earth (87:1) | No one is named | White men come forth from heaven (87:2) |
+| The sheep among the wolves (89:15–16) | Their Lord | He "descended from a lofty chamber at the voice of the sheep" |
+| The sheep again (89:19–20) | No one is named | "Their Lord came to the sheep" |
+| One who escapes the slaughter, Elijah (89:52) | He cries over the sheep | He himself is saved, and they go on as before |
+| Enoch, from his high place (89:57–58) | The Lord, for the sheep | "He was silent, though he saw (it)" |
+| The angelic scribe (89:76–77) | The Lord, for the sheep | No answer. He sets the book down and goes out |
+| The sheep under the birds (90:3) | No one is named | No one comes |
+| The lambs (90:6–7) | The sheep | They are deaf |
+| The ram (90:13–15) | "That its help might come" | "His help came down to that ram", and then the Lord himself |
+
+Nickelsburg connects single members of this series: the earth's cry with the cry before the last judgment, and Enoch's plea with the silence that meets it (2001, 374, 385). The whole shows more. Five times out of six, when the one who suffers cries out, someone comes. When another pleads for the sufferers, no one does, though the two who plead are the best advocates the vision has, a seer in paradise and an angel with the evidence in his hand.
+
+### 5.2 Where the Crying Stopped
+
+After Egypt the flock does not call on its Lord again. The place where it stops can be found. He stands before the sheep in the wilderness, great and fearful, and they turn to the sheep that leads them: "We cannot stand before our Lord or look at him" (89:31). In the next verse they begin to be blinded.
+
+From then on they speak to the one between. They weep for Moses when he dies (89:38). Prophets cry over them (89:52–53), Enoch cries for them, and the scribe pleads for them. The flock is torn to the bone, and when at last it cries out, it cries only because it hurts (90:3). While the rams lament, "the sheep were silent" (90:11). Then one ram, fighting alone against all the birds, cries that its help might come, and help comes down.
+
+Those verses about the ram are often taken for a later addition (Nickelsburg 2001, 397–98). If so, the hand that added them had understood the vision. Without them the order is the same: the rams cry out (90:11), and the Lord comes (90:18).
+
+### 5.3 What the Silence Is
+
+The Lord is said to be silent twice (89:58, 75), and the sheep are said to be silent as well. The two silences belong together. A cry does not inform the one who hears it, for "he saw it" all along. It opens the one who cries. Swedenborg says that the Lord "sees all, and thus is merciful to all, but it is not said that He is merciful with respect to any but those who receive His mercy" (*AC* §6851), and that he "appears to everyone according to his quality" (*AC* §8819). So the vision's hardest line, that the Lord rejoiced when the sheep were devoured (89:58), tells how he looked from where they stood. In the house, when they are all good and have come back, he rejoices with great joy (90:33).
+
+The library holds that the inflowing of life is continuous and that receiving is what varies (*The Bridge That Became the Path* §3.1). This vision tells the history of a people by that measure.
+
+## 6. Born Downward, Changed Upward
+
+### 6.1 The Rule
+
+Creatures in the vision change their kind in two ways. Some are born different from their parents. Others become different while they live.
+
+| Change | How it happens |
+| :---- | :---- |
+| Cows bear elephants, camels and asses (86:4) | By birth |
+| Bulls beget lions, wolves, ravens and the rest (89:10) | By birth |
+| A white bull begets a wild ass, and another a black boar (89:11–12) | By birth |
+| The white line passes from bull to sheep (89:12) | By birth |
+| A bull becomes a man (89:1, Ethiopic) | In its life, after it was taught a mystery |
+| A sheep becomes a man (89:36) | In its life, after it went up the rock to the Lord |
+| A sheep becomes a ram (89:42, 45–46, 48) | In its life; to David it is spoken "secretly, alone" |
+| Lambs receive sight, and then horns (90:6–9) | In their life |
+| All beasts and birds become white cattle (90:38) | In their life |
+
+Where birth changes the kind, it leads down, or away from the first bull. What changes during life goes up. No lion's cub is born a lamb, and no sheep that goes blind turns into a wolf. Even Saul, when he "forsook its path", remains a ram.
+
+There are two exceptions, and each has its reason. The stars go down in their own lives, by their own act (86:3). They have no parents in the vision, and there is nothing they could have inherited. And the last white bull is *born*, "evidently from a sheep", as Nickelsburg says, who sees in him the counterpart of the irregular births at the beginning (2001, 407). Once in the whole history something higher comes by birth, and through him all the others are changed in their lives.
+
+### 6.2 What It Expresses
+
+Birth gives a person a kind that was never chosen. Swedenborg writes that "man receives by inheritance the evil successively accumulated by his progenitors" (*AC* §3993). Rebirth takes place when a person "comes to mature age" (*AC* §10021), within that person's own life. The vision has the same two movements. For that reason it can end as it does. If the wolf were a wolf by creation, it could only be destroyed. It became one by descent, and what came about in this way can be undone in the living animal.
+
+A word tends to come first. The bull is taught before it becomes a man. The Lord summons the sheep that will become a man, and speaks to it (89:17). The sheep that will be king is spoken to when no one else is by.
+
+### 6.3 Who Goes into the Fire
+
+The last judgment gives the same distinction from the other side. Three groups are "judged and found to be sinners" and thrown into the burning abyss: the stars, the seventy shepherds, and the blinded sheep (90:24–27). No lion is there, no wolf and no raven. The beasts that attack are swallowed by the earth in the battle (90:18), and those that remain are changed (90:30, 38). They are never put on trial.
+
+The three groups have one thing in common. The stars were light. The shepherds had a command. The sheep had been given eyes. The beasts had been given nothing of the kind. They tore because it was their inherited nature. Swedenborg says that those who lack the teaching of faith "may be in a kind of innocence" even while they act against it, and that the case "is entirely different with those who have the doctrine of faith among them" (*AC* §593). The Gospel of John has it in one sentence: "If ye were blind, ye should have no sin: but now ye say, We see; therefore your sin remaineth" (John 9:41).
+
+## 7. The Black Horns
+
+### 7.1 An Old Difficulty
+
+When all have become white cattle, the first among them becomes a great animal, "and there were large black horns on its head. And the Lord of the sheep rejoiced over it and over all the cattle" (90:38). What the animal is called is uncertain, because the Ethiopic word is damaged. The horns are in both families of manuscripts, and they are black (Charles 1912, 216).
+
+This has troubled readers. "I cannot understand the epithet 'black' here", wrote Charles. "It seems wrong" (1912, 216). Tiller calls the color "peculiar for this context", since black elsewhere in the vision has a bad meaning, and he asks whether the text is corrupt (1993, note on 90:38). The Ethiopian commentators took the animal for the Antichrist, and then had to explain why the Lord rejoices over it (Dugan 2021, 181). David Mitchell takes it for the wild ox, whose horns he says were black by nature (2006).
+
+### 7.2 The Way of the Color
+
+Black enters with Cain. "One of them was black, and one was red", and the black calf strikes the red one (85:3–4). It is the color of his line, and it mingles with the white before the flood (85:5, 8; 86:2). It comes out of the ark on one of the three bulls (89:9). Esau is black too, although Genesis calls him red (89:12; Gen 25:25; Nickelsburg 2001, 377). After him the word disappears. For the whole history of the flock nothing is called black, until the last lines.
+
+Horns have their own way. The black calf's blow, which Charles translates "gored", is the first use of force in the world. In the days of the giants there is goring on every side (86:5; 87:1). A ram's horns save the flock from the dogs and the boars (89:43). The lambs' horns are cast down (90:9), and one great horn cannot be broken (90:12). The last white bull has large horns, and he strikes no one with them. The beasts fear him, and they come to him and ask (90:37).
+
+In the last figure the two ways meet. At the beginning black was a whole animal, and its first act was to kill its brother. At the end it is on the horns of the first among the white.
+
+### 7.3 What a Horn Is
+
+A horn is the outermost part of the animal. It is hard, it feels nothing, and it grows out at the far end of the living head. There the strength of the whole body acts on what lies outside it. Swedenborg calls it power (*AC* §2832).
+
+Black, he says, is "what is man's own" (*AC* §3993). He comes to it through Jacob's wages, the black among Laban's lambs. Jacob chooses the black lambs and leaves the white, because white there would be merit that a person ascribes to himself. The black lamb is "an own that is innocent", and he explains what that is: "to know, acknowledge, and believe, not with the mouth but with the heart, that nothing but evil is from one's self, and that all good is from the Lord" (*AC* §3994).
+
+So the end of the vision does not wipe out what Cain was. Selfhood, which once was the whole creature and struck, is now the outermost thing on a creature that is white. It carries that creature's strength to its edge and harms no one. The library has argued that the self does not disappear when a person becomes transparent to the Lord. It turns to its right place, as the vessel that receives (*The Bridge That Became the Path* §4.3). On this reading the seer put the same thing into a color. A last figure without any black would have been a figure without a self. Over this one the Lord rejoices.
+
+The natural explanation may be right as well. If the animal is the wild ox, its horns were black in the field. A correspondence needs the thing to be what it is.
+
+## 8. Four Smaller Observations
+
+**The look that opens eyes.** When the great horn has sprouted, the text as we have it says of the ram: "And it looked on them, and their eyes were opened" (90:10). The ram does not explain and does not command. It sees, and by being looked at the others begin to see. In the Avesta the savior heals in the same way: "his look shall deliver to immortality the whole of the living creatures" (*Yasht* 19.94). The library has compared the two traditions through their bulls (*Bovine Eschatology and the Iranian Horizon*). This is a second point at which they touch.
+
+**Down to the bone, and then lambs.** The birds leave the sheep "neither flesh nor skin nor sinew, until only their bones remained; and their bones fell on the earth" (90:4). It is Ezekiel's valley told backward, for there the bones receive sinews, flesh and skin (Ezek 37:6–8). Bone, says Swedenborg, is what is a person's own, which has the least life in it and is made alive by the Lord (*AC* §§148–149). When nothing else is left, "lambs were born of those white sheep, and they began to open their eyes" (90:6). Sight returns first in the young.
+
+**On their own.** The seventy shepherds are ordered to destroy a number of the sheep, and they are not condemned for that. The scribe is told to write down "how many they destroy at my command, and how many they destroy on their own" (89:62), and the second number convicts them (90:22). The vision defines wrong here with great exactness. It is the part of a deed that comes from oneself and is added to what was given. This is the distinction between receiving and claiming on which the library's account of the self rests (*Whoever Speaks from Himself*).
+
+**The old house in the south.** Before the new house is brought, the old one is folded up with its pillars, beams and ornaments, and they "put it in a place to the south of the land" (90:28). Nickelsburg finds the reason uncertain (2001, 404). The stars, the shepherds and the blinded sheep are burned. The house is not. It is folded like a tent or a garment and kept. South in Swedenborg is "wisdom and intelligence in clear light" (*HH* §150). A form of worship that has served its time is no longer lived in, and it is not despised. It is kept whole, where there is light to understand it. That is how the library describes the Ancient Word: knowledge preserved in form (*The Living Book* §1.1). The reading is less certain than the others, since the abyss for the blinded sheep also lies south of the house (90:26), and there the direction is that of the Valley of Hinnom.
+
+## 9. The Story Underneath
+
+Humanity begins in a goodness that it does not know it has. Something of its own appears beside it, and the first act of that something is to strike what is gentle. The gentle one is not seen again, and the first voice in the world is a mother's cry.
+
+Light comes near. Part of it comes to take, and it becomes a clever strength that carries everything and feeds on life. Part of it comes to teach, and the one who listens makes a vessel in which life can cross the water.
+
+After that, goodness has to learn to see. It is led by a voice, and its eyes open. It finds the presence of its Lord too much to bear and turns to one who can stand there in its place, and from that day its eyes open and close. It builds a house, and forgets for whom. Desire tears it, and then argument takes its sight. Others plead for it, and nothing changes. When everything has been taken down to the bone, something young is born in it that sees. It cries out for itself, and it is heard.
+
+Then what had shone and what had led, and had used it for themselves, are shown what they did. The old house is laid away in the light. All that had been scattered comes home, and every eye is open. Goodness is born again in its first shape, and this time it knows. Everything that had learned to tear becomes what it was made to be. The strength that once killed is still there, at the very edge, and it kills no more. The Lord is glad of it.
+
+The seer slept among them and woke up weeping (90:39–41).
+
+**Correspondential key**
+
+| In the vision | What it does there | What it expresses |
+| :---- | :---- | :---- |
+| White cattle, first age | Live by likeness; are not said to see | Innocence that does not know itself |
+| Black calf | Strikes the red one | Selfhood acting for itself |
+| Star that falls and eats | Leaves its light in order to feed | Knowledge made to serve desire |
+| Elephants, camels, asses | Bearers that devour | What such knowledge produces |
+| The mystery and the vessel | Is taught; carries life | Truth received, and the mind formed by it |
+| Lions, wolves, boars | Tear the flesh | Desires |
+| Eagles, kites, ravens | Pick out the eyes | False reasoning |
+| Sheep | Follow; go astray; see and go blind | A goodness that must be led by truth |
+| Eyes | Open and close | Understanding |
+| The cry | Is followed by a coming | The opening of the one who receives |
+| The rock | Where the flock turns from its Lord to its leader | The turn from direct to mediated reception |
+| Killing "on their own" | Is counted apart | What selfhood adds to what is given |
+| Bones | Remain when all else is gone | What is one's own, without life from itself |
+| Lambs that see | Are born when only bone is left | New innocence, in which sight begins |
+| The old house, folded | Is laid in the south | An outlived form kept in the light |
+| White cattle, last age | Come after every eye is open | Innocence that sees |
+| Black horns | Strength at the outermost edge, striking no one | Selfhood in its place |
+
+## 10. What Remains Open
+
+Not everything in the vision has yielded.
+
+* **Egypt.** In Swedenborg Egypt is memory-knowledge. By the rule of §3 one would expect a bearer. The vision gives wolves, and in the Aramaic bears (Tiller 1993, 28 n. 20). It has kept Egypt's cruelty and left its learning aside.
+* **The dogs among the birds.** In 90:4 dogs devour the sheep together with eagles and kites, at a time when only birds should be at work. The dogs are the Philistines, and here the history of the nations seems to be stronger than the pattern.
+* **The one cry without an answer.** The sheep under the birds cry out and no one comes (90:3). They call on no one, and they are blind and soon said to be deaf. Whether that is the reason, the text does not say.
+* **The numbers.** The shepherds serve in groups of twelve, twenty-three, twenty-three and twelve. The symmetry is plain. What twenty-three expresses is not.
+* **The text.** Chapter 90 exists only in Ethiopic, a translation of a translation. The name of the last animal is lost. If it was a lamb, as Goldschmidt and Charles thought (Charles 1912, 216), the link with Jacob's black lambs would be closer still. Nothing here depends on it.
+
+## 11. Conclusion
+
+The vision has been read as history in costume, and it is history. The details followed here were not needed for that. Nobody has to know, in order to recognize Adam or the Seleucids, that the first cattle are never said to see, that the star's children are all beasts of burden, that pleading goes unanswered while the sufferer's own cry brings help, that kinds are lost by birth and regained in life, that no wolf is thrown into the fire, or that the last horns are black. These things are consistent from one end of the vision to the other, and they say something the history alone does not say.
+
+They say that light can be taken or received, and that everything after depends on which. They say that the way back runs through sight, and that it opens from the side of the one who cries. They say that no one is lost through what he was born as. And they say that selfhood, which did the first harm, has a place in the end: small, at the edge, strong, and black, on the head of a white bull.
+
+## 12. Works Cited
+
+**Primary Sources:**
+
+1. *The Avesta.* *Yasht* 19, translated by James Darmesteter. *Sacred Books of the East* 23. American edition, 1898.
+2. Charles, R. H., trans. *The Book of Enoch, or 1 Enoch. Translated from the Editor's Ethiopic Text.* Oxford: Clarendon Press, 1912. Quoted for chapters 7–10, and by page for the commentary.
+3. *The Holy Bible: King James Version.* 1611. Quoted for John 9:41.
+4. Milik, J. T., ed. *The Books of Enoch: Aramaic Fragments of Qumrân Cave 4.* With the collaboration of Matthew Black. Oxford: Clarendon Press, 1976.
+5. Swedenborg, Emanuel. *Arcana Coelestia.* Translated by John Clowes, revised and edited by John Faulkner Potts. 12 vols. Standard Edition. West Chester, PA: Swedenborg Foundation, 2009. Cited by section number as *AC*.
+6. Swedenborg, Emanuel. *Heaven and Hell.* Translated by John C. Ager. Standard Edition. West Chester, PA: Swedenborg Foundation, 2009. Cited by section number as *HH*.
+
+**Scholarly Works:**
+
+7. Dugan, Elena. "The Nature of the Beast: The Animal Apocalypse(s) of Enoch." PhD diss., Princeton University, 2021. http://arks.princeton.edu/ark:/88435/dsp01sx61dq363.
+8. Mitchell, David C. "Firstborn *Shor* and *Rem*: A Sacrificial Josephite Messiah in *1 Enoch* 90.37–38 and Deuteronomy 33.17." *Journal for the Study of the Pseudepigrapha* 15.3 (2006): 211–28. https://doi.org/10.1177/0951820706066641.
+9. Nickelsburg, George W. E. *1 Enoch 1: A Commentary on the Book of 1 Enoch, Chapters 1–36; 81–108.* Hermeneia. Minneapolis: Fortress Press, 2001. Quotations of the vision follow its translation; cited by chapter and verse, and by page for the commentary.
+10. Tiller, Patrick A. *A Commentary on the Animal Apocalypse of I Enoch.* Early Judaism and Its Literature 4. Atlanta: Scholars Press, 1993.
+
+**Internal Library Documents:**
+
+11. [The Animal Apocalypse of 1 Enoch (Chapters 85-90): An Analysis of Symbolism and Historical Correlation](../06_Mythological_Studies/The%20Animal%20Apocalypse%20of%201%20Enoch%20%28Chapters%2085-90%29_%20An%20Analysis%20of%20Symbolism%20and%20Historical%20Correlation.md). The course of the vision, its date and the scholarly readings, on which this report builds.
+12. [Bovine Eschatology and the Iranian Horizon: A Comparative Analysis of the Enochic White Bull and Zoroastrian Protology](../06_Mythological_Studies/Bovine%20Eschatology%20and%20the%20Iranian%20Horizon_%20A%20Comparative%20Analysis%20of%20the%20Enochic%20White%20Bull%20and%20Zoroastrian%20Protology.md). The Enochic and the Iranian bull, and the savior whose look heals (§8).
+13. [The Bridge That Became the Path: The Lord's Operation Through the Vessel, and the Error of Making One Soul the Exception](../02_Swedenborgian_Theology/The%20Bridge%20That%20Became%20the%20Path_%20The%20Lord%27s%20Operation%20Through%20the%20Vessel,%20and%20the%20Error%20of%20Making%20One%20Soul%20the%20Exception.md). Continuous influx and varying reception (§3.1), the self that orients and does not disappear (§4.3), and the break under Alexander (§5.1).
+14. [The Living Book: The Ancient Word as Correspondential Knowledge Preserved in Form](../00_Framework/The%20Living%20Book_%20The%20Ancient%20Word%20as%20Correspondential%20Knowledge%20Preserved%20in%20Form.md). The vision as composition in correspondence (§2.3), and the Ancient Word as knowledge preserved in form (§1.1).
+15. [Reversing the Arrow: "Gnosticism" as the Downstream Literalization of Correspondential Composition](Reversing%20the%20Arrow_%20%27Gnosticism%27%20as%20the%20Downstream%20Literalization%20of%20Correspondential%20Composition.md). The vision beside the Apocalypse of Adam, with the last bull as the celestial state restored (§3.2).
+16. [The Semiotic Architecture of the Ancient Word: An Empirical Validation of 1 Enoch Through Swedenborgian Correspondences](../02_Swedenborgian_Theology/The%20Semiotic%20Architecture%20of%20the%20Ancient%20Word_%20An%20Empirical%20Validation%20of%201%20Enoch%20Through%20Swedenborgian%20Correspondences.md). The sequence of bull, sheep and bull as a sequence of states (§4).
+17. [Whoever Speaks from Himself: Paul Between Receiving and Claiming](../05_The_Self/Whoever%20Speaks%20from%20Himself_%20Paul%20Between%20Receiving%20and%20Claiming.md). The distinction between receiving and claiming.

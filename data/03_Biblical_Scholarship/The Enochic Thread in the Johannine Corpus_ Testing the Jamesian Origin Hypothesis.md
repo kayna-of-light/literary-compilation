@@ -243,7 +243,7 @@ The analysis acquires an additional hermeneutic layer when the Johannine writing
 
 The **"Ancient Word"** (*Verbum Vetustum*) designates a primordial revelation written entirely in the **language of correspondences** — a semiotic system linking natural objects (sun, lamb, water) to spiritual causes through ontological participation, not arbitrary allegory.
 
-- **1 Enoch** functions as a "restored vessel" of this tradition. It organises the cosmos into spiritual categories (e.g., the Solar Calendar of 364 days representing the ordered celestial state, vs. the Lunar Calendar of variable faith).
+- **1 Enoch** functions as a "restored vessel" of this tradition. It organises the cosmos into spiritual categories (e.g., the year of 364 days as the ordered celestial state, and beside it the lunar year of 354 days as faith, which has its light from the sun and falls behind it).
 - **The Gospel of John** is the New Testament counterpart. Unlike the Synoptics, which use "parables" (narrative comparisons), John uses "correspondences" (ontological identities). Jesus *is* the Light, *is* the Bread, *is* the Door — these are not metaphors but disclosures of what the natural objects *are* in their spiritual cause.
 
 ### 7.2 The Signs as a Regeneration Sequence

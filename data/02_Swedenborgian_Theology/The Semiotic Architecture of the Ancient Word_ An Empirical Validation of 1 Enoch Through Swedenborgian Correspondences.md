@@ -86,7 +86,7 @@ In the Science of Correspondences, "You are" is the only valid reading. In the s
 
 **3\. Part II: The Astronomical Correspondence Test — 1 Enoch 72-82**
 
-The *Astronomical Book* (1 Enoch 72–82) is the oldest section of the corpus. It details a solar calendar of **364 days**, contrasting it with a lunar calendar of 354 days. Secular scholarship views this as a "sectarian" scientific document, likely produced by the Qumran community or its predecessors to oppose the lunar calendar of the Jerusalem Temple.22 The "science" is often deemed primitive or erroneous because the solar year is actually \~365.25 days.
+The *Astronomical Book* (1 Enoch 72–82) is the oldest section of the corpus. It sets out a year of **364 days**, measured by the sun's gates, and beside it a lunar year of 354 days. Scholarship has often read it as a "sectarian" document directed against the lunar calendar of the Jerusalem Temple.22 Its oldest copy (4Q208, end of the third or beginning of the second century BCE) is older than the settlement at Qumran, and the book gives both reckonings as laws shown by the same angel (74:2; 79:2–6). The "science" is often deemed primitive or erroneous because the solar year is actually \~365.25 days.
 
 However, Swedenborg asserts that in the Ancient Word, numbers and measurements were not quantitative data but **qualitative symbols** of spiritual states.24 "To number" means "to know the quality".24 We apply the "Astronomical Correspondence Test" to determine if the 364-day calendar represents a coherent "Theology of State."
 
@@ -133,9 +133,9 @@ Enoch 82:4-6 describes 4 intercalary days that are "not reckoned" in the numberi
 * They are "not reckoned" in the months because they act as the invisible adjusters of the soul’s "year." They represent the **Divine Influx** that bridges the gap between states.  
 * **Going Wrong:** The text warns that men "go wrong" if they ignore these days. Spiritually, this means if man ignores the Divine "Leaders" (the influx of the Lord at transition points), the cycle of regeneration (the Year) falls into disorder. The "exactness" of the year depends on acknowledging the Lord's role in the transitions.
 
-### **3.3 The Solar vs. Lunar Conflict: Love vs. Faith**
+### **3.3 The Solar and the Lunar Reckoning: Love and Faith**
 
-*1 Enoch* 74 contrasts the Solar year (364) with the Lunar year (354).11 The Moon "falls behind" the Sun by 10 days annually.
+*1 Enoch* 74 sets the Lunar year (354) beside the year of 364 days.11 The Moon "falls behind" the Sun by 10 days annually.
 
 * "The moon falls behind the sun and stars to the number of 30 days \[in 3 years\]...".11
 
@@ -151,7 +151,7 @@ Enoch 82:4-6 describes 4 intercalary days that are "not reckoned" in the numberi
 2. **Lunar Calendar (354):** Represents the **Spiritual Man** (Ancient/Jewish Church). His Understanding (Moon/Faith) is separated from his Will. His Faith (Moon) is not fully equal to the Love (Sun). He "lags behind" the full state of regeneration.  
 3. **The 10 Days:** The difference is 10 days. In Swedenborg, **10** signifies **Remains**—truths and goods stored up by the Lord in the internal man to prevent spiritual death.28 The Spiritual Church (Moon) relies on "Remains" (10) to bridge the gap to the Celestial (Sun).
 
-**Insight:** The Qumran/Enochian polemic against the Lunar calendar (used by the Pharisees/Mainstream Judaism) was not merely about dates; it was a **Spiritual Polemic**. They were asserting that the True Church must be ruled by **Love (Sun)**, not just **Faith/Torah (Moon)**. They viewed the Lunar calendar as a sign of spiritual decline—a "falling behind" the perfect order of the Celestial state. The *Astronomical Book* is a semiotic defense of **Celestial Love** against the "lagging" nature of **Faith Alone**.
+**Insight:** The *Astronomical Book* says itself what joins the two reckonings. The moon has no light of her own: Uriel shows "when light is transferred to the moon, and on which side it is transferred to her by the sun" (78:10), and when that light is spent "her circumference is empty, void of light" (78:14). Read in correspondence, **Faith (Moon)** has its light from **Love (Sun)** and is measured by it. Turned toward love it is full; by itself it is dark, and it falls behind the perfect order of the Celestial state. The conflict over the calendar came later. In *Jubilees* (6:32–38) the same ten days become a warning to those who fix the festivals by the moon.
 
 **Verdict of the Astronomical Test:** *1 Enoch* 72–82 passes. The text constructs a coherent **Theology of Time** that aligns perfectly with Swedenborg’s distinction between Celestial (Sun/364) and Spiritual (Moon/354) states. The "pseudoscientific" elements are revealed to be precise spiritual symbols.
 

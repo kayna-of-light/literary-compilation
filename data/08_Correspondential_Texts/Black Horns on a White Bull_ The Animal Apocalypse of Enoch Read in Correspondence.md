@@ -135,7 +135,7 @@ The Animal Apocalypse was composed in Aramaic. Fragments of four copies survive 
 
 The vision is quoted in the translation of George Nickelsburg (2001, 364–402) unless another is named. Where the argument depends on a repeated word, the Ethiopic has been consulted. It is cited in transliteration from the text of the *Beta maṣāḥǝft* corpus, which gives both the edition of August Dillmann (1851) and a modern printed text, divided into verses.
 
-One rule governs the use of the text. Where editors have changed the wording because it seemed wrong to them, this thesis follows the manuscripts. A conjecture that no manuscript supports is a proposal about the text and not a piece of it, and nothing can be built on it. Three places are affected, and all of them lie in chapter 90. In 90:1 the manuscripts have thirty-seven shepherds, where editors print thirty-five so that the figures make a sum of seventy (Dugan 2021, 138 n. 269; Charles 1912, 204; Nickelsburg 2001, 389). In 90:33 they have the beasts and the birds inside the new house, where Nickelsburg makes them the ones who had scattered the flock (2001, 403). In 90:38 they have the word. Elena Dugan has argued for the last of these on general grounds: the text has to be accounted for as it is, "without effacing or emending details that seem, at first, to defy our categories" (2021, 187). In each of the three places the reading that editors removed turns out to be the one the vision needs.
+One rule governs the use of the text. Where editors have changed the wording because it seemed wrong to them, this thesis follows the manuscripts. A conjecture that no manuscript supports is a proposal about the text and not a piece of it, and nothing can be built on it. Four places are affected, and all of them lie in chapter 90. In 90:1 the manuscripts have thirty-seven shepherds, where editors print thirty-five so that the figures make a sum of seventy (Dugan 2021, 138 n. 269; Charles 1912, 204; Nickelsburg 2001, 389). In 90:28 one person, "he", takes the old house away, where editors print a plural or a passive (Dugan 2021, 161 n. 322). In 90:33 they have the beasts and the birds inside the new house, where Nickelsburg makes them the ones who had scattered the flock (2001, 403). In 90:38 they have the word. Elena Dugan has argued for the last of these on general grounds: the text has to be accounted for as it is, "without effacing or emending details that seem, at first, to defy our categories" (2021, 187). In each of the four places the reading that editors removed turns out to be the one the vision needs.
 
 ### 2.4 Quality, State and Expression
 
@@ -388,11 +388,21 @@ The abyss is full of fire (90:24). A star is a fire. What was given to shine and
 
 ### 7.3 The House That Was Brought
 
-The old house is folded up, with its pillars and its ornaments, and laid in a place in the south of the land (90:28). It is not burned. A house claims nothing. Those who lived in it did.
+Before a new house can come, the old one is taken away.
+
+> "And I stood up to look until he rolled up that old house, and they removed all the pillars, and all the beams and ornaments of that house were rolled up with it; and they removed it and put it in a place in the south of the land." (90:28, in Dugan 2021, 161)
+
+The next verse says who "he" is. It speaks of the old house "that he had removed", and the one who acts there is the Lord of the sheep (90:29). Most manuscripts have a different verb and say that he *immersed* the house. Others say that he rolled it up, and this agrees with the words that follow, by which the beams and ornaments were rolled up with it. Which of the two is older cannot be decided here. In both the act is his. Nothing is broken and nothing is burned. The house claimed nothing. Those who lived in it did. In the same way the sword is laid down and sealed a few verses later, and not destroyed (90:34).
+
+The place where it is laid belongs to the meaning. Translations have "the south", and the Ethiopic has *ba-yamāna mədr*, "at the right of the land". The word means both. It can do so because the language thinks of someone who stands with his face to the rising sun. Then the south, where the light is at its fullest, is at his right hand. Right and left are not in the land. They come into being when someone faces the light. In correspondence what a person faces is what he loves, and at the right of his love stands the understanding, which sees by that light in full day.
+
+As long as the flock had its house, the house stood in the middle: "that house was in their midst" (89:40). For sheep, truth comes first. Now it is moved from the middle to the right. None of its pillars is missing, and it is not revoked. It is given the place that truth has when love is in front: beside it, in the light, where it is understood.
+
+The same word has been used once before, two verses earlier. The abyss into which the blinded sheep are thrown lies "at the right of that house" (*ba-yamānu la-zəku bet*, 90:26). The house that had claimed nothing and the sheep that had been given sight and stayed blind come to the same side. It is the side of the light, and to the one it is a place of rest and to the others a fire. These are the only two places where the vision speaks of the right, and it never speaks of the left. Both stand after the throne has been set up. Until then hardly anyone had faced the Lord. The flock could not look at him (89:31). The wolves "turned to flee from his presence", in the Ethiopic "from before his face" (89:26), and of those who attack the ram it is said that when they saw him they fled and fell "into the shadow, from before his face" (90:15). Whoever turns from the light has shadow in front of him.
 
 > "And I saw until the Lord of the sheep brought a new house, larger and higher than that first one, and he erected it on the site of the first one that had been rolled up." (90:29)
 
-The first vessel was made by the one who was taught, and the house by the one who was called. This house is brought by the Lord, and nobody builds it. It has no tower (Tiller 1993, 46–47). The manuscripts are divided about the last words of the verse. In some, all the sheep are in the middle of it, and in others "the Lord of the sheep (was) in the middle of it" (Dugan 2021, 350; Nickelsburg 2001, 403). He had stood on a tower above a low house, and there had been a distance between them since the rock. Now he is among them. There are no shepherds any more.
+The first vessel was made by the one who was taught, and the house by the one who was called. This house is brought by the Lord, and nobody builds it. It has no tower (Tiller 1993, 46–47). Of the first one it was said that the house "was low, but the tower was raised up and was high" (89:50). Now the house itself is high. What stood above them is where they live. The manuscripts are divided about the last words of the verse. In some, all the sheep are in the middle of it, and in others "the Lord of the sheep (was) in the middle of it" (Dugan 2021, 350; Nickelsburg 2001, 403). He had stood on a tower above a low house, and there had been a distance between them since the rock. Now he is among them. There are no shepherds any more.
 
 Then the beasts come home.
 
@@ -451,8 +461,9 @@ The seer, who had been taken away "from the generations of the earth" to see all
 | Lambs | See without being led | New life, in which sight comes from within |
 | The horned one who looks | Opens the eyes of others | Light that gives itself |
 | Fire | Receives the stars, the shepherds and the blinded | What was given and claimed, left to itself |
-| The old house, folded | Is laid aside unburned | A form that has served |
-| The new house | Is brought, has no tower | Truth no longer outside; the giver in the midst |
+| The old house, rolled up | Is laid whole at the right | Truth as law, given its place in the understanding |
+| The abyss at the right of the house | Receives those who were given sight and stayed blind | The same light, to those who have turned from it |
+| The new house | Is brought, has no tower, is itself high | Truth no longer above or outside; the giver in the midst |
 | Beasts in the house | Are good, and have returned | Affections turned back toward their source |
 | The white bull | Is born out of the midst of the sheep | Good, brought forth by the affection for truth |
 | The word that becomes a beast | Is the first in their midst | Truth that has become life |
@@ -479,6 +490,7 @@ The first expectation was that the opposite would have no form of its own (§2.2
 | The table | Is offered before him (89:50) | Is placed before the tower (89:73) | *māʾəd*; *ba-qədmehu* / *qədma māḫfad* |
 | Abandoning | (none) | The ram his glory (89:44), the sheep the house (89:51, 54), the shepherds the sheep (89:65); and so it is said of the Lord (89:55, 56, 58) | *ḫadaga* |
 | Rejoicing | When all are good and have returned (90:33), when all are changed (90:38) | When the sheep are devoured (89:58), as it appears to those who have turned away | *tafaśśəḥa* |
+| At the right | The old house is laid there whole (90:28) | The blinded sheep burn there (90:26) | *yamān* |
 | Black | The horns of the first among the white (90:38) | The whole of the calf that strikes (85:3–4) | *ṣalim* |
 
 One further repetition stands outside the table, because both of its members are on the side of receiving. The sentence "they began to open their eyes and to see" is said of the flock in the desert (89:28) and of the lambs (90:6), and in both places nothing is left that could be claimed.
@@ -720,6 +732,8 @@ Swedenborg observed in his own field most of the relations that the vision shows
 
 He describes the two ends of the vision as well. The first people had no written Word, for "they had the Word written on their hearts" (*AC* §2896), and the angels nearest to the Lord are like them: they "perceive them, and as it were see them, in themselves" (*HH* §25). What lies between is age. "The innocence of children is not genuine innocence, because as yet it is without wisdom" (*HH* §341).
 
+The right hand of the vision he describes from his own observation. The angels turn as they will, and yet "their ruling love is always before their face" (*HH* §143). Where the Lord is seen is the east, and "at the right is the south", "in whatever direction the face and the body are turned" (§141). The south is "wisdom and intelligence in clear light", and the north, at the left, is "the same in obscure light" (§150). Those who have turned have the same order about them. They "look backward away from the Lord", and still "the south is to their right" (§151). The right is one thing, and what it is to someone depends on what he faces.
+
 He also has both halves of the black horns, in different places and without connecting them. A horn is power (*AC* §2832). Black is "what is man's own", and he comes upon it in the black lambs that Jacob takes for himself, leaving the white ones to Laban, because to claim whiteness would be to claim merit. The black lamb is "an own that is innocent", which he explains as this: "to know, acknowledge, and believe, not with the mouth but with the heart, that nothing but evil is from one's self, and that all good is from the Lord" (*AC* §§3993–3994). He could not have known that a Jewish seer had put this color on the head of the last bull.
 
 On one point the vision and he do not agree in their placing. For him the herd is good in the outer, natural person, and the flock is good in the inner (*AC* §5913). In the vision the bull is the first and the last, and the sheep come from it. The bull does stand in nature, since it comes forth from the earth, and the library's description of a celestial state lived in nature (*The Semiotic Architecture of the Ancient Word* §4.2) allows both to be right about something. But the vision has the wider view of it. It knows what comes forth from the bull.
@@ -766,7 +780,9 @@ This also explains why such a text remains readable when the circumstances of it
 
 **The understanding brought to the text.** The reading starts from a principle, and whoever knows what to look for will find instances. For this reason the expectations were stated in a form in which they could fail (§2.2), and the central table was restricted to repetitions that the text itself contains (§8.1). A reader who rejects the principle can still examine the table.
 
-**Three pieces that do not fit.** In 90:4 dogs devour the flock together with the birds, at a point where only birds should be at work. The dogs are the Philistines, and here the history of the nations appears to be stronger than the pattern. The sheep under the birds cry out and nobody comes (90:3). They call on no one, and that may be the reason, but the text does not give it. And the old house is laid in the south, where the abyss of the blinded sheep also lies (90:26, 28). Nickelsburg finds the reason for the house uncertain (2001, 404), and this thesis has none to offer.
+**Two pieces that do not fit.** In 90:4 dogs devour the flock together with the birds, at a point where only birds should be at work. The dogs are the Philistines, and here the history of the nations appears to be stronger than the pattern. The sheep under the birds cry out and nobody comes (90:3). They call on no one, and that may be the reason, but the text does not give it.
+
+**The right.** The vision does not explain why the old house is laid at the right, and Nickelsburg finds the reason uncertain (2001, 404). The reading in §7.3 rests on the double sense of one word and on two occurrences of it.
 
 **The two numbers.** Thirty-seven and twenty-three have been placed and have not been understood (§9.4).
 
@@ -822,7 +838,7 @@ The table sets the written history beside the state that the vision traces throu
 | 90:6–16 | The awakening and the revolt (1 Macc) | Lambs see; one gives sight, and cries for help | Truth awake, with strength, and without a bull |
 | | *Here the written history ends* | | |
 | 90:17–27 | | The books are read; stars, shepherds and blinded sheep | What was given and claimed comes to light |
-| 90:28–36 | | A house is brought; no tower; the beasts return; the sword is sealed | The giver in the midst; affections turned back |
+| 90:28–36 | | The old house is laid at the right; a house is brought; no tower; the beasts return; the sword is sealed | Law given its place in the understanding; the giver in the midst; affections turned back |
 | 90:37 | | A white bull is born out of the midst of the sheep | Good, brought forth by the affection for truth |
 | 90:38 | | All are changed; the word is a living creature; black horns | Truth that has become life; the power of the self, wielded by good |
 
@@ -840,6 +856,7 @@ The Ethiopic is given from the text of the *Beta maṣāḥǝft* corpus. The for
 | ማእድ *maʾədd*, table | 89:50 ወማእደ ምልእተ አቅረቡ በቅድሜሁ, "and they offered a full table before him" | 89:73 ያነብሩ ቅድመ ማኅፈድ ማእደ, "they placed a table before the tower" |
 | ተፈሥሐ *tafaśśəḥa*, to rejoice | 90:33 ተፈሥሐ ዐቢየ ፍሥሓ, "he rejoiced with great joy"; 90:38 ተፈሥሐ ዲቤሆሙ, "he rejoiced over them" | 89:58 ወተፈሥሐ እስመ ተበልዑ, "and he rejoiced because they were devoured" |
 | ከሠተ አዕይንተ *kaśata ʾaʿyənta*, to open the eyes | 89:28 and 90:6 ወአኀዙ ይክሥቱ አዕይንቲሆሙ ወይርአዩ, "and they began to open their eyes and to see" | |
+| የማን *yamān*, right, south | 90:28 በየማነ ምድር, "at the right of the land" (of the old house) | 90:26 በየማኑ ለዝኩ ቤት, "at the right of that house" (of the abyss) |
 | ጸሊም *ṣalim*, black | 90:38 አቅርንት ዐቢያት ወጸሊማት, "great and black horns" | 85:4 ዝኩ ጸሊም ጣዕዋ, "that black calf" |
 
 ---

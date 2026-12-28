@@ -1057,8 +1057,6 @@ These questions are formatted for execution with appropriate external research t
 
 ---
 
----
-
 ### [GDR] Proto-Luke Hypothesis Scholarly Status
 
 **Target**: `[GDR]`  
@@ -1476,7 +1474,7 @@ Interesting but peripheral to core framework. Low priority. Data documents sugge
 **Related Nodes**: EARLY-003, GNOS-003
 
 **Context**:
-Framework treats Paul's Damascus vision as genuine spiritual experience but interprets it through proprium lens (Paul's subjective construction). "Paul's Damascus Vision: Scholarly Critique.md" exists in data. Need current neurological and psychological scholarship.
+(**Changed 2026-12-27**: *The Damascus Divergence* was rebuilt. It takes the vision as an experience of a known kind and asks what he made of it. Point 5 below is out of date; points 1–3 are still open.) Framework treats Paul's Damascus vision as genuine spiritual experience but interprets it through proprium lens (Paul's subjective construction). "Paul's Damascus Vision: Scholarly Critique.md" exists in data. Need current neurological and psychological scholarship.
 
 **Research Question**:
 What explanations do scholars offer for Paul's Damascus vision? Analyze: (1) Neurological hypotheses (temporal lobe epilepsy, photosensitive migraine, heat stroke), (2) Psychological explanations (guilt-induced hallucination, conversion psychology), (3) How do scholars distinguish "genuine religious experience" from pathological explanations?, (4) What's the relationship between Acts accounts (3 versions with contradictions) and Paul's own testimony (Gal 1, 1 Cor 9, 15)?, (5) Does framework's "subjective proprium construction" interpretation have scholarly parallels?
@@ -1490,28 +1488,6 @@ Data file "Paul's Damascus Vision_ Scholarly Critique.md" suggests engagement al
 ---
 
 ## DOMAIN 5: GNOSTIC ANALYSIS — CATEGORY DEFINITION GAPS
-
-### [GNOS] "Gnostic Impulse" Category: Historical Heterogeneity
-
-**Target**: `[GDR]`  
-**Status**: Open  
-**Date Added**: 2025-12-27  
-**Priority**: High  
-**Related Nodes**: GNOS-001, GNOS-004, GNOS-006
-
-**Context**:
-Critical analysis Section 8 identifies "Gnostic Impulse" as problematic category encompassing radically heterogeneous phenomena (ancient Valentinianism, SBNR spirituality, simulation hypothesis, UFO religions). Functions as polemical catch-all for positions framework opposes. Risks anachronism and essentialism.
-
-**Research Question**:
-How do scholars of Gnosticism define "gnostic" as historical movement vs. typological category? Investigate: (1) Michael Williams's critique in *Rethinking "Gnosticism"*—why he argues category is incoherent, (2) Karen King's *What is Gnosticism?*—problems with applying modern construct to ancient diversity, (3) Is "gnostic impulse" a recognized scholarly category or framework's neologism?, (4) What structural features MUST be present for something to be "gnostic" (material evil? divine spark? Demiurge? secret knowledge?)—do modern SBNR movements meet these criteria?, (5) Could framework's pattern be better described as "anti-institutionalism" or "autonomous spirituality" without gnostic baggage?
-
-**Expected Impact**:
-If scholarly consensus is moving away from "gnostic" as transhistorical category, framework needs tighter definition or different terminology. If structural parallels are robust, usage defended.
-
-**Notes**:
-Critical analysis Section 8 and Action 2.3 in improvement plan. High priority—affects large swath of framework's polemical architecture.
-
----
 
 ## DOMAIN 6: MYTHOLOGICAL STUDIES — EVIDENTIAL RIGOR GAPS
 
@@ -1631,8 +1607,6 @@ If scholarship exists, framework can engage it honestly. Option A (apply HCM to 
 
 **Notes**:
 High priority for epistemological integrity. See critical analysis Section 1C and Action 1.3. Sensitive topic but necessary for intellectual honesty.
-
----
 
 ---
 
@@ -1809,7 +1783,7 @@ Mythological Studies validation. MYTH-005 and MYTH-006 develop this extensively�
 Framework presents "foundational divergence" between Jesus's teaching and Paul's theology as historical fact. Critical analysis Section 9 notes this reads as polemic—framework selectively emphasizes discontinuity while downplaying continuity. Need balanced scholarly assessment.
 
 **Key Internal Evidence Already Documented**:
-- `A Foundational Divergence.md` - Comprehensive comparison of teachings
+- **Changed 2026-12-27**: `A Foundational Divergence` was rebuilt and no longer calls their teachings incompatible. It compares what each does when he is contradicted. The list below is the older position; that Paul dismisses the Torah does not stand (Rom 3:31; 7:12; *The Pauline Matrix* §II.D). The survey of scholars asked for here has not been made.
 - Multiple structural differences: Torah observance (Jesus upholds vs. Paul dismisses), Kingdom of God (Jesus's focus) vs. Christ-centered soteriology (Paul's focus), James's critique in Epistle of James 2:14-26
 
 **Research Question**:
@@ -2095,7 +2069,7 @@ Three outcomes must be kept strictly apart, since they are routinely conflated: 
 
 | Category | Count |
 |----------|-------|
-| **Total Open** | 56 |
+| **Total Open** | 58 |
 | **NDE Domain** | 9 |
 | **GDR Domain** | 12 |
 | **CROSS Domain** | 10 |
@@ -2154,8 +2128,8 @@ Address significant gaps, strengthen specific domains, or nuance existing claims
 24. [EARLY] Jamesian Protograph: Textual Evidence vs. Theological Inference
 25. [EARLY] Desposyni Dynastic Claims: Historical Evidence
 26. [EARLY] Paul's Damascus Vision: Scholarly Explanations
-27. [GNOS] "Gnostic Impulse" Category: Historical Heterogeneity
-28. [GNOS] Paul as Proto-Gnostic: Mainstream vs. Framework Position
+27. [GNOS] "Gnostic Impulse" Category: Historical Heterogeneity (resolved 2026-12-27)
+28. [GNOS] Paul as Proto-Gnostic: Mainstream vs. Framework Position (resolved)
 29. [GNOS] "I AM God" Mechanic in Modern Spirituality: Empirical Survey
 
 ### LOW PRIORITY RESEARCH QUESTIONS (7 Questions)
@@ -2569,17 +2543,6 @@ In *Cosmic Cradle* (2013), do the authors or their informants describe pre-birth
 
 ---
 
-### [GDR] *The Mistress Who Became a Sister* §6.2 — what Pfann 2006 actually argues
-
-**Related Documents**: `data/04_Early_Christian_History/The Mistress Who Became a Sister_ A Forensic Deconstruction of the Martha-Mary Pericope and the Recovery of Mariamene Marta.md` (§6.2, "First" and "Second")
-
-**Context**: The document says Pfann read ΜΑΡΙΑΜΗ by one hand and ΚΑΙ ΜΑΡΑ by a second, reading ΚΑΙ "where other epigraphers read Η", and answers that the letter-form variation "does not exceed the normal range of intra-inscription variation in the ossuary corpus" (no source). Feuerverger 2008 (arXiv p. 4) describes the alternative reading differently: the stroke between the names taken as "only a scratch mark". Pfann, *NEA* 69.3–4 (2006): 130–131 (doi 10.1086/NEA25067664) is on JSTOR only; his longer online version (uhl.ac/MariameAndMartha/, archived 2012) is behind web.archive.org, which the session cannot reach (egress block, curl and WebFetch). Requested from the author.
-
-**Research Question**: What does Pfann 2006 read, letter by letter, and on what palaeographic grounds (one hand or two; ΚΑΙ, Η or a scratch)? Is there a published study of intra-inscription letter-form variation on ossuaries that supports or contradicts the document's reply?
-
-**Status**: Open
----
-
 ### [GDR] Where did Malachi Martin get the 318 Desposyni delegation to Pope Sylvester?
 
 **Priority**: MEDIUM
@@ -2588,6 +2551,53 @@ In *Cosmic Cradle* (2013), do the authors or their informants describe pre-birth
 **Context**: Several library documents told of a delegation of Jesus's relatives (the *Desposyni*), led by one Joses, that sailed to Ostia in 318, was received by Bishop Sylvester at the Lateran, asked for Desposyni bishops in Jerusalem, Antioch, Ephesus and Alexandria and for the resumption of payments to the Jerusalem church, and was refused. The library variously credited it to the Liber Pontificalis, to "the early church historian Malchi as cited by Eutychius", and to Julius Africanus via Eusebius; none of these holds. Traced on 2026-12-10: the earliest teller found is Malachi Martin, *The Decline and Fall of the Roman Church* (New York: Putnam, 1981; London: Secker & Warburg, 1982), pp. 43–44, read in full — the book has no notes, names no source, and says "The vital interview was not, so far as we know, recorded." Laurence Gardner, *Bloodline of the Holy Grail* (1996), pp. 158–159, retells it and cites Martin; the web and Gemini copy Gardner. Richard Bauckham, *Jude and the Relatives of Jesus in the Early Church* (1990), the standard study, carries the family's attestations to Conon (c. 250) and does not mention it. An archive.org full-text search on "desposyni" with Silvester/Sylvester finds only Martin and books that copy him. "Malchi" in one library document looks like Martin's first name garbled into an ancient author. Until a source turns up, the library treats the story as an unattested modern claim, not as a fact.
 
 **Research Question**: Does any source earlier than Martin (1981) — ancient, medieval (e.g. the *Actus Silvestri*, Eutychius's *Annales*, Michael the Syrian, Bar Hebraeus, Syriac or Arabic chronicles), early-modern or modern — record a meeting between relatives of Jesus and Sylvester, or Jewish-Christian requests to Rome of this kind? Did Martin ever name a source for it — in his other books (e.g. *Jesus Now*, 1973; *The Final Conclave*, 1978), interviews, or his papers — or claim it from an unpublished archive? Report author, work, date, passage, and whether the details (318, Ostia, Joses, the four sees, the payments) match.
+
+**Status**: Open
+
+---
+
+### [GDR] Sauer 1996, "The River Runs Dry" — what the full article rests its dates on
+
+**Priority**: LOW
+**Related Documents**: `data/03_Biblical_Scholarship/Cross-Domain Convergence_ Independent Research Programs with Converging Conclusions.md` (§6), and the Pishon passages of `The Stratigraphy of the Hebrew Bible`, `The Ancient Word_ A Literary-Historical Inference…`, `The Ancient Word_ Philological Evidence…`, `Geographic Confirmation Inventory`, `The Paradigm That Cannot See`, `Lexical Fossil Inventory` (`03`) and `The Children of the East` (`00_Master_Theses`)
+
+**Context**: James A. Sauer, "The River Runs Dry: Creation Story Preserves Historical Memory," *Biblical Archaeology Review* 22.4 (July/August 1996): 52–57, 64, proposed that the Kuwait River is the Pishon of Genesis 2. The article is behind the BAS Library paywall (author confirmed, 2026-12-24); only its opening lines and notes are open. Its two sentences the library relies on are quoted verbatim by others: the river "dried up between about 3500 and 2000 B.C." (p. 64, in Hill 2000) and "No other river would seem to fit the Biblical description" (in Cline 2009). Hill, a geologist, reaches the same identification from the geology. No library claim waits on the full text.
+
+**Research Question**: On what evidence (which climate records, lake levels, archaeological surveys) does Sauer base the range 3500–2000 BCE for the end of the river's flow, and does he say how certain he is of it? Has any geological study since dated the last flow of the Wadi Rimah/Batin directly?
+
+**Status**: Open
+
+---
+
+### [GDR] El-Baz and Al-Sarawi 1996 — a peer-reviewed date for the last flow of the Kuwait River
+
+**Priority**: LOW
+**Related Documents**: the documents listed under the Sauer 1996 question above; the paper is cited in `Cross-Domain Convergence…` (§6.1), `The Stratigraphy of the Hebrew Bible`, `The Paradigm That Cannot See`, both `The Ancient Word_…` documents (`03`) and `The Children of the East` (`00_Master_Theses`)
+
+**Context**: The discovery of the Kuwait River, which James Sauer identified with the Pishon of Genesis 2, was reported in *Discover* in July 1993 and published scientifically as Farouk El-Baz and Mohammad Al-Sarawi, "Kuwait as an Alluvial Fan of a Paleo-River," *Zeitschrift für Geomorphologie* N.F., Supplementband 103 (1996): 49–59. A related study is Jawad S. Al-Sulaimi and Alistair F. Pitty, "Origin and Depositional Model of Wadi Al-Batin and Its Associated Alluvial Fan, Saudi Arabia and Kuwait," *Sedimentary Geology* 97 (1995): 203–229. The library has only their abstracts: these support a river of 850 km and its fan over Kuwait, and give no date for its drying. The full texts are paywalled or not online (author checked, 2026-12-24). The dates now rest on *Discover* 1993 ("by 5,000 years ago, the Kuwait River had dried up") and Sauer 1996 (3500–2000 BCE). No library claim waits on the full texts.
+
+**Where to look**:
+- El-Baz and Al-Sarawi 1996: https://pure.ku.edu.kw/en/publications/kuwait-as-an-alluvial-fan-of-a-paleo-river/ (abstract); https://www.schweizerbart.de/papers/zfg_suppl/list/103 (publisher's volume list); https://www.bue.edu.eg/farouk-el-baz/ (El-Baz Library, British University in Egypt; a copy there is reported but not confirmed)
+- Al-Sulaimi and Pitty 1995: https://doi.org/10.1016/0037-0738(95)00011-V
+- A 1993 paper, "Kuwait as Delta of an Ancient River," is said to be listed in the Farouk El-Baz Papers, Smithsonian Institution Archives; not confirmed: https://sova.si.edu/record/sia.fa17-262 and https://siarchives.si.edu/collections/siris_arc_404980
+- Otherwise a university library or interlibrary loan
+
+**Research Question**: What date, if any, do El-Baz and Al-Sarawi (1996) give for the last flow or the drying of the river, on what evidence, and on which page? Do Al-Sulaimi and Pitty (1995) date the fan or its later incision, and does their model of the river agree with El-Baz's?
+
+**Status**: Open
+
+---
+
+### [NLM] Are the Sethian books that *Reversing the Arrow* calls literalized really so?
+
+**Priority**: MEDIUM
+**Related Documents**: `Reversing the Arrow` §§5.1–5.2 and `The Literalized Fall` (`08`); `The Carriers of Living Water` §11; `nag-hammadi-analysis/findings/SYNTHESIS_the_whole_picture.md` §§1–2
+
+**Context**: *Reversing the Arrow* places the *Hypostasis of the Archons*, *On the Origin of the World*, the *Second Treatise of the Great Seth* and the *Paraphrase of Shem* in the group "heavily literalized", and the *Apocryphon of John* in the middle. The Valentinian books stood lower than they should, because their teaching was judged by what their opponents reported; their own books say that the Aeons are names (*Tripartite Tractate* I 73,8–11). The later synthesis in `nag-hammadi-analysis` reads the *Hypostasis* and *On the Origin of the World* as working in correspondence (the two Eves, the snake and the Instructor, Sabaoth's turning) and does not find them literal.
+
+**Research Question**: Does any of these books itself take its figures for beings with a history of their own, or is that again the reading of others? What in the Coptic would decide it?
+
+**Evidence since found** (`research/valentinians-and-the-family-tradition/store/source_031`): the ruler's sentence stands in a false mouth already in Isa 47:8, 10, Zeph 2:15 and Ezek 28:2, where the Greek Bible calls the prince of Tyre *archōn*. In both the *Hypostasis* and *On the Origin of the World* Sabaoth, who bears the name of the God of Israel, hears and turns. The *Apocryphon of John* corrects the letter of Genesis itself (II 22,21–28). *The Architecture of Hidden Divinity* §II uses single passages only; the reading of the three books as wholes is still to be done.
 
 **Status**: Open
 
@@ -2619,6 +2629,3 @@ In *Cosmic Cradle* (2013), do the authors or their informants describe pre-birth
 **When**: Research reveals challenges to framework assumptions  
 **Questions**: All HIGH PRIORITY epistemological questions (#1-6, #12-15)  
 **Action**: Assess whether findings require framework revision, reframing, or falsification
-
----
-

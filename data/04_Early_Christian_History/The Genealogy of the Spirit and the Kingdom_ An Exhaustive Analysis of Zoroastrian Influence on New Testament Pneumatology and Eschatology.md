@@ -8,7 +8,7 @@ To provide a definitive assessment, this report navigates three distinct but int
 
 ## **Section I: The Iranian Archetype: Zoroastrian Theology in the Gathas**
 
-To assess influence, one must first establish the nature of the potential source. Zoroastrianism, or *Mazdayasna* (Worship of Wisdom), established by the prophet Zarathustra (Zoroaster), presents a theological system that predates the major developments of post-exilic Judaism. While dating Zarathustra is notoriously difficult—estimates range from 1200 BCE to 600 BCE—the consensus places his seminal hymns, the *Gathas*, well before the rise of the Achaemenid Empire, securing their priority over the relevant Jewish texts.
+To assess influence, one must first establish the nature of the potential source. Zoroastrianism, or *Mazdayasna* (Worship of Wisdom), which its tradition carries under the name of Zarathustra (Zoroaster), presents a theological system that predates the major developments of post-exilic Judaism. While dating Zarathustra is notoriously difficult—estimates range from 1200 BCE to 600 BCE—the consensus places his seminal hymns, the *Gathas*, well before the rise of the Achaemenid Empire, securing their priority over the relevant Jewish texts.
 
 ### **1.1 The Theological Architecture of Ahura Mazda**
 

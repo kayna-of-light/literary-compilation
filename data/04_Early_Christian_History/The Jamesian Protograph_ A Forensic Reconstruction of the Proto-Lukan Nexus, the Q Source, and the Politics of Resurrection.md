@@ -18,7 +18,7 @@ Furthermore, the "Q" hypothesis posits a document that consists almost entirely 
 
 ### **1.2 The "Jamesian" Variable**
 
-The historical figure of James the Just, the brother of Jesus, has undergone a scholarly rehabilitation. Once marginalized as a "Judaizer" in the shadow of Paul, James is now recognized as the central authority of the earliest church (the *ekklesia* of Jerusalem). The theology of this community—focused on the poor (*Ebionim*), the Law, and a non-sacrificial interpretation of Jesus' death—stands in stark contrast to the Pauline kerygma of atonement and the abrogation of the Law.7
+The historical figure of James the Just, the brother of Jesus, has undergone a scholarly rehabilitation. Once marginalized as a "Judaizer" in the shadow of Paul, James is now recognized as the central authority of the earliest church (the *ekklesia* of Jerusalem). The theology of this community—focused on the poor (*Ebionim*), the Law, and a non-sacrificial interpretation of Jesus' death—stands in stark contrast to what the later churches built on Paul: a death that pays for sin, and a Law that has ended.7 Paul himself calls the Law holy (Rom 7:12) and hands on the words "Christ died for our sins" as something he had received (1 Cor 15:3). His quarrel with the people of James was over circumcision, the food laws and his own authority (*Whoever Speaks from Himself*).
 
 If the Jerusalem church possessed a written gospel, it would reflect this Jamesian theology. It would likely be a gospel of the poor, a gospel of wisdom, and a gospel that viewed the Temple cult with suspicion while upholding the Torah. This report argues that we *have* this gospel, fragmented and overlaid by later redactions, in the form of the non-Markan portions of Luke (Q \+ L) and the text preserved by Marcion.
 
@@ -71,7 +71,7 @@ This creates a convergence between the "Proto-Luke" hypothesis and the "Marcion 
 
 **3\. The Jamesian Matrix: The Theological DNA of the Proto-Gospel**
 
-If Proto-Luke (the Evangelion) is the intermediate link, does it reflect the theology of the Jamesian Jerusalem Church? The hypothesis suggests a direct construct from the Jamesian community. This seems counter-intuitive given Marcion's reputation as a radical Paulinist who rejected Judaism. However, a forensic analysis of the ethical and social content of the Proto-Lukan material reveals a profound "Ebionite" or Jamesian substrate that Marcion paradoxically preserved.1
+If Proto-Luke (the Evangelion) is the intermediate link, does it reflect the theology of the Jamesian Jerusalem Church? A direct origin in the Jamesian community seems counter-intuitive given Marcion's reputation as a radical Paulinist who rejected Judaism. However, a forensic analysis of the ethical and social content of the Proto-Lukan material reveals a profound "Ebionite" or Jamesian substrate that Marcion paradoxically preserved.1
 
 ### **3.1 The "Ebionim" and the Theology of Reversal**
 
@@ -128,7 +128,7 @@ The theological content of Mark supports the view that it is a polemic *against*
 While Proto-Luke (as preserved by Marcion) lacks the lament over the city with its siege works (19:41–44; Epiphanius, *Pan.* 42.11.6, sch. 53) and the flight command of 21:21–22, although it keeps the armies of 21:20 (see Section 6), Mark is clearly a war-time or post-war document.
 
 * **The Abomination of Desolation:** Mark 13:14 warns of the "Abomination of Desolation standing where he ought not." This cryptic reference fits the chaos of the Zealot takeover of the Temple (66-70 CE) or the fear of a pagan statue. It reflects a specific historical crisis that Proto-Luke's generic warnings do not necessarily presuppose.1  
-* **The Empty Tomb Innovation:** As discussed below, Mark introduces the Empty Tomb, a feature absent in the earliest creedal layers (1 Cor 15). This suggests Mark is innovating a new physical/absence theology in response to the destruction of the community's center in Jerusalem.
+* **The Empty Tomb as Ending:** As discussed below, Mark ends his gospel at the empty tomb, a feature absent in the earliest creedal layers (1 Cor 15). In Proto-Luke the women also fail to find the body (Tertullian, *Marc.* 4.43.2), but the story passes on to the living Jesus. Mark stops at the absence, a new theology formed as the community's center in Jerusalem was destroyed.
 
 ## ---
 
@@ -142,11 +142,11 @@ The earliest textual evidence for the resurrection (Paul, c. 55 CE) aligns with 
 
 * **Flesh and Blood Cannot Inherit:** Paul is categorical: "Flesh and blood cannot inherit the kingdom of God" (1 Cor 15:50). He distinguishes between the *soma psychikon* (natural body) and the *soma pneumatikon* (spiritual body). This resurrection is an exchange of vessels, not a resuscitation of the corpse.1  
 * **Visions (*Ōphthē*):** Paul lists his own visionary experience of the Risen Christ (light/voice) as identical in nature to the appearances to Peter and James (*ōphthē* \- "he appeared/was seen"). There is no empty tomb in Paul, only an exaltation to God's right hand.1  
-* **The Talpiot Tomb:** Archaeological evidence suggests the Jamesian community practiced secondary burial (ossuaries). If the Talpiot tomb contained the bones of Jesus and his family, it confirms that the earliest church saw no contradiction between physical death/burial and spiritual enthronement.1
+* **The Talpiot Tomb:** The family of Jesus practiced secondary burial in ossuaries, as Jerusalem families did. The tomb at East Talpiot held an ossuary inscribed "Jesus, son of Joseph"; the sediment in the ossuary of James, "brother of Jesus," places it there too (Shimron et al. 2020), and with James among the names the probability that the tomb is the family's is 92% (Kilty and Elliott 2011). James led the church that proclaimed Jesus raised, and he was laid to rest beside his brother's bones. The earliest church saw no contradiction between physical burial and spiritual enthronement (*The Evidence They Will Not Touch*, §5.2).
 
 ### **5.2 Mark’s Translation Fable: Transformation and the Soma Pneumatikon**
 
-Mark (c. 70-75 CE) breaks with the Jamesian/Pauline tradition by introducing the Empty Tomb. This act should not be read as merely an argument for the body's absence, but as a literary-theological assertion of the body’s transformation (apotheosis) into a spiritual state, perfectly aligned with Paul's soma pneumatikon.
+Mark (c. 70-75 CE) breaks with the Jamesian/Pauline tradition by making the Empty Tomb the end and climax of the story. This should not be read as merely an argument for the body's absence, but as a literary-theological assertion of the body’s transformation (apotheosis) into a spiritual state, perfectly aligned with Paul's soma pneumatikon.
 
 * **The Translation Fable**: In the Greco-Roman world, a missing body was a recognized literary trope (a "translation fable") that signaled **deification (apotheosis)**, not resuscitation. By reporting the body is gone ("He is not here") and providing **no resurrection appearances** (Mark 16:8), Mark used this trope to confirm that Jesus had been exalted to a divine, non-corporeal status.  
 * **Pauline Alignment**: This narrative dramatizes Paul’s theology: the "flesh and blood" body is the seed that must die to be *transmuted* into the "spiritual body" (1 Cor 15:44). Jesus's physical shell is absent because it has been transformed into a heavenly reality.  
@@ -197,7 +197,7 @@ The forensic reconstruction yields a clear lineage that resolves the anomalies o
 
 * **Provenance:** Rome or Syria (Pauline Community).  
 * **Content:** Narrative dramatization of Proto-Luke elements \+ Pauline theology.  
-* **Theology:** Suffering Messiah (Pauline Cross); Anti-Family/Anti-Disciple polemic; Empty Tomb (Absence); Abrogation of Food Laws (Mark 7).  
+* **Theology:** Suffering Messiah (Pauline Cross); Anti-Family/Anti-Disciple polemic; the Empty Tomb as ending (Absence); Abrogation of Food Laws (Mark 7).  
 * **Status:** A counter-narrative to the Jamesian authority, emphasizing the failure of the "Pillars" and the new Gentile mission.
 
 ### **Stage 3: The Canonical Harmonization (Matthew & Luke) \[c. 85-130 CE\]**
@@ -267,4 +267,7 @@ Klinghardt, M. (2021). *The Oldest Gospel and the Formation of the Canonical Gos
 42. JESUS & THE LAST DAYS (Part 4\) | The Abomination of Desolation \- THEOTIVITY, accessed on December 22, 2025, [https://www.theotivity.com/post/last-days-04/](https://www.theotivity.com/post/last-days-04/)  
 43. Tertullian. *Adversus Marcionem*. Edited and translated by Ernest Evans. 2 vols. Oxford: Clarendon Press, 1972.  
 44. Epiphanius. *Ancoratus und Panarion*. Vol. 2, *Panarion haer. 34–64*. Edited by Karl Holl. GCS 31. Leipzig: Hinrichs, 1922.  
-45. Roth, Dieter T. *The Text of Marcion's Gospel*. New Testament Tools, Studies and Documents 49. Leiden: Brill, 2015.
+45. Roth, Dieter T. *The Text of Marcion's Gospel*. New Testament Tools, Studies and Documents 49. Leiden: Brill, 2015.  
+46. Shimron, Aryeh E., Moshe Shirav, Kevin T. Kilty, Ludwik Halicz, Rolf B. Pedersen, and Harald Furnes. "The Geochemistry of Intrusive Sediment Sampled from the 1st Century CE Inscribed Ossuaries of James and the Talpiot Tomb, Jerusalem." *Archaeological Discovery* 8, no. 1 (2020): 92–115. https://doi.org/10.4236/ad.2020.81006.  
+47. Kilty, Kevin, and Mark Elliott. "The James Ossuary in Talpiot." *Bible and Interpretation*, May 2011. https://bibleinterp.arizona.edu/articles/kilell358029.  
+48. [The Evidence They Will Not Touch](The%20Evidence%20They%20Will%20Not%20Touch_%20Twenty-Six%20Datapoints%2C%20Six%20Evidence%20Types%2C%20and%20the%20Methodological%20Disgrace%20of%20Historical%20Jesus%20Scholarship.md)

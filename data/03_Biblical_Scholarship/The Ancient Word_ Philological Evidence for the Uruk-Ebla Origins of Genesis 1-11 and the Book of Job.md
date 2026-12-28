@@ -4,7 +4,7 @@
 
 The dating of the biblical primeval history (Genesis 1–11) and the Book of Job has long constituted a central debate within Semitic philology. The prevailing documentary hypotheses of the 19th and 20th centuries confidently assigned these texts to the 1st millennium BCE—the "Priestly" source to the post-exilic period, Job to the Persian era. However, the discovery and decipherment of the Ebla archives (Tell Mardikh, c. 2500–2250 BCE) and a deeper understanding of the Uruk period's *Listenwissenschaft* ("science of lists") have necessitated a radical re-evaluation.
 
-This document presents a comprehensive linguistic, structural, and geographic analysis demonstrating that Genesis 1–11 and Job share a common literary substratum rooted in the Early Bronze Age (c. 3200–2400 BCE). The evidence includes: (1) lexical fossils—*hapax legomena* with cognates only in Eblaite; (2) structural parallels to Uruk-period taxonomic lists; (3) geographic references to extinct river systems and Early Bronze Age city names; (4) citations of lost texts that correspond to known 3rd-millennium genres; and (5) administrative features (colophons, genealogies) consistent with cuneiform tablet practice.
+This document presents a comprehensive linguistic, structural, and geographic analysis demonstrating that Genesis 1–11 and Job share a common literary substratum rooted in the Early Bronze Age (c. 3200–2400 BCE). The evidence includes: (1) lexical fossils—*hapax legomena* with cognates only in Eblaite; (2) structural parallels to Uruk-period taxonomic lists; (3) geographic references to extinct river systems and Early Bronze Age city names; (4) citations of lost texts that correspond to known 3rd-millennium genres; and (5) administrative features (named written sources, documentary subscriptions, genealogies) consistent with the record-keeping of the ancient Near East.
 
 This philological stratigraphy independently validates the existence of a pre-Mosaic "Ancient Word"—a body of West Semitic sacred literature predating the Hebrew scriptures, fragments of which were incorporated into Genesis 1–11.
 
@@ -212,19 +212,14 @@ In Numbers 21:27, the text introduces a poem with the phrase "Therefore the *mos
 
 ## 6. Administrative Structures: Genealogies and the Tablet Theory
 
-### 6.1 The *Toledot* Formula and Colophons
+### 6.1 The *Toledot* Formula and the Written Sources of Genesis
 
-Genesis is structured by the recurring phrase "These are the generations of..." (*elleh toledot*). P.J. Wiseman proposed that this phrase functions like the **colophon** found on ancient Mesopotamian clay tablets—a signature line indicating the owner or content of the tablet.
+Genesis is structured by the recurring formula "These are the generations of..." (*elleh toledot*). P.J. Wiseman compared it with the **colophon** of ancient Mesopotamian clay tablets, the note that names the owner or content of the tablet, and inferred that Genesis was compiled from written records. The formula heads the section it belongs to (Num 3:1 and Ruth 4:18 use it in the same way). The inference stands on four other observations:
 
-**Scholarly Dismissal:** The hypothesis was rejected primarily because (1) the *toledot* formula reads as an introduction in the received text, and (2) it has been championed mainly by apologetic literature.
-
-**The Philological Reframing:** If the source traditions genuinely date to the 3rd millennium BCE—as the lexical and structural evidence indicates—then:
-
-1. **These traditions were written on clay tablets.** That was the exclusive medium of literacy in the Uruk and Ebla periods.
-2. **Those tablets would have carried colophons.** This was standard scribal practice.
-3. **The colophon structure would have been preserved**—either literally or adapted by later Hebrew compilers.
-
-The grammatical objection dissolves under scrutiny: if a later compiler received ancient tablets with colophon markers, they would naturally adapt them for readability. The fact that *toledot* now reads as an introduction proves only that editorial work occurred—exactly what we would expect. The markers were preserved even as their original function was obscured.
+1. **Genesis names a written source.** "This is the *book* (*sefer*) of the generations of Adam" (Gen 5:1).
+2. **Writing was available.** Clay was the medium of literacy in the Uruk and Ebla periods, and traditions of that age that were written down were written on tablets.
+3. **Colophons were standard in Syria.** The school tablets of Ebla name the scribe, the teacher, and the official in whose presence they were written (Pettinato 1981, 231).
+4. **The form reached Hebrew records.** The land grants of Joshua close with a subscription, "This is the inheritance of the sons of Benjamin" (Josh 18:20, 28), as the town lists in a treaty of Ebla close with a colophon (Kitchen 2003, 179–182).
 
 ### 6.2 The Genealogies and the Sumerian King List
 
@@ -249,7 +244,7 @@ The presence of the name *Ebrium* in Ebla tablets proves that "Eber" was a high-
 
 Genesis 2:10-14 describes four rivers: Pishon, Gihon, Hiddekel (Tigris), and Euphrates.
 
-**The Pishon Identification:** Geologist Farouk El-Baz of Boston University, using satellite photography, traced a dry channel from Kuwait up the Wadi al-Batin and Wadi al-Rummah system, originating near Medina—a distance of some 850 kilometers. James A. Sauer, former curator of the Harvard Semitic Museum, connected this discovery to the biblical Pishon, noting that the river system dried up c. 3500–2000 BCE due to climate change.
+**The Pishon Identification:** Geologist Farouk El-Baz of Boston University, using satellite photography, traced a dry channel from Kuwait up the Wadi al-Batin and Wadi al-Rummah system, originating near Medina—a distance of some 850 kilometers (*Discover* 1993; El-Baz and Al-Sarawi 1996). James A. Sauer, former curator of the Harvard Semitic Museum, connected this discovery to the biblical Pishon, noting that the river system dried up c. 3500–2000 BCE due to climate change.
 
 **Implication:** A text composed in the 6th century BCE would be unlikely to recall a river system that had been extinct for 1,500 years. The preservation of this geographic memory suggests a much earlier origin for the tradition.
 
@@ -336,7 +331,7 @@ The philological evidence assembled here independently validates this hypothesis
 
 2. **Taxonomic Structure:** Genesis 1 employs the *Listenwissenschaft* format of the Uruk period—a "sacred taxonomy" asserting divine sovereignty through archaic classification.
 
-3. **Administrative Markers:** The *toledot* formula, genealogical structures, and tablet-compatible sections suggest compilation from earlier cuneiform sources.
+3. **Administrative Markers:** The *toledot* headings, the written source named in Genesis 5:1, and the genealogical structures suggest compilation from earlier written sources.
 
 4. **Geographic Memory:** References to extinct rivers, vanished cities, and Early Bronze Age trade routes preserve knowledge that would have been lost by the 1st millennium.
 
@@ -365,38 +360,42 @@ The evidence speaks to age; it does not speak to intention.
 
 2. Dahood, Mitchell. "Ebla, Ugarit, and the Bible." Afterword in Giovanni Pettinato, *The Archives of Ebla: An Empire Inscribed in Clay*, 271–321. Garden City, NY: Doubleday, 1981.
 
-3. El-Baz, Farouk. "A River in the Desert." *Discover*, July 1993.
+3. "A River in the Desert." *Discover* 14, no. 7 (July 1993): 10. On Farouk El-Baz's discovery of the Kuwait River. https://web.archive.org/web/20050328021358/http://findarticles.com/p/articles/mi_m1511/is_n7_v14/ai_13921228.
 
-4. Futato, Mark D. "Because It Had Rained: A Study of Gen 2:5-7 with Implications for Gen 2:4-25 and Gen 1:1-2:3." *Westminster Theological Journal* 60 (1998): 1-21.
+4. El-Baz, Farouk, and Mohammad Al-Sarawi. "Kuwait as an Alluvial Fan of a Paleo-River." *Zeitschrift für Geomorphologie* N.F., Supplementband 103 (1996): 49–59. https://pure.ku.edu.kw/en/publications/kuwait-as-an-alluvial-fan-of-a-paleo-river/.
 
-5. Häner, Tobias. "Job's Dark View of Creation: On the Ironic Allusions to Genesis 1:1-2:4a in Job 3 and their Echo in Job 38-39." *Old Testament Essays* 33, no. 2 (2020): 232-255.
+5. Futato, Mark D. "Because It Had Rained: A Study of Gen 2:5-7 with Implications for Gen 2:4-25 and Gen 1:1-2:3." *Westminster Theological Journal* 60 (1998): 1-21.
 
-6. Heidel, Alexander. *The Babylonian Genesis: The Story of Creation*. Chicago: University of Chicago Press, 1951.
+6. Häner, Tobias. "Job's Dark View of Creation: On the Ironic Allusions to Genesis 1:1-2:4a in Job 3 and their Echo in Job 38-39." *Old Testament Essays* 33, no. 2 (2020): 232-255.
 
-7. Institute for the Study of Ancient Cultures. *The Origins of Writing*. Oriental Institute Museum Publications 32. Chicago: University of Chicago, 2010.
+7. Heidel, Alexander. *The Babylonian Genesis: The Story of Creation*. Chicago: University of Chicago Press, 1951.
 
-8. Ouro, Roberto. "The Earth of Genesis 1:2: Abiotic or Chaotic? Part II." *Andrews University Seminary Studies* 38, no. 1 (2000): 59-67.
+8. Institute for the Study of Ancient Cultures. *The Origins of Writing*. Oriental Institute Museum Publications 32. Chicago: University of Chicago, 2010.
 
-9. Penley, Paul T. "A Historical Reading of Genesis 11:1–9: The Sumerian Demise and Dispersion under the Ur III Dynasty." *Journal of the Evangelical Theological Society* 50, no. 4 (2007): 693-714.
+9. Kitchen, Kenneth A. *On the Reliability of the Old Testament*. Grand Rapids: Eerdmans, 2003.
 
-10. Pettinato, Giovanni. *The Archives of Ebla: An Empire Inscribed in Clay*. Garden City: Doubleday, 1981.
+10. Ouro, Roberto. "The Earth of Genesis 1:2: Abiotic or Chaotic? Part II." *Andrews University Seminary Studies* 38, no. 1 (2000): 59-67.
 
-11. Rendsburg, Gary A. "Ancient Hebrew Morphology." In *Morphologies of Asia and Africa*, edited by Alan S. Kaye, 85-105. Winona Lake: Eisenbrauns, 2007.
+11. Penley, Paul T. "A Historical Reading of Genesis 11:1–9: The Sumerian Demise and Dispersion under the Ur III Dynasty." *Journal of the Evangelical Theological Society* 50, no. 4 (2007): 693-714.
 
-12. Rendsburg, Gary A. "Eblaite and Some Northwest Semitic Lexical Links." In *Eblaitica: Essays on the Ebla Archives and Eblaite Language*, vol. 4, edited by Cyrus H. Gordon and Gary A. Rendsburg. Winona Lake, IN: Eisenbrauns, 2002.
+12. Pettinato, Giovanni. *The Archives of Ebla: An Empire Inscribed in Clay*. Garden City: Doubleday, 1981.
 
-13. Sauer, James A. "The River Runs Dry: Creation Story Preserves Historical Memory." *Biblical Archaeology Review* 22, no. 4 (July/August 1996): 52-54, 57, 64.
+13. Rendsburg, Gary A. "Ancient Hebrew Morphology." In *Morphologies of Asia and Africa*, edited by Alan S. Kaye, 85-105. Winona Lake: Eisenbrauns, 2007.
 
-14. Stol, Marten. "The Hebrew Term *'ed* in Gen 2,6 and Its Connection in Ancient Near Eastern Literature." *Vetus Testamentum* 32 (1982): 471-478.
+14. Rendsburg, Gary A. "Eblaite and Some Northwest Semitic Lexical Links." In *Eblaitica: Essays on the Ebla Archives and Eblaite Language*, vol. 4, edited by Cyrus H. Gordon and Gary A. Rendsburg. Winona Lake, IN: Eisenbrauns, 2002.
 
-15. Tsumura, David T. *Creation and Destruction: A Reappraisal of the Chaoskampf Theory in the Old Testament*. Winona Lake: Eisenbrauns, 2005.
+15. Sauer, James A. "The River Runs Dry: Creation Story Preserves Historical Memory." *Biblical Archaeology Review* 22, no. 4 (July/August 1996): 52-54, 57, 64.
 
-16. Tsumura, David T. "Gen 1:1-31 Interpreted as an Ancient Near Eastern Lexical List: A New Hypothesis." Paper presented at the 17th World Congress of Jewish Studies, Jerusalem, August 2017.
+16. Stol, Marten. "The Hebrew Term *'ed* in Gen 2,6 and Its Connection in Ancient Near Eastern Literature." *Vetus Testamentum* 32 (1982): 471-478.
 
-17. Veldhuis, Niek. "Cuneiform: Changes and Developments." In *The Cambridge World History of Lexicography*, edited by John Considine, 25-47. Cambridge: Cambridge University Press, 2019.
+17. Tsumura, David T. *Creation and Destruction: A Reappraisal of the Chaoskampf Theory in the Old Testament*. Winona Lake: Eisenbrauns, 2005.
 
-18. Walton, John H. *Creation: Biblical Theologies in the Context of the Ancient Near East*. Winona Lake: Eisenbrauns, 2018.
+18. Tsumura, David T. "Gen 1:1-31 Interpreted as an Ancient Near Eastern Lexical List: A New Hypothesis." Paper presented at the 17th World Congress of Jewish Studies, Jerusalem, August 2017.
 
-19. Wiseman, P.J. *Ancient Records and the Structure of Genesis: A Case for Literary Unity*. Nashville: Thomas Nelson, 1985.
+19. Veldhuis, Niek. "Cuneiform: Changes and Developments." In *The Cambridge World History of Lexicography*, edited by John Considine, 25-47. Cambridge: Cambridge University Press, 2019.
 
-20. CDLI Wiki. "Archaic Lexical Texts." Cuneiform Digital Library Initiative, Oxford.
+20. Walton, John H. *Creation: Biblical Theologies in the Context of the Ancient Near East*. Winona Lake: Eisenbrauns, 2018.
+
+21. Wiseman, P.J. *Ancient Records and the Structure of Genesis: A Case for Literary Unity*. Nashville: Thomas Nelson, 1985.
+
+22. CDLI Wiki. "Archaic Lexical Texts." Cuneiform Digital Library Initiative, Oxford.

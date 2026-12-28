@@ -416,7 +416,7 @@ The pattern across all these sources:
 - Systematic organization that preserves what direct perception had grasped intuitively
 - Transmission pathways that carry the classifications forward into later traditions
 
-The Hebrew categories (Levitical clean/unclean), the Persian classifications (beneficent/noxious), the Greek differentiations—all draw from this Uruk/Ebla codification moment. The Ancient Word was not a single text but a tradition of systematic codification that occurred when humanity was positioned precisely at the point where writing was possible and direct perception was still available.
+The Hebrew categories (Levitical clean/unclean) stand close to this Uruk/Ebla codification moment. The Persian classifications (beneficent/noxious) follow the same method and reach judgments of their own; no record joins them to it. The Ancient Word was not a single text but a tradition of systematic codification that occurred when humanity was positioned precisely at the point where writing was possible and direct perception was still available.
 
 ## VI. The Modern City as Correspondential Text
 
@@ -545,7 +545,7 @@ Modern English speakers have no knowledge of Domuztepe, no training in correspon
 - The "bacon culture" of recent decades celebrates excess as identity
 - Nobody hides that pork is about self-indulgence—that IS the appeal
 
-The correspondence Swedenborg articulated—pig = self-love, bodily indulgence, wallowing in natural pleasure—is precisely what modern culture celebrates about pork. The ancient intuition that excluded pigs from sacred space and the modern celebration that makes bacon the icon of indulgence express the same recognition from opposite orientations.
+Swedenborg found that "the life of swine corresponds to avarice", the greed that finds its delight in filth (*AC* §1742). Appetite that delights in itself is precisely what modern culture celebrates about pork. The ancient intuition that excluded pigs from sacred space and the modern celebration that makes bacon the icon of indulgence express the same recognition from opposite orientations.
 
 The Domuztepe person felt: "not this animal, not in sacred space."
 The modern person feels: "THIS animal, for my most indulgent moments."

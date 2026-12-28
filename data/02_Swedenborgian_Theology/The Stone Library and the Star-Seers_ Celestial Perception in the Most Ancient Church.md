@@ -26,7 +26,7 @@ How did non-literate peoples maintain symbolic consistency across 30,000 years a
 
 This question haunts modern archaeology. The 32 geometric signs documented by Genevieve von Petzinger appear in cave sites from Spain to Indonesia, from 40,000 BCE to 10,000 BCE, with remarkable stability. The same spirals, dots, zigzags, and tectiform shapes repeat across ice ages, across cultures, across generations who could not possibly have been in direct contact with each other. Two-thirds of these signs were already in use when *Homo sapiens* first entered Europe, implying they were brought out of Africa—a symbolic inheritance older than any individual culture.
 
-Modern scholarship frames this as "proto-writing" or "emerging symbolic thought." But the framing obscures what it attempts to explain. How does a system emerge and remain stable for 30,000 years without writing, without schools, without institutions? The modern mind, which cannot maintain cultural consensus for a generation without elaborate external apparatus, confronts evidence of consistency it cannot account for within its own cognitive framework.
+Modern scholarship frames this as "proto-writing" or "emerging symbolic thought." But the framing obscures what it attempts to explain. How does a system emerge and remain stable for 30,000 years without writing, without schools, without institutions? A scholarship that expects consensus to need an elaborate external apparatus confronts evidence of consistency that its own framework cannot account for.
 
 The answer proposed here is simple but paradigm-shifting: these people were not encoding information for transmission. They were depicting what they SAW. The consistency was not achieved through cultural mechanisms; it was inherent in the reality being perceived. The 32 signs remained stable because the spiritual realities they correspond to remained stable. The cave painters were not inventing symbols; they were mapping structure.
 
@@ -124,7 +124,7 @@ The standard answer—"cultural transmission through oral tradition"—merely re
 
 ### IV.3 The Resolution: They Were Depicting What They Saw
 
-The resolution emerges when we abandon the assumption that the signs were "transmitted" in the sense modern minds understand transmission.
+The resolution emerges when we abandon the assumption that the signs were "transmitted" in the usual sense of the word.
 
 The signs persisted because they depicted something REAL—spiritual realities corresponding to natural forms. Different people in different places at different times, perceiving the same spiritual-natural correspondences, produced the same marks because they were depicting the same thing.
 
@@ -271,7 +271,7 @@ They were mapping STRUCTURE—depicting accurate positions within a system they 
 
 Consider how a person who perceives the system directly would relate to what we call "time."
 
-The modern mind experiences time as linear sequence: past events caused present conditions, which will cause future outcomes. History is the record of this sequence. Prophecy is the prediction of future points on the line.
+Ordinary waking consciousness experiences time as linear sequence: past events caused present conditions, which will cause future outcomes. History is the record of this sequence. Prophecy is the prediction of future points on the line.
 
 The celestial mind perceived time differently—or rather, perceived something of which time is one expression. The system includes past, present, and future as aspects of a single structure. To see the system is to see all its positions simultaneously, the way we see all positions on a map simultaneously. One does not need to "remember" the past or "predict" the future; one sees them as features of the whole.
 
@@ -295,7 +295,7 @@ The images are not about what HAPPENED. They are about what IS—the permanent s
 
 ### VII.4 The Prophetic Mode
 
-This explains what "prophecy" meant in the ancient world—and it is NOT what modern minds assume.
+This explains what "prophecy" meant in the ancient world—and it is NOT what the word usually suggests today.
 
 Prophecy is not seeing future events before they happen. Prophecy is seeing CORRESPONDENCE—understanding the spiritual dynamics that will express through natural events, without necessarily knowing which specific events will serve as the expression.
 
@@ -420,7 +420,7 @@ The texts Swedenborg identified as carrying the Ancient Word—Genesis 1-11, Job
 
 **Structural evidence**: Genesis 1 employs *Listenwissenschaft* ("list science")—the intellectual tradition originating in Uruk IV. Creation is organized as taxonomic classification: realms and inhabitants, categories and kinds. This is not Israelite genre; it is Mesopotamian.
 
-**Correspondential coherence**: The categories in these texts align with the animal taxonomies found in Uruk lists and later in Zoroastrian classification. Clean/unclean animals in Leviticus map to beneficent/noxious classifications in the Damdat Nask. The system is unified across traditions because it originated in the same codification moment.
+**Correspondential coherence**: The categories in these texts align with the animal taxonomies found in Uruk lists. Leviticus sorts the animals as clean and unclean, and the Iranian tradition as beneficent and noxious. The judgments differ in places, but both read an animal by what it does. The method is common because the things it reads are the same.
 
 ---
 
@@ -496,9 +496,9 @@ Their images were not symbols pointing to absent realities. They were presentati
 
 ### XI.3 The Loss and Its Trace
 
-What they saw, we have largely lost. The "Fall"—the gradual externalization of cognition—has progressed so far that modern minds can barely conceive of direct perception. We study correspondences from outside, analyzing what our ancestors lived.
+What they saw, we have largely lost. The "Fall"—the gradual externalization of cognition—has progressed so far that few people today can conceive of direct perception. We mostly study correspondences from outside, analyzing what our ancestors lived.
 
-But traces remain. The language preserves correspondences unconsciously (we "pig out" on indulgent food, feel "enlightened" when understanding dawns). The body responds to correspondential realities (entering a glass tower feels different from entering a wooden cabin, regardless of conscious belief). The capacity for perception has not vanished; it operates beneath consciousness, shaping preferences and reactions that modern psychology cannot explain.
+But traces remain. The language preserves correspondences unconsciously (we "pig out" on indulgent food, feel "enlightened" when understanding dawns). The body responds to correspondential realities (entering a glass tower feels different from entering a wooden cabin, regardless of conscious belief). The capacity for perception has not vanished; it operates beneath consciousness, shaping preferences and reactions that psychology does not explain.
 
 ### XI.4 What the Stones Express
 

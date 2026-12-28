@@ -117,22 +117,22 @@ This profile posits that the movement of James was effectively a public, urbaniz
 
 ## ---
 
-**5\. The Great Schism: The Incompatibility of the Pauline Innovation**
+**5\. The Great Schism: James, Paul, and the Churches That Followed**
 
-A purely scientific view of the early Christian movement requires the acknowledgment of a fundamental fracture. The research indicates that the "Christianity" that survived (Pauline) was distinct from and often hostile to the original "Jesus Movement" (Jacobean). The analysis of the "Foundational Divergence" confirms that the ethos and methodology of Paul were incompatible with the family of Jesus (*A Foundational Divergence*).
+A purely scientific view of the early Christian movement requires the acknowledgment of a fundamental fracture. The "Christianity" that survived in the churches of the empire was distinct from and often hostile to the original "Jesus Movement" led by James. Paul stands at the place where they parted. In what he teaches about how to live he agrees with the family of Jesus in the main. He parts from them over his own authority, and over what Gentiles must take on (*A Foundational Divergence*; *Whoever Speaks from Himself* §VIII).
 
 ### **5.1 The Divergence of Ethos and Authority**
 
-The ethical model of Jesus, maintained by James, was characterized by "Internal Purity," "Proactive Reconciliation," and a "Spirit of Gentleness"; in contrast, the Pauline model is defined by an "Aggressive Assertion of Independence" and the use of "Inflammatory Language" (*A Foundational Divergence*).
+Jesus could be sharp, and he was so for the sake of others: the sick, the children, the poor. When he was attacked himself he forgave it (Matt 12:32). Paul could be gentle, and he was sharpest where his own standing was in question (*A Foundational Divergence*).
 
 **Table 2: Comparative Analysis of Leadership Ethos**
 
-| Feature | The Jesus/James Model (Jerusalem) | The Pauline Model (Gentile Mission) |
+| Feature | The Jesus/James Model (Jerusalem) | Paul and the Gentile Mission |
 | :---- | :---- | :---- |
-| **Source of Authority** | Dynastic succession and direct instruction from the historical Jesus; physical proximity to the Messiah. | Private, subjective "revelation" of the cosmic Christ, independent of human instruction; rejection of the "flesh" (Gal 1:11–12, 16). |
-| **Conflict Resolution** | Private reconciliation (Matt 18); Gentle correction; emphasis on unity. | Public confrontation (Galatians 2:11); "I opposed him to his face"; willingness to split the community. |
-| **View of the Law** | The "Royal Law" of Liberty; intensified ethics; faith demonstrated through *Ma'asim* (Works/Loyalty) (Jas 1:25; 2:8, 14–26). | Justification by Faith alone; Law viewed as a "Curse" or "Slavery" (Gal 3:10–13; 4:24–25; 5:1). |
-| **Soteriology** | Preservation of the Covenant; restoration of the Twelve Tribes; inclusion of Gentiles as "God-fearers" without losing Jewish identity. | Universalist salvation; breaking of the partition wall; rejection of Covenantal distinctiveness; "New Creation." |
+| **Source of Authority** | Dynastic succession and direct instruction from the historical Jesus; physical proximity to the Messiah. | A revelation received within, which he claims is independent of human instruction (Gal 1:11–12, 16); elsewhere, what he "received" from others (1 Cor 15:3; Rom 15:27). |
+| **Conflict Resolution** | Private reconciliation (Matt 18); emphasis on unity. | Public confrontation when his standing is questioned (Gal 2:11–14); at other times blessing and forgiveness (1 Cor 4:12; 2 Cor 2:5–10). |
+| **View of the Law** | The "Royal Law" of Liberty; intensified ethics; faith demonstrated through works (*erga*) (Jas 1:25; 2:8, 14–26). | Holy, and fulfilled in love (Rom 7:12; 13:8–10); circumcision, food and calendar not required of Gentiles; the covenant of Sinai compared to slavery (Gal 4:24–25; 5:1–6). |
+| **Soteriology** | Preservation of the Covenant; restoration of the Twelve Tribes; inclusion of Gentiles as "God-fearers" without losing Jewish identity. | Gentiles grafted into the root of Israel, which carries them (Rom 11:16–18); neither circumcision nor uncircumcision, but "a new creation" (Gal 6:15). |
 
 ### **5.2 The "Enemy" in the Temple**
 
@@ -140,7 +140,7 @@ The *Pseudo-Clementine* writings, which utilize earlier Jewish-Christian sources
 
 This "Enemy," widely identified by scholars as Saul (Paul) prior to his conversion—or perhaps a polemical representation of his later theology—physically attacks James, throwing him "headlong from the top of the steps" and leaving him for dead; the same enemy then receives a commission from Caiaphas to arrest believers in Damascus (*Rec.* 1.70–71).
 
-This narrative suggests that the split between James and Paul was not merely a "gentleman’s disagreement" over circumcision, but a violent, schismatic rupture. Paul’s theology was viewed by the Jerusalem leadership not as a valid variation, but as an existential threat to the "True Israel." The "Incident at Antioch" (Gal 2:11–14), where Paul publicly rebuked Peter for siding with James's representatives, was, in this reconstruction, a definitive break. The envoys of James effectively excommunicated the Pauline faction, separating the Jerusalem church from the Gentile mission.
+The narrative does not judge Paul's later teaching. It ends with the enemy setting out for Damascus. It does show how he was remembered among those who stood close to James. The "Incident at Antioch" (Gal 2:11–14), where Paul publicly rebuked Peter for leaving the table when people came from James, shows that the wound was not healed. It was not the end of the relation on his side, for he went on collecting for the poor of Jerusalem and brought them the gift himself (Rom 15:25–31). The separation of the Gentile churches from Jerusalem came after both men were dead and the city had been destroyed.
 
 ## ---
 
@@ -152,13 +152,13 @@ This reconstruction rejects the "bodily assumption" in favor of historical proba
 
 In 2002, an ossuary (bone box) appeared on the antiquities market bearing the Aramaic inscription: *Ya'akov bar Yosef akhui di Yeshua* ("James, son of Joseph, brother of Jesus") (Lemaire 2003).
 
-* **Authenticity:** Despite a high-profile forgery trial, which ended in 2012 with Golan's acquittal of all forgery charges because the prosecution failed to prove the inscription was not authentic (Shanks 2012), the ossuary was returned to its owner, Oded Golan (Shimron et al. 2020). Scientific analysis by geologists (Rosenfeld, Ilani, Krumbein) confirmed the presence of ancient *bio-patina*—micro-organisms and fungi that grow over centuries—inside the grooves of the inscription, including the *shin* and *ayin* of "Yeshua," continuous with the patina of the rest of the box. Krumbein concluded that it required "a period of at least 50-100 years" to form and that there is "a high probability" that the inscription was produced "many hundred years ago" (Krumbein 2005, 6, 8–9).  
+* **Authenticity:** Despite a high-profile forgery trial, which ended in 2012 with Golan's acquittal of all forgery charges because the prosecution failed to prove the inscription was not authentic (Shanks 2012), the ossuary was returned to its owner, Oded Golan (Shimron et al. 2020). Scientific analysis by geologists (Rosenfeld, Ilani, Krumbein) confirmed the presence of ancient *bio-patina*—micro-organisms and fungi that grow over centuries—inside the grooves of the inscription, in its first and its last sections, continuous with the patina of the rest of the box. Krumbein concluded that it required "a period of at least 50-100 years" to form and that there is "a high probability" that the inscription was produced "many hundred years ago" (Krumbein 2005, 6, 8–9).  
 * **Statistical Probability:** While the names James, Joseph, and Jesus were common, the population of Jerusalem was small: 38,500 in 20 BCE and 82,500 by 70 CE, on Magen Broshi's estimates, which Fuchs adopted as the conservative choice (Fuchs 2004, 10–11). Camil Fuchs of Tel Aviv University calculated that among the Jewish males of affluent and literate families who could have been buried in an inscribed ossuary between 6 and 70 CE—some 7,530 (Fuchs 2004, 16)—the expected number named James, with a father Joseph and a brother Jesus, is 1.71, with an upper 95% confidence bound of 3.63 (Fuchs 2004, 3, 21, 23).
 * **The Mention of a Brother:** Naming a brother on an ossuary was exceptionally rare, attested only once before, on ossuary no. 570 of Rahmani's catalogue (Lemaire 2003, 306). This implies the brother was a figure of immense public renown, fitting the profile of Jesus of Nazareth perfectly; in Fuchs's words, "there is little doubt that this was done only when there was a very meaningful reason to refer to a family member of the deceased, usually due to his importance and fame" (Fuchs 2004, 8).
 
 ### **6.2 The Talpiot Tomb Connection: Geo-Chemical Fingerprinting**
 
-The "Talpiot Tomb," discovered in 1980 during construction work, contained ten ossuaries. Six were inscribed with names: "Jesus son of Joseph," "Maria," "Mariamene" (associated with Magdalene), "Yoseh" (a rare form of Joseph—Joses is the name Mark 6:3 gives a brother of Jesus—found on no other of the 46 ossuaries bearing a form of the name), "Matthew," and "Judah son of Jesus" (Kloner 1996; Feuerverger 2008, 21).
+The "Talpiot Tomb," discovered in 1980 during construction work, contained ten ossuaries. Six were inscribed with names: "Jesus son of Joseph," "Maria," in Greek a "Mariam" with the name Mara (associated with Magdalene), "Yoseh" (a rare form of Joseph—Joses is the name Mark 6:3 gives a brother of Jesus—found on no other of the 46 ossuaries bearing a form of the name), "Matthew," and "Judah son of Jesus" (Kloner 1996; Feuerverger 2008, 21).
 
 The "Lost Tomb" hypothesis posits that this is the family crypt of the *Desposyni*. The primary scientific link between the "homeless" James Ossuary and the Talpiot Tomb is soil chemistry.
 
@@ -261,10 +261,11 @@ The "Church of James" was the original trunk of the tree—Torah-observant, dual
 
 **Internal Library Documents:**
 
-21. [A Foundational Divergence: An Argument for the Incompatibility of the Ethos of Jesus and Paul](A%20Foundational%20Divergence_%20An%20Argument%20for%20the%20Incompatibility%20of%20the%20Ethos%20of%20Jesus%20and%20Paul.md). The contrast of ethos—internal purity, proactive reconciliation and gentleness against assertion of independence and inflammatory language—summarized in § 5 and Table 2.
-22. [The Bulwark of the People: An Exhaustive Historical and Theological Profile of James the Brother of Jesus](The%20Bulwark%20of%20the%20People_%20An%20Exhaustive%20Historical%20and%20Theological%20Profile%20of%20James%20the%20Brother%20of%20Jesus.md). The profile of James on which §§ 2–3 and 6–8 here build: kinship theories, the *Desposyni*, the Opposition High Priest and the martyrdom.
-23. [Forensic and Geochemical Investigation of the James Ossuary and the Talpiot Tomb: An Integrated Analysis of Provenance, Epigraphy, and Statistical Probability](Forensic%20and%20Geochemical%20Investigation%20of%20the%20James%20Ossuary%20and%20the%20Talpiot%20Tomb_%20An%20Integrated%20Analysis%20of%20Provenance%2C%20Epigraphy%2C%20and%20Statistical.md). The full evidence for the James Ossuary's authenticity and its Talpiot provenance, summarized in § 6 here.
+21. [A Foundational Divergence: Jesus and Paul When They Are Contradicted](A%20Foundational%20Divergence_%20Jesus%20and%20Paul%20When%20They%20Are%20Contradicted.md). How each of them behaves when he is contradicted.
+22. [Whoever Speaks from Himself: Paul Between Receiving and Claiming](../05_The_Self/Whoever%20Speaks%20from%20Himself_%20Paul%20Between%20Receiving%20and%20Claiming.md). Paul between receiving and claiming, and his agreement with James (§VIII).
+23. [The Bulwark of the People: An Exhaustive Historical and Theological Profile of James the Brother of Jesus](The%20Bulwark%20of%20the%20People_%20An%20Exhaustive%20Historical%20and%20Theological%20Profile%20of%20James%20the%20Brother%20of%20Jesus.md). The profile of James on which §§ 2–3 and 6–8 here build: kinship theories, the *Desposyni*, the Opposition High Priest and the martyrdom.
+24. [Forensic and Geochemical Investigation of the James Ossuary and the Talpiot Tomb: An Integrated Analysis of Provenance, Epigraphy, and Statistical Probability](Forensic%20and%20Geochemical%20Investigation%20of%20the%20James%20Ossuary%20and%20the%20Talpiot%20Tomb_%20An%20Integrated%20Analysis%20of%20Provenance%2C%20Epigraphy%2C%20and%20Statistical.md). The full evidence for the James Ossuary's authenticity and its Talpiot provenance, summarized in § 6 here.
 
 **Web Sources:**
 
-24. Shanks, Hershel. "Verdict: Not Guilty." *Bible History Daily*, Biblical Archaeology Society, 14 March 2012. https://www.biblicalarchaeology.org/daily/news/verdict-not-guilty/.
+25. Shanks, Hershel. "Verdict: Not Guilty." *Bible History Daily*, Biblical Archaeology Society, 14 March 2012. https://www.biblicalarchaeology.org/daily/news/verdict-not-guilty/.

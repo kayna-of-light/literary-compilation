@@ -220,8 +220,9 @@ Archaeology cannot prove the theological claims of the Gospels, but it can test 
 * **The Pool of Siloam:** A monumental stepped pool from the Second Temple period was discovered in Jerusalem in 2004, matching the location of the Pool of Siloam from John's Gospel, where Jesus is said to have healed a blind man (John 9:7; Biblical Archaeology Society 2011).  
 * **The Pilate Stone:** This limestone block, discovered in Caesarea Maritima in 1961, contains a Latin inscription dedicating a building by "\[Pon\]tius Pilatus, \[Pref\]ect of Judea." It is the only contemporary inscription that names Pilate with his title, confirming his name and his office as governor of Judea, as described in the Gospels (Frova 1961).  
 * **The Caiaphas Ossuary:** An ornate first-century ossuary (bone box) discovered in a Jerusalem tomb in 1990 is inscribed with the name "Yehosef bar Qayafa" (Joseph, son of Caiaphas). Its excavator, Zvi Greenhut, identified the cave as the burial place of the family of Caiaphas, one of whose members presided at the trial of Jesus, and asked whether this ossuary, which held the bones of a man of about sixty, was the high priest's own; if so, it is direct evidence for his historicity (Greenhut 1992).
+* **The Talpiot Tomb and the James Ossuary:** A family tomb opened at East Talpiot, Jerusalem, in 1980 held ossuaries inscribed "Jesus, son of Joseph," *Marya*, *Yoseh* and "Judah, son of Jesus," with others. The sediment inside the ossuary of "James, son of Joseph, brother of Jesus" matches theirs: "the James ossuary is likely a member of the Talpiot group" (Shimron et al. 2020, 113). With these names in one tomb, the probability that it belonged to the family of Jesus has been calculated at 92% (Kilty and Elliott 2011). The evidence is set out in *The Evidence They Will Not Touch*, §5.
 
-This external evidence, both textual and archaeological, provides powerful corroboration for the historical *context* of the Gospels. It confirms the existence of key figures like Pilate and Caiaphas, the reality of locations like Nazareth and the Pool of Siloam, and the social dynamics of the early Christian movement. However, this evidence offers almost no independent confirmation of the specific narrative *content* of the Gospels—the miracles, dialogues, or detailed events of Jesus's ministry. The "stage" on which the Gospel drama is set is demonstrably historical, but the "script" of that drama is attested almost exclusively by the Gospels themselves.
+This external evidence, both textual and archaeological, provides powerful corroboration for the historical *context* of the Gospels. It confirms the existence of key figures like Pilate and Caiaphas, very probably identifies the family of Jesus by name, and confirms the reality of locations like Nazareth and the Pool of Siloam, and the social dynamics of the early Christian movement. However, this evidence offers almost no independent confirmation of the specific narrative *content* of the Gospels—the miracles, dialogues, or detailed events of Jesus's ministry. The "stage" on which the Gospel drama is set is demonstrably historical, but the "script" of that drama is attested almost exclusively by the Gospels themselves.
 
 ### **5.3 The Wider Literary World: Non-Canonical Gospels**
 
@@ -265,40 +266,46 @@ Ultimately, the scientific study of the Gospels reveals them to be sophisticated
 17. Goodacre, Mark. *The Case Against Q: Studies in Markan Priority and the Synoptic Problem*. Harrisburg, PA: Trinity Press International, 2002.
 18. Greenhut, Zvi. "Burial Cave of the Caiaphas Family." *Biblical Archaeology Review* 18, no. 5 (1992).
 19. Jeremias, Joachim. *New Testament Theology: The Proclamation of Jesus*. Translated by John Bowden. New York: Scribner's, 1971.
-20. Kloppenborg, John S. *The Formation of Q: Trajectories in Ancient Wisdom Collections*. Philadelphia: Fortress Press, 1987.
-21. Krentz, Edgar. *The Historical-Critical Method*. Philadelphia: Fortress Press, 1975.
-22. Mason, Steve. *Josephus and the New Testament*. 2nd ed. Peabody, MA: Hendrickson, 2003.
-23. Meier, John P. *A Marginal Jew: Rethinking the Historical Jesus*. Vol. 1, *The Roots of the Problem and the Person*. Anchor Bible Reference Library. New York: Doubleday, 1991.
-24. Metzger, Bruce M., and Bart D. Ehrman. *The Text of the New Testament: Its Transmission, Corruption, and Restoration*. 4th ed. New York: Oxford University Press, 2005.
-25. Pervo, Richard I. *Dating Acts: Between the Evangelists and the Apologists*. Santa Rosa, CA: Polebridge Press, 2006.
-26. Rollens, Sarah E., and Anthony Le Donne. "The Historical Jesus." In *The Cambridge Companion to the New Testament*, edited by Patrick Gray, 50–72. Cambridge: Cambridge University Press, 2021.
-27. Rothschild, Clare K. "Historical Criticism." In *Methods for Luke*, edited by Joel B. Green, 9–41. Cambridge: Cambridge University Press, 2010.
-28. Sanders, E. P. *Jesus and Judaism*. Philadelphia: Fortress Press, 1985.
-29. Smith, Shively T. J. "Historical Criticism." In *The New Cambridge Companion to Biblical Interpretation*, edited by Ian Boxall and Bradley C. Gregory, 37–54. Cambridge: Cambridge University Press, 2022.
-30. Streeter, B. H. *The Four Gospels: A Study of Origins*. London: Macmillan, 1924.
-31. Toews, John E. "The Synoptic Problem and the Genre Question." *Direction* 10, no. 2 (1981): 11–18.
-32. Troeltsch, Ernst. "Über historische und dogmatische Methode in der Theologie." In *Gesammelte Schriften*, vol. 2, 729–753. Tübingen: J. C. B. Mohr, 1913.
+20. Kilty, Kevin, and Mark Elliott. "The James Ossuary in Talpiot." *Bible and Interpretation*, May 2011. https://bibleinterp.arizona.edu/articles/kilell358029.
+21. Kloppenborg, John S. *The Formation of Q: Trajectories in Ancient Wisdom Collections*. Philadelphia: Fortress Press, 1987.
+22. Krentz, Edgar. *The Historical-Critical Method*. Philadelphia: Fortress Press, 1975.
+23. Mason, Steve. *Josephus and the New Testament*. 2nd ed. Peabody, MA: Hendrickson, 2003.
+24. Meier, John P. *A Marginal Jew: Rethinking the Historical Jesus*. Vol. 1, *The Roots of the Problem and the Person*. Anchor Bible Reference Library. New York: Doubleday, 1991.
+25. Metzger, Bruce M., and Bart D. Ehrman. *The Text of the New Testament: Its Transmission, Corruption, and Restoration*. 4th ed. New York: Oxford University Press, 2005.
+26. Pervo, Richard I. *Dating Acts: Between the Evangelists and the Apologists*. Santa Rosa, CA: Polebridge Press, 2006.
+27. Rollens, Sarah E., and Anthony Le Donne. "The Historical Jesus." In *The Cambridge Companion to the New Testament*, edited by Patrick Gray, 50–72. Cambridge: Cambridge University Press, 2021.
+28. Rothschild, Clare K. "Historical Criticism." In *Methods for Luke*, edited by Joel B. Green, 9–41. Cambridge: Cambridge University Press, 2010.
+29. Sanders, E. P. *Jesus and Judaism*. Philadelphia: Fortress Press, 1985.
+30. Shimron, Aryeh E., Moshe Shirav, Kevin T. Kilty, Ludwik Halicz, Rolf B. Pedersen, and Harald Furnes. "The Geochemistry of Intrusive Sediment Sampled from the 1st Century CE Inscribed Ossuaries of James and the Talpiot Tomb, Jerusalem." *Archaeological Discovery* 8, no. 1 (2020): 92–115. https://doi.org/10.4236/ad.2020.81006.
+31. Smith, Shively T. J. "Historical Criticism." In *The New Cambridge Companion to Biblical Interpretation*, edited by Ian Boxall and Bradley C. Gregory, 37–54. Cambridge: Cambridge University Press, 2022.
+32. Streeter, B. H. *The Four Gospels: A Study of Origins*. London: Macmillan, 1924.
+33. Toews, John E. "The Synoptic Problem and the Genre Question." *Direction* 10, no. 2 (1981): 11–18.
+34. Troeltsch, Ernst. "Über historische und dogmatische Methode in der Theologie." In *Gesammelte Schriften*, vol. 2, 729–753. Tübingen: J. C. B. Mohr, 1913.
+
+**Internal Library Documents:**
+
+35. [The Evidence They Will Not Touch: Twenty-Six Datapoints, Six Evidence Types, and the Methodological Disgrace of Historical Jesus Scholarship](../04_Early_Christian_History/The%20Evidence%20They%20Will%20Not%20Touch_%20Twenty-Six%20Datapoints%2C%20Six%20Evidence%20Types%2C%20and%20the%20Methodological%20Disgrace%20of%20Historical%20Jesus%20Scholarship.md). The Talpiot tomb and the James Ossuary (§5.2).
 
 **Web Sources:**
 
-33. Atkinson, Kenneth. "The Historical-Critical Historical/Theological Enterprise: Why Are We Asking These Questions?" *The Bible and Interpretation*, January 2012. https://bibleinterp.arizona.edu/articles/atk368016.
-34. Biblical Archaeology Society. "The Siloam Pool: Where Jesus Healed the Blind Man." *Bible History Daily*, May 2011; based on "Ten Top Discoveries," *Biblical Archaeology Review*, July/August and September/October 2009. https://www.biblicalarchaeology.org/daily/biblical-sites-places/biblical-archaeology-sites/the-siloam-pool-where-jesus-healed-the-blind-man/.
-35. Bond, Helen. "E. P. Sanders and the Historical Jesus." *Ancient Jew Review*, March 13, 2024. https://www.ancientjewreview.com/read/2024/3/13/e-p-sanders-and-the-historical-jesus.
-36. Dark, Ken. "The Archaeology of Nazareth in the Early First Century." *The Bible and Interpretation*, July 2020. https://bibleinterp.arizona.edu/articles/archaeology-nazareth-early-first-century.
-37. Ehrman, Bart D. "Jesus and the Historical Criteria." *The Bart Ehrman Blog*, September 29, 2012a. https://ehrmanblog.org/jesus-and-the-historical-criteria/.
-38. Ehrman, Bart D. "The Gospels as Biographies." *The Bart Ehrman Blog*, February 17, 2014. https://ehrmanblog.org/the-gospels-as-biographies/.
-39. Ehrman, Bart D. "The Gospel of Thomas: An Overview." *The Bart Ehrman Blog*, August 28, 2018. https://ehrmanblog.org/the-gospel-of-thomas-an-overview/.
-40. Ehrman, Bart D. "The Gospel Writers as Editors Rather than Authors." *The Bart Ehrman Blog*, February 26, 2019. https://ehrmanblog.org/the-gospel-writers-as-editors-rather-than-authors/.
-41. Ehrman, Bart D. "Problems with Thinking That Luke Wrote Luke (and Acts)." *The Bart Ehrman Blog*, January 8, 2020. https://ehrmanblog.org/problems-with-thinking-that-luke-wrote-luke-and-acts/.
-42. Ehrman, Bart D. "Why Date the Gospels after 70 CE?" *The Bart Ehrman Blog*, March 9, 2022. https://ehrmanblog.org/why-date-the-gospels-after-70-ce/.
-43. Ehrman, Bart D. "Was Mark Really Written First? The Arguments for 'Markan Priority.'" *The Bart Ehrman Blog*, February 9, 2025a. https://ehrmanblog.org/was-mark-really-written-first-the-arguments-for-markan-priority/.
-44. Ehrman, Bart D. "The Q Source Used by Matthew and Luke." *The Bart Ehrman Blog*, February 11, 2025b. https://ehrmanblog.org/the-q-source-used-by-matthew-and-luke/.
-45. Ehrman, Bart D. "The Gospel of John: Who Wrote It, When, and Why?" *The Bart Ehrman Blog*, February 20, 2025c. https://ehrmanblog.org/the-gospel-of-john-who-wrote-it-when-and-why/.
-46. Farnell, F. David. "Are the Canonical Gospels to Be Identified as a Genre of Greco-Roman Biography? The Early Church Fathers Say 'No.'" *Defending Inerrancy*, November 25, 2019b. https://defendinginerrancy.com/gospels-not-greco-roman-biography-genre/.
-47. Garrow, Alan. "The No. 1 Reason for Rejecting Farrer." *Alan Garrow* (blog), September 17, 2024. https://www.alangarrow.com/blog/the-no1-reason-for-rejecting-farrer.
-48. Legaspi, Michael C. "The End(s) of Historical Criticism." *The Bible and Interpretation*, September 2010. https://bibleinterp.arizona.edu/articles/legaspi357930.
-49. Ritmeyer, Leen. "The Synagogue of Capernaum in Which Jesus Taught." *Ritmeyer Archaeological Design*, March 15, 2018. https://www.ritmeyer.com/2018/03/15/the-synagogue-of-capernaum-in-which-jesus-taught/.
-50. Skinner, Christopher W. "Gospel of Thomas." *e-Clavis: Christian Apocrypha*, North American Society for the Study of Christian Apocryphal Literature, 2019. https://www.nasscal.com/e-clavis-christian-apocrypha/gospel-of-thomas/.
-51. Smith, Daniel A. "The Trouble With Q." *The Bible and Interpretation*, January 2012. https://bibleinterp.arizona.edu/opeds/smi368026.
-52. Smith, Justin Marc. "Genre Matters: What Kind of Bioi Are the Canonical Gospels?" *The Bible and Interpretation*, April 2015. https://bibleinterp.arizona.edu/articles/2015/04/smi398016.
-53. Yarbro Collins, Adela. "The Historical Jesus: Then and Now." *Reflections*, Yale Divinity School. https://reflections.yale.edu/article/between-babel-and-beatitude/historical-jesus-then-and-now.
+36. Atkinson, Kenneth. "The Historical-Critical Historical/Theological Enterprise: Why Are We Asking These Questions?" *The Bible and Interpretation*, January 2012. https://bibleinterp.arizona.edu/articles/atk368016.
+37. Biblical Archaeology Society. "The Siloam Pool: Where Jesus Healed the Blind Man." *Bible History Daily*, May 2011; based on "Ten Top Discoveries," *Biblical Archaeology Review*, July/August and September/October 2009. https://www.biblicalarchaeology.org/daily/biblical-sites-places/biblical-archaeology-sites/the-siloam-pool-where-jesus-healed-the-blind-man/.
+38. Bond, Helen. "E. P. Sanders and the Historical Jesus." *Ancient Jew Review*, March 13, 2024. https://www.ancientjewreview.com/read/2024/3/13/e-p-sanders-and-the-historical-jesus.
+39. Dark, Ken. "The Archaeology of Nazareth in the Early First Century." *The Bible and Interpretation*, July 2020. https://bibleinterp.arizona.edu/articles/archaeology-nazareth-early-first-century.
+40. Ehrman, Bart D. "Jesus and the Historical Criteria." *The Bart Ehrman Blog*, September 29, 2012a. https://ehrmanblog.org/jesus-and-the-historical-criteria/.
+41. Ehrman, Bart D. "The Gospels as Biographies." *The Bart Ehrman Blog*, February 17, 2014. https://ehrmanblog.org/the-gospels-as-biographies/.
+42. Ehrman, Bart D. "The Gospel of Thomas: An Overview." *The Bart Ehrman Blog*, August 28, 2018. https://ehrmanblog.org/the-gospel-of-thomas-an-overview/.
+43. Ehrman, Bart D. "The Gospel Writers as Editors Rather than Authors." *The Bart Ehrman Blog*, February 26, 2019. https://ehrmanblog.org/the-gospel-writers-as-editors-rather-than-authors/.
+44. Ehrman, Bart D. "Problems with Thinking That Luke Wrote Luke (and Acts)." *The Bart Ehrman Blog*, January 8, 2020. https://ehrmanblog.org/problems-with-thinking-that-luke-wrote-luke-and-acts/.
+45. Ehrman, Bart D. "Why Date the Gospels after 70 CE?" *The Bart Ehrman Blog*, March 9, 2022. https://ehrmanblog.org/why-date-the-gospels-after-70-ce/.
+46. Ehrman, Bart D. "Was Mark Really Written First? The Arguments for 'Markan Priority.'" *The Bart Ehrman Blog*, February 9, 2025a. https://ehrmanblog.org/was-mark-really-written-first-the-arguments-for-markan-priority/.
+47. Ehrman, Bart D. "The Q Source Used by Matthew and Luke." *The Bart Ehrman Blog*, February 11, 2025b. https://ehrmanblog.org/the-q-source-used-by-matthew-and-luke/.
+48. Ehrman, Bart D. "The Gospel of John: Who Wrote It, When, and Why?" *The Bart Ehrman Blog*, February 20, 2025c. https://ehrmanblog.org/the-gospel-of-john-who-wrote-it-when-and-why/.
+49. Farnell, F. David. "Are the Canonical Gospels to Be Identified as a Genre of Greco-Roman Biography? The Early Church Fathers Say 'No.'" *Defending Inerrancy*, November 25, 2019b. https://defendinginerrancy.com/gospels-not-greco-roman-biography-genre/.
+50. Garrow, Alan. "The No. 1 Reason for Rejecting Farrer." *Alan Garrow* (blog), September 17, 2024. https://www.alangarrow.com/blog/the-no1-reason-for-rejecting-farrer.
+51. Legaspi, Michael C. "The End(s) of Historical Criticism." *The Bible and Interpretation*, September 2010. https://bibleinterp.arizona.edu/articles/legaspi357930.
+52. Ritmeyer, Leen. "The Synagogue of Capernaum in Which Jesus Taught." *Ritmeyer Archaeological Design*, March 15, 2018. https://www.ritmeyer.com/2018/03/15/the-synagogue-of-capernaum-in-which-jesus-taught/.
+53. Skinner, Christopher W. "Gospel of Thomas." *e-Clavis: Christian Apocrypha*, North American Society for the Study of Christian Apocryphal Literature, 2019. https://www.nasscal.com/e-clavis-christian-apocrypha/gospel-of-thomas/.
+54. Smith, Daniel A. "The Trouble With Q." *The Bible and Interpretation*, January 2012. https://bibleinterp.arizona.edu/opeds/smi368026.
+55. Smith, Justin Marc. "Genre Matters: What Kind of Bioi Are the Canonical Gospels?" *The Bible and Interpretation*, April 2015. https://bibleinterp.arizona.edu/articles/2015/04/smi398016.
+56. Yarbro Collins, Adela. "The Historical Jesus: Then and Now." *Reflections*, Yale Divinity School. https://reflections.yale.edu/article/between-babel-and-beatitude/historical-jesus-then-and-now.

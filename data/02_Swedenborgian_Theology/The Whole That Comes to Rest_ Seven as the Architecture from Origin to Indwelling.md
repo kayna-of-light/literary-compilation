@@ -18,10 +18,10 @@
   - [2.3 Reading a Seven as a Whole](#23-reading-a-seven-as-a-whole)
   - [2.4 The Opposite-Sense Diagnostic](#24-the-opposite-sense-diagnostic)
 - [3. The Four Elements of a Whole](#3-the-four-elements-of-a-whole)
-  - [3.1 Source](#31-source)
-  - [3.2 Unfolding](#32-unfolding)
-  - [3.3 Ultimate](#33-ultimate)
-  - [3.4 Indwelling](#34-indwelling)
+  - [3.1 Source](#31-the-source)
+  - [3.2 Unfolding](#32-the-unfolding)
+  - [3.3 Ultimate](#33-the-ultimate)
+  - [3.4 Indwelling](#34-the-indwelling)
   - [3.5 Why Seven and Not Six or Eight](#35-why-seven-and-not-six-or-eight)
 - [4. The Spatial Witnesses: Seven as the Whole Displayed Simultaneously](#4-the-spatial-witnesses-seven-as-the-whole-displayed-simultaneously)
   - [4.1 The Seven-Branched Menorah](#41-the-seven-branched-menorah)
@@ -31,7 +31,7 @@
   - [4.5 The Seven Horns and Seven Eyes of the Lamb](#45-the-seven-horns-and-seven-eyes-of-the-lamb)
   - [4.6 The Seven-Sealed Scroll](#46-the-seven-sealed-scroll)
 - [5. The Temporal Witnesses: Seven as the Whole Unfolded Through Time](#5-the-temporal-witnesses-seven-as-the-whole-unfolded-through-time)
-  - [5.1 Genesis 1:1–2:3 as a Descent Crowned by Rest](#51-genesis-112-3-as-a-descent-crowned-by-rest)
+  - [5.1 Genesis 1:1–2:3 as a Descent Crowned by Rest](#51-genesis-1123-as-a-descent-crowned-by-rest)
   - [5.2 The Operative and Experiential Arcs of the Kephalaia](#52-the-operative-and-experiential-arcs-of-the-kephalaia)
   - [5.3 The Three Sevens of Revelation at Three Degrees](#53-the-three-sevens-of-revelation-at-three-degrees)
   - [5.4 Sevenfold Ritual Practice: Jericho and Naaman](#54-sevenfold-ritual-practice-jericho-and-naaman)
@@ -206,7 +206,7 @@ Revelation 4:5 names "seven lamps of fire burning before the throne, which are t
 
 The content of the seven Spirits is given in Isaiah 11:2, where the Spirit of YHWH is said to rest on the branch from the stump of Jesse, and is enumerated: "the Spirit of YHWH, the Spirit of wisdom and understanding, the Spirit of counsel and might, the Spirit of knowledge and the fear of YHWH." The Hebrew reading of the verse gives a sevenfold enumeration: (1) the Spirit of YHWH; (2) the Spirit of wisdom; (3) and of understanding; (4) the Spirit of counsel; (5) and of might; (6) the Spirit of knowledge; (7) and the fear of YHWH.
 
-Mapped to the four elements, "the Spirit of YHWH" is the source — the single spirit of the Lord himself, named first, from which the subsequent attributes proceed. Wisdom, understanding, counsel, might, and knowledge are the unfolding — the five articulated attributes of the Spirit as it extends from source into operative form. These are not arbitrary qualities; they are the canonical five faculties of the receiving mind in the correspondential tradition, developed at length in Kephalaia Ch 38 as mind, thought, insight, counsel, and consideration — the five degrees by which the soul takes up what is given. The sixth is implicit in the unfolding's arrival: knowledge is the terminal of the articulated attributes, the point at which wisdom has become knowing, the ultimate of the unfolding in its natural determinate form.
+Mapped to the four elements, "the Spirit of YHWH" is the source — the single spirit of the Lord himself, named first, from which the subsequent attributes proceed. Wisdom, understanding, counsel, might, and knowledge are the unfolding — the five articulated attributes of the Spirit as it extends from source into operative form. These are not arbitrary qualities; they are the canonical five faculties of the receiving mind in the correspondential tradition, developed at length in Kephalaia Ch 38 as mind, thought, teaching, counsel, and consideration — the five degrees by which the soul takes up what is given. The sixth is implicit in the unfolding's arrival: knowledge is the terminal of the articulated attributes, the point at which wisdom has become knowing, the ultimate of the unfolding in its natural determinate form.
 
 The fear of YHWH, seventh in the list, is the indwelling. Fear of YHWH is not terror; it is the reverent reception in the creature of the Lord resting in his own Spirit. It is the attitude of a being in whom the sevenfold Spirit has arrived, and it is the state by which the Spirit is known to be *dwelling* rather than merely operating. The seventh Spirit is the Spirit resting in the one who receives him, and this rest is named the fear of YHWH. The same architecture is therefore in play: source at position one, five-fold unfolding through wisdom to knowledge, and indwelling at position seven, perceived from the side of reception.
 
@@ -388,13 +388,13 @@ First, the thesis has operated within a specific interpretive tradition — the 
 
 Second, the treatment has been selective. The Scriptural corpus contains many sevens that this thesis has not examined in detail: the seven years of plenty and famine in Joseph's dreams, the seven years of Solomon's temple construction, the seven loaves feeding the four thousand, the seven baskets remaining, the seven parables of Matthew 13, the seven woes of Matthew 23, the seven "I am" sayings of John, the seven deacons of Acts 6, the seven gifts of the Spirit in 1 Corinthians 12, the seven beatitudes of the Sermon on the Mount (depending on how counted), and many more. The witnesses examined here have been chosen for their architectural clarity, not their completeness. A full treatment would require independent monographs for each of these further sevens, and it is likely that some of them would display the architecture with greater precision than the thesis has demonstrated and others with less.
 
-Third, the treatment of the *Kephalaia* has been limited. The *Kephalaia* contains many seven-fold and five-fold structures beyond the chapters cited, and its full architecture deserves its own monograph. The present thesis has used the *Kephalaia* as an independent witness to the architecture, but it has not attempted a systematic treatment of the *Kephalaia* as a whole.
+Third, the treatment of the *Kephalaia* has been limited. The *Kephalaia* contains many seven-fold and five-fold structures beyond the chapters cited, and its full architecture deserves its own monograph. The present thesis has used the *Kephalaia* as a witness to the architecture in its full didactic form, but it has not attempted a systematic treatment of the *Kephalaia* as a whole.
 
 Fourth, the relation between the four-element architecture and the broader numerical architecture of the correspondential corpus — particularly the architectures named by three, five, ten, twelve, and forty — has been touched upon only in passing. A full theory of the correspondential numbers would require relating the seven to these others in a unified account, and the present thesis has not attempted that larger task.
 
 Fifth, the treatment has focused on the *display* of the architecture in Scripture and the correspondential corpus, not on the *phenomenology* of the architecture in lived experience. Whether and how the four elements appear in spiritual experience — in prayer, in meditation, in near-death experience, in regeneration — is a question that bears on the adequacy of the architecture as a description of spiritual reality rather than of texts. This would require engagement with empirical and phenomenological literature that lies beyond the scope of the present work. The thesis offers the architecture as a reading key for the correspondential corpus; whether it is also the shape of spiritual experience more broadly is a question for further inquiry.
 
-These limitations notwithstanding, the consistency with which the four-element architecture appears across independent witnesses — canonical Scripture, the correspondential doctrinal tradition, the *Apocryphon of John*, the *Kephalaia*, and the narrative and ritual material of the historical books — supports the conclusion that seven is the correspondential number of a whole in the specific sense that this thesis has attempted to articulate.
+These limitations notwithstanding, the consistency with which the four-element architecture appears across witnesses of different kinds — canonical Scripture, the correspondential doctrinal tradition, the *Apocryphon of John*, the *Kephalaia*, and the narrative and ritual material of the historical books — supports the conclusion that seven is the correspondential number of a whole in the specific sense that this thesis has attempted to articulate.
 
 ---
 
@@ -408,7 +408,7 @@ The self's counterfeits — the seven archons of the *Apocryphon*, the seven wor
 
 The architecture thus gives unified account of phenomena that have previously required separate explanations: why seven appears in cosmic, ecclesial, ritual, and personal contexts alike; why the seventh is the locus of holiness; why the self's structures are also sevenfold; why the seven days of creation end not in a further day of making but in a day of rest; why the Menorah is hammered from a single piece with the seventh lamp on the central shaft; why Revelation contains three successive sevens each culminating in an indwelling state; why the sevenfold Spirit of Isaiah 11 is bounded by the Spirit of YHWH on one side and the fear of YHWH on the other. All of these are displays of the same architecture: a whole that comes to rest, because a source has unfolded into ultimates, and the Lord has entered the seventh position.
 
-The pastoral and practical weight of this architecture is that it is equally the shape of a human life. A life has a source (the love that is its origin); a life has an unfolding (the articulation of that love into thought, insight, counsel, knowledge, and consideration, the five faculties by which love becomes form); a life has an ultimate (the outermost reach of that unfolding into embodied action and encounter with the world); and a life has a seventh, which may be indwelt by the Lord as rest or claimed by the self as its own. This is what the seven letters to the seven churches in Revelation 2–3 are diagnosing, one after another: the state of each community's seventh. This is what the commandment to be holy is calling into: the state of a life whose seventh position is the Lord's rest. This is what it means, in the end, for the whole to come to rest — for the source to have given itself to the unfolding, for the unfolding to have arrived in ultimates, and for the Lord to rest in the whole that has been brought forth, making it holy.
+The pastoral and practical weight of this architecture is that it is equally the shape of a human life. A life has a source (the love that is its origin); a life has an unfolding (the articulation of that love into mind, thought, teaching, counsel, and consideration, the five faculties by which love becomes form); a life has an ultimate (the outermost reach of that unfolding into embodied action and encounter with the world); and a life has a seventh, which may be indwelt by the Lord as rest or claimed by the self as its own. This is what the seven letters to the seven churches in Revelation 2–3 are diagnosing, one after another: the state of each community's seventh. This is what the commandment to be holy is calling into: the state of a life whose seventh position is the Lord's rest. This is what it means, in the end, for the whole to come to rest — for the source to have given itself to the unfolding, for the unfolding to have arrived in ultimates, and for the Lord to rest in the whole that has been brought forth, making it holy.
 
 ---
 

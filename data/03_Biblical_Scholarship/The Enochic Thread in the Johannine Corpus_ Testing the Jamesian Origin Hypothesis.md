@@ -115,7 +115,7 @@ If the Gospel of John translates Enochic concepts into a Greek philosophical key
 
 John's vision of the heavenly throne room in Revelation 4 is a direct literary descendant of the first ascent vision in **1 Enoch 14**.
 
-- **The Crystal Structure:** Enoch sees a "lofty building" built of "hailstones and tongues of fire" with a floor of crystal (1 En 14:10). John sees a "sea of glass like crystal" before the throne (Rev 4:6).
+- **The Crystal Structure:** Enoch sees "a large house which was built of crystals", ringed by "tongues of fire", with a groundwork of crystal (1 En 14:9–10; Charles 1912). John sees a "sea of glass like crystal" before the throne (Rev 4:6).
 - **The Attendants:** Both visions feature myriads of angels and specific classes of beings surrounding the throne. 1 Enoch describes Seraphim, Cherubim, and Ophanim (1 En 71:7). Revelation consolidates these into the "Four Living Creatures" (*Zōa*), which combine the features of Ezekiel's Cherubim and Isaiah's Seraphim.
 - **The Divine Presence:** Enoch sees the "Great Glory" whose gown is brighter than the sun (1 En 14:20). John sees the One seated looking like jasper and carnelian (Rev 4:3).
 
@@ -129,10 +129,10 @@ The central image of Revelation, the **Lamb (*Arnion*)**, finds its closest ante
 
 | Feature | 1 Enoch 90 (Animal Apocalypse) | Revelation 5 |
 | :---- | :---- | :---- |
-| **The Figure** | A sheep/lamb is born, develops a **"great horn"** (1 En 90:9). | A Lamb (*Arnion*) standing as if slain, having **"seven horns"** (Rev 5:6). |
-| **Function** | It becomes a warrior-leader (often identified as Judas Maccabeus) who fights the "ravaging birds." | It opens the seals and conquers (Rev 5:5), leading the battle against the Beast. |
-| **Transformation** | The lamb becomes a Ram (*Krios*) to lead the flock. | The Lion of Judah is revealed as a Lamb; the Lamb acts with the power of the Lion. |
-| **Interaction** | The Lord of the Sheep rejoices over it. | The Lamb stands in the midst of the Throne; receives worship. |
+| **The Figure** | Horns grow on the lambs, and **"a great horn of one of those sheep"** sprouts (1 En 90:9); at the consummation a lamb becomes "a great animal" with "great black horns on its head" (90:38). | A Lamb (*Arnion*) standing as if slain, having **"seven horns"** (Rev 5:6). |
+| **Function** | The sheep with the great horn becomes a warrior-leader (often identified as Judas Maccabeus) who fights the "ravaging birds." | It opens the seals and conquers (Rev 5:5), leading the battle against the Beast. |
+| **Transformation** | Before this, in the history of David, a lamb is raised to be a ram (*Krios*), prince and leader of the sheep (1 En 89:45–46). | The Lion of Judah is revealed as a Lamb; the Lamb acts with the power of the Lion. |
+| **Interaction** | The Lord of the Sheep rejoices over the final lamb and all the oxen (90:38). | The Lamb stands in the midst of the Throne; receives worship. |
 
 The juxtaposition of "slain" (sacrificial vulnerability) and "seven horns" (omnipotent power) fuses the Johannine sacrificial theology with the Enochic militant messianism. The Enochic "horned lamb" conquers through force; the Johannine Lamb conquers through death.
 
@@ -217,9 +217,9 @@ If James is the Beloved Disciple, the community's obsession with "Righteousness"
 
 A crucial piece of the Jamesian puzzle is the **"Reclassification Mechanism"** involving Jude/Judas.
 
-- **The Problem:** The Gospels list "Judas" as a brother of Jesus (Mark 6:3). However, later church tradition needed to minimise the biological family of Jesus to protect the doctrine of the Virgin Birth.
-- **The Mechanism:** The hypothesis proposes that distinct figures — specifically **Yehuda bar Yeshua** (attested in the Talpiot ossuary) — may have been "folded" into the identity of "Jude the Brother" through successive reclassification: son → "of James's house" → "brother of James" → cousin (Jerome).
-- **The Jamesian Link:** The author of the Epistle of Jude identifies himself as "brother of James" (Jude 1:1). This unusual self-designation (defining oneself by a brother rather than a father) signals that **James** was the supreme authority figure for the *Desposyni*.
+- **The Problem:** Mark and Matthew list "Judas" as a brother of Jesus (Mark 6:3; Matt 13:55). Luke has no such brother, but an apostle "Judas of James" (Luke 6:16; Acts 1:13), whom his grammar makes James's son. Later church tradition, for its part, needed to minimise the biological family of Jesus to protect the doctrine of the Virgin Birth.
+- **The Mechanism:** The Talpiot tomb supplies the starting point: an ossuary inscribed ***Yehuda bar Yeshua***, "Judah, son of Jesus." A son left fatherless about 30 CE and raised in James's house would be known as "Judas of James," and in the next generation as one of the brothers. The designations move outward: son → "of James" → "brother of James" → cousin (Jerome). *The Lost Son* sets out the evidence for each step.
+- **The Jamesian Link:** The author of the Epistle of Jude identifies himself as "brother of James" (Jude 1:1). This unusual self-designation (defining oneself by a brother rather than a father) signals that **James** was the supreme authority figure for the *Desposyni*. The letter names Jesus and James in one sentence and states a kinship with only one of them.
 
 The *Desposyni*, led by James and later by Jude's line, preserved the "Heavenly Kingdom" theology. When Jude's grandsons were interrogated by Domitian, they described Christ's kingdom as "not a temporal nor an earthly kingdom, but a heavenly and angelic one" (Eusebius, *HE* III.20.6, trans. McGiffert). This is the political theology of the Johannine Jesus before Pilate: *"My kingdom is not of this world"* (John 18:36). The Johannine corpus preserves the specific political apologetic of the Jamesian family: a claim to Royal (Davidic) status that is spiritualised to avoid Roman sedition charges.
 
@@ -319,3 +319,7 @@ The Johannine writings, therefore, represent the preservation of the Ancient Wor
 15\. Josephus, Flavius. *Antiquitates Judaicae* XX.9.1 (death of James).
 
 16\. Swedenborg, Emanuel. *Arcana Coelestia*, §§ 920–921 (on "Enoch" as collective doctrine); *Apocalypse Revealed*, passim (correspondential exegesis of Revelation).
+
+17\. Charles, R. H., trans. *The Book of Enoch, or 1 Enoch: Translated from the Editor's Ethiopic Text*. Oxford: Clarendon Press, 1912\. Quoted for 1 Enoch 14, 89 and 90.
+
+18\. [The Lost Son](../04_Early_Christian_History/The%20Lost%20Son_%20Yehuda%20bar%20Yeshua%20and%20the%20Evidence%20for%20a%20Jesuine%20Lineage.md). The *Yehuda bar Yeshua* ossuary and the passages it explains (§6.2).

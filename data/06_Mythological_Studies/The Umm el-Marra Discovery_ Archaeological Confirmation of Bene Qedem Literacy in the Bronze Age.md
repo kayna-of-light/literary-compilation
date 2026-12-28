@@ -2,9 +2,9 @@
 
 ## I. Introduction: A Long-Standing Question Answered
 
-The Hebrew Bible presents the *Bene Qedem* ("Children of the East") as possessors of wisdom that rivaled Egypt's—wisdom that Solomon's own intellectual achievements were measured against (1 Kings 4:30). Yet for centuries, the nature of this "Eastern wisdom" and the means by which it was transmitted remained archaeologically unattested. The standard historiography positioned these desert nomads as oral traditionalists, carriers of folk wisdom incapable of complex literacy.
+The Hebrew Bible presents the *Bene Qedem* ("Children of the East") as possessors of wisdom that rivaled Egypt's—wisdom that Solomon's own intellectual achievements were measured against (1 Kings 4:30). Yet for centuries, the nature of this "Eastern wisdom" and the means by which it was transmitted remained archaeologically unattested.
 
-In November 2024, this picture changed fundamentally. Excavations at Tell Umm el-Marra in northern Syria, led by Johns Hopkins archaeologist Glenn Schwartz, revealed four clay cylinders inscribed with linear alphabetic writing dated to approximately 2400 BCE.¹ This predates the previously earliest attested alphabetic inscriptions (Proto-Sinaitic, c. 1800 BCE) by roughly 600 years.
+In 2004 excavations at Tell Umm el-Marra in northern Syria, directed by Glenn Schwartz and Hans Curvers, brought to light four clay cylinders incised with signs that are not cuneiform, dated to approximately 2400 BCE.²⁰ Schwartz published them in 2010 and 2021. In November 2024 he presented a more confident reading at the annual meeting of the American Society of Overseas Research, and the find became known worldwide.¹ ²¹ The signs resemble the letters of the Early Alphabetic inscriptions, and both Schwartz and the epigrapher Christopher Rollston hold that an early form of alphabetic writing is the most reasonable explanation of them.²⁰ They would then be older than the next alphabetic inscriptions (Proto-Sinaitic, c. 1800 BCE) by roughly 600 years.
 
 This report examines what the Umm el-Marra discovery establishes, how it relates to the Bene Qedem wisdom tradition attested in biblical and comparative sources, and why the 600-year transmission window to the Sinai represents continuity rather than anomaly.
 
@@ -20,9 +20,9 @@ The four cylinders were recovered from Tomb 4 at Tell Umm el-Marra, an Early Bro
 |---------|-------------|
 | **Material** | Lightly baked clay |
 | **Size** | Finger-sized, perforated (for stringing) |
-| **Script** | Linear, non-cuneiform, alphabetic |
+| **Script** | Linear, non-cuneiform, most readily understood as Early Alphabetic; twelve signs, eight of them distinct²⁰ |
 | **Date** | c. 2400–2300 BCE (secure stratigraphic context) |
-| **Function** | Tags or labels (likely identifying vessel contents or ownership) |
+| **Function** | Probably tags or labels (perhaps identifying vessel contents or ownership) |
 
 One cylinder bears a sequence tentatively read by Semitist Ted Lewis as the name "Silanu"—potentially connected to Semitic roots *tselem* (image) or *tsel* (shadow).³
 
@@ -30,18 +30,18 @@ One cylinder bears a sequence tentatively read by Semitist Ted Lewis as the name
 
 Tell Umm el-Marra is identified by many scholars as the ancient city of **Tuba**, a regional capital mentioned frequently in the Ebla archives.⁴ Located in the Jabbul Plain of northern Syria, the site occupied a critical geographic position:
 
-- **35 miles east of Ebla** — the major urban center whose archives demonstrate sophisticated *Listenwissenschaft* (taxonomic list-science) in the mid-third millennium BCE⁵
+- **Between Aleppo and the Euphrates** — within the world of Ebla, the major urban center whose archives demonstrate sophisticated *Listenwissenschaft* (taxonomic list-science) in the mid-third millennium BCE⁵
 - **At the interface between "sown" and "steppe"** — agricultural Western Syria and the pastoral nomadic zones of the Syro-Arabian desert⁶
 
 The tomb also contained hybrid equid burials (Kungas—donkey × wild ass), indicating elite status and connection to the pastoral economy of the desert margins.⁷
 
 ### What the Discovery Establishes
 
-The Umm el-Marra finds establish three facts with peer-reviewed archaeological certainty:
+The Umm el-Marra finds show three things:
 
-1. **Alphabetic writing existed by 2400 BCE** — five centuries earlier than previously documented
-2. **This script emerged in the Syro-Arabian interface zone** — not in Egypt or the Sinai
-3. **The script was functional and portable** — designed for tagging/categorizing, not monumental display
+1. **People were writing in a script other than cuneiform by 2400 BCE**, and its signs are the earliest candidate for alphabetic writing
+2. **The script was in use in the Syro-Arabian interface zone**, where the farmland of Syria meets the steppe
+3. **The script was small and portable** — suited to tagging and categorizing
 
 ---
 
@@ -70,7 +70,7 @@ The Ebla archives, dated to approximately 2400-2300 BCE (contemporary with the U
 - Woods and plants
 - Metals and professions
 
-This was not mere bureaucratic accounting. As documented in Mesopotamian and Syrian intellectual traditions, to name and classify a thing was to discern its essential properties—its place in the cosmic order.¹¹ The *Bene Qedem* wisdom tradition, as biblically described, employed precisely this taxonomic method applied to discerning spiritual realities through natural observation.
+As documented in Mesopotamian and Syrian intellectual traditions, to name and classify a thing was to discern its essential properties—its place in the cosmic order.¹¹ The *Bene Qedem* wisdom tradition, as biblically described, employed precisely this taxonomic method applied to discerning spiritual realities through natural observation.
 
 ### Geographic and Cultural Continuity
 
@@ -93,9 +93,7 @@ The Jabbul Plain, where Umm el-Marra is located, sits precisely at the northern 
 
 ### The 600-Year Window
 
-The standard "Egyptian Theory" of alphabetic origins posited that semiliterate Semitic workers in the Sinai turquoise mines improvised an alphabetic system by adapting Egyptian hieroglyphs around 1800 BCE.¹⁴ The Umm el-Marra discovery challenges this narrative by demonstrating that alphabetic concepts existed in Syria 600 years earlier.
-
-However, 600 years is **not** an anomalous transmission window for script evolution. For comparison:
+The standard "Egyptian Theory" of alphabetic origins posited that semiliterate Semitic workers in the Sinai turquoise mines improvised an alphabetic system by adapting Egyptian hieroglyphs around 1800 BCE.¹⁴ The Umm el-Marra cylinders point to an older beginning in Syria, some 600 years earlier. That is a normal transmission window for script evolution. For comparison:
 
 | Script Transition | Approximate Duration |
 |-------------------|---------------------|
@@ -104,7 +102,7 @@ However, 600 years is **not** an anomalous transmission window for script evolut
 | Greek → Latin | ~200 years |
 | **Umm el-Marra → Proto-Sinaitic** | **~600 years** |
 
-Six centuries is entirely consistent with normal script transmission and adaptation. The question is not "why is there a gap?" but rather "what transmission mechanism connected these two attested points?"
+Six centuries is entirely consistent with normal script transmission and adaptation. What connected these two points is a question of routes and carriers.
 
 ### The Trade Route Hypothesis
 
@@ -112,7 +110,7 @@ The Jabbul Plain (Umm el-Marra/Tuba) controlled east-west trade routes from Meso
 
 The *Bene Qedem* were the masters of this logistics network. The perforated clay cylinders of Umm el-Marra—designed for stringing and tagging—are consistent with administrative tools for mobile commerce.² A portable, simplified script would have been ideally suited for nomadic carriers moving goods (and knowledge) between urban centers.
 
-The Shasu nomads, attested in Egyptian topographical lists by 1400 BCE, operated in the very regions where Proto-Sinaitic inscriptions were found (Serabit el-Khadim).¹⁶ These Shasu were part of the same cultural matrix as the *Bene Qedem* and Midianites. The geographic and cultural continuity suggests a transmission corridor—not a mysterious gap.
+The Shasu nomads, attested in Egyptian topographical lists by 1400 BCE, operated in the very regions where Proto-Sinaitic inscriptions were found (Serabit el-Khadim).¹⁶ These Shasu were part of the same cultural matrix as the *Bene Qedem* and Midianites. The geographic and cultural continuity suggests a transmission corridor.
 
 ### The Adaptation Hypothesis
 
@@ -129,10 +127,10 @@ This explains why:
 
 ### What This Confirms
 
-The Umm el-Marra discovery provides archaeological confirmation for claims established in our synthesis documents:
+The Umm el-Marra discovery supports claims made in our synthesis documents:
 
-1. **The *Bene Qedem* possessed sophisticated literacy during the Bronze Age**
-   - *The Bifurcated Inheritance* identifies the Bronze Age (Phase Three) as the period when "nomadic carriers" transmitted the Ancient Word.¹⁷ Umm el-Marra now demonstrates these carriers had alphabetic writing.
+1. **The world of the *Bene Qedem* was a literate one during the Bronze Age**
+   - *The Bifurcated Inheritance* identifies the Bronze Age (Phase Three) as the period when "nomadic carriers" transmitted the Ancient Word.¹⁷ Umm el-Marra shows writing in use where these carriers met the cities.
 
 2. **The wisdom tradition was taxonomic and portable**
    - The function of the cylinders (tags/labels) aligns with the *Listenwissenschaft* methodology our synthesis attributes to the *Bene Qedem*.¹⁸
@@ -157,15 +155,13 @@ The tentative "Silanu" reading, if connected to *tselem/tsel* (image/shadow), wo
 
 ## VI. Conclusion
 
-The Umm el-Marra discovery transforms the evidential landscape for understanding the *Bene Qedem* wisdom tradition. For the first time, we have archaeological confirmation that:
+The Umm el-Marra discovery transforms the evidential landscape for understanding the *Bene Qedem* wisdom tradition. It shows that:
 
-1. Alphabetic literacy existed in the Syro-Arabian interface zone by 2400 BCE
+1. A script of its own, probably an early alphabet, was in use in the Syro-Arabian interface zone by 2400 BCE
 2. This script was portable and functional—suited to nomadic carriers
 3. The chronological and geographic connection to later Sinaitic developments is explicable through normal transmission mechanisms
 
-The biblical claim that the *Bene Qedem* possessed formidable wisdom (1 Kings 4:30) can no longer be dismissed as rhetorical flourish. They were literate. They possessed taxonomic science (*Listenwissenschaft*). They occupied precisely the territory our synthesis identifies as the carrier zone for the Ancient Word during the Bronze Age.
-
-The question is no longer whether the *Bene Qedem* could transmit complex knowledge in writing. The question is what they chose to write down.
+The biblical claim that the *Bene Qedem* possessed formidable wisdom (1 Kings 4:30) thus has a real setting. Their world had writing and a taxonomic science (*Listenwissenschaft*), and it is the territory our synthesis identifies as the carrier zone for the Ancient Word during the Bronze Age.
 
 ---
 
@@ -190,3 +186,5 @@ The question is no longer whether the *Bene Qedem* could transmit complex knowle
 17. [The Bifurcated Inheritance: A Thesis on the Stone Libraries, the Abrahamic Divergence, and the Re-Integration at Bethlehem](../00_Framework/The%20Bifurcated%20Inheritance_%20A%20Thesis%20on%20the%20Stone%20Libraries,%20the%20Abrahamic%20Divergence,%20and%20the%20Re-Integration%20at%20Bethlehem.md)
 18. [The Semiotics of Sanctity: Tracing the Doctrine of Correspondences from the Shasu of Yahweh to the Priestly Code](The%20Semiotics%20of%20Sanctity_%20Tracing%20the%20Doctrine%20of%20Correspondences%20from%20the%20Shasu%20of%20Yahweh%20to%20the%20Priestly%20Code.md)
 19. [The Bifurcated Gnosis: The Bene Qedem, the Magian Institution, and the Isaac-Ishmael Dialectic in the Transmission of the Ancient Word](../04_Early_Christian_History/The%20Bifurcated%20Gnosis_%20The%20Bene%20Qedem,%20the%20Magian%20Institution,%20and%20the%20Isaac-Ishmael%20Dialectic%20in%20the%20Transmission%20of%20the%20Ancient%20Word.md)
+20. Rollston, Christopher. "Tell Umm el-Marra (Syria) and Early Alphabetic in the Third Millennium: Four Inscribed Clay Cylinders as a Potential Game Changer." *Rollston Epigraphy*, April 16, 2021. [http://www.rollstonepigraphy.com/?p=921](http://www.rollstonepigraphy.com/?p=921). Discusses Schwartz, Glenn M. "Non-Cuneiform Writing at Third-Millennium Umm el-Marra, Syria: Evidence of an Early Alphabetic Tradition?" *Pasiphae* 15 (2021): 255–66.
+21. Naddaf, Miryam. "Evidence of Oldest Known Alphabet Unearthed among Syrian Tomb Treasures." *Nature* 636 (2024): 18. [https://doi.org/10.1038/d41586-024-03876-3](https://doi.org/10.1038/d41586-024-03876-3); Pappas, Stephanie. "World's Oldest Alphabet Found on an Ancient Clay Gift Tag." *Scientific American*, November 22, 2024.

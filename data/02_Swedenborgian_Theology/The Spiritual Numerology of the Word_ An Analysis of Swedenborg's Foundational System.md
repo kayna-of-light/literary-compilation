@@ -60,7 +60,7 @@ The spiritual meanings of the foundational numbers are not isolated but are syst
 According to *Apocalypse Explained*, the rules of derivation are straightforward and consistently applied:
 
 * **Multiplication:** Greater numbers derive their spiritual signification from the simple, foundational numbers (2, 3, 5, 7\) through the process of multiplication.  
-* **Composition:** "Composite numbers have a like meaning with the simple numbers from which they are produced by multiplication" (*Apocalypse Explained 54*).  
+* **Composition:** "Composite numbers have a like meaning with the simple numbers from which they are produced by multiplication" (*Apocalypse Explained* §39).  
 * **Multiplication by Ten:** Multiplying a simple number by ten carries forward its core signification into a fuller state of that quality.
 
 ### **2.1 Analysis of Key Derived Numbers**
@@ -115,7 +115,7 @@ While the system of deriving meaning through multiplication is clearly defined, 
 
 ### **4.1 The Role of Addition and Subtraction**
 
-A thorough analysis of the source texts reveals that the principle of derivation through **multiplication** is overwhelmingly prioritized. *Apocalypse Explained* states that "composite numbers have a like meaning with the simple numbers from which they are produced by multiplication" (§54). This rule of composition through multiplication is the primary mechanism described.
+A thorough analysis of the source texts reveals that the principle of derivation through **multiplication** is overwhelmingly prioritized. *Apocalypse Explained* states that "composite numbers have a like meaning with the simple numbers from which they are produced by multiplication" (§39). This rule of composition through multiplication is the primary mechanism described.
 
 Therefore, while interpreters may observe patterns related to addition or subtraction, these operations lack the explicit doctrinal foundation of multiplication and must be regarded as speculative rather than systematic principles of derivation.
 

@@ -608,7 +608,7 @@ This is what was already there. This is what a world looks like when knowledge i
 |---|---|
 | ~3200 | All-Babylonian lexical tradition begins: ED Lu A, ED Vessels, ED Fish, etc. transmitted word-for-word |
 | ~2500 | Ebla-Kish-Mari bilateral scholarly exchange operational; Išma-Ya teaching at Ebla |
-| ~2400 | Umm el-Marra proto-alphabet: 500–600 years earlier than previously known alphabet |
+| ~2400 | Umm el-Marra cylinders: the earliest candidate for alphabetic writing, 500–600 years before the next |
 | ~2300 | Ebla destroyed by Akkad; lexical tradition continues at other Mesopotamian sites |
 | ~1800 | Venus Tablets of Ammi-zaduga: 21 consecutive years of systematic daily Venus observation |
 | ~1500 | Rig Veda composed; Indian systematic thought emerging in oral form |

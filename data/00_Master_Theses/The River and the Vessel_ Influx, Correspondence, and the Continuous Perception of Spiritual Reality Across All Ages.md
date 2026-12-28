@@ -475,7 +475,7 @@ The systematic framework built itself through accumulating observations. Each co
 
 Swedenborg's vessel was shaped by his self like every other vessel. His 18th-century scientific formation introduced systematic distortions where his deepest intellectual commitments shaped what flowed through him. The Limbus — a membrane of "purest natural substances" bridging spirit and body — is a Cartesian artifact, unnecessary under his own doctrine of correspondences. His biological Christology — a soul from the Father and body from the mother — reflects Aristotelian embryology, not modern genetics. His dating of the Last Judgment to 1757 violates his own principle that numbers in spiritual contexts represent qualitative states, not temporal coordinates. These corrections, documented in the companion theses, do not weaken the framework. They strengthen it: a framework that predicts its own vessel's distortions through its own principles — and survives their surgical removal with its predictive power intact — has passed a test that a self-proclaimed infallible system could never pass.
 
-What Swedenborg contributed was not the content of correspondences — that content was always available to anyone who perceived reality directly. What he contributed was the articulation of the correspondential KEY in a form that the modern mind could apply. He made the science of correspondences teachable and testable in an era that had lost the perceptual capacity to discover it directly. That is his role in the chain — no more and no less than any other vessel's role.
+What Swedenborg contributed was not the content of correspondences — that content was always available to anyone who perceived reality directly. What he contributed was the articulation of the correspondential KEY in a form that a reader trained in definition and proof could apply. He made the science of correspondences teachable and testable at a time when few were in a state to perceive it directly. That is his role in the chain — no more and no less than any other vessel's role.
 
 ### 7.6 What the Cultural Evidence Proves: Transmission Works Because the Content Is Real
 
@@ -765,7 +765,7 @@ The river and the vessel.
 | 1st c. CE | Gospel tradition | Jesus → James community, Beloved Disciple community | Parables, signs | Two independent lines with correspondential macro-structure |
 | 3rd-4th c. CE | Kephalaia manuscript | Manichaean community (preserving older substrate) | Coptic text | Ancient Word preserved within Manichaean editorial frame |
 | 1452-1519 | Leonardo's notebooks | Leonardo da Vinci | Scientific-artistic notes | Received Hermetic forms; verified through empirical observation |
-| 1688-1772 | Theological writings | Emanuel Swedenborg | Systematic theology | Correspondential key articulated for the modern mind |
+| 1688-1772 | Theological writings | Emanuel Swedenborg | Systematic theology | Correspondential key articulated as a teachable science |
 | 1812-1857 | Kinder- und Hausmärchen | Brothers Grimm | Fairy tales | Correspondential logic in folk narrative |
 | 1835-1875 | Fairy tales | Hans Christian Andersen | Literary fairy tales | Discrete degrees in narrative form |
 | 1865-1893 | Alice books, Sylvie and Bruno | Lewis Carroll | Literary fantasy | Correspondential architecture in "nonsense" |

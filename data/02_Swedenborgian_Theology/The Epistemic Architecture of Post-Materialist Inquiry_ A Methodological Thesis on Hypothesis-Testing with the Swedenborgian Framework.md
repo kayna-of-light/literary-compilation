@@ -395,7 +395,7 @@ The 30,000-year evidence does not show "independent discovery by zero-contact cu
 
 **Australian Songlines (7,000-12,000 years)**: Aboriginal traditions encode geographic memory of **land bridges submerged 7,000-12,000 years ago** when sea levels rose. More significantly, songlines use **landscape as correspondence**—the natural world as mnemonic for spiritual truth. This is correspondence operating with remarkable fidelity across millennia. The method is consistent with correspondential systems elsewhere—not because Aboriginal Australians independently "discovered" correspondence, but because human populations carried correspondential knowledge when they migrated to Australia 50,000+ years ago, when intuitive perception was still widely operative.
 
-**Shasu of Yhw (1200 BCE)**: Egyptian records from Amenhotep III and Ramesses II reference "Yhw in the land of the Shasu"—the earliest extra-biblical reference to YHWH. The Timna copper mining site shows a serpent standard among Midianite artifacts. In Hebrew, "serpent" (*nachash*) and "copper" (*nechoshet*) share the same root—a correspondence embedded in the language itself. This demonstrates that correspondential thinking among proto-Israelites predates any Magian institutional transmission. But this does not prove "independent discovery"—it proves that correspondential knowledge was carried by the *Bene Qedem* and related groups **before** the Magi institutionalized it.
+**Shasu of Yhw (c. 1390–1279 BCE)**: Egyptian records from Amenhotep III and Ramesses II reference "Yhw in the land of the Shasu"—the earliest extra-biblical reference to YHWH. The Timna copper mining site shows a serpent standard among Midianite artifacts. In Hebrew, "serpent" (*nachash*) and "copper" (*nechoshet*) sound alike—a correspondence carried by the language itself. This demonstrates that correspondential thinking among proto-Israelites predates any Magian institutional transmission. But this does not prove "independent discovery"—it proves that correspondential knowledge was carried by the *Bene Qedem* and related groups **before** the Magi institutionalized it.
 
 **Klamath Oral Tradition**: Preserves the eruption sequence of Mount Mazama **7,700 years ago** in close agreement with geological evidence. This demonstrates that oral traditions can preserve precise information across millennia using **spatial correspondence** (memory palace techniques combined with sacred geography). The method shows consistent use of correspondence for knowledge preservation—transmitted faithfully across deep time.
 
@@ -441,16 +441,16 @@ The evidence from Strains 3.3.1 through 3.3.3 requires a **corrected framing** t
 - As ruling love shifted and language drifted, intuitive access declined
 - Explicit codification preserved what language no longer carried naturally
 - The 30,000-year evidence shows **fidelity of this transmission** extending back to when intuitive perception was operative
-- The Magi are **later institutionalizers**, not originators; the *Bene Qedem* are **primary carriers** from deeper antiquity
+- The knowledge belongs to no people and no office. The *Bene Qedem* in the East and the Gathas in Iran are its early witnesses, and the priesthood of the Magi later handed on the Iranian line
 
 | Period | Evidence | Correct Interpretation |
 |--------|----------|------------------------|
 | **Paleolithic** (30,000 BP) | 32 geometric signs consistent across European caves | Faithful transmission from intuitive perception era |
 | **Neolithic** (9500 BCE) | Göbekli Tepe animal arrangements by spiritual quality | Pre-Magian carriers preserving correspondential system |
 | **Early Holocene** | Australian songlines encoding geography for 7,000-12,000 years | Transmission predating population separation |
-| **Iron Age I** (1200 BCE) | Shasu of Yhw, Timna copper serpent | *Bene Qedem* / pre-Magian carriers |
-| **Bronze Age** | Zoroaster codifies mēnōg/gētīg | **Codification** of prior transmission, not invention |
-| **Iron Age II** | Magi claim institutional seat | **Institutional appropriation** of pre-existing tradition |
+| **Iron Age I** (1200 BCE) | Shasu of Yhw, Timna copper serpent | The pastoral world of the *Bene Qedem* |
+| **c. 1000 BCE** | The Gathas join spiritual qualities to fire, earth, water, plants, and cattle | A purifier's voice in a tradition older than himself, not invention |
+| **Achaemenid period** | The Magi are the official priests | **Institutional keeping** of a pre-existing tradition |
 
 **The Linguistic Analogy**: You don't "independently discover" your native language—you absorb it because you're raised in it. Similarly, correspondence was "absorbed" intuitively when cultural/linguistic environments carried it. When those environments drifted, explicit transmission became necessary—like teaching a language through grammar rules rather than immersion. The consistency across cultures shows that the original "immersion" environment extended back to before human populations separated, and the transmitted knowledge preserved it with remarkable fidelity.
 
@@ -476,7 +476,7 @@ The fourth strain addresses methodological validation: does the correspondential
 
 **Light**: Universally corresponds to **wisdom/understanding** across all cultures examined—from the Being of Light in NDEs to the Zoroastrian Atar to the Genesis "Let there be light." The correspondence is grounded in light's function: enabling sight, distinguishing forms.
 
-**Animals**: The Damdat Nask (Zoroastrian), Levitical code (Hebrew), and Göbekli Tepe carvings all classify animals by **spiritual quality** rather than morphology. Beneficent vs. noxious (Zoroastrian) maps to clean vs. unclean (Hebrew); both correspond to the spiritual principle the animal embodies.
+**Animals**: The Damdat Nask (Zoroastrian), Levitical code (Hebrew), and Göbekli Tepe carvings all read animals by **quality and function** rather than morphology. Beneficent vs. noxious (Zoroastrian) and clean vs. unclean (Hebrew) are different questions, and the answers do not always agree: the pig is unclean in Leviticus and cleanses in the *Bundahišn*. What they share is that the animal is known by what it does.
 
 **Verdict**: The same correspondential relationships appear across disconnected texts and cultures. **HIT—Cross-temporal consistency confirmed**.
 #### 3.4.2 Cross-Cultural Consistency — **CONFIRMED** (Persian-Hebrew-Greek parallel)

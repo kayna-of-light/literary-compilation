@@ -53,7 +53,7 @@ The "Natural Unregenerate Mind" is the mind that has confirmed itself in this st
 
 Topographically, the Natural Mind corresponds to **Valleys** and lowlands, for "a 'valley' signifies lower, or what is the same, exterior things" (*AC* §3417). Mountains correspond to **the good of love to the Lord** (High, Vertical, Near the Sun), while Hills correspond to **the good of mutual love** (*AC* §6435). Valleys and Plains correspond to the **Natural Mind** (Low, Flat, Receptive). A "regenerate" natural mind is a "fruitful valley"—flat, yes, but irrigated by the "rivers" of truth flowing from the mountains. However, the **Unregenerate Natural Mind** is a **"dark valley"**, "a natural mind devoid of spiritual light" (*The Universal Mirror* §3.3). It is **flat** not in the sense of being level, but in the sense of being **depressed**, **horizontal**, and **cut off**. It is the "Earth" without the "Heavens."
 
-This "flatness" is further elucidated in the description of the **"modern mind"** (Historical Critical Method) as "constitutionally blind" to the soul of the text (*The Critic Transformed* §3.1), seeing only the "flat" literal sense. It is a vision capable of analyzing the surface (the desk) but incapable of reading the message.
+This "flatness" is further elucidated in the description of the **methods of historical criticism**, taken by themselves, as "constitutionally blind" to the life within the text (*The Critic Transformed* §3.1), seeing only the "flat" literal sense. It is a vision capable of analyzing the surface (the desk) but incapable of reading the message.
 
 ### **3.3 The Self: The Trajectory into Nothingness**
 

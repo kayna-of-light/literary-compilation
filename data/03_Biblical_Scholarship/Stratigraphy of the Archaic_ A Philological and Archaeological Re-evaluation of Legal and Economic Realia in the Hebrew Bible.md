@@ -184,9 +184,9 @@ The discovery of the Ebla archives (c. 2400 B.C.E.) revealed a Northwest Semitic
 * ***'Ed*** **(Genesis 2:6):** Traditionally translated "mist." E. A. Speiser derived it from Akkadian *edû*, a loanword from Sumerian *a.de.a*, and read it of the rise of subterranean waters, citing the use of *edû* for irrigation (Speiser 1955, as summarized in Harris 1968, 177–78); the *Chicago Assyrian Dictionary* glosses *edû* "onrush of water, high water" (*CAD* E, s.v. *edû*). On this derivation the technical hydrological term reflects the riverine geography of Mesopotamia, not the rain-fed agriculture of Canaan, pointing to a Mesopotamian source tradition. Mitchell Dahood instead read Eblaite *i-du* and Hebrew *'ed* as "rain cloud" (Dahood 1981b).  
 * ***Mw*** **(Water):** Job 9:30 uses the archaic spelling *mw* for water, matching the Eblaite *ma-wu*, "whose consonants are identical with biblical *mw*," distinct from the standard Hebrew *mayim* (Dahood 1981a, 303 and n. 57).
 
-### **5.3 The *Toledot* Formula as Colophon**
+### **5.3 The *Toledot* Formula and Written Sources**
 
-The recurring phrase "These are the generations (*toledot*) of X" in Genesis has been analyzed by P. J. Wiseman as a reflection of Mesopotamian colophons (Wiseman 1936). In cuneiform culture, the colophon (title/summary) appeared at the end of the tablet, not the beginning. While modern scholars debate the precise application, the structure of the *toledot* sections mirrors the "catch-lines" used to link tablet series in the ANE, suggesting the material may have originally existed on clay tablets before being compiled onto scrolls (*The Paradigm That Cannot See*).
+The formula "These are the generations (*toledot*) of X" heads the sections of Genesis, as it heads genealogies in Numbers 3:1 and Ruth 4:18. P. J. Wiseman connected it with the colophon, the closing note of cuneiform tablets, and inferred that Genesis was compiled from written records (Wiseman 1936). The text supports the inference directly: Genesis 5:1 names its source as "the *book* (*sefer*) of the generations of Adam." Closing subscriptions are found in other Hebrew records, among them the land grants of Joshua (Josh 18:20, 28), and Kenneth Kitchen compares these with the colophon that closes the town lists in a treaty of Ebla of about 2300 BCE (Kitchen 2003, 179–182). The material may thus have existed in documents before it was compiled onto scrolls (*The Paradigm That Cannot See*).
 
 ## **6\. The Priestly Source (P): Archaism vs. Innovation**
 
@@ -229,6 +229,7 @@ While these findings do not constitute "proof" of the Patriarchs' individual exi
 - Hendel, Ronald S. "Dating the Patriarchal Age: Where Kitchen Erred." Sidebar to "Finding Historical Memories in the Patriarchal Narratives." *Biblical Archaeology Review* 21, no. 4 (July/August 1995).
 - Hoffner, Harry A., Jr. "Some Contributions of Hittitology to Old Testament Study." *Tyndale Bulletin* 20 (1969): 27–55.
 - Kitchen, Kenneth A. "The Patriarchal Age: Myth or History?" *Biblical Archaeology Review* 21, no. 2 (March/April 1995): 48–57, 88–94.
+- Kitchen, Kenneth A. *On the Reliability of the Old Testament*. Grand Rapids: Eerdmans, 2003.
 - Lehmann, Manfred R. "Abraham's Purchase of Machpelah and Hittite Law." *Bulletin of the American Schools of Oriental Research* 129 (1953): 15–18.
 - Mendelsohn, Isaac. *Slavery in the Ancient Near East*. New York: Oxford University Press, 1949.
 - Petschow, Herbert. "Die neubabylonische Zwiegesprächsurkunde und Genesis 23." *Journal of Cuneiform Studies* 19 (1965): 103–20.

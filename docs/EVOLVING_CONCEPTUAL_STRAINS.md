@@ -92,7 +92,7 @@ For each strain marked "Needs review":
 - [x] 15. [The Magi Narrative as Theological Construct](#15-the-magi-narrative-as-theological-construct) — Critical Analysis (High) ✓ 3 docs annotated (2026-01-27)
 - [ ] 16. [Pillar 43: Historical Encoding vs. Correspondential Reading](#16-pillar-43-historical-encoding-vs-correspondential-reading) — Correction (High) — Earlier “crisis management” correction itself required correction (2026-08-20)
 - [x] 17. [Virgin Birth as Translation Artifact](#17-virgin-birth-as-translation-artifact) — Critical Analysis (High) ✓ 1 doc annotated (2026-01-26)
-- [x] 18. [Bene Qedem as True Carriers](#18-bene-qedem-as-true-carriers-not-magi) — Correction (**Critical**)
+- [x] 18. [How the Knowledge Was Carried: Bene Qedem, Magi and Others](#18-how-the-knowledge-was-carried-bene-qedem-magi-and-others) — Correction, restated 2026-12-27 (**Critical**)
 - [x] 19. [The Aligned Human (Historical Jesus & Divine Bricolage)](#19-the-aligned-human-historical-jesus-and-the-divine-bricolage) — Synthesis (High) ✅ 4 docs annotated (2026-01-26)
 - [ ] 20. [Hebrew Bible Dating: Proto-Myth Origins vs. Persian-Period Composition](#20-hebrew-bible-dating-proto-myth-origins-vs-persian-period-composition) — Correction (**Critical**) — NEW (2026-02-07)
 - [ ] 21. [18th-Century Scientific Forcing](#21-18th-century-scientific-forcing) — Correction (**Critical**) — META-STRAIN: Root cause unifying #1, #2, and two new instances (uniform canonicity, 1757 fixing) — NEW (2026-02-12)
@@ -350,7 +350,7 @@ However, this does **not** function as a true “evolving conceptual strain” t
 3. The project’s methodological center is **testing Swedenborg’s correspondential framework against data**, not building a parallel Zoroastrian framework.
 4. The material this strain was trying to capture is already handled more precisely by:
     - **#11** (Correspondence as Ontology, not invented but transmitted) — correspondence as ontological law; Magi didn't invent it
-    - **#18** (Bene Qedem as true carriers; Magi as appropriators/institutionalizers)
+    - **#18** (how the knowledge was carried: the Bene Qedem, the office of the Magi, and others)
 
 #### Operational rule
 Do **not** add or require document annotations solely for “Zoroastrian cross-validation.” If a document overstates Magi/Zoroastrian origination or transmission claims, treat it under **#11** and/or **#18** instead.
@@ -493,17 +493,16 @@ Correspondence reframed as **ontological law**—a law of nature that the Magi d
 - The "Ancient Word" Swedenborg describes is precisely this: a transmitted corpus, not spontaneous parallel perception
 
 **The Origination Question**:
-- The Magi did not **invent** correspondence; they **inherited and institutionalized** it
-- The **Bene Qedem** ("Children of the East") were the primary carriers of lived correspondential knowledge
-- The Magian priesthood appropriated and formalized this into an imperial scholarly system
-- The Magi are "final gatekeepers," not originators
+- The Magi did not **invent** correspondence. The Iranian tradition they came to serve has it already in the Gathas, before the first Magus on record
+- The **Bene Qedem** ("Children of the East") were known for their wisdom (1 Kgs 4:30; Job; Balaam), and Swedenborg finds the last remains of the knowledge among them (*AC* §3249)
+- That both lines go back to one older knowledge is Swedenborg's account and the library's inference (strain #18)
 
 **Evidence for Transmission (not independent discovery)**:
 - 30,000-year consistency of Paleolithic symbolic systems = **fidelity in transmission**, not parallel invention
 - Göbekli Tepe (9600 BCE), Australian Songlines = evidence of **deep antiquity** of the tradition, not zero-contact parallelism
-- Job as "greatest of the Bene Qedem" reading correspondences in nature = the tradition predates Zoroaster
+- Job, "the greatest of all the people of the east" (Job 1:3), and the book of Balaam (c. 800 BCE) read the creatures = the practice stood outside Iran as well
 
-**Implication**: The "Science of Correspondences" is ontological reality (not Magian invention), but it was nevertheless transmitted through historical chains. The correction is about **who originated** (Bene Qedem, or deeper antiquity) vs **who institutionalized** (Magi), not about whether transmission occurred.
+**Implication**: The "Science of Correspondences" is ontological reality (not Magian invention), but it was nevertheless transmitted through historical chains. Which peoples carried it, and what is known of each, is the subject of strain #18.
 
 **Documents with reframing**:
 - [x] `data/02_Swedenborgian_Theology/The Epistemic Architecture of Post-Materialist Inquiry...md` (Part III, §3.3)
@@ -523,7 +522,7 @@ Correspondence reframed as **ontological law**—a law of nature that the Magi d
 ```markdown
 > **[REFRAMING #11: Correspondence Ontology]** This section frames correspondence as Magian invention or discovery.
 > Correspondence is ontological law (the Magi did not invent it), but transmission still occurred.
-> The correction concerns WHO originated (Bene Qedem / deep antiquity) vs WHO institutionalized (Magi).
+> No people originated it. For the Bene Qedem and the Magi as carriers, see strain #18.
 > See "Epistemic Architecture" Part III §3.3 and "Bifurcated Gnosis" §3.
 ```
 
@@ -659,19 +658,17 @@ The Magi narrative is a **deliberate theological construct** composed c. 80-90 C
 - Star behavior is physically impossible (went before them, stood over house)—literary star
 - Gifts (gold, frankincense, myrrh) are midrashic elements from Psalm 72 and Isaiah 60
 
-**Additional insight from "The Bifurcated Gnosis"**:
-The Magi in Matthew are the **spiritual descendants of appropriators**, not originators:
-- The **Bene Qedem** (nomadic "Children of the East") were the true carriers of correspondence
-- The Magi **institutionalized** this wisdom for imperial power (the "Magian Appropriation")
-- The Bethlehem visit symbolizes the **re-integration of bifurcated wisdom**: Eastern (Star/Science) meets Western (Scripture/Covenant)
-- Magi could *see* the sign (Ishmael's rationality) but needed *Torah* (Isaac's revelation) to locate the reality
+**Who the visitors are** (strain #18, restated 2026-12-27):
+- Matthew gives them the name of the Persian priesthood, *magoi*
+- Swedenborg counts them among the sons of the east, of whom Balaam was one; they "are called magi, but wise men were so called at that time" (*AC* §3762:5)
+- They know the sign and learn the place from Israel's Scripture (Mic 5:2). The library reads this as a meeting of two streams, the East that reads creation and Israel that keeps the Word (*The Bifurcated Gnosis* §7)
 
 **Key insight**: The "actual happening" is the **compositional act** of the evangelist using available cultural materials (bricolage).
 
 **Documents with critical analysis**:
 - [x] `data/04_Early_Christian_History/The Celestial Synthesis and the Forensic Gaze...md`
 - [x] `data/04_Early_Christian_History/The Jamesian Protograph...md`
-- [x] `data/04_Early_Christian_History/The Bifurcated Gnosis...md` (Magi as appropriators, §4, §7)
+- [x] `data/04_Early_Christian_History/The Bifurcated Gnosis...md` (§7; its §4 carries strain #18 in the older, stronger form)
 
 **Documents annotated for earlier position (2026-01-27)**:
 - [x] `data/04_Early_Christian_History/The Cycle of Celestial Knowledge_ A Re-examination of the Magi.md` — Header updated (had #6/#18)
@@ -683,8 +680,8 @@ The Magi in Matthew are the **spiritual descendants of appropriators**, not orig
 > **[CRITICAL ANALYSIS: Magi Narrative]** This section treats the Magi story as straightforward history.
 > Forensic analysis: Matthew 2 is theological construct (c. 80-90 CE) filling Proto-Luke's
 > vacuum, countering Marcion, and subverting Tiridates-Nero spectacle.
-> NOTE: The Magi were NOT the originators of correspondence—they appropriated wisdom from
-> the Bene Qedem. See "The Celestial Synthesis" and "The Bifurcated Gnosis."
+> NOTE: The Magi were NOT the originators of correspondence (strain #18). See "The Celestial
+> Synthesis and the Forensic Gaze" and "The Magian Cosmos" §5.2.
 ```
 
 ---
@@ -820,93 +817,145 @@ The "biological miracle" rests on a **translation choice**:
 
 ---
 
-### 18. Bene Qedem as True Carriers (Not Magi)
+### 18. How the Knowledge Was Carried (Bene Qedem, Magi and Others)
 
-**Evolution Type**: CORRECTION  
+**Evolution Type**: CORRECTION, restated 2026-12-27  
 **Priority**: **CRITICAL** — Affects multiple strains and many documents
 
-#### Earlier Position (Pervasive Misattribution)
-Throughout earlier documents, the **Magi** are treated as the originators, inventors, or primary transmitters of the Science of Correspondences:
-- "Zoroaster invented correspondences"
-- "Magi preserved the Ancient Word"
-- "Daniel learned from the Magi and transmitted correspondence to Jews"
-- Attribution of correspondence wisdom to the Persian imperial priesthood
+#### Earlier Positions
 
-#### Corrected Position
-The **Bene Qedem** ("Children of the East") were the true carriers of correspondence wisdom. The Magi **appropriated and institutionalized** this wisdom for imperial power:
+1. **The Magi as the source.** Early documents treat the Magi or Zoroaster as the inventors or first transmitters of the science of correspondences ("Zoroaster invented correspondences", "Daniel learned from the Magi and transmitted correspondence to Jews").
+2. **The Bene Qedem as the only true carriers.** From 2026-01-26 to 2026-12-27 this strain held that the Bene Qedem carried the knowledge, "not Magi", and that the Magi appropriated it from them, stripped it and perverted it. That they had such knowledge stands. The rest said more than the sources carry.
 
-**The True Transmission Chain**:
+#### Current Position
+
+The knowledge of correspondences belongs to no people and to no office. Someone sees it, by looking at what things do in a state that lets the meaning through. What was seen is laid down in a form: a story, a hymn, a rite, a list, a law. The form is handed on, often by people who no longer see what is in it, and it still holds, because things go on doing what they do (*The River and the Vessel* §§3.3, 6.4). Then someone sees through it again, or it is kept for its own sake, or it is used for power.
+
+"Bene Qedem" and "Magi" are names for places in this movement. The first is Israel's name for the peoples to its east, among whom Swedenborg finds the last who kept the knowledge. The second is the title of an office. Neither is the source, and neither name tells what a given bearer understood.
+
+**Most people carry more than they understand**
+
+This is how people commonly work in groups. The studies below show it in different trades and among different peoples, and it is the starting point here for any century. Whoever says that a whole priesthood, school or people understood what it handed on has to show it.
+
+- **In a craft.** Skilled bow makers among the Hadza, foragers in Tanzania who live by the bow, "understand some mechanical trade-offs but not others" in the bows they make. Some design choices follow custom. Knowledge of the causes did not grow with age (Harris, Boyd and Wood, *Current Biology* 31, 2021; 64 men in five camps).
+- **In a learned profession.** Of 412 American primary care physicians, 76% said that better survival rates prove that a cancer screening saves lives, which they do not. "Few correctly recognized" what does prove it (Wegwarth et al., *Annals of Internal Medicine* 156, 2012).
+- **A group can improve what nobody in it understands.** An artefact becomes better "across generations of social learners in the absence of explicit causal understanding", and a wrong theory handed on narrows what the next ones find (Derex et al., *Nature Human Behaviour* 3, 2019; an experiment).
+- **People do not notice.** They overrate how well they can explain things, much more than how well they know facts or procedures (Rozenblit and Keil, *Cognitive Science* 26, 2002), and they rate their own understanding higher when others are said to understand (Sloman and Rabb, *Psychological Science* 27, 2016). Both are experiments, the first mostly with students.
+- **It depends on what a group is taught.** Asked what a division by a fraction means, 1 of 23 American teachers gave a correct case, and 65 of 72 Chinese teachers did. Three of these credited years of studying the material closely and talking it over with colleagues (Ma 1999, in Barbeau's review, *Notes of the Canadian Mathematical Society* 32:2, 2000). Where the reason is taught, many can have it. So look for signs that the meaning was taught, and not only the act.
+- **Whether a few stand above the rest** varies. Among the physicians few had it right. Among the bow makers no one stood out as clearly more knowledgeable. All of them worked within the knowledge and means of their time.
+
+Different peoples, trades and levels of schooling show the same thing. Knowledge, tools and schooling differ from age to age; that is no evidence for a different kind of person. Whether someone sees depends on their state (*The River and the Vessel* §3.3), and no date decides it.
+
+So the form can travel far with little understanding, and it still reaches the one who sees through it (*The River and the Vessel* §6.4; *The Temple and the Trench* §10.1). This holds for the Magi, for the scribes of Ebla, for the Levites, and for the *Bene Qedem* as well.
+
+**The Magi as one case**
+
+- *Magus* is the title of the priests of the western Iranians, from the Medes to the Sasanians. Whether it began as the name of a tribe (Herodotus 1.101) is disputed (Dandamayev, *Iranica*, "Magi").
+- The records show Magi drawing rations, pouring libations, checking stores, supervising workmen and witnessing contracts. One of them has a second title, *pirramasda*, perhaps "outstanding memorizer", which probably marked those who knew the hymns by heart (Dandamayev). The title of Magus alone did not say so.
+- Later priests kept the scheme and lost its sense in places. When bronze had replaced stone they called crystal both a stone and a metal, to keep the old link between dominion and the stone sky (Boyce, *Iranica*, "Aməša Spənta"). In the body–world map "later theologians (or copyists?) appear to have forgotten the logical correspondences" (Gignoux, *Iranica*, "Microcosm and Macrocosm").
+- Swedenborg states the general law: "there is no reflection upon the person". With priests "the priestly function itself" is what represents, whoever holds it (*AC* §1361). He says the same of Israel's rites, which were correspondences whose meaning the nation did not know (*TCR* §204). The circles who composed the Word are among the few who understood, and for them the case is made separately (strain #27).
+- The sources give no reason to think this priesthood an exception, and some to think it was not. It was hereditary, and sons learned early to recite, presumably what the daily ritual needed. Higher study was a separate course of three years. The Avesta's own early teaching stresses exact pronunciation "rather than understanding" (*Yasna* 19.5–6), and this grew as the texts became harder to follow, "particularly when the center of Zoroastrianism shifted to Western Iran" (Kreyenbroek 2022, 204–206). These sources are Avestan and Sasanian; for the Achaemenid and Parthian Magi there is no direct account.
+- Some did understand more. There were scholar-priests who studied the meaning (Kotwal, *Iranica*, "Hērbedestān"), and what Aristotle and Theopompus report of the Magi is a connected doctrine. A sentence that says "the Magi knew" needs evidence of this kind.
+
+**What we can claim, and on what ground**
+
+| Claim | Ground | Kind |
+|-------|--------|------|
+| Correspondence is a law of things, and nobody invented it | Strain #11 | Framework |
+| The knowledge is older than the Magi on record | The Iranian system stands in the Gathas (below); the first Magus on record is Gaumāta, 522 BCE (Dandamayev, *Iranica*, "Magi") | Follows from the dating of the Gathas |
+| Israel knew the Bene Qedem for their wisdom | 1 Kgs 4:30 measures Solomon against it, and 4:33 describes his own as speech about trees, beasts, birds, creeping things and fish; Job is "the greatest of all the people of the east" (Job 1:3), and in his book the beasts teach (12:7–8) and God answers out of creation (38–41) | Attested in the text |
+| A seer of that country told the state of the world through its animals | The book of Balaam at Deir 'Alla, c. 800 BCE; Num 23:7 (*The Children of the East* §3.6) | Attested; the text is badly broken |
+| The knowledge remained longest in Syria | *AC* §3249: "in Syria were the last remains of the Ancient Church". He infers it from the Word: Balaam, 1 Kgs 4:30, Matt 2 | Swedenborg |
+| The Iranian tradition linked spiritual qualities to created things early | Good purpose and cattle (*Yasna* 28.1, 31.10), truth and fire (34.4, 43.4), devotion and earth (30.7, 47.3), wholeness and immortality with water and plants (33.8, 51.7): all the links but one are "subtly adumbrated in the Gāthās" (Boyce, *Iranica*, "Aməša Spənta", following Lommel; some scholars held the scheme to be later) | Attested, on Boyce's reading |
+| That tradition comes from eastern Iran, far from the Syrian steppe | "General agreement" (Gnoli, *Iranica*, "Avestan Geography"). The nearest thing to a consensus date is c. 1000 BCE, "give or take a century or so", with proposals from c. 1750 BCE to the sixth century (Malandra, *Iranica*, "Zoroaster ii") | Scholarly reconstruction |
+| "Magus" is the title of an office | The priests of the western Iranians; official priests of the kings from at least Darius I. When and how far those who held it took up the Zoroastrian teaching is disputed (Dandamayev) | Attested; the adoption is open |
+| Genesis tells the parting of the East and Israel as that of Ishmael and Isaac | Gen 17:20–21; 25:6, 9, 12–18; Judg 8:10, 24; Jer 49:28; Massa and Tema in Assyrian record; *AC* §§2657, 3268 (below) | Reading, on the fit of history and spiritual sense |
+| "Magi" is also a name for those who knew the correspondences | "Those who knew the correspondences of that Word were called wise and intelligent, and afterward diviners and Magi" (*TCR* §279); the knowledge was long preserved in Asia "among those called diviners and sages, and by some Magi" (*TCR* §203); "wise men were so called at that time" (*AC* §3762:5) | Swedenborg. He speaks of wise men in general, not of the Persian priesthood |
+
+**What is inference, and must be written as inference**
+
+- **One older knowledge behind both lines.** Its grounds are Swedenborg's account of an Ancient Church spread over many kingdoms (*AC* §1238; *TCR* §202) and the common method: a thing is read by what it does. His lists of those kingdoms do not name Persia, though he places a surviving Ancient Word in Great Tartary (*TCR* §279). The method could also have grown up separately, because it follows the nature of things (*The Garment and What Wears It* §11.5 names this alternative).
+- **Balaam as a forerunner.** His book reads the creatures in the lands east of Israel nearly three centuries before the first Magus on record. In that sense he comes before. That the one led to the other is not recorded, and Iran had its own older hymns.
+- **Ebla.** Its lists (c. 2400 BCE) name birds, fish and beasts by class, in a city archive of the region. They show that the region had the learning. That the pastoral peoples shared it is inferred.
+- **Who the Bene Qedem were.** The Bible places them in Aram (Gen 29:1; Num 23:7), beside Kedar (Jer 49:28) and with Midian and Amalek (Judg 6:3), and sends the sons of Keturah "eastward to the east country" (Gen 25:6). Their overlap with Edomites and Shasu is a reconstruction (*The Children of the East* §10.5).
+
+**What we do not claim**
+
+- **That the Magi took the knowledge from the Bene Qedem.** No record gives a transfer, a date or a meeting. *The Bifurcated Gnosis* §4 supports it only from other library documents. The Iranian system has a nearer source, its own older hymns.
+- **That Leviticus and the Persian tradition classify the animals alike "point for point".** They share the attention to what a creature does, and both set apart much that crawls. The judgments differ. The pig is unclean in Lev 11:7; in the *Bundahišn* it "smites all contamination at a glance" (GBd 24.52), and in the Avesta the god of victory appears as a boar and as a camel (*Yašt* 14.11, 14.15). The dog and the hedgehog are among the good creatures there (*Vendīdād* 13). The two also ask different questions: clean or unclean, and good or evil creation.
+- **That the Magi perverted correspondence into magic.** The word is Greek, and the witnesses divide. Aristotle and Dinon said the Magi knew nothing of magic (Diogenes Laertius 1.8), and the Avesta counts sorcerers among the enemies (*Yašt* 8.44). Others report their divination (Diogenes Laertius 1.7), and Pliny calls their whole skill a fraud (*NH* 30.1). Swedenborg describes the turn to magic as the fate of the science itself, among "some of the nations" (*AC* §1241; §10252:6; *TCR* §204). He does not lay it to the Persian priests. The distinction between reading a correspondence and using it for power holds for whoever has the knowledge.
+- **That the Bene Qedem had direct perception.** See below.
+
+**Perception and knowledge are two different things.** Direct perception belonged to the Most Ancient Church. What it had perceived was collected into doctrine, and the Ancient Church after it held that doctrine as living knowledge. The man of that church "knew but did not perceive what the representatives and significatives involved" (*AC* §2897). The Bene Qedem inherit the knowledge, not the perception. This is the same order as in strain #5, where the Ancient Church comes after the Fall.
+
+**Where the forms can be followed**
 ```
-Ancient Church (intuitive perception)
+Most Ancient Church (direct perception)                              Swedenborg
+    ↓ perception fades
+"Enoch" (what had been perceived is collected into doctrine)         Swedenborg
     ↓
-"Enoch" (codification into doctrine)
-    ↓
-Bene Qedem (nomadic preservation via nature observation)
-    ↓ [BIFURCATION]
-    ├─→ EAST: Magi (appropriation → imperial science → *Mageia*)
-    └─→ WEST: Isaac/Israel (covenantal revelation → Torah/Prophecy)
+Ancient Church (living knowledge, in many kingdoms of Asia)          Swedenborg
+    ├─→ Syria and the steppe: the Bene Qedem (Job, Balaam)           Hebrew Bible, Deir 'Alla, Swedenborg
+    ├─→ Israel: the Word; the rites kept without their meaning       Hebrew Bible, Swedenborg
+    │      (Genesis tells the parting of these two as Ishmael and Isaac)
+    ├─→ Iran: the Gathas, the Avesta, the rites of the Magi          Avesta; its place in this tree is the library's inference
+    └─→ elsewhere: idolatry, myth and magic                          Swedenborg
 ```
 
-**Who Were the Bene Qedem?**
-| Aspect | Description |
-|--------|-------------|
-| Identity | Ishmaelites, Midianites, Edomites, Ketureans—Abrahamic offshoots "sent East" |
-| Geography | Syro-Arabian desert, Transjordanian plateau into deep Arabia |
-| Method | *Listenwissenschaft* ("science of lists")—taxonomic wisdom via nature observation |
-| Exemplar | **Job**—"greatest of all the Bene Qedem" (Job 1:3)—book contains zero Torah/Temple references; relies entirely on creation-revelation |
-| Connection | Linked to **Shasu** nomads of Yahweh; proto-Israelite bridge |
+| Step | Source |
+|------|--------|
+| Most Ancient Church | *AC* §920: "in each object of sense they perceived something Divine and heavenly" |
+| "Enoch" | *AC* §§519, 521: he "reduced to doctrine what in the Most Ancient Church had been a matter of perception"; *TCR* §202 |
+| Ancient Church | *AC* §§920, 1238, 2897; cultivated "especially in the land of Canaan, in Egypt, Assyria, Chaldea, Syria, Arabia, Tyre, Sidon, and Nineveh" (*TCR* §202; *Sacred Scripture* §21) |
+| Loss | *AC* §1241; *TCR* §204; *Sacred Scripture* §§22–23 |
 
-**What Was the "Magian Appropriation"?**
+**Isaac and Ishmael: the parting told as a family**
 
-The Magi (*Magu*) began as a Median tribe (c. 550 BCE), then became hereditary imperial priests:
-- **Stripped** the fluid nature-wisdom of its nomadic humility
-- **Rigidified** it into "imperial science" (*Damdat Nask* taxonomies)
-- **Perverted** correspondence from *elevation* (seeing sun → thinking Divine Love) to *manipulation* (invoking sun to control outcomes)
-- This degradation is the origin of "Magic" (Greek *Mageia*)
+Genesis describes a real parting of ways: one household, and two sons who go on differently, the East that reads creation and Israel that holds the covenant. The ground for reading it so is that the same story fits at two levels, in history and in the spirit.
 
-**The Isaac-Ishmael Scribal Construct**
+- **In history.**
+  - Ishmael's sons are peoples of record. Massa and Tema (Gen 25:14–15) brought camels and aromatics to Tiglath-pileser III in the eighth century BCE (RINAP 1, no. 42; the list is partly restored).
+  - They belong to the East. The army "of the people of the East" that Gideon defeats (Judg 8:10) are called Ishmaelites (8:24), and Kedar, a son of Ishmael (Gen 25:13), stands beside the Bene Qedem in Jeremiah (49:28).
+  - The East is known for wisdom, not for the covenant: 1 Kgs 4:30; Job, whose book never refers to the Torah of Moses or the Temple; perhaps also Agur and Lemuel, if "Massa" in Prov 30:1 and 31:1 names the tribe, which is disputed (*Those Who Spoke in Parables* §6.3). Israel has the covenant, the law and the prophets.
+  - Genesis makes the two brothers. Ishmael is blessed and the covenant goes to Isaac (17:20–21), and together they bury their father (25:9).
+- **In the spirit, as Swedenborg reads it.** The first rational is built from the senses, experience and the sciences; the second is formed by the Lord (*AC* §2657; the wild ass as rational truth, §1949; Isaac as the Lord's Divine rational, §2083). He speaks of states in a person, and of peoples as well: Ishmael's sons signify the spiritual church "especially among the Gentiles" (§3268), who "from rational light know that there is one God" (§3263), and he takes "Kedar and the sons of the east" together for that church (§3268:5).
+- **The fit.** What Ishmael does is the same at both levels: he comes to truth from below, from what is seen. Isaac receives it. That is what correspondence leads one to expect (*The Children of the East* §6).
+- **Its reach.** It is a reading of what the story describes. No record outside the Bible tells of the parting, or of Abraham's household (*The Children of the East* §6.1). It covers the East and Israel. Iran is not in the family, and no text makes the Magi descend from Ishmael or Keturah.
 
-The separation of Isaac and Ishmael in Genesis is a **deliberate theological historiography** mapping the bifurcation:
+**Matthew 2**
 
-| Figure | Corresponds To | Epistemology | Geographic Destiny |
-|--------|---------------|--------------|-------------------|
-| Ishmael (*pere adam* = "Wild Ass") | Rational Truth / Science / Correspondence | *Listenwissenschaft* / Nature observation | East (Arabia/Persia) |
-| Isaac | Spiritual Truth / Covenant / Revelation | Influx / Divine reception | West (Canaan/Judea) |
+The scene is the evangelist's composition (strain #15). In it, wise men from the East know the sign and learn the place from Israel's Scripture (Mic 5:2). Swedenborg counts them among the sons of the east (*AC* §3762:5). The library reads the scene as a meeting of two streams, the East that reads creation and Israel that keeps the Word (*The Bifurcated Gnosis* §7). It is not evidence for how the knowledge reached the Magi.
 
-The "casting out" of Hagar and Ishmael = the epistemological divorce of Science from Faith.
+**Documents that state this position** (2026-12-27):
+- [x] `data/04_Early_Christian_History/The Bifurcated Gnosis...md` — **PRIMARY**: the East and Israel as one family that parted (§6), Iran as a line of its own (§4), "Zoroaster" as name, office and voice (§5)
+- [x] `data/02_Swedenborgian_Theology/The Magian Cosmos...md`
+- [x] `data/02_Swedenborgian_Theology/The Science of Correspondences... Magi...md`
+- [x] `data/00_Master_Theses/The Children of the East...md` — the evidence for the Bene Qedem (§3), Ishmael and Isaac (§6), and the limits (§10.5)
+- [x] `data/08_Correspondential_Texts/The Garment and What Wears It...md` — the Uruk–Ebla matrix as the root of the Hebrew strain; its link with the Iranian strain as inference (§§7–8)
+- [x] `data/08_Correspondential_Texts/The Book of Zoroaster and the Children of the East...md` — the list took its present shape in Egypt; the name is that of a tradition (§§4.2–4.5)
+- [x] `data/00_Framework/The Transmission of the Ancient Word...md` — §IV
+- [x] `data/00_Framework/The Bifurcated Inheritance...md` — §VII
+- [x] The twelve documents that carried an inline `[CORRECTION #18]` since January 2026 now state the position in their own text, and the notes are removed: *The Aramaic Nexus*, *The Cycle of Celestial Knowledge*, *The Luminous Science*, *The Celestial Scribe*, *The Persian Architecture of a New Faith*, *The Celestial Synthesis* (`04`); *The Divine Bricolage* (`00_Framework`); *The Resonant Cosmos* (`02`); *The Arch-Bricoleur of the Academy*, *The Lithic Palimpsest*, *The Archival Rupture*, *The Architecture of the Ancient Word* (`06`)
 
-**The Re-Integration at Bethlehem**
-
-The Magi narrative in Matthew 2 represents the **re-integration** of the bifurcated lineages:
-- Magi bring the **Eastern** method: reading the Star (General Revelation via nature)
-- Jewish scribes provide the **Western** content: Scripture (Special Revelation)
-- Magi could *see* the sign but needed *Torah* to locate the reality
-- The synthesis: "Wild Ass" (Rationality) finally submits to the Divine Human
-
-**Documents with corrected position**:
-- [x] `data/04_Early_Christian_History/The Bifurcated Gnosis...md` (comprehensive treatment)
-- [x] `data/06_Mythological_Studies/The Architecture of Influx...md`
-- [x] `data/06_Mythological_Studies/The Agency of the Ancients...md`
+**Zoroaster.** The library's point is settled and nothing stands open in it. The name is that of a tradition and of an office (*Yasna* 19.18, 26.1), as "Enoch" and "Noah" are the names of communities, and the voice of the Gathas is that of a purifier, who did not originate the knowledge (*The Transmission of the Ancient Word* §IV.B; *The Bifurcated Gnosis* §5). Scholarship agrees on both halves: a great reformer composed the Gathas, and his name became that of the movement (Malandra, *Iranica*, "Zoroaster ii"). Do not argue from the conflicting ancient dates. They come from the Zoroastrian ages of the world and from a Greek attempt to make him the teacher of Pythagoras (Beck, *Iranica*, "Zoroaster v").
 
 #### Annotation Template
 ```markdown
-> **[CORRECTION: Magi Attribution]** This section attributes correspondence to the Magi.
-> Forensic analysis shows the **Bene Qedem** (nomadic "Children of the East"—Ishmaelites, 
-> Midianites, Edomites) were the true carriers. The Magi APPROPRIATED and INSTITUTIONALIZED
-> this wisdom for imperial power ("Magian Appropriation"). Job = exemplar of Bene Qedem wisdom.
-> See "The Bifurcated Gnosis" for the corrected transmission chain.
+> **[CORRECTION #18: Magi Attribution]** This section presents the Magi as the source of the science of correspondences.
+> Neither they nor any other people originated it. The *Bene Qedem* ("Children of the East") were known for their
+> wisdom (1 Kgs 4:30; Job 1:3), and Swedenborg finds the last remains of the knowledge among them (*AC* §3249). The Iranian tradition has its own system, already in the Gathas.
+> "Magus" is the title of the priests through whose office it passed, not the name of those who saw it.
+> See "The Magian Cosmos" §§1 and 5.2.
 ```
 
 #### Cross-References to Other Strains
 
-This correction affects multiple strains:
-
 | Strain | Impact |
 |--------|--------|
-| #6 (Magi and Daniel Historicity) | Daniel's "Rab-mag" role must be recontextualized—transmission, not origination |
-| #7 (Correspondences Validation) | Zoroastrian parallels remain valid but represent *parallel preservation*, not *source* |
-| #11 (Correspondence as Ontology) | Strongly supports—Bene Qedem preserved transmitted wisdom; Magi institutionalized it |
-| #15 (Magi Narrative) | Updated—Magi as descendants of appropriators, not originators |
+| #6 (Magi and Daniel Historicity) | Daniel's titles (*Rab-signīn*, Dan 2:48; *Rab-hartummin*, Dan 4:9) belong to the court tales; no source shows a school of his among the Magi |
+| #7 (Correspondences Validation) | Zoroastrian parallels are a second witness, not the source |
+| #11 (Correspondence as Ontology) | The law is no one's invention; that the knowledge of it was handed on is a separate, historical claim |
+| #15 (Magi Narrative) | Matthew names the priesthood; Swedenborg sees in the visitors the sons of the east |
 
 ---
 
@@ -1281,7 +1330,7 @@ Use blockquote format at the relevant section:
 
 ## Maintenance
 
-**Last Updated**: 2026-01-26  
+**Last Updated**: 2026-12-27  
 **Next Review**: After completing document review checklist
 
 ### Change Log
@@ -1298,6 +1347,8 @@ Use blockquote format at the relevant section:
 | 2026-06-15 | Added strain #25 (Filter Model as Framework Position)—CORRECTION (Medium). Four AI-generated corpus documents present the filter/transmission model as the framework's own position on brain–mind relation. Framework actual position established in *The Surface That Withholds Nothing* (data/01_Consciousness_Studies/). Annotation applies to: *The Seed and the Sun* (§3.5 + conclusion), *The Neurocentric Limit* (§7), *The Ontological Transition* (§2.3), *The Epistemic Architecture*. Anti-dying-brain arguments remain valid. |
 | 2026-12-22 | Added strain #27 (The Unknowing Scribe)—**CRITICAL** correction. Fourteen documents restated in the text itself; no annotations needed. |
 | 2026-12-22 | Added strain #28 (Swedenborg on a Pedestal)—flag list for passages where his name does the work of evidence. The rule itself is in `CLAUDE.md`. |
+| 2026-12-23 | Strain #18 corrected against its sources: direct perception belongs to the Most Ancient Church, living knowledge to the Ancient Church and the Bene Qedem; sources added for each step; Syria added to the geography, Balaam to the exemplars; Ishmael and Isaac stated as the first and second rational (*AC* §2657). Matching lines in #11 and #15. |
+| 2026-12-27 | Strain #18 rewritten at the author's request to what the evidence carries, and around how the knowledge is carried: seen by someone, laid down in a form, handed on through people and offices that need not see it. "Magus" is the title of an office (*AC* §1361; *The River and the Vessel* §6.4; Kreyenbroek, "Early Zoroastrianism and Orality", *Oral Tradition* 35/2, 2022). Withdrawn as claims: that the Magi took the knowledge from the Bene Qedem, that the animal classes of Leviticus and the Persian tradition match point for point, that the Magi perverted the science into magic, and a descent of the Magi from Ishmael. Kept, and given its evidence: Ishmael and Isaac as the parting of the East and Israel (Judg 8:10, 24; RINAP 1, no. 42; *AC* §3268:5). Added: the Gathas, *TCR* §§203, 279, Diogenes Laertius 1.8. New heading and anchor. Matching lines in #7, #11 and #15. |
 
 ### 22. The Self and the Proprium: From "Gnostic Impulse" to Self-Sourcing
 

@@ -86,7 +86,7 @@ None of this makes him the founder of what came. He himself had gone back to Jer
 
 ## **VII. By Function**
 
-Paul is truth that goes out (*Whoever Speaks from Himself* §X). Truth can be joined to one of two loves, and it serves the love that has it. When it comes home to love of the neighbor, it feeds the poor. When love of ruling takes hold of it, it becomes an instrument, and the same sentences do a different work. This is what happened here. The rulers did not have to change his words. It was enough that another love read them.
+Paul is the word as it is heard and carried by zeal (*Whoever Speaks from Himself* §X). Truth that is heard can be joined to one of two loves, and it serves the love that has it. When it comes home to love of the neighbor, it feeds the poor. When love of ruling takes hold of it, it becomes an instrument, and the same sentences do a different work. This is what happened here. The rulers did not have to change his words. It was enough that another love read them.
 
 Swedenborg calls the love of ruling by means of holy things *Babylon*: "all who wish to have dominion by religion" (*Last Judgment* §54). By the *dragon* he means those who separate faith from love of the neighbor, and he sees them live from "a single saying of Paul falsely understood" (*Apocalypse Revealed* §§537, 675). He puts the fault where it belongs, with the readers (*Theological Forensic Analysis* §4).
 

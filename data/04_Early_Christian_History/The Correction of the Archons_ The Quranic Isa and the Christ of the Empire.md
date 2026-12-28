@@ -42,7 +42,7 @@ Paul speaks of the "god of this world" (2 Cor 4:4), who blinds the minds of unbe
 The imperial church kept the Scriptures of Israel and declared their Law to have ended.
 
 * **The Law as "Curse":** It quoted Paul's words that "Christ redeemed us from the curse of the Law" (Gal 3:13), and that the Law had been a guardian, given through angels (Gal 3:19, 24; Ginzberg and Kohler 1901). He means the curse that the Law pronounces on those who do not do it (3:10), and he calls the Law itself holy (Rom 7:12).  
-* **Faith (*Pistis*) vs. Works:** "Without works of the law" (Rom 3:28) is said of circumcision, food and feast days, over which Paul did part from the people of James. "The doers of the law will be justified" (Rom 2:13) and "keeping the commandments of God" (1 Cor 7:19) are his words as well. In the church the first sentence became a doctrine, and the others were forgotten (*Whoever Speaks from Himself* §VIII).
+* **Faith (*Pistis*) vs. Works:** "Without works of the law" (Rom 3:28) is said of circumcision, food and feast days, over which Paul did part from the people of James, though in Romans 4:5 and 9:12 he speaks of works as such. "The doers of the law will be justified" (Rom 2:13) and "keeping the commandments of God" (1 Cor 7:19) are his words as well. In the church the first sentence became a doctrine, and the others were forgotten (*Whoever Speaks from Himself* §VIII).
 
 #### **2.1.3 The Christ Who Is God Beside God**
 

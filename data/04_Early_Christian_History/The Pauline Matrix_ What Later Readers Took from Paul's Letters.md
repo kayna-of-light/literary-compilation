@@ -6,7 +6,7 @@ A matrix is a mold. Many things have been cast in the letters of Paul. Marcion t
 
 The method is simple. Each sentence on which such a reading rests is read again in the place where it stands, with the lines before and after it, in Greek. Then the readers are asked what they left out.
 
-The result can be said beforehand. **Paul thinks in opposites**: flesh and spirit, letter and spirit, law and faith, this age and the age to come, the outer and the inner human being. Whoever takes these as two states of the same human being and the same world finds in them a teaching that James and Jesus share. Whoever takes them as two worlds, two classes of people or two gods has a system that Paul's own letters contradict. The seed of that system is the way he is read. It is not in what he says.
+The result can be said beforehand. **Paul thinks in opposites**: flesh and spirit, letter and spirit, law and faith, this age and the age to come, the outer and the inner human being. Whoever takes these as two states of the same human being and the same world finds in them much that James and Jesus share. Whoever takes them as two worlds, two classes of people or two gods has a system that Paul's own letters contradict. The seed of that system is the way he is read. But he gave the readers a hand in it, because he himself reads the names of the Scriptures as peoples and times (§II.J).
 
 ## **II. The Sentences and Where They Stand**
 
@@ -70,7 +70,11 @@ Christ "emptied himself, taking the form of a slave, being born in the likeness 
 
 ### **I. "Without Works of the Law"**
 
-This sentence (Rom 3:28) is treated in *Whoever Speaks from Himself* §VIII. The works he means are circumcision, food and the calendar, and the commandments remain. "Faith alone" is not his expression.
+This sentence (Rom 3:28) is treated in *Whoever Speaks from Himself* §VIII. The works he means there are circumcision, food and the calendar, and the commandments remain. "Faith alone" is not his expression. In Romans 4:4–5, 9:11–12 and 11:6 he speaks of works as such, in order to shut out merit. Whoever took these sentences by themselves could build on them.
+
+### **J. The Names as Peoples**
+
+His opposites are inner. His names mostly are not. Adam is the first of two men, Hagar is the present Jerusalem that is to be cast out, Jacob and Esau are chosen and rejected before they had done anything, Pharaoh is a man whom God hardened (Rom 5:12–19; Gal 4:24–30; Rom 9:10–18). An earlier event points to a later one, on the same plane. When a name is not opened to a state, it stays with somebody, and then there are peoples whom God has rejected. A doctrine that God has chosen some and rejected others can begin here. Paul himself ends elsewhere: God "has shut up all in disobedience, so that he may have mercy on all" (11:32) (*Whoever Speaks from Himself* §VII).
 
 ## **III. What They Left Out**
 

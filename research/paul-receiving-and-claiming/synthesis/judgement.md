@@ -1,3 +1,5 @@
+> **Superseded 2026-12-28** by `second_reading.md`. This judgement was reached with three questions as a filter and with its outcome written down beforehand (`store/what_the_notes_passed_over.md`). The verses are correct. The picture is not complete, and it smoothed over the difference with James.
+
 # Judgement: Paul by John 7:16–18
 
 What the letters gave when they were read whole, before the library's own documents on him were opened again. Evidence: `store/letters_01`–`05`, `store/witnesses.md`. Written up in `data/05_The_Self/Whoever Speaks from Himself_ Paul Between Receiving and Claiming.md`.

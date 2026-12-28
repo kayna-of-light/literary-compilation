@@ -103,7 +103,7 @@ The most complete statement is in a letter to his friend Gabriel Beyer, of 15 Ap
 
 He then names Paul on justification by faith, "quite misunderstood," and the doctrine of faith alone, "built on an entirely false foundation."
 
-This is hard to square with the Diary's sentence that Paul had not mentioned "the least word of what the Lord taught" (*SD* §4412), and it must be given more weight. The Diary was a private record of experiences, written down as they came. The published works are what he was prepared to answer for, and he appeals in them to the text, where every reader can check him. Checked on the text, they are right (*Whoever Speaks from Himself* §VIII).
+This is hard to square with the Diary's sentence that Paul had not mentioned "the least word of what the Lord taught" (*SD* §4412), and it must be given more weight. The Diary was a private record of experiences, written down as they came. The published works are what he was prepared to answer for, and he appeals in them to the text, where every reader can check him. Checked on the text, they are right about Romans 3:28 and about charity. They do not speak of Romans 4:4–5 and 9:11–18, where Paul sets aside works as such and lets God harden whom he wills. There Swedenborg's own teaching, that all are predestined to heaven and none to hell (*Divine Providence* §329), stands with James and not with Paul (*Whoever Speaks from Himself* §VIII).
 
 ### **Table 2: Soteriological Models**
 

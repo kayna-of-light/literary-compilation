@@ -140,7 +140,18 @@ Love has no need to say whose word it brings. It is known by what it does.
 
 **The *Apocalypse of Paul*** puts the question to him. He is on his way up to Jerusalem, to the Twelve, and a small child tells him to let his mind awake, "that you may know what is hidden in what is visible" (V 19,10–14). In the seventh heaven an old man asks: "Where are you going?" He answers as James does in the next book, "to the place from which I came" (23,8–10; 34,16–18). Then: "**Where are you?**" (ⲉⲕⲧⲱⲛ, 23,11). In the *Hypostasis of the Archons* (II 90,20) and *On the Origin of the World* (II 119,27) this is the ruler's question to Adam. By what he does the ruler is the self, which looks for what it takes to be its own. Paul answers with what he is going to do. "How will you be able to get away from me?" says the old man, and the gate opens when the Spirit has him give the sign that is already in his hand (23,1–30). What let him through he had had all along.
 
-**The Valentinians** call him the Apostle and quote him. They take from him the words in which he is nearest to them, the inner human being, the soulish and the spiritual, the mirror, the body with its members. What they themselves teach about the soul's origin and way, the bridal chamber and the Name does not come from his letters, in which it is not found (*When We Were Hebrews* §§4–6, 11).
+**The Valentinians** say in one sentence what his name is for them. "In the type of the **Paraclete**, Paul became **the Apostle of the Resurrection**" (*Excerpts of Theodotus* 23.2). In their account the Paraclete is the one who is sent to Wisdom, who was left outside, and who brings her back. So Paul is for them a state: the help that goes out to those who are outside, and the awakening in those whom it reaches. The same passage says how he speaks. He preached the Savior in two ways, to each as each could know him, for "each one knows the Lord after his own fashion, and not all in the same way" (23.3–4).
+
+Their books bear this out.
+
+- **He asks.** The prayer in his name does what the letters seldom do. "I am yours, who came forth from you. You are my mind, bring me forth. You are my treasury, open to me. You are my fullness, receive me. You are my rest" (*Prayer of the Apostle Paul* I A,4–9). Nobody is compared with anyone here, and nothing is earned.
+- **He rises with the Savior now.** "As the Apostle said: we suffered with him, and we rose with him, and we went to heaven with him" (*Treatise on the Resurrection* I 45,24–28).
+- **He goes up**, and is asked where he is (*Apocalypse of Paul*, above).
+- **He becomes like what he carries**: "Paul, who has become like Christ" (*Teachings of Silvanus* VII 108,30–32, a book of Alexandria that is not usually counted as Valentinian).
+
+Above all, they open what he had left closed. Paul speaks of Hagar's son and Sarah's as two peoples. Theodotus takes the same words and says: "**Israel is an allegory, the spiritual human being who will see God**", and the son of the slave woman is the change of the soulish "from slavery to freedom" (*Exc.* 56.5–57). The olive tree on which the nations are grafted is the soul coming into faith (56.4). *Flesh* is weakness (67.1). The law in his members is the lower soul that strives against the mind (52.1). When Ptolemy wants to show that the Passover and the unleavened bread are images, he names Paul as his witness (*Letter to Flora*, in Epiphanius, *Pan.* 33.5), and it is the place where Paul himself reads by what the thing does (1 Cor 5:7).
+
+So the church's charge that they overthrew Paul stands on its head. He had the opposites and they had the states. They took a man who saw peoples and times, and they read him from within. What they taught about the soul's origin and way they did not have from him (*When We Were Hebrews* §§4–6, 11). They found him in it.
 
 **Swedenborg** speaks of him in two ways. His private diary has a severe verdict on a spirit whom he took for Paul: that the love of self "remained with him also afterwards" (*Spiritual Diary* §4412). That is a report about a spirit, and it is quoted here as such. His published works deal with the letters, and they defend them against their readers (*Theological Forensic Analysis* §4.5).
 
@@ -150,7 +161,7 @@ By what he does Paul is **the word as it is heard and carried by zeal**. It come
 
 And it points beyond itself. After the list of gifts and the call to be zealous for them he writes: "And I show you a way far beyond" (1 Cor 12:31). The way is love, and when he speaks of love he speaks from it. The word that has been heard is on its way to becoming the word that is planted within. James is what it comes to when it is done.
 
-This holds in other books that tell of him. In Acts he hears first and sees when a brother touches him. In the *Homilies* the man of the vision is asked to become a disciple and a fellow-worker. In the *Apocalypse* he must learn that what he needs is already in his hand. In his own letters he goes up to Jerusalem in the end with bread for the poor.
+This holds in other books that tell of him. In Acts he hears first and sees when a brother touches him. In the *Homilies* the man of the vision is asked to become a disciple and a fellow-worker. In the *Apocalypse* he must learn that what he needs is already in his hand. For the Valentinians he is help sent to those who are outside, and the rising of those whom it reaches. In his own letters he goes up to Jerusalem in the end with bread for the poor.
 
 ## **XI. What Can Be Said**
 
@@ -164,6 +175,7 @@ He was not the enemy of James, and he did not have what James had. He did not re
 - The letters are occasional and were written in conflicts. 1 Corinthians 14:34–35, just before 14:37–38, and 1 Thessalonians 2:14–16 may be additions. Nothing rests on them. The disputed letters were not used.
 - What the opponents and James's people said is known only through him or from later books.
 - That the *Letter of James* is by James is disputed. What is said of the letter does not depend on it.
+- *Exc.* 56 also says that few are spiritual, and that these are saved by nature. How this is to be understood is discussed in *When We Were Hebrews* §10.2. Clement, who made the extracts, does not always mark where Theodotus ends.
 - The old man's second question is usually translated "Where are you from?". For *from where* the next book has other words (ⲟⲩⲉⲃⲟⲗ ⲧⲱⲛ, V 33,15–16).
 - Sections VII and X are readings by function. The verses can be checked at each place.
 
@@ -172,23 +184,25 @@ He was not the enemy of James, and he did not have what James had. He did not re
 **Primary Sources:**
 
 1. *The Clementine Homilies.* Translated by James Donaldson. In *Ante-Nicene Fathers*, vol. 8, edited by Alexander Roberts, James Donaldson, and A. Cleveland Coxe. Buffalo, NY: Christian Literature Publishing Co., 1886. Cited by homily and chapter (*Hom.*).
-2. Irenaeus. *Against Heresies.* Translated by Alexander Roberts and William Rambaut. In *Ante-Nicene Fathers*, vol. 1. Buffalo, NY: Christian Literature Publishing Co., 1885. Cited by book, chapter and section (*Haer.*).
-3. Jerome. *Commentary on Isaiah* 9:1, quoting the Nazarenes. In A. F. J. Klijn and G. J. Reinink, *Patristic Evidence for Jewish-Christian Sects.* Leiden: Brill, 1973.
-4. Linssen, Martijn A. T. *Nag Hammadi Library Complete Transcription.* Thomas Miscellaneous, Part X. 2024. The Coptic of the *Apocalypse of Paul* (V,2), the *First Apocalypse of James* (V,3) and the other Nag Hammadi books is quoted from it, in this document's own translation, by codex page and line.
-5. *Novum Testamentum Graece.* Edited by Barbara Aland, Kurt Aland, Johannes Karavidopoulos, Carlo M. Martini, and Bruce M. Metzger. 28th rev. ed. Stuttgart: Deutsche Bibelgesellschaft, 2012. Quoted in this document's own translation.
-6. *Septuaginta.* Edited by Alfred Rahlfs and Robert Hanhart. 2nd rev. ed. Stuttgart: Deutsche Bibelgesellschaft, 2006. Quoted in this document's own translation.
-7. *The Greek New Testament: SBL Edition.* Edited by Michael W. Holmes. Atlanta: Society of Biblical Literature, 2010. The words of section IV were counted on this text.
-8. Swedenborg, Emanuel. *Angelic Wisdom about Divine Providence.* Translated by William Frederic Wunsch. Standard Edition. West Chester, PA: Swedenborg Foundation, 2009. Cited by section number (§).
-9. Swedenborg, Emanuel. *Apocalypse Revealed.* Translated by John Whitehead. Standard Edition. 2 vols. West Chester, PA: Swedenborg Foundation, 2009. Cited by section number (§).
-10. Swedenborg, Emanuel. *The Spiritual Diary of Emanuel Swedenborg.* Vol. 3, translated by George Bush and John H. Smithson. London: James Speirs, 1883 (§4412). Cited by number (§).
-11. Swedenborg, Emanuel. *True Christian Religion.* Translated by John C. Ager. Standard Edition. 2 vols. West Chester, PA: Swedenborg Foundation, 2009. Cited by section number (§).
-12. Tertullian. *Against Marcion.* Translated by Peter Holmes. In *Ante-Nicene Fathers*, vol. 3. Buffalo, NY: Christian Literature Publishing Co., 1885. Cited by book and chapter (*Marc.*).
+2. Clement of Alexandria. *The Excerpta ex Theodoto.* Translated by Robert Pierce Casey. Studies and Documents 1. London: Christophers, 1934. Cited by section (*Exc.*).
+3. Irenaeus. *Against Heresies.* Translated by Alexander Roberts and William Rambaut. In *Ante-Nicene Fathers*, vol. 1. Buffalo, NY: Christian Literature Publishing Co., 1885. Cited by book, chapter and section (*Haer.*).
+4. Jerome. *Commentary on Isaiah* 9:1, quoting the Nazarenes. In A. F. J. Klijn and G. J. Reinink, *Patristic Evidence for Jewish-Christian Sects.* Leiden: Brill, 1973.
+5. Linssen, Martijn A. T. *Nag Hammadi Library Complete Transcription.* Thomas Miscellaneous, Part X. 2024. The Coptic of the *Apocalypse of Paul* (V,2), the *First Apocalypse of James* (V,3) and the other Nag Hammadi books is quoted from it, in this document's own translation, by codex page and line.
+6. *Novum Testamentum Graece.* Edited by Barbara Aland, Kurt Aland, Johannes Karavidopoulos, Carlo M. Martini, and Bruce M. Metzger. 28th rev. ed. Stuttgart: Deutsche Bibelgesellschaft, 2012. Quoted in this document's own translation.
+7. Ptolemy. *Letter to Flora.* In Epiphanius, *Panarion* 33.3–7. English translation of the Gnostic Society Library, http://www.gnosis.org/library/flora.htm.
+8. *Septuaginta.* Edited by Alfred Rahlfs and Robert Hanhart. 2nd rev. ed. Stuttgart: Deutsche Bibelgesellschaft, 2006. Quoted in this document's own translation.
+9. *The Greek New Testament: SBL Edition.* Edited by Michael W. Holmes. Atlanta: Society of Biblical Literature, 2010. The words of section IV were counted on this text.
+10. Swedenborg, Emanuel. *Angelic Wisdom about Divine Providence.* Translated by William Frederic Wunsch. Standard Edition. West Chester, PA: Swedenborg Foundation, 2009. Cited by section number (§).
+11. Swedenborg, Emanuel. *Apocalypse Revealed.* Translated by John Whitehead. Standard Edition. 2 vols. West Chester, PA: Swedenborg Foundation, 2009. Cited by section number (§).
+12. Swedenborg, Emanuel. *The Spiritual Diary of Emanuel Swedenborg.* Vol. 3, translated by George Bush and John H. Smithson. London: James Speirs, 1883 (§4412). Cited by number (§).
+13. Swedenborg, Emanuel. *True Christian Religion.* Translated by John C. Ager. Standard Edition. 2 vols. West Chester, PA: Swedenborg Foundation, 2009. Cited by section number (§).
+14. Tertullian. *Against Marcion.* Translated by Peter Holmes. In *Ante-Nicene Fathers*, vol. 3. Buffalo, NY: Christian Literature Publishing Co., 1885. Cited by book and chapter (*Marc.*).
 
 **Scholarly Works:**
 
-13. Tafel, R. L., ed. *Documents Concerning the Life and Character of Emanuel Swedenborg.* Vol. 2, part 1. London: Swedenborg Society, 1877. Document 224, the letter to Gabriel Beyer of 15 April 1766, 240–241.
+15. Tafel, R. L., ed. *Documents Concerning the Life and Character of Emanuel Swedenborg.* Vol. 2, part 1. London: Swedenborg Society, 1877. Document 224, the letter to Gabriel Beyer of 15 April 1766, 240–241.
 
 **Internal Library Documents:**
 
-14. [Theological Forensic Analysis: The Pauline Corpus and the Consummation of the Age](../04_Early_Christian_History/Theological%20Forensic%20Analysis_%20The%20Pauline%20Corpus%20and%20the%20Consummation%20of%20the%20Age.md). What Swedenborg wrote about Paul, in print and in private (§4.5).
-15. [When We Were Hebrews: The Valentinian Teaching as an Inheritance of the Community of James](../04_Early_Christian_History/When%20We%20Were%20Hebrews_%20The%20Valentinian%20Teaching%20as%20an%20Inheritance%20of%20the%20Community%20of%20James.md). The persons read by function (§3.4), and the community of James.
+16. [Theological Forensic Analysis: The Pauline Corpus and the Consummation of the Age](../04_Early_Christian_History/Theological%20Forensic%20Analysis_%20The%20Pauline%20Corpus%20and%20the%20Consummation%20of%20the%20Age.md). What Swedenborg wrote about Paul, in print and in private (§4.5).
+17. [When We Were Hebrews: The Valentinian Teaching as an Inheritance of the Community of James](../04_Early_Christian_History/When%20We%20Were%20Hebrews_%20The%20Valentinian%20Teaching%20as%20an%20Inheritance%20of%20the%20Community%20of%20James.md). The persons read by function (§3.4), and the community of James.

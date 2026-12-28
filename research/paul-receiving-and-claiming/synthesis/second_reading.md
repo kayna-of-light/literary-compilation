@@ -24,3 +24,11 @@ The word as it is heard and carried by zeal, on its way to the word that is plan
 ## Not claimed
 
 Anything about his ruling love. Only the Lord sees it.
+
+## The Valentinians on Paul (added the same day)
+
+- **The state they assign to his name**: "In the type of the Paraclete, Paul became the Apostle of the Resurrection"; he preached the Savior in two ways, to each as he could know him (*Exc.* 23.2–4).
+- **He asks** in the prayer under his name (I A,4–9), rises with the Savior now (*Treat. Res.* I 45,24–28), is asked where he is (V 23), "has become like Christ" (*Silvanus* VII 108,30–32).
+- **They open his names**: Israel is the spiritual human being, the slave's son the soulish on the way to freedom, the olive tree the soul coming to faith (*Exc.* 56.4–57); flesh is weakness (67.1); the law in the members is the lower soul (52.1).
+- **The charge reversed**: 2 Tim 2:18 condemns in Paul's name that the resurrection has already happened. The *Treatise* had this from "the Apostle".
+- **Strained uses** are reported by Irenaeus (*Haer.* 1.3.1). *Exc.* 56 also has "saved by nature".

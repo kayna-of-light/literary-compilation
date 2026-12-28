@@ -1,140 +1,128 @@
 # **The Apostle of the Archons: How an Empire Put Paul to Use**
 
-## **I. One Word, Two Sentences**
+## **I. Two Heirs**
 
-*Archontes* is the ordinary Greek word for rulers. Paul uses it in two places that seem to know nothing of each other.
+Paul had two kinds of heirs. One was called his destroyer and the other his church.
 
-> "None of the **rulers** of this age knew it, for if they had known, they would not have crucified the Lord of glory." (1 Cor 2:8)
+The Valentinians called him the Apostle. They read his words from within, and for that they were accused of twisting him. The bishops kept his letters, wrote others in his name, and built an order on them. In the fourth century this order became the religion of the state, and it closed the houses of those who had read him inwardly.
 
-> "**Rulers** are no terror to good conduct, but to bad. Do you want to have no fear of the authority? Do what is good, and you will have praise from it." (Rom 13:3)
+He has a sentence about rulers that can be put to the church as well. "None of the **rulers** (*archontes*) of this age knew it, for if they had known, they would not have crucified the Lord of glory" (1 Cor 2:8). A ruler, by what he does, is a power that thinks it acts from itself and does not know from whom it has its strength (*Gospel of Philip* II 55,14–19). This can be a prefect. It can be a love in the soul. It can also be a church.
 
-In the first the rulers do not know what they do, and they have killed the best that came to them. In the second they are God's servants, to whom every soul is to be subject. Both sentences are his. In the fourth century the church became the religion of the rulers, and of these two sentences it kept the second in daily use.
+## **II. What He Wrote**
 
-This document follows how Paul, who had been beaten by the rods of Roman officers (2 Cor 11:25) and wrote some of his letters in chains, became an apostle for rulers. It asks what of this was in him, and what was made of him. The older question, whether his thought is that of the so-called Gnostics, is dealt with in *The Pauline Matrix*. How he stood toward his own claim is the subject of *Whoever Speaks from Himself*.
+### **A. Rulers**
 
-## **II. What He Wrote About Rulers**
+"Let every soul be subject to the governing authorities" (Rom 13:1). Before it stands: "Repay no one evil for evil … if your enemy is hungry, feed him" (12:17–20). After it: "Owe no one anything, except to love one another" (13:8). The passage tells a small group in the capital to pay their taxes and take no revenge. It makes no exception, and that is its weakness. It could be cut out.
 
-### **A. Romans 13 in Its Place**
+He also wrote: "Do not become slaves of human beings" (1 Cor 7:23). "How dare one of you go to law before the unjust?" (6:1). At the end Christ will do away with "every rule and every authority and power" (15:24). And of himself: "Not that we **lord it over your faith**; we are fellow workers for your joy" (2 Cor 1:24).
 
-"Let every soul be subject to the governing authorities. For there is no authority except from God, and those that exist are ordained by God. So whoever resists the authority opposes what God has ordained" (Rom 13:1–2). Then follow the sword that the ruler does not bear in vain, taxes, tolls, respect and honor (13:4–7).
+Polycarp of Smyrna is the first of whom we hear that he said Romans 13 to a ruler's face: "We have been taught to render to princes and authorities ordained by God the honor that is due, **so long as it does not injure us**" (Eusebius, *Hist. eccl.* 4.15.22). Then he refused to swear, and was burned.
 
-The lines before it say: "Repay no one evil for evil … do not avenge yourselves, beloved … **if your enemy is hungry, feed him** … do not be overcome by evil, but overcome evil with good" (12:17–21). The lines after it say: "**Owe no one anything, except to love one another**, for whoever loves the other has fulfilled the law" (13:8). The passage on rulers stands between the two. It is part of an instruction to a small group in the capital on how to live among people who may wish them harm. They are not to fight and not to take revenge, they are to pay what is owed, and in everything they are to owe love.
+### **B. The Handles**
 
-Something else stands in the text that later readers did not like to hear. The authority is *under* God. It is his servant "for your good" (13:4). A ruler who claimed to be more than that would find no support here.
-
-It remains a hard passage. It does not say what is to be done when the ruler commands what is wrong. Peter says it in Acts: "We must obey God rather than human beings" (5:29). Paul does not say it here, he makes no exception, and he tells people that rulers praise those who do good, when he knew better from his own back. Whoever wanted a sentence without conditions could find it here.
-
-### **B. What He Says Elsewhere**
-
-- "When they say, **Peace and security**, then sudden destruction comes upon them" (1 Thess 5:3). Peace and security were what Rome said it had given to the world.
-- "How dare one of you, when he has a case against another, go to law before the unjust, and not before the saints?" (1 Cor 6:1). It is better to be wronged (6:7).
-- "You were bought for a price. **Do not become slaves of human beings**" (1 Cor 7:23).
-- "Our citizenship is in heaven, and from there we await a savior" (Phil 3:20). *Savior* was a title of the emperor.
-- At the end Christ will put an end to "**every rule and every authority and power**" (1 Cor 15:24).
-
-An obedient subject might have written Romans 13:1. The man who wrote these sentences meant something narrower by it than an empire could use.
-
-### **C. How the Martyrs Read It**
-
-The first of whom we hear that he used these words before a ruler is Polycarp, the old bishop of Smyrna, in the middle of the second century. He is asked to swear by the genius of Caesar. "We have been taught," he says, "to render to princes and authorities ordained by God the honor that is due, **so long as it does not injure us**" (Eusebius, *Hist. eccl.* 4.15.22). He does not swear, and he is burned. This is Romans 13 as it was understood by people who had no share in power. They gave honor, and they kept a limit.
+He left handles by which he could be taken. "If anyone does not recognize this, he is not recognized" (1 Cor 14:38). "Judged by no one" (2:15). "They added nothing to me" (Gal 2:6). "Be imitators of me" (1 Cor 4:16). "First apostles" (12:28). An authority that puts itself beyond question can be inherited together with its name (*Whoever Speaks from Himself* §IV).
 
 ## **III. Writing in His Name**
 
-The first change was made in letters that bear his name and were not written by him. The case for this is set out in *The Pastoral Epistles in Modern Scholarship*. Marcion's collection of ten letters, made about 140, does not have 1 and 2 Timothy and Titus.
+Two letters to Timothy and one to Titus bear his name and are, in the judgment of most scholars, not his (*The Pastoral Epistles in Modern Scholarship*). Marcion's collection does not have them.
 
-| Subject | The letters nearly all accept | The letters in his name |
+| | The letters nearly all accept | The letters in his name |
 |---|---|---|
-| Women | Phoebe is a servant of the church and a patron of many, Junia is outstanding among the apostles, Prisca is his fellow worker (Rom 16:1–7). Women pray and prophesy (1 Cor 11:5) | "I do not permit a woman to teach or to have authority over a man" (1 Tim 2:12) |
-| Slaves | "No longer as a slave but as a beloved brother" (Phlm 16) | "Let all who are under the yoke as slaves regard their masters as worthy of all honor" (1 Tim 6:1) |
-| Leading | Gifts given to each "for the common good" (1 Cor 12:7) | Offices with conditions (1 Tim 3:1–13; Tit 1:5–9) |
-| Rulers | Romans 13 beside 1 Cor 2:8 and 15:24 | "Remind them to be subject to rulers and authorities" (Tit 3:1); prayers for kings, "that we may lead a quiet and peaceful life" (1 Tim 2:2) |
-| Teaching | "Test everything" (1 Thess 5:21) | "Guard what has been entrusted to you, and avoid the contradictions of what is falsely called knowledge" (1 Tim 6:20) |
+| Women | Phoebe, servant and patron; Junia, outstanding among the apostles (Rom 16:1–7); women pray and prophesy (1 Cor 11:5) | "I do not permit a woman to teach" (1 Tim 2:12) |
+| Slaves | "No longer as a slave, but a beloved brother" (Phlm 16) | "Let all who are under the yoke regard their masters as worthy of all honor" (1 Tim 6:1) |
+| Knowledge | "Test everything" (1 Thess 5:21) | "Avoid … what is falsely called knowledge" (1 Tim 6:20) |
+| **Resurrection** | "As those who are **alive from the dead**" (Rom 6:13); "we are being transformed" (2 Cor 3:18) | Some "have missed the truth, saying that **the resurrection has already happened**" (2 Tim 2:18) |
 
-The one difficulty is that 1 Corinthians itself has a sentence that tells women to be silent in the assembly (14:34–35). It contradicts what the same letter says three chapters earlier, and many regard it as an addition.
+In the last line the two heirs meet. The *Treatise on the Resurrection* says "already you have the resurrection", and appeals to the Apostle for it: "we suffered with him, and we rose with him, and we went to heaven with him" (I 49,15–16; 45,24–28; cf. Eph 2:5–6). For the Valentinians Paul *is* the Apostle of the Resurrection (*Exc.* 23.2). In a letter that bears his name he is made to condemn it.
 
-These letters are not the work of an empire. They come from communities that wanted to last, that were being talked about, and that had to do without the people who had founded them. Much in them is good. What they do to Paul is to turn someone who was sent into someone who holds an office, and what was carried into something that is guarded.
+One thing must be added. 1 Corinthians itself has a sentence that tells women to be silent (14:34–35). It contradicts what the same letter says three chapters earlier, and many regard it as an addition.
 
-## **IV. The Apostle Whom the Heretics Adopt**
+## **IV. Whom He Was Said to Belong To**
 
-In the second century Paul did not belong to the bishops. Marcion is the first person known to have had a collection of his letters as scripture, and he held that Paul alone had known the truth (Irenaeus, *Haer.* 3.13.1; BeDuhn 2013). The earliest sustained interpretation of the letters that survives is Valentinian (Pagels 1975, 157). Justin, who wrote in Rome about 150 and argues at length on Paul's own subjects, never names him. Tertullian calls him "the very apostle whom our heretics adopt" (*Marc.* 3.5).
+In the second century Paul was not the bishops' own. Marcion held that he alone had known the truth (Irenaeus, *Haer.* 3.13.1). The earliest sustained interpretation of his letters that survives is Valentinian (Pagels 1975, 157). Justin, who argued in Rome over the very same questions, never names him. Tertullian calls him "the very apostle whom our heretics adopt" (*Marc.* 3.5).
 
-Tertullian also saw what is weak in Paul's claim. To Marcion, who had no other witness for him, he puts the question that the people of James had put: who sent him? "He professes himself to be an apostle — to use his own words — *not of men, nor by man, but by Jesus Christ*. Of course, any one may make a profession concerning himself; but his profession is only rendered valid by the authority of a second person … **No one is at once a proposer and a seconder to himself**" (*Marc.* 5.1).
+The charge against the Valentinians was that they destroyed him. It can be tested on what they did with his words (*Whoever Speaks from Himself* §IX).
 
-It is John 5:31, "if I testify about myself, my testimony is not true", turned on Paul by a man who meant to keep him. The answer of the great church was to give Paul the second witness that he had said he did not need. It was the Acts of the Apostles, where Ananias, Barnabas, Antioch and James stand beside him. From Irenaeus on, Paul is read together with Acts and with the letters to Timothy and Titus, and he is one of the two founders of the church of Rome (*Haer.* 3.3.2). In part this brought to light what was true, for he had received from others. But the ones who now vouched for him were the bishops.
+- He says that Hagar and Sarah are two covenants, and that the slave woman is to be cast out. They say that Israel is "the spiritual human being who will see God", and that the slave's son is the soul on its way from slavery to freedom (*Exc.* 56.5–57). **Nobody is cast out.**
+- He says *flesh*. They say: weakness (67.1).
+- He says *when we rise*. They say: rise.
+- He says that Passover and unleavened bread mean sincerity and truth. They quote him, and add what the rest of the Law asks for in the same way: praise, sharing, and doing good to one's neighbor (Ptolemy, *Letter to Flora*, in Epiphanius, *Pan.* 33.5).
+
+Irenaeus reports other uses that are strained, as that Paul names the Aeons when he writes "to the ages of ages" (*Haer.* 1.3.1). They may have said so. It took nothing from what he taught.
+
+The bishops gave Paul what he had said he did not need, witnesses beside him: the Acts of the Apostles, with Ananias, Barnabas and James. In part this was just, for he had received from others. But the ones who now vouched for him were they.
 
 ## **V. The Religion of the Rulers**
 
-In the year 313 Constantine freed the clergy of "the catholic Church" from public burdens, because "when they show greatest reverence to the Deity, the greatest benefits accrue to the state" (Eusebius, *Hist. eccl.* 10.7.2). Some years later he forbade the others to assemble: "you Novatians, Valentinians, Marcionites, Paulians, you who are called Cataphrygians" (*Vit. Const.* 3.64–65). In his speech for the emperor's thirtieth year Eusebius gives the reason in heaven: one God, and so one emperor, who "frames his earthly government according to the pattern of that Divine original" (*The Imperial Gnosis*).
+In 313 Constantine freed the clergy of "the catholic Church" from public burdens, because "when they show greatest reverence to the Deity, the greatest benefits accrue to the state" (Eusebius, *Hist. eccl.* 10.7.2). Later he wrote to the others: "you Novatians, Valentinians, Marcionites, Paulians, you who are called Cataphrygians". They were forbidden to meet even in private houses, and their houses of prayer were handed over (*Vit. Const.* 3.64–65). In 388 a synagogue in the East was burned at the instigation of a bishop, and monks burned a meeting house of the Valentinians. When the emperor wanted the synagogue rebuilt, Ambrose of Milan pleaded against it, and asked whether the burning of the Valentinians' temple was to be avenged too (*Ep.* 40.6, 40.16).
 
-The sentences of Paul now had other readers. *Every soul be subject* had been addressed to people without power. When the church itself had become part of the governing authorities, it was read from the other side. What had been counsel to the weak became the law of the strong. It has been used in that way ever since, for kings and, within living memory, for apartheid (Hensler 2014).
+Every soul was now to be subject to them. What had been counsel to people without power became the law of those who had it, and it has been used in this way ever since, down to apartheid (Hensler 2014).
 
-It is worth noticing what else had to happen to make Paul fit for this use.
+## **VI. The Mirror**
 
-- **Faith changed its meaning.** For Paul faith is trust that "works through love" (Gal 5:6). It became assent to a rule that was laid down. The "obedience of faith" for which he had been sent (Rom 1:5) could then be heard as obedience to those who administered it.
-- **"In Christ there is neither Jew nor Greek" changed its meaning.** For him it meant that nobody had to become another in order to belong, and it went together with a gift from the Greeks to the Jews. It became the unity of an empire in which the Jews were outside.
-- **The debt was forgotten.** "They are their debtors" (Rom 15:27) and "the root carries you" (11:18) are the sentences with which he bound the nations to Jerusalem. The church of the empire had inherited the promises and owed nothing to anyone (*They Killed His Brother and Took His Name*; *Rome's Gravity*).
+The church that claims Paul can be held against his own words. Nothing else is needed.
 
-## **VI. What Was in Him**
+| What he wrote | What was done under his name |
+|---|---|
+| "Was Paul crucified for you?" (1 Cor 1:13) | Parties fighting over his name, from Marcion to the Reformation |
+| "Do not boast over the branches … the root carries you" (Rom 11:18) | Israel declared replaced (*They Killed His Brother*; *Rome's Gravity*); a synagogue burned, and a bishop pleading that it not be rebuilt (Ambrose, *Ep.* 40) |
+| "Repay no one evil for evil … never avenge yourselves" (Rom 12:17, 19) | Laws against heretics, and those laws carried out |
+| "Not that we lord it over your faith" (2 Cor 1:24) | In 380 the faith of the bishops of Rome and Alexandria made law for all (*Codex Theodosianus* 16.1.2) |
+| "If I have all faith … and have not love, I am nothing" (1 Cor 13:2) | Faith alone |
+| "No longer as a slave" (Phlm 16); "do not become slaves of human beings" (1 Cor 7:23) | Masters "worthy of all honor" (1 Tim 6:1) |
+| "Neither slave nor free, no male and female" (Gal 3:28) | "I do not permit a woman to teach" (1 Tim 2:12) |
+| "They are their debtors" (Rom 15:27) | The debt to Jerusalem denied |
+| "What I am saying, I do not say according to the Lord" (2 Cor 11:17) | His boast kept, and his confession of it passed over |
 
-It would be comfortable to say that an innocent man was misused. The letters do not allow that either. There were three handles on him by which he could be taken.
+Paul had a fault and said so. The church took over the fault without the saying. He claimed, and knew that he claimed, and carried bread to those he owed. An institution that claims and does not know it, and that destroys those who remind it, is in the state that the Nag Hammadi books call *the ruler*: "I am God, and there is no other" (*Apocryphon of John* II 11,20–21; *The Architecture of Hidden Divinity* §IV).
 
-- **He made himself a measure.** "Be imitators of me." "What I write to you is a command of the Lord. If anyone does not recognize this, he is not recognized" (1 Cor 14:37–38). An authority that declares itself beyond examination can be inherited together with its name.
-- **He pushed aside those who could have corrected him.** In Galatians the pillars had "added nothing". When Jerusalem had been destroyed there was nobody left to compare him with, and his own words said that there was no need.
-- **He wrote sentences without their conditions.** Romans 13:1–7 is one of them, and Romans 3:28 is another.
-
-None of this makes him the founder of what came. He himself had gone back to Jerusalem with the gift. But a vessel that says *I* too loudly is easily taken for the content.
+That is said of a church as a power. It is not said of the people in it. In every age there have been those in it who fed the hungry and sought nothing for themselves, and they could find in Paul what love had written there.
 
 ## **VII. By Function**
 
-Paul is the word as it is heard and carried by zeal (*Whoever Speaks from Himself* §X). Truth that is heard can be joined to one of two loves, and it serves the love that has it. When it comes home to love of the neighbor, it feeds the poor. When love of ruling takes hold of it, it becomes an instrument, and the same sentences do a different work. This is what happened here. The rulers did not have to change his words. It was enough that another love read them.
+A word that is heard serves the love that has it (*Whoever Speaks from Himself* §X). When love of the neighbor has it, it becomes bread for the poor. When it is opened from within, it becomes rising. When the love of ruling has it, it becomes a law for others. The words can remain the same through all of this.
 
-Swedenborg calls the love of ruling by means of holy things *Babylon*: "all who wish to have dominion by religion" (*Last Judgment* §54). By the *dragon* he means those who separate faith from love of the neighbor, and he sees them live from "a single saying of Paul falsely understood" (*Apocalypse Revealed* §§537, 675). He puts the fault where it belongs, with the readers (*Theological Forensic Analysis* §4).
-
-| | In Paul's hands | In the hands of the rulers |
-|---|---|---|
-| The rulers | Do not know what they do; servants under God | Representatives of God |
-| Subjection | No revenge; pay what is owed; owe love | Obedience as such |
-| Faith | Trust that works through love | Assent to what is laid down |
-| One body | The weaker members are the more necessary (1 Cor 12:22–24) | One rank below the other |
-| Jerusalem | The root, to which the nations are in debt | Destroyed, replaced |
-| The apostle | A vessel of clay, by the grace of God what he is | A founder, whose office is held by his successors |
+Swedenborg calls the love of ruling by holy things *Babylon*, "all who wish to have dominion by religion" (*Last Judgment* §54). He says that the doctrine of faith without love rests on "a single saying of Paul falsely understood" (*Apocalypse Revealed* §675). The *Apocalypse of Paul* has the same name for that place. When the old man at the seventh gate stops him, Paul says that he is going down to free "the captivity that was led captive in the captivity of **Babylon**" (V 23,13–17). If the reader may take it as a state, it was a promise about his own words.
 
 ## **VIII. Conclusion**
 
-The title of this document can be read in two ways. Paul was the apostle of *the rulers of this age* in the sense that they took him for theirs. In his own sentence they are those who did not know what stood before them. When they read "every soul be subject", they had in their hands a man who had also written that the rulers crucified the Lord of glory, that their time was running out, and that love is the only debt.
+The rulers who crucified the Lord did not know whom they had before them. The rulers who took Paul for theirs did not know either. They had in their hands a man who had written that their time was running out, that love is the only debt, and that he himself was a vessel of clay.
 
-What they made of him was possible because he had let his own name stand too close to what was given to him. What they left out can still be read in his letters, and it is the larger part.
+Those who were driven out for misreading him had read: "You saw Christ, you became Christ."
 
 ## **IX. Limits**
 
-- That 1 and 2 Timothy and Titus are not by Paul is the judgment of most scholars, not of all. Ephesians and Colossians, with their household rules, belong to the same question and have not been used here.
-- Whether 1 Corinthians 2:8 means human rulers, unseen powers or both is disputed (*The Pauline Matrix* §II.B). Those who carried out the execution were in any case Roman officers and the priests of Jerusalem.
-- The use of Romans 13 between Constantine and modern times is only named here. Hensler (2014) follows it.
-- Section VII is an interpretation by function.
+- That the letters to Timothy and Titus are not by Paul is the judgment of most scholars, not of all. *Ephesians*, from which the *Treatise on the Resurrection* quotes, is disputed as well.
+- *Exc.* 56 also says that few are spiritual, and that these are saved by nature. How this is to be understood is discussed in *When We Were Hebrews* §10.2.
+- The history between Constantine and modern times is only named. Hensler (2014) follows the use of Romans 13.
+- Sections VI and VII judge what an institution did with words. The verses can be checked at each place.
 
 ## X. Works Cited
 
 **Primary Sources:**
 
-1. Eusebius. *The Church History* and *The Life of Constantine.* Translated by Arthur Cushman McGiffert and Ernest Cushing Richardson. In *Nicene and Post-Nicene Fathers*, 2nd ser., vol. 1. New York: Christian Literature Publishing Co., 1890. Cited by book, chapter and section (*Hist. eccl.*; *Vit. Const.*).
-2. Irenaeus. *Against Heresies.* Translated by Alexander Roberts and William Rambaut. In *Ante-Nicene Fathers*, vol. 1. Buffalo, NY: Christian Literature Publishing Co., 1885. Cited by book, chapter and section (*Haer.*).
-3. *Novum Testamentum Graece.* Edited by Barbara Aland, Kurt Aland, Johannes Karavidopoulos, Carlo M. Martini, and Bruce M. Metzger. 28th rev. ed. Stuttgart: Deutsche Bibelgesellschaft, 2012. Quoted in this document's own translation.
-4. Swedenborg, Emanuel. *Apocalypse Revealed.* Translated by John Whitehead. Standard Edition. 2 vols. West Chester, PA: Swedenborg Foundation, 2009. Cited by section number (§).
-5. Swedenborg, Emanuel. *The Last Judgment and Babylon Destroyed.* Standard Edition. West Chester, PA: Swedenborg Foundation, 2009. Cited by section number (§).
-6. Tertullian. *Against Marcion.* Translated by Peter Holmes. In *Ante-Nicene Fathers*, vol. 3. Buffalo, NY: Christian Literature Publishing Co., 1885. Cited by book and chapter (*Marc.*).
+1. Ambrose. *Letters.* Translated by H. de Romestin, E. de Romestin, and H. T. F. Duckworth. In *Nicene and Post-Nicene Fathers*, 2nd ser., vol. 10. New York: Christian Literature Publishing Co., 1896. Cited by letter and section (*Ep.*).
+2. Clement of Alexandria. *The Excerpta ex Theodoto.* Translated by Robert Pierce Casey. Studies and Documents 1. London: Christophers, 1934. Cited by section (*Exc.*).
+3. *Codex Theodosianus* 16.1.2. Cited by book, title and law.
+4. Eusebius. *The Church History* and *The Life of Constantine.* Translated by Arthur Cushman McGiffert and Ernest Cushing Richardson. In *Nicene and Post-Nicene Fathers*, 2nd ser., vol. 1. New York: Christian Literature Publishing Co., 1890. Cited by book, chapter and section (*Hist. eccl.*; *Vit. Const.*).
+5. Irenaeus. *Against Heresies.* Translated by Alexander Roberts and William Rambaut. In *Ante-Nicene Fathers*, vol. 1. Buffalo, NY: Christian Literature Publishing Co., 1885. Cited by book, chapter and section (*Haer.*).
+6. Linssen, Martijn A. T. *Nag Hammadi Library Complete Transcription.* Thomas Miscellaneous, Part X. 2024. The Coptic is quoted from it, in this document's own translation, by codex page and line.
+7. *Novum Testamentum Graece.* Edited by Barbara Aland, Kurt Aland, Johannes Karavidopoulos, Carlo M. Martini, and Bruce M. Metzger. 28th rev. ed. Stuttgart: Deutsche Bibelgesellschaft, 2012. Quoted in this document's own translation.
+8. Ptolemy. *Letter to Flora.* In Epiphanius, *Panarion* 33.3–7. English translation of the Gnostic Society Library, http://www.gnosis.org/library/flora.htm.
+9. Swedenborg, Emanuel. *Apocalypse Revealed.* Translated by John Whitehead. Standard Edition. 2 vols. West Chester, PA: Swedenborg Foundation, 2009. Cited by section number (§).
+10. Swedenborg, Emanuel. *The Last Judgment and Babylon Destroyed.* Standard Edition. West Chester, PA: Swedenborg Foundation, 2009. Cited by section number (§).
+11. Tertullian. *Against Marcion.* Translated by Peter Holmes. In *Ante-Nicene Fathers*, vol. 3. Buffalo, NY: Christian Literature Publishing Co., 1885. Cited by book and chapter (*Marc.*).
 
 **Scholarly Works:**
 
-7. BeDuhn, Jason D. *The First New Testament: Marcion's Scriptural Canon.* Salem, OR: Polebridge Press, 2013.
-8. Hensler, Louis W., III. "Flexible Interpretations of 'The Powers That Be' from Constantine to Mandela and Beyond." *Regent University Law Review* 27, no. 1 (2014): 43–102.
-9. Pagels, Elaine H. *The Gnostic Paul: Gnostic Exegesis of the Pauline Letters.* Philadelphia: Fortress Press, 1975.
+12. Hensler, Louis W., III. "Flexible Interpretations of 'The Powers That Be' from Constantine to Mandela and Beyond." *Regent University Law Review* 27, no. 1 (2014): 43–102.
+13. Pagels, Elaine H. *The Gnostic Paul: Gnostic Exegesis of the Pauline Letters.* Philadelphia: Fortress Press, 1975.
 
 **Internal Library Documents:**
 
-10. [The Imperial Gnosis: A Forensic Validation of the Displacement of Early Heterodoxies by the Roman Ecclesiastical Machine](The%20Imperial%20Gnosis_%20A%20Forensic%20Validation%20of%20the%20Displacement%20of%20Early%20Heterodoxies%20by%20the%20Roman%20Ecclesiastical%20Machine.md). How the church of Rome displaced the first churches of Egypt and Edessa, with Constantine's edicts and the oration of Eusebius.
-11. [The Pastoral Epistles in Modern Scholarship: A Critical Validation of Authorship and Dating Consensus](../03_Biblical_Scholarship/The%20Pastoral%20Epistles%20in%20Modern%20Scholarship_%20A%20Critical%20Validation%20of%20Authorship%20and%20Dating%20Consensus.md). The authorship and date of 1 and 2 Timothy and Titus.
-12. [The Pauline Matrix: What Later Readers Took from Paul's Letters](The%20Pauline%20Matrix_%20What%20Later%20Readers%20Took%20from%20Paul%27s%20Letters.md). What later readers took from the letters, and what they left out.
-13. [Rome's Gravity: The Imperial Substrate of the Jesus Movement's Textual History, 62 BCE – 325 CE](Rome%27s%20Gravity_%20The%20Imperial%20Substrate%20of%20the%20Jesus%20Movement%27s%20Textual%20History.md). The conditions Rome set for what could survive.
-14. [Theological Forensic Analysis: The Pauline Corpus and the Consummation of the Age](Theological%20Forensic%20Analysis_%20The%20Pauline%20Corpus%20and%20the%20Consummation%20of%20the%20Age.md). Swedenborg on Paul, and on those who built on him.
-15. [They Killed His Brother and Took His Name: A Forensic Reconstruction of the Suppression of the Jamesian Church and the Editorial Invention of Pauline Christianity](They%20Killed%20His%20Brother%20and%20Took%20His%20Name_%20A%20Forensic%20Reconstruction%20of%20the%20Suppression%20of%20the%20Jamesian%20Church%20and%20the%20Editorial%20Invention%20of%20Pauline%20Christianity.md). The end of the community of James.
-16. [Whoever Speaks from Himself: Paul Between Receiving and Claiming](../05_The_Self/Whoever%20Speaks%20from%20Himself_%20Paul%20Between%20Receiving%20and%20Claiming.md). Paul between receiving and claiming, and his reading by function (§X).
+14. [The Architecture of Hidden Divinity: What Works in Secret and the Self That Claims It](../05_The_Self/The%20Architecture%20of%20Hidden%20Divinity_%20What%20Works%20in%20Secret%20and%20the%20Self%20That%20Claims%20It.md). The claim "I am God, and there is no other" in the prophets, in Philo and in the Nag Hammadi books (§IV).
+15. [The Pastoral Epistles in Modern Scholarship: A Critical Validation of Authorship and Dating Consensus](../03_Biblical_Scholarship/The%20Pastoral%20Epistles%20in%20Modern%20Scholarship_%20A%20Critical%20Validation%20of%20Authorship%20and%20Dating%20Consensus.md). The authorship and date of 1 and 2 Timothy and Titus.
+16. [Rome's Gravity: The Imperial Substrate of the Jesus Movement's Textual History, 62 BCE – 325 CE](Rome%27s%20Gravity_%20The%20Imperial%20Substrate%20of%20the%20Jesus%20Movement%27s%20Textual%20History.md). The conditions Rome set for what could survive.
+17. [They Killed His Brother and Took His Name: A Forensic Reconstruction of the Suppression of the Jamesian Church and the Editorial Invention of Pauline Christianity](They%20Killed%20His%20Brother%20and%20Took%20His%20Name_%20A%20Forensic%20Reconstruction%20of%20the%20Suppression%20of%20the%20Jamesian%20Church%20and%20the%20Editorial%20Invention%20of%20Pauline%20Christianity.md). The end of the community of James.
+18. [When We Were Hebrews: The Valentinian Teaching as an Inheritance of the Community of James](When%20We%20Were%20Hebrews_%20The%20Valentinian%20Teaching%20as%20an%20Inheritance%20of%20the%20Community%20of%20James.md). The Valentinian teaching and its source; "saved by nature" (§10.2).
+19. [Whoever Speaks from Himself: Paul Between Receiving and Claiming](../05_The_Self/Whoever%20Speaks%20from%20Himself_%20Paul%20Between%20Receiving%20and%20Claiming.md). Paul in his letters, and in the eyes of the Valentinians (§§IV, IX, X).

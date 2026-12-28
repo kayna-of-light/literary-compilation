@@ -2,84 +2,77 @@
 
 ## **1. The Question**
 
-Jesus and Paul are often compared by their teaching. This document compares them by their conduct, at one point: what does each of them do when someone contradicts him?
+What a person lives from can be seen best when he is contradicted. What is touched then is either something he holds, or nothing. This document sets Jesus and Paul beside each other at that one point.
 
-The measure is taken from Jesus. "You will know them by their fruits" (Matt 7:16). "Whoever speaks from himself seeks his own glory" (John 7:18). A human being's relation to his own glory shows most clearly when it is attacked.
-
-It would be easy to set the gentlest words of Jesus beside the angriest words of Paul and to call them incompatible. That comparison would not be fair to either. Jesus could be very sharp, and Paul could be very gentle. The difference lies elsewhere, and it is more exact: it is in **what they are angry for**.
+"Whoever speaks from himself seeks his own glory; but he who seeks the glory of him who sent him is true" (John 7:18). The Son is the wisdom of the Father's love in form (*When We Were Hebrews* §3.4). There is no self beside that love which would have to be defended. Paul is a human being in whom the same love is at work, together with a self that has not yet let go. The comparison is therefore not one between two teachers. It shows what happens when the word that has been heard has not yet become the whole of the one who hears it.
 
 ## **2. Jesus**
 
-### **2.1 He Is Not Mild in Everything**
+### **2.1 When It Concerns Himself**
 
-He calls himself "gentle and humble in heart" (Matt 11:29), and he teaches that anger against a brother makes one liable to judgment (5:22), that one should first be reconciled and then bring the gift (5:23–24), and that one should not resist an evil person (5:39). He also calls the scribes and Pharisees blind guides and whitewashed tombs (23:16, 27), overturns the tables in the Temple (Mark 11:15), and says to Peter, in front of the disciples, "Get behind me, Satan" (8:33).
+- "Whoever speaks a word against the Son of Man, it will be forgiven him" (Matt 12:32; Luke 12:10).
+- When a village does not receive him and James and John want fire from heaven, he turns and rebukes *them* (Luke 9:52–55).
+- "Why do you call me good? No one is good but God alone" (Mark 10:18).
+- When someone casts out demons in his name and does not follow him: "Do not stop him" (9:38–40).
+- A foreign woman contradicts him, and he says: "**Because of this word**, go. The demon has left your daughter" (7:29).
+- "Why do you not judge **from yourselves** what is right?" (Luke 12:57).
 
-### **2.2 What He Is Angry For**
+Contradiction meets nothing that resists it. It passes through, and what comes out is help for the one who spoke.
 
-In every one of these cases somebody else is being harmed, or the way is being closed.
+### **2.2 When It Concerns Others**
 
-- He looks around "with anger, grieved at the hardness of their hearts", because they watch whether he will heal a man on the Sabbath (Mark 3:5).
-- He is indignant when the disciples keep children away (10:14).
-- The scribes "devour widows' houses" (12:40), and they "tie up heavy burdens and lay them on people's shoulders" (Matt 23:4).
-- The Temple was to be "a house of prayer for all the nations" (Mark 11:17).
-- Peter wants to keep him from the way he has to go (8:31–33).
+He is not mild. He looks around "with anger, grieved at the hardness of their hearts", when they watch whether he will heal on the Sabbath (Mark 3:5). He is indignant when children are kept away (10:14). He calls the scribes blind guides who "tie up heavy burdens and lay them on people's shoulders" (Matt 23:4, 16). He overturns the tables in a house that was to be "a house of prayer for all the nations" (Mark 11:15–17). To Peter, who wants to keep him from his way, he says: "Get behind me, Satan" (8:33).
 
-### **2.3 When It Concerns Himself**
-
-About his own standing he does the opposite.
-
-- "**Whoever speaks a word against the Son of Man will be forgiven**" (Matt 12:32; Luke 12:10).
-- When a Samaritan village does not receive him, and James and John want to call down fire, he turns and rebukes *them* (Luke 9:52–55).
-- When someone uses his name without belonging to the group: "Do not stop him … whoever is not against us is for us" (Mark 9:38–40).
-- When a foreign woman contradicts him, he lets himself be corrected: "**Because of this word**, go. The demon has left your daughter" (7:27–29).
-- When he is called good: "Why do you call me good? No one is good but God alone" (10:18).
-- "If I testify about myself, my testimony is not true" (John 5:31). "I do not seek my own glory. There is one who seeks it, and he judges" (8:50).
-- "I am among you as the one who serves" (Luke 22:27).
-
-He has the fullest authority, and he does not defend it. He defends the people it is for.
+In each case a way is being closed for somebody, and love opens it. This is what love is when it meets what shuts it out. It is the same love as before.
 
 ## **3. Paul**
 
-### **3.1 He Is Not Harsh in Everything**
+### **3.1 When Love Speaks**
 
-"When we are reviled, we bless; when we are persecuted, we bear it; when we are slandered, we speak kindly" (1 Cor 4:12–13). He asks the Corinthians to forgive and comfort the man who had grieved him, and says that he himself has forgiven him (2 Cor 2:5–10). From prison he rejoices that Christ is preached, even by people who do it to hurt him (Phil 1:15–18). To Philemon he makes a request where he could command (8–9).
+He can be angry in this way too. "Each goes ahead with his own supper, and one is hungry and another is drunk … you shame those who have nothing" (1 Cor 11:21–22). "Who is made to stumble, and I do not burn?" (2 Cor 11:29). "When we are reviled, we bless" (1 Cor 4:12). He asks the Corinthians to comfort a man who had grieved him (2 Cor 2:5–8). In prison he hears that some preach Christ in order to hurt him, and writes: "What then? … Christ is proclaimed, and in this I rejoice" (Phil 1:15–18).
 
-Where he is angry for others, he stands beside Jesus. He is indignant that at the Lord's supper some are drunk while others are hungry (1 Cor 11:20–22), and "who is made to stumble, and I do not burn?" (2 Cor 11:29).
+### **3.2 When He Is Measured**
 
-### **3.2 When It Concerns Himself**
+When he is asked where he has it from, or is set beside others, something else speaks.
 
-His sharpest words fall where his own standing is in question.
+- "What they were makes no difference to me … they added nothing to me" (Gal 2:6).
+- "False brothers, who slipped in to spy" (2:4).
+- "If anyone preaches to you a gospel other than what you received, let him be accursed" (1:9).
+- "False apostles, deceitful workers", servants of Satan (2 Cor 11:13–15).
+- "It is a very small thing to me that I should be examined by you" (1 Cor 4:3).
+- "I would rather die than — no one shall empty my boast" (9:15).
 
-- Those who came to look into his teaching are "false brothers, who slipped in to spy" (Gal 2:4).
-- The leaders of Jerusalem "seemed to be something. What they were makes no difference to me" (2:6).
-- The rival apostles in Corinth are "false apostles, deceitful workers", servants of Satan (2 Cor 11:13–15).
-- To be examined by the Corinthians "is a very small thing to me" (1 Cor 4:3).
-- "I would rather die than … no one shall make my boast empty" (9:15).
+Here contradiction meets something. It is held off, and it is answered with a comparison: *I more* (2 Cor 11:23).
 
 ### **3.3 Antioch**
 
-The best-known case is a mixed one. At Antioch Cephas had eaten with Gentiles, and he withdrew when some came from James. Paul opposed him "to his face", "before them all" (Gal 2:11–14). What he defends there is the place of others at the table. That is an anger like the anger of Jesus over the children who are kept away. But he tells the story to the Galatians for another purpose, to show that he does not stand below Cephas, and he does not tell what Cephas answered. Jesus says how a brother should be corrected: "Go and show him his fault between you and him alone" (Matt 18:15).
+At Antioch both are present at once (Gal 2:11–14). Cephas had eaten with the nations and drew back when people came from James. That the nations belong at the table is what love says. That he tells it to a third party, in order to show that he does not stand below Cephas, and does not say what Cephas answered, comes from the other source. "Go and show him his fault between you and him alone" (Matt 18:15).
+
+### **3.4 The Thorn**
+
+Once he is contradicted by the Lord. Three times he asks to be rid of the thorn, and he is refused: "My grace is enough for you, for power is made perfect in weakness" (2 Cor 12:8–9). He does not defend himself here. He tells it, against himself, to people who doubt him. It was given him, he says, "so that I should not exalt myself" (12:7). At this point he comes nearest to what he teaches.
 
 ## **4. The Divergence**
 
 | | Jesus | Paul |
 |---|---|---|
-| Sharp for the sake of others | Yes: the sick, children, widows, the nations | Yes: the hungry, the weak, the Gentiles at the table |
-| Someone speaks against him | It will be forgiven | "False brothers", "servants of Satan"; at other times, blessing |
-| Someone works beside him and not with him | "Do not stop him" | "False apostles"; from prison, "in this I rejoice" |
-| Someone corrects him | "Because of this word, go" | "They added nothing to me" |
-| His own testimony about himself | "It is not true" by itself | Given on oath (Gal 1:20) |
-| His authority | Served with, not defended | Defended, and also given up for love's sake |
+| What contradiction meets | Nothing that has to be held | A standing that may be lost |
+| What it brings forth | Help for the one who contradicts | Defense; in some places blessing; before the Lord, consent |
+| Others who work beside him | "Do not stop him" | "False apostles"; from prison, "in this I rejoice" |
+| The test | "Judge from yourselves" | "If anyone does not recognize it, he is not recognized" (1 Cor 14:38) |
+| Glory | "I do not seek my own glory" (John 8:50) | "No one shall empty my boast" |
+| Emptying | "He emptied himself" (Phil 2:7) | He hands on the hymn that says it |
 
-So the two are not two paths that have nothing in common. In what they are angry *for*, Paul often follows him. They part where the self is touched. For Jesus there is nothing there to defend, because he claims nothing for himself. In Paul there is, and he knows it. He says that his boasting is not according to the Lord (2 Cor 11:17), and that a thorn was given him so that he should not exalt himself (12:7). In the hymn that he passes on it is said of the Lord that "he did not count it a thing to be seized to be equal to God" (Phil 2:6). He knew the difference between them better than those who have come after him, on either side.
+The last line is his, and it is the measure he gives his readers: "Have this mind among you, which was also in Christ Jesus" (Phil 2:5). He knew what he was measured by. The divergence is not between a true gospel and a false one. It lies between the wisdom that is one with its love, and a man on the way to it.
 
-How this one point runs through all his letters is followed in *Whoever Speaks from Himself*.
+It became foundational when the man was made the foundation. A church that takes its measure from someone who defends his standing will defend its own. How that was done is told in *The Apostle of the Archons*.
 
 ## **5. Limits**
 
-- The sayings of Jesus come from Gospels that were written after Paul's letters. Paul's letters come from his own hand, in the middle of quarrels. We see the one through the love of his disciples, and the other in the heat of the quarrel itself.
-- The second half of Luke 9:55, "you do not know of what spirit you are", is missing from the oldest manuscripts and has not been used.
-- Where Paul's opponents were right we cannot always know, because only his side has come down to us.
+- The words of Jesus come from Gospels written after Paul's letters, by people who loved him. Paul speaks in his own letters, in the heat of his quarrels.
+- The second half of Luke 9:55 is missing from the oldest manuscripts and has not been used.
+- What his opponents were like is known only from him.
+- Where this document says that love speaks or that something else does, it describes the words. The heart is not visible.
 
 ## 6. Works Cited
 
@@ -89,4 +82,5 @@ How this one point runs through all his letters is followed in *Whoever Speaks f
 
 **Internal Library Documents:**
 
-2. [Whoever Speaks from Himself: Paul Between Receiving and Claiming](../05_The_Self/Whoever%20Speaks%20from%20Himself_%20Paul%20Between%20Receiving%20and%20Claiming.md). Paul between receiving and claiming, letter by letter.
+2. [The Apostle of the Archons: How an Empire Put Paul to Use](The%20Apostle%20of%20the%20Archons_%20How%20an%20Empire%20Put%20Paul%20to%20Use.md). What the church of the empire made of his claim.
+3. [When We Were Hebrews: The Valentinian Teaching as an Inheritance of the Community of James](When%20We%20Were%20Hebrews_%20The%20Valentinian%20Teaching%20as%20an%20Inheritance%20of%20the%20Community%20of%20James.md). The persons read by what they do (§3.4).

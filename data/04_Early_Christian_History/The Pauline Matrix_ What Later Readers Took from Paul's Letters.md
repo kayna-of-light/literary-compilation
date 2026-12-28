@@ -93,7 +93,7 @@ Three things stand in the letters as plainly as the opposites do, and every one-
 | **The church of the empire** | "Every soul be subject to the governing authorities" (Rom 13:1) | That rulers crucified the Lord of glory (1 Cor 2:8); "do not become slaves of human beings" (1 Cor 7:23) (*The Apostle of the Archons*) |
 | **The Reformers** | Justified by faith without works | "The doers of the law will be justified" (Rom 2:13); love greater than faith (1 Cor 13:13). Swedenborg called this doctrine one built on "a single saying of Paul falsely understood" (*Apocalypse Revealed* §675) |
 | **The modern "Gnostic Paul"** | Archons, *gnosis*, *pneuma*, mystery: a world that is a prison | Everything in section III |
-| **The Valentinians** | The inner sense, the soulish and the spiritual, the fullness, the resurrection now | Least of all of these. Their maker is an image of the Father through whom the Spirit works, and their books ask for works of love. They honored Paul, and their teaching in its main contents came from the community of James (*When We Were Hebrews* §§3.3, 10–11) |
+| **The Valentinians** | The inner sense, the soulish and the spiritual, the fullness, the resurrection now. Where he sees peoples they see states: Israel is "the spiritual human being who will see God" (*Exc.* 56.5) | Least of all of these. Their maker is an image of the Father through whom the Spirit works, and their books ask for works of love. They honored Paul, and their teaching in its main contents came from the community of James (*When We Were Hebrews* §§3.3, 10–11) |
 
 ## **V. Why It Could Happen**
 
@@ -131,22 +131,23 @@ Read this way, the letters are what the second letter of Peter calls them, writt
 
 **Primary Sources:**
 
-1. Epiphanius of Salamis. *The Panarion.* Book I (Sects 1–46). Translated by Frank Williams. 2nd ed. Leiden: Brill, 2009. Cited by sect and section (*Pan.*).
-2. Linssen, Martijn A. T. *Nag Hammadi Library Complete Transcription.* Thomas Miscellaneous, Part X. 2024. The Coptic of the *Gospel of Philip* (II,3) is quoted from it, in this document's own translation, by codex page and line.
-3. *Novum Testamentum Graece.* Edited by Barbara Aland, Kurt Aland, Johannes Karavidopoulos, Carlo M. Martini, and Bruce M. Metzger. 28th rev. ed. Stuttgart: Deutsche Bibelgesellschaft, 2012. Quoted in this document's own translation.
-4. *Septuaginta.* Edited by Alfred Rahlfs and Robert Hanhart. 2nd rev. ed. Stuttgart: Deutsche Bibelgesellschaft, 2006.
-5. Swedenborg, Emanuel. *Apocalypse Revealed.* Translated by John Whitehead. Standard Edition. 2 vols. West Chester, PA: Swedenborg Foundation, 2009. Cited by section number (§).
-6. Tertullian. *Against Marcion.* Translated by Peter Holmes. In *Ante-Nicene Fathers*, vol. 3, edited by Alexander Roberts, James Donaldson, and A. Cleveland Coxe. Buffalo, NY: Christian Literature Publishing Co., 1885. Cited by book and chapter (*Marc.*).
+1. Clement of Alexandria. *The Excerpta ex Theodoto.* Translated by Robert Pierce Casey. Studies and Documents 1. London: Christophers, 1934. Cited by section (*Exc.*).
+2. Epiphanius of Salamis. *The Panarion.* Book I (Sects 1–46). Translated by Frank Williams. 2nd ed. Leiden: Brill, 2009. Cited by sect and section (*Pan.*).
+3. Linssen, Martijn A. T. *Nag Hammadi Library Complete Transcription.* Thomas Miscellaneous, Part X. 2024. The Coptic of the *Gospel of Philip* (II,3) is quoted from it, in this document's own translation, by codex page and line.
+4. *Novum Testamentum Graece.* Edited by Barbara Aland, Kurt Aland, Johannes Karavidopoulos, Carlo M. Martini, and Bruce M. Metzger. 28th rev. ed. Stuttgart: Deutsche Bibelgesellschaft, 2012. Quoted in this document's own translation.
+5. *Septuaginta.* Edited by Alfred Rahlfs and Robert Hanhart. 2nd rev. ed. Stuttgart: Deutsche Bibelgesellschaft, 2006.
+6. Swedenborg, Emanuel. *Apocalypse Revealed.* Translated by John Whitehead. Standard Edition. 2 vols. West Chester, PA: Swedenborg Foundation, 2009. Cited by section number (§).
+7. Tertullian. *Against Marcion.* Translated by Peter Holmes. In *Ante-Nicene Fathers*, vol. 3, edited by Alexander Roberts, James Donaldson, and A. Cleveland Coxe. Buffalo, NY: Christian Literature Publishing Co., 1885. Cited by book and chapter (*Marc.*).
 
 **Scholarly Works:**
 
-7. Carr, Wesley. *Angels and Principalities: The Background, Meaning and Development of the Pauline Phrase* hai archai kai hai exousiai. Society for New Testament Studies Monograph Series 42. Cambridge: Cambridge University Press, 1981. For the reading of the "rulers of this age" as human rulers.
-8. Pagels, Elaine H. *The Gnostic Paul: Gnostic Exegesis of the Pauline Letters.* Philadelphia: Fortress Press, 1975. The Valentinian reading of the letters.
+8. Carr, Wesley. *Angels and Principalities: The Background, Meaning and Development of the Pauline Phrase* hai archai kai hai exousiai. Society for New Testament Studies Monograph Series 42. Cambridge: Cambridge University Press, 1981. For the reading of the "rulers of this age" as human rulers.
+9. Pagels, Elaine H. *The Gnostic Paul: Gnostic Exegesis of the Pauline Letters.* Philadelphia: Fortress Press, 1975. The Valentinian reading of the letters.
 
 **Internal Library Documents:**
 
-9. [The Apostle of the Archons: How an Empire Put Paul to Use](The%20Apostle%20of%20the%20Archons_%20How%20an%20Empire%20Put%20Paul%20to%20Use.md). The use of Romans 13 by the church of the empire.
-10. [Dancing with Fire: Marcion of Sinope and the Correspondential Key He Never Possessed](../05_The_Self/Dancing%20with%20Fire_%20Marcion%20of%20Sinope%20and%20the%20Correspondential%20Key%20He%20Never%20Possessed.md). Marcion, who read the opposites as two gods.
-11. [Reversing the Arrow: "Gnosticism" as the Downstream Literalization of Correspondential Composition](../08_Correspondential_Texts/Reversing%20the%20Arrow_%20%27Gnosticism%27%20as%20the%20Downstream%20Literalization%20of%20Correspondential%20Composition.md). How a teaching of inner things becomes a mythology.
-12. [When We Were Hebrews: The Valentinian Teaching as an Inheritance of the Community of James](When%20We%20Were%20Hebrews_%20The%20Valentinian%20Teaching%20as%20an%20Inheritance%20of%20the%20Community%20of%20James.md). The Valentinian teaching and its source; the maker read by what he does (§10).
-13. [Whoever Speaks from Himself: Paul Between Receiving and Claiming](../05_The_Self/Whoever%20Speaks%20from%20Himself_%20Paul%20Between%20Receiving%20and%20Claiming.md). What Paul claims, and "without works of the law" (§VIII).
+10. [The Apostle of the Archons: How an Empire Put Paul to Use](The%20Apostle%20of%20the%20Archons_%20How%20an%20Empire%20Put%20Paul%20to%20Use.md). The use of Romans 13 by the church of the empire.
+11. [Dancing with Fire: Marcion of Sinope and the Correspondential Key He Never Possessed](../05_The_Self/Dancing%20with%20Fire_%20Marcion%20of%20Sinope%20and%20the%20Correspondential%20Key%20He%20Never%20Possessed.md). Marcion, who read the opposites as two gods.
+12. [Reversing the Arrow: "Gnosticism" as the Downstream Literalization of Correspondential Composition](../08_Correspondential_Texts/Reversing%20the%20Arrow_%20%27Gnosticism%27%20as%20the%20Downstream%20Literalization%20of%20Correspondential%20Composition.md). How a teaching of inner things becomes a mythology.
+13. [When We Were Hebrews: The Valentinian Teaching as an Inheritance of the Community of James](When%20We%20Were%20Hebrews_%20The%20Valentinian%20Teaching%20as%20an%20Inheritance%20of%20the%20Community%20of%20James.md). The Valentinian teaching and its source; the maker read by what he does (§10).
+14. [Whoever Speaks from Himself: Paul Between Receiving and Claiming](../05_The_Self/Whoever%20Speaks%20from%20Himself_%20Paul%20Between%20Receiving%20and%20Claiming.md). What Paul claims, and "without works of the law" (§VIII).

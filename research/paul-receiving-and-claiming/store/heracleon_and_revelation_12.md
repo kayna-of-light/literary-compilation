@@ -24,4 +24,6 @@ For the community of James:
 - First Apocalypse of James V 25,15-19 (withdraw from Jerusalem) and 36,16-18 (go out, and then war)
 - 11:8 "spiritually called Sodom and Egypt": the book says how its names are to be taken
 
-Against taking it as a report: Pella is a city; the flight is debated; no church with state power existed yet; 2:2 does not name Paul; the blood of the Lamb has no counterpart in the Letter of James.
+What was already happening (corrected the same day): the dragon stands before the beasts and gives them power (13:2), so it need not be sought in a church with power. After the war: 11:2 and Luke 21:24 (the city trampled); Babylon = the ruling city (17:9, 18); Irenaeus 5.30.3. Seeds: 2:2, 2:4, 3:1, 3:17; 3 John 9-10; 1 Clement 59.
+
+Not a report: Pella is a city; the flight is debated; 2:2 names nobody.

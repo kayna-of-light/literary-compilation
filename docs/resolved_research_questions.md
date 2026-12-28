@@ -24,7 +24,10 @@ This document archives research questions that have been successfully investigat
 - **Hultgård** (*L'eschatologie des Testaments des Douze Patriarches*, 1977, read only in search excerpts): the "influence iranienne précise" he finds is the savior's victory over the chief of evil and the demons. No excerpt gives the bull parallel.
 - **New for the report**: the Pahlavi books do not all slaughter *Hadhayans*. *Zādspram* 35.15 has his milk (Kiperwasser and Shapira 2012, 216 n. 54).
 
-**Limits**: scanned text can hide a word, and the closed books were searched, not read. Not seen: Vicente Dobroruka, *Persian Influence on Daniel and Jewish Apocalyptic Literature* (2022), beyond its preview; B. Murmelstein, "Das Lamm in Test. Jos. 19, 8," *ZNW* 58 (1967): 273 and following; Hultgård's chapter in *The Encyclopedia of Apocalypticism* 1 (1998). The report says "no study traced for this report" and no more.
+**Limits**: scanned text can hide a word, and the closed books were searched, not read. The report says "no study traced for this report" and no more. Still to be seen in full:
+- Vicente Dobroruka, *Persian Influence on Daniel and Jewish Apocalyptic Literature*, Jewish and Christian Texts in Contexts and Related Studies 19 (London: T&T Clark, 2022). ISBN 978-0-567-20505-6; paperback 2023, 978-0-567-70529-7. https://doi.org/10.5040/9780567705303. Only the preview was read. Look for: 1 Enoch 85–90 and the Iranian bull in the index.
+- B. Murmelstein, "Das Lamm in Test. Jos. 19, 8," *Zeitschrift für die neutestamentliche Wissenschaft* 58, no. 3–4 (1967): 273 and following. https://doi.org/10.1515/zntw.1967.58.3-4.273. On the bull, the virgin and the lamb in the *Testament of Joseph*. Look for: any mention of 1 Enoch 90:37–38 or of an Iranian bull.
+- Anders Hultgård, "Persian Apocalypticism," in *The Encyclopedia of Apocalypticism*, vol. 1, *The Origins of Apocalypticism in Judaism and Christianity*, edited by John J. Collins (New York: Continuum, 1998), from p. 39. ISBN 978-0-8264-1071-9 (set). Searched, not read: it quotes the slaying of the bull Hadayos from the *Bundahišn*, and the search shows the white bull of Enoch only in the chapters on Jewish texts.
 
 ---
 

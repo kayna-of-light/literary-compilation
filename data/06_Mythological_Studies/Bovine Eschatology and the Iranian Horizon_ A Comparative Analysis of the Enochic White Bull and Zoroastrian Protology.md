@@ -2,7 +2,7 @@
 
 ## **I. Introduction: Two Histories That Begin with a Bull**
 
-Two ancient accounts of the world set a bull at its beginning and return to a bull at its end. In the *Animal Apocalypse* (1 Enoch 85–90) the first human being is a white bull that comes forth from the earth, and when the judgment is past a white bull is born again, and the creatures become like him. In Zoroastrian tradition a single bull is made at the beginning, from which all good animals descend. At the end the savior slays another bull, and its fat gives human beings immortality.
+Two ancient accounts of the world set a bull at its beginning and return to a bull at its end. In the *Animal Apocalypse* (1 Enoch 85–90) the first human being is a white bull that comes forth from the earth, and when the judgment is past a white bull is born again, and the creatures become like him. In Zoroastrian tradition a single bull is made at the beginning, from which all good animals descend. At the end another bull gives human beings the drink of immortality. In the best-known account the savior slays it for its fat.
 
 The Jews of Judea lived under Persian rule for two centuries (539–332 BCE), and their literature shows the contact. Persian words entered their language, among them *pardes*, "park" or "paradise", which stands in Enoch itself (Boyce and Grenet 1991, 395 n. 157). Many historians hold that the great themes of Jewish apocalyptic writing, judgment after death, the raising of the dead and the renewal of the world, grew in contact with Iran. Shaul Shaked argues that they appear "rather abruptly" in Jewish books of the last two centuries BCE after a long Persian dominion, and that so close a resemblance "cannot be a coincidence" (1998).
 
@@ -40,7 +40,9 @@ How the Saoshyant does this is told in two ways, and the difference matters for 
 
 **In the Avesta he does it by looking.** "He shall look upon the whole living world with the eye of plenty, and his look shall deliver to immortality the whole of the living creatures" (*Yasht* 19.94). No animal is slain. Shaked notes that the sacrifices found in the later tradition are not mentioned in the Younger Avesta (1998).
 
-**In the Pahlavi books he does it by a sacrifice.** The Saoshyant and his helpers slay the bull *Hadhayans*, also called *Srisōk*. "Out of the fat of that 'gav' and the white hom they will prepare the immortal beverage, and give it to all men; and all men will become immortal" (GBd 34.23). This bull is a giant of ancient days. It carried the first peoples on its back across the sea to the other regions of the earth, with the three sacred fires burning on it (GBd 13.36; 18.9; 24.22). It is "known only from the Pahlavi books", and seems at first to have had nothing to do with the bull of the beginning (Boyce 1975, 89–90). The texts used here do not give its color. Boyce thinks that the last sacrifice probably belonged to Zarathushtra's own teaching (1975, 244). The Avesta that survives does not mention it.
+**In the Pahlavi books he does it with a drink that comes from a bull.** In the *Bundahišn* the drink needs a sacrifice. The Saoshyant and his helpers slay the bull *Hadhayans*, also called *Srisōk*. "Out of the fat of that 'gav' and the white hom they will prepare the immortal beverage, and give it to all men; and all men will become immortal" (GBd 34.23). Two other Pahlavi books tell it differently. In the *Selections of Zādspram* the white haoma goes together with the milk of *Hadhayans*, who is kept in a metal fortress, and in the *Dādestān ī Dēnīg* the renewed creatures receive from *Hadhayans* a lasting "power of perpetual satisfaction and immortality". Neither passage speaks of a slaughter (*Zādspram* 35.15 and *Dādestān* 36.100, in Kiperwasser and Shapira 2012, 216 n. 54).
+
+This bull is a giant of ancient days. It carried the first peoples on its back across the sea to the other regions of the earth, with the three sacred fires burning on it (GBd 13.36; 18.9; 24.22). It is "known only from the Pahlavi books", and seems at first to have had nothing to do with the bull of the beginning (Boyce 1975, 89–90). The texts used here do not give its color. Boyce thinks that the last sacrifice probably belonged to Zarathushtra's own teaching (1975, 244). The Avesta that survives does not mention it.
 
 ## **III. The Enochic Animal Apocalypse: From Bull to Sheep to Bull**
 
@@ -79,7 +81,7 @@ Who the bull is has been answered in several ways: the Messiah, a new Adam, the 
 | **History** | Herd against violence; the cry for a herdsman | *Gathas* (*Yasna* 29) | Flock against beasts; Enoch's cry; the failed shepherds |
 | **Universal renewal** | The world made deathless | *Gathas* and *Yasht* 19 | All become white bulls (90:38) |
 | **How it comes about** | By the savior's look | Avesta (*Yasht* 19.94) | By the birth of the white bull |
-| **A bull at the end** | *Hadhayans*, slain for the drink of immortality | *Bundahišn* (34.23) | The white bull, living |
+| **A bull at the end** | *Hadhayans*, who gives the drink of immortality, by his fat or by his milk | *Bundahišn* (34.23); *Zādspram* (35.15) | The white bull, living |
 
 ### **4.2 What the Table Shows**
 
@@ -103,13 +105,13 @@ The meeting has a longer history behind it. The two traditions read a creature b
 
 In the *Bundahišn* a bull dies at the beginning and another at the end. The first death gives the world its plants and animals, and the last gives human beings immortality. The bull of the end is the gift, and the Saoshyant is the giver.
 
-In Enoch the bull is himself the one through whom the change comes. He is not killed, and nothing is made of him. He is born, the creatures turn to him with their petitions, and they become as he is. In this the vision stands closer to the Avestan savior, whose look makes the living world immortal, than to the savior of the last sacrifice.
+In Enoch the bull is himself the one through whom the change comes. He is not killed, and nothing is made of him. He is born, the creatures turn to him with their petitions, and they become as he is. In this the vision stands closer to the Avestan savior, whose look makes the living world immortal, than to the savior of the last sacrifice. Where a Pahlavi book lets *Hadhayans* give milk, the difference is smaller but remains: that bull feeds the risen, and they do not become like him.
 
-Israel's writings also know the great beast whose flesh feeds the righteous at the end. It is Behemoth, kept from the days of creation. In 2 Baruch, from about the end of the first century CE, he and Leviathan "shall be for food for all that are left" (2 Bar. 29:4, in Charles 1912, note on 1 En. 60:7–10). This is the nearest Jewish counterpart to *Hadhayans*. In Enoch the monsters appear in the Book of Parables, and the feast is not described. The *Animal Apocalypse* has no such meal at all. Its last bull belongs to another line of thought, that of the first man restored.
+Israel's writings also know the great beast whose flesh feeds the righteous at the end. It is Behemoth, kept from the days of creation. In 2 Baruch, from about the end of the first century CE, he and Leviathan "shall be for food for all that are left" (2 Bar. 29:4, in Charles 1912, note on 1 En. 60:7–10). This is the nearest Jewish counterpart to *Hadhayans*, and scholars have long set the two side by side (§VI). In Enoch the monsters appear in the Book of Parables, and the feast is not described. The *Animal Apocalypse* has no such meal at all. Its last bull belongs to another line of thought, that of the first man restored.
 
 ### **5.2 The Image of the First Man**
 
-In Iran the bull and the first man stand on opposite banks of one river, the moon and the sun of the young creation. In Enoch they are one figure. The bull *is* Adam, and so the bull at the end is a human being. That changes what the end can be. If the bull is one creature among others, its strength can only be passed on by eating. If the bull is the human form itself, everyone who is changed can become it.
+In Iran the bull and the first man stand on opposite banks of one river, the moon and the sun of the young creation. In Enoch they are one figure. The bull *is* Adam, and so the bull at the end is a human being. That changes what the end can be. If the bull is one creature among others, its strength can only be passed on as food or drink. If the bull is the human form itself, everyone who is changed can become it.
 
 ### **5.3 The Fate of the Beasts**
 
@@ -123,11 +125,13 @@ The best-known bull of antiquity is the one slain by Mithras in the shrines of t
 
 ## **VI. How the Question Has Been Studied**
 
-**Iran and Jewish apocalyptic.** The case for Iranian influence has been made for the great themes: the ages of history, the two powers, resurrection, the judgment by fire and the savior to come. Shaked (1998), Boyce and Grenet (1991) and Cohn (2001) argue it at length. None of them connects the bull of Enoch with the bull of Iran. Cohn describes the vision's return to the white bull as a new Adam "more glorious than the first" and looks for no Iranian source (2001, 186–87).
+**Iran and Jewish apocalyptic.** The case for Iranian influence has been made for the great themes: the ages of history, the two powers, resurrection, the judgment by fire and the savior to come. Shaked (1998), Boyce and Grenet (1991) and Cohn (2001) argue it at length. None of the three connects the bull of Enoch with the bull of Iran. Cohn describes the vision's return to the white bull as a new Adam "more glorious than the first" and looks for no Iranian source (2001, 186–87).
 
 **The Animal Apocalypse.** The commentaries of Tiller (1993) and Nickelsburg (2001) explain the vision from Genesis, Ezekiel and the older Enochic books.
 
-The likeness of the two bulls therefore falls between two fields. Setting it out by the age of the witnesses shows what can be built on it. The bull of the beginning, the cry of the herd and the healing look of the savior are old enough to have been known to the seer. The slaughter of *Hadhayans* cannot be shown to be.
+**The bull of the end and Behemoth.** One Iranian bull has long been compared with a Jewish beast, but it is *Hadhayans*, and the beast is Behemoth. Ernst Böklen wrote in 1902 that the part of *Hadhayans* is played in Jewish books by Behemoth or Leviathan, given to the righteous for food, and he named 1 Enoch 60, 2 Baruch 29 and 4 Ezra 6 (1902, 114). Wilhelm Bousset called the parallels "noteworthy" (1906, 327, 585). Reuven Kiperwasser and Dan Shapira follow the comparison of the Jewish feast with Iranian tradition back to the 1860s and take it up again for the Babylonian Talmud. In their view the idea that the righteous will eat and drink at the messianic feast "is derived from Iranian religion[s]" (2012, 213–14). These studies turn on the feast, and the *Animal Apocalypse* has none. No study traced for this report sets its white bull beside a bull of Iran.
+
+The likeness of the white bull to the only-created Bull therefore falls between two fields. Setting it out by the age of the witnesses shows what can be built on it. The bull of the beginning, the cry of the herd and the healing look of the savior are old enough to have been known to the seer. Nothing that is told of *Hadhayans* can be shown to be.
 
 ## **VII. Conclusion: One Design, Two Ways of Healing**
 
@@ -139,7 +143,7 @@ What the seer makes of it is his own.
 2. **The end is the beginning.** The bull that returns is the bull that was lost, and so the renewal is a return to what humanity first was.
 3. **The healing is by presence.** No victim is needed. A bull is born who is what all were meant to be, and by his being there the others become it.
 
-The third of these has its own forerunner in the Avesta, in the savior whose look gives life to all the living. The later priests told of a bull whose fat was mixed with the white haoma. The Enochic seer, closer to the older hymn, saw a bull before whom even the birds of prey lay down what history had made of them.
+The third of these has its own forerunner in the Avesta, in the savior whose look gives life to all the living. The later priests told of a bull whose fat or milk went with the white haoma. The Enochic seer, closer to the older hymn, saw a bull before whom even the birds of prey lay down what history had made of them.
 
 **Table 2: The Two Bulls**
 
@@ -149,8 +153,8 @@ The third of these has its own forerunner in the Avesta, in the savior whose loo
 | **Color** | White like the moon (*Bundahišn*) | White, the color of the chosen line | Shared image |
 | **The wound** | From outside, by the Evil Spirit | From within the herd, then from the fallen stars | Different |
 | **The cry** | The soul of the cow for a herdsman | Enoch for the flock | Shared, with Ezekiel 34 beside it |
-| **The last bull** | *Hadhayans*, slain (*Bundahišn*) | Born, and living | Opposed |
-| **The healing** | By look (*Yasht* 19), later by sacrifice | By presence | Close to the older form |
+| **The last bull** | *Hadhayans*, slain (*Bundahišn*) or milked (*Zādspram*) | Born, and living | The one feeds the risen, the other is what they become |
+| **The healing** | By look (*Yasht* 19), later by a drink | By presence | Close to the older form |
 | **The beasts** | The evil creation perishes | The nations are changed | Different |
 
 ## **VIII. Works Cited**
@@ -165,18 +169,21 @@ The third of these has its own forerunner in the Avesta, in the savior whose loo
 **Scholarly Works:**
 
 5. Beck, Roger. "Mithraism." *Encyclopaedia Iranica*, 2002. https://www.iranicaonline.org/articles/mithraism.
-6. Boyce, Mary. *A History of Zoroastrianism.* Vol. 1, *The Early Period.* Handbuch der Orientalistik. Leiden: Brill, 1975.
-7. Boyce, Mary, and Frantz Grenet. *A History of Zoroastrianism.* Vol. 3, *Zoroastrianism under Macedonian and Roman Rule.* Handbuch der Orientalistik. Leiden: Brill, 1991.
-8. Cohn, Norman. *Cosmos, Chaos and the World to Come: The Ancient Roots of Apocalyptic Faith.* 2nd ed. New Haven: Yale University Press, 2001.
-9. Hintze, Almut. "Frašō.kərəti." *Encyclopaedia Iranica*, 2000. https://www.iranicaonline.org/articles/frasokrti.
-10. Kellens, Jean. "Avesta i. Survey of the History and Contents of the Book." *Encyclopaedia Iranica* 3.1 (1987): 35–44. https://www.iranicaonline.org/articles/avesta-holy-book.
-11. Malandra, William W. "Gōšurun." *Encyclopaedia Iranica*, 2002. https://www.iranicaonline.org/articles/gosurun.
-12. Nickelsburg, George W. E. *1 Enoch 1: A Commentary on the Book of 1 Enoch, Chapters 1–36; 81–108.* Hermeneia. Minneapolis: Fortress Press, 2001.
-13. Shaked, Shaul. "Eschatology i. In Zoroastrianism and Zoroastrian Influence." *Encyclopaedia Iranica* 8.6 (1998): 565–69. https://www.iranicaonline.org/articles/eschatology-i.
-14. Tiller, Patrick A. *A Commentary on the Animal Apocalypse of I Enoch.* Early Judaism and Its Literature 4. Atlanta: Scholars Press, 1993.
-15. Turpin, Samuel L. "Only Gentiles Become White Cattle in 1 Enoch 90:38." *Journal for the Study of the Pseudepigrapha* 35.3 (2026): 201–16.
+6. Böklen, Ernst. *Die Verwandtschaft der jüdisch-christlichen mit der parsischen Eschatologie.* Göttingen: Vandenhoeck & Ruprecht, 1902.
+7. Bousset, Wilhelm. *Die Religion des Judentums im neutestamentlichen Zeitalter.* 2nd ed. Berlin: Reuther & Reichard, 1906.
+8. Boyce, Mary. *A History of Zoroastrianism.* Vol. 1, *The Early Period.* Handbuch der Orientalistik. Leiden: Brill, 1975.
+9. Boyce, Mary, and Frantz Grenet. *A History of Zoroastrianism.* Vol. 3, *Zoroastrianism under Macedonian and Roman Rule.* Handbuch der Orientalistik. Leiden: Brill, 1991.
+10. Cohn, Norman. *Cosmos, Chaos and the World to Come: The Ancient Roots of Apocalyptic Faith.* 2nd ed. New Haven: Yale University Press, 2001.
+11. Hintze, Almut. "Frašō.kərəti." *Encyclopaedia Iranica*, 2000. https://www.iranicaonline.org/articles/frasokrti.
+12. Kellens, Jean. "Avesta i. Survey of the History and Contents of the Book." *Encyclopaedia Iranica* 3.1 (1987): 35–44. https://www.iranicaonline.org/articles/avesta-holy-book.
+13. Kiperwasser, Reuven, and Dan D. Y. Shapira. "Irano-Talmudica II: Leviathan, Behemoth and the 'Domestication' of Iranian Mythological Creatures in Eschatological Narratives of the Babylonian Talmud." In *Shoshannat Yaakov: Jewish and Iranian Studies in Honor of Yaakov Elman*, edited by Shai Secunda and Steven Fine, 203–35. Leiden: Brill, 2012. *Zādspram* 35.15 (Gignoux and Tafazzoli) and *Dādestān ī Dēnīg* 36.100 (Jaafari-Dehaghi) are quoted from its note 54.
+14. Malandra, William W. "Gōšurun." *Encyclopaedia Iranica*, 2002. https://www.iranicaonline.org/articles/gosurun.
+15. Nickelsburg, George W. E. *1 Enoch 1: A Commentary on the Book of 1 Enoch, Chapters 1–36; 81–108.* Hermeneia. Minneapolis: Fortress Press, 2001.
+16. Shaked, Shaul. "Eschatology i. In Zoroastrianism and Zoroastrian Influence." *Encyclopaedia Iranica* 8.6 (1998): 565–69. https://www.iranicaonline.org/articles/eschatology-i.
+17. Tiller, Patrick A. *A Commentary on the Animal Apocalypse of I Enoch.* Early Judaism and Its Literature 4. Atlanta: Scholars Press, 1993.
+18. Turpin, Samuel L. "Only Gentiles Become White Cattle in 1 Enoch 90:38." *Journal for the Study of the Pseudepigrapha* 35.3 (2026): 201–16.
 
 **Internal Library Documents:**
 
-16. [The Animal Apocalypse of 1 Enoch (Chapters 85-90): An Analysis of Symbolism and Historical Correlation](The%20Animal%20Apocalypse%20of%201%20Enoch%20%28Chapters%2085-90%29_%20An%20Analysis%20of%20Symbolism%20and%20Historical%20Correlation.md). The course of the vision, its date and the readings of the final white bull.
-17. [The Garment and What Wears It: Dating the Correspondential Substrate Beneath the Manichaean Kephalaia](../08_Correspondential_Texts/The%20Garment%20and%20What%20Wears%20It_%20Dating%20the%20Correspondential%20Substrate%20Beneath%20the%20Manichaean%20Kephalaia.md). The meetings of the Iranian and the Hebrew strain, and how each agreement between them is to be weighed (§8).
+19. [The Animal Apocalypse of 1 Enoch (Chapters 85-90): An Analysis of Symbolism and Historical Correlation](The%20Animal%20Apocalypse%20of%201%20Enoch%20%28Chapters%2085-90%29_%20An%20Analysis%20of%20Symbolism%20and%20Historical%20Correlation.md). The course of the vision, its date and the readings of the final white bull.
+20. [The Garment and What Wears It: Dating the Correspondential Substrate Beneath the Manichaean Kephalaia](../08_Correspondential_Texts/The%20Garment%20and%20What%20Wears%20It_%20Dating%20the%20Correspondential%20Substrate%20Beneath%20the%20Manichaean%20Kephalaia.md). The meetings of the Iranian and the Hebrew strain, and how each agreement between them is to be weighed (§8).

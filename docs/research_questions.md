@@ -1057,8 +1057,6 @@ These questions are formatted for execution with appropriate external research t
 
 ---
 
----
-
 ### [GDR] Proto-Luke Hypothesis Scholarly Status
 
 **Target**: `[GDR]`  
@@ -1476,7 +1474,7 @@ Interesting but peripheral to core framework. Low priority. Data documents sugge
 **Related Nodes**: EARLY-003, GNOS-003
 
 **Context**:
-Framework treats Paul's Damascus vision as genuine spiritual experience but interprets it through proprium lens (Paul's subjective construction). "Paul's Damascus Vision: Scholarly Critique.md" exists in data. Need current neurological and psychological scholarship.
+(**Changed 2026-12-27**: *The Damascus Divergence* was rebuilt. It takes the vision as an experience of a known kind and asks what he made of it. Point 5 below is out of date; points 1–3 are still open.) Framework treats Paul's Damascus vision as genuine spiritual experience but interprets it through proprium lens (Paul's subjective construction). "Paul's Damascus Vision: Scholarly Critique.md" exists in data. Need current neurological and psychological scholarship.
 
 **Research Question**:
 What explanations do scholars offer for Paul's Damascus vision? Analyze: (1) Neurological hypotheses (temporal lobe epilepsy, photosensitive migraine, heat stroke), (2) Psychological explanations (guilt-induced hallucination, conversion psychology), (3) How do scholars distinguish "genuine religious experience" from pathological explanations?, (4) What's the relationship between Acts accounts (3 versions with contradictions) and Paul's own testimony (Gal 1, 1 Cor 9, 15)?, (5) Does framework's "subjective proprium construction" interpretation have scholarly parallels?
@@ -1490,28 +1488,6 @@ Data file "Paul's Damascus Vision_ Scholarly Critique.md" suggests engagement al
 ---
 
 ## DOMAIN 5: GNOSTIC ANALYSIS — CATEGORY DEFINITION GAPS
-
-### [GNOS] "Gnostic Impulse" Category: Historical Heterogeneity
-
-**Target**: `[GDR]`  
-**Status**: Open  
-**Date Added**: 2025-12-27  
-**Priority**: High  
-**Related Nodes**: GNOS-001, GNOS-004, GNOS-006
-
-**Context**:
-Critical analysis Section 8 identifies "Gnostic Impulse" as problematic category encompassing radically heterogeneous phenomena (ancient Valentinianism, SBNR spirituality, simulation hypothesis, UFO religions). Functions as polemical catch-all for positions framework opposes. Risks anachronism and essentialism.
-
-**Research Question**:
-How do scholars of Gnosticism define "gnostic" as historical movement vs. typological category? Investigate: (1) Michael Williams's critique in *Rethinking "Gnosticism"*—why he argues category is incoherent, (2) Karen King's *What is Gnosticism?*—problems with applying modern construct to ancient diversity, (3) Is "gnostic impulse" a recognized scholarly category or framework's neologism?, (4) What structural features MUST be present for something to be "gnostic" (material evil? divine spark? Demiurge? secret knowledge?)—do modern SBNR movements meet these criteria?, (5) Could framework's pattern be better described as "anti-institutionalism" or "autonomous spirituality" without gnostic baggage?
-
-**Expected Impact**:
-If scholarly consensus is moving away from "gnostic" as transhistorical category, framework needs tighter definition or different terminology. If structural parallels are robust, usage defended.
-
-**Notes**:
-Critical analysis Section 8 and Action 2.3 in improvement plan. High priority—affects large swath of framework's polemical architecture.
-
----
 
 ## DOMAIN 6: MYTHOLOGICAL STUDIES — EVIDENTIAL RIGOR GAPS
 
@@ -1631,8 +1607,6 @@ If scholarship exists, framework can engage it honestly. Option A (apply HCM to 
 
 **Notes**:
 High priority for epistemological integrity. See critical analysis Section 1C and Action 1.3. Sensitive topic but necessary for intellectual honesty.
-
----
 
 ---
 
@@ -1809,7 +1783,7 @@ Mythological Studies validation. MYTH-005 and MYTH-006 develop this extensively�
 Framework presents "foundational divergence" between Jesus's teaching and Paul's theology as historical fact. Critical analysis Section 9 notes this reads as polemic—framework selectively emphasizes discontinuity while downplaying continuity. Need balanced scholarly assessment.
 
 **Key Internal Evidence Already Documented**:
-- `A Foundational Divergence.md` - Comprehensive comparison of teachings
+- **Changed 2026-12-27**: `A Foundational Divergence` was rebuilt and no longer calls their teachings incompatible. It compares what each does when he is contradicted. The list below is the older position; that Paul dismisses the Torah does not stand (Rom 3:31; 7:12; *The Pauline Matrix* §II.D). The survey of scholars asked for here has not been made.
 - Multiple structural differences: Torah observance (Jesus upholds vs. Paul dismisses), Kingdom of God (Jesus's focus) vs. Christ-centered soteriology (Paul's focus), James's critique in Epistle of James 2:14-26
 
 **Research Question**:
@@ -2154,8 +2128,8 @@ Address significant gaps, strengthen specific domains, or nuance existing claims
 24. [EARLY] Jamesian Protograph: Textual Evidence vs. Theological Inference
 25. [EARLY] Desposyni Dynastic Claims: Historical Evidence
 26. [EARLY] Paul's Damascus Vision: Scholarly Explanations
-27. [GNOS] "Gnostic Impulse" Category: Historical Heterogeneity
-28. [GNOS] Paul as Proto-Gnostic: Mainstream vs. Framework Position
+27. [GNOS] "Gnostic Impulse" Category: Historical Heterogeneity (resolved 2026-12-27)
+28. [GNOS] Paul as Proto-Gnostic: Mainstream vs. Framework Position (resolved)
 29. [GNOS] "I AM God" Mechanic in Modern Spirituality: Empirical Survey
 
 ### LOW PRIORITY RESEARCH QUESTIONS (7 Questions)
@@ -2611,23 +2585,6 @@ In *Cosmic Cradle* (2013), do the authors or their informants describe pre-birth
 **Research Question**: What date, if any, do El-Baz and Al-Sarawi (1996) give for the last flow or the drying of the river, on what evidence, and on which page? Do Al-Sulaimi and Pitty (1995) date the fan or its later incision, and does their model of the river agree with El-Baz's?
 
 **Status**: Open
-
----
-
-### [NLM] Do Paul's letters reject the world? The documents that rest on the "Gnostic Paul"
-
-**Priority**: HIGH
-**Related Documents**: main argument: `The Pauline Matrix` (`04`), `The Apostle of the Archons` (`04`), `Dancing with Fire` §3.2 (`05`), `The Scandal of the Flesh` §3.1.1, `The Correction of the Archons` §§2.1.1, 4.1, `The Carriers of Living Water` §§5.5, 10.2 (`00_Master_Theses`). One or two passages: `Rome's Gravity`, `The Architectural Suppression`, `The Damascus Divergence`, `Speaking in Tongues`, `The Jamesian Protograph`, `A Prophet Mighty in Deed and Word` §5.2
-
-**Context**: These documents hold that Paul's letters contain an anti-cosmic dualism and that Marcion only drew the conclusion. The claim was tested on the Greek letters and on what Marcion's own copy still said according to Tertullian and Epiphanius (`research/valentinians-and-the-family-tradition/store/source_028_paul_and_marcion_tested.md`). It did not hold. One example lies inside *The Pauline Matrix* §2.2: the "god of this age" of 2 Cor 4:4 is read as the maker, while the same section notes that the Father of Christ is the God who said "Let light shine" (4:6), who is the maker of Genesis. The letters set letter against spirit and flesh against spirit under one God. Marcion took the terms at the letter. *The Transmission of the Ancient Word* §VII.H and *When We Were Hebrews* §11.2 now say this. The library's finding that Paul claims for himself what he received was tested as well and is confirmed: 1 Cor 15:3 ("what I also received") against Gal 1:12 ("I did not receive it"), with his words on those who check him (Gal 2:4, 6; 2 Cor 3:1; 11:13–15).
-
-**Research Question**: Which parts of the case for the "Gnostic Paul" stand when the claim to reject the world is taken out, and how should the listed documents be restated? In particular, does the finding about self-sourcing carry their argument by itself?
-
-**Status**: Open. **Set aside for a session of its own**, as the author proposed (2026-12-27). It is not a source audit of one document: Paul is to be read whole first, the seven undisputed letters in the Greek of Nestle-Aland 28 (the author's Drive, `Bible/Books`), beside Marcion's copy, the James literature, the *Homilies*, Acts and the two Nag Hammadi books in his name, and the listed documents are restated after that.
-
-**The term "Gnostic Impulse"** is left only in documents of this group: `The Apostle of the Archons` (which now says that the name is its own), `The Correction of the Archons`, `The Scandal of the Flesh`, `The Damascus Divergence` and `The Paradox of the Pneumatic Ego`. The two *Architecture* documents they took it from no longer use it. In that session it should be replaced by what is found: receiving or claiming, shown from Paul's own sentences. He states the rule himself (1 Cor 4:7).
-
-**Where to begin**: `store/source_028` (the letters and Marcion's copy; what Paul received and claims; how he speaks of those who check him) and *When We Were Hebrews* §3.4 (Paul by function: truth that goes out and takes what it received for its own, marked there as less certain) and §11.2. Neither side of the result is to be dropped: he does not reject the world, and he does claim what he received. *The Dynastic Archive* §7.1 now describes the *Apocalypse of Paul* from the Coptic: he goes up to the Twelve, they walk with him and greet him, and his own answer does not open the seventh gate.
 
 ---
 

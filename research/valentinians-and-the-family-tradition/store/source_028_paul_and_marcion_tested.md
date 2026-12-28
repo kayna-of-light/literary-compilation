@@ -40,8 +40,8 @@ The author asked for care here (2026-12-27): Paul was revered and a great influe
 
 **Nag Hammadi**: the *Prayer of the Apostle Paul* (I,1) and the title "the Apostle" (I 45,24) revere him. The *Apocalypse of Paul* (V,2; read whole in Coptic) sends him up to Jerusalem to the Twelve, "elect spirits" who greet him (18,17–19; 19,15–20), which Galatians 1:17 denies for the time after his call. At the sixth heaven he says "open to me" and the Spirit opens (22,19–23). At the seventh the old man asks "Where are you going?" ("to the place from which I came") and "Where are you?" (ⲉⲕⲧⲱⲛ), and he answers with what he will do, to lead captivity captive; "How will you be able to get away from me?"; the Spirit has him give the sign (23,1–28). In V,3, the next book, James answers the like question with his origin and passes. *Apocalypse of Peter* VII 74,16–22 has "an evil, cunning man and a manifold doctrine"; some take him for Paul, the text does not say so, and nothing is built on it.
 
-**Reading**: truth that goes out and is taught, and that takes what it received for its own. It is the pattern of the maker (source 026), in a man through whom real things passed. Less certain than the other functions.
+**Reading**: truth that goes out and is taught, and that is tempted to take what it received for its own. It is not the pattern of the maker (source 026), because the maker does not know what he does, and Paul says it of himself (2 Cor 11:17; 12:7). The letters have since been read whole for this question: `research/paul-receiving-and-claiming/`.
 
 ## Reach
 
-The library's other findings on Paul, the claim to an independent gospel above all, are confirmed by (c). Documents whose main argument rests on claim (a) or (b) were not rewritten; they are listed in `docs/research_questions.md`.
+The library's other findings on Paul, the claim to an independent gospel above all, are confirmed by (c). Documents whose main argument rested on claim (a) or (b) have since been rewritten (`research/paul-receiving-and-claiming/plan.md`).

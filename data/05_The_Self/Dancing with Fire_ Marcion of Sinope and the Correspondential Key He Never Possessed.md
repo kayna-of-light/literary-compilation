@@ -14,7 +14,7 @@
 
 ---
 
-> **Abstract.** This thesis investigates whether Marcion of Sinope (c. 85–160 CE) was aware of the doctrine of correspondences, deploying four analytical tools established by this library's companion theses: the literalization diagnostic (*Reversing the Arrow*), the account of the self that claims and of the God it can bear (*The Architecture of Autonomy*), what he took from Paul and what he left (*The Pauline Matrix*), and the correspondential depth test (*Swedenborg's Key and the Proto-Lukan Hypothesis*). The analysis demonstrates that Marcion's *Antitheses* correctly identify the phenomenological contrast between the ego-world and the Lord-world — the two experiential realities produced by two orientations of ruling love — with a precision that exceeds accidental literalism. At the content level, his writings resolve under correspondence: the Demiurge IS the self, and every pair in the *Antitheses* maps to a genuine contrast between the self's world and the Lord's world. However, his Alien God is not divine love perceived but the self's idealization of a deity that makes no demands — abstract, unknowable, non-commanding. The split between two gods serves the self's survival by separating mercy from authority, enabling escape without transformation. The prohibition of allegory functions as the self's defense mechanism, foreclosing the interpretive method that would reveal the unity the self cannot afford to see. Marcion's canon — whether by editorial choice or textual accident — lacks the parables that describe regeneration within a single divine economy, preserving the contrast between two worlds while losing the bridge between them. The thesis concludes that Marcion perceived correspondential reality with genuine accuracy but ontologized it in service of the self's drive for autonomy. He was dancing with fire: the fire was real, his perception of its heat was accurate, but he did not understand what the fire was for — not escape, but transformation.
+> **Abstract.** This thesis investigates whether Marcion of Sinope (c. 85–160 CE) was aware of the doctrine of correspondences, deploying four analytical tools established by this library's companion theses: the literalization diagnostic (*Reversing the Arrow*), the account of the self that claims and of the God it can bear (*The Architecture of Autonomy*), what he built on in Paul and what he passed over (*The Pauline Matrix*), and the correspondential depth test (*Swedenborg's Key and the Proto-Lukan Hypothesis*). The analysis demonstrates that Marcion's *Antitheses* correctly identify the phenomenological contrast between the ego-world and the Lord-world — the two experiential realities produced by two orientations of ruling love — with a precision that exceeds accidental literalism. At the content level, his writings resolve under correspondence: the Demiurge IS the self, and every pair in the *Antitheses* maps to a genuine contrast between the self's world and the Lord's world. However, his Alien God is not divine love perceived but the self's idealization of a deity that makes no demands — abstract, unknowable, non-commanding. The split between two gods serves the self's survival by separating mercy from authority, enabling escape without transformation. The prohibition of allegory functions as the self's defense mechanism, foreclosing the interpretive method that would reveal the unity the self cannot afford to see. Marcion did not make his Gospel by cutting. He preserved the Gospel of the Jerusalem community, beside the letters of Paul, and it has in it what his system lacks: the lost one who is sought, the sinner who is forgiven, the return. He carried the bridge between the two worlds and did not see it. The thesis concludes that Marcion perceived correspondential reality with genuine accuracy but ontologized it in service of the self's drive for autonomy. He was dancing with fire: the fire was real, his perception of its heat was accurate, but he did not understand what the fire was for — not escape, but transformation.
 
 > **Keywords.** Marcion of Sinope, doctrine of correspondences, selfhood, receiving and claiming, opposite sense, literalization, Demiurge, Alien God, ruling love, regeneration, Antitheses, proto-Luke, Paul, discrete degrees, correspondential depth test
 
@@ -40,8 +40,8 @@
   - [4.4 Where Marcion Was Correspondentially Accurate](#44-where-marcion-was-correspondentially-accurate)
 - [5. The Correspondential Depth Test Applied to Marcion's Canon](#5-the-correspondential-depth-test-applied-to-marcions-canon)
   - [5.1 What Marcion's Gospel Contains: Parables That Decode](#51-what-marcions-gospel-contains-parables-that-decode)
-  - [5.2 What Marcion's Gospel Lacks: The Regeneration Parables](#52-what-marcions-gospel-lacks-the-regeneration-parables)
-  - [5.3 The Pattern: Content Without Dynamics](#53-the-pattern-content-without-dynamics)
+  - [5.2 What Canonical Luke Has and Marcion's Gospel Does Not](#52-what-canonical-luke-has-and-marcions-gospel-does-not)
+  - [5.3 He Had the Bridge](#53-he-had-the-bridge)
 - [6. The Two Gods as the Self's Theology](#6-the-two-gods-as-the-selfs-theology)
   - [6.1 The Demiurge: The God the Self Needs to Reject](#61-the-demiurge-the-god-the-self-needs-to-reject)
   - [6.2 The Alien God: The God the Self Needs to Embrace](#62-the-alien-god-the-god-the-self-needs-to-embrace)
@@ -148,6 +148,8 @@ The New Marcionite Paradigm, developed by Klinghardt (*The Oldest Gospel*, 2015/
 
 This library's Proto-Luke reconstruction adopts this paradigm. The *Evangelion* is identified with the Jamesian Protograph — the first Gospel, composed c. 50–65 CE by the Jerusalem Church. Marcion preserved it. His theology was different from the text's origin, but he transmitted the text faithfully because its spiritual Jesus, its absolute poverty ethic, and its anti-Temple polemic resonated with his own concerns. The companion thesis *The Jamesian Protograph* calls him the "accidental archivist" who preserved the original Jerusalem Gospel — a text he misunderstood theologically but preserved textually.
 
+He is also the clearest example of what Paul's work led to. Paul went to those outside, who had not known the teaching. Marcion came from outside, a shipmaster from Pontus (Tertullian, *Marc.* 5.1). The teaching reached him, he looked for its sources, and he took with him the two most precious things he found: the letters of the man who had been sent to people like him, and the Gospel of the community that had sent them its message. He guarded both as he had received them. What he did not find was someone to explain them, for the community that had the key was in Jerusalem and had been scattered.
+
 This means that when we ask "was Marcion aware of correspondences," we must distinguish between two things: the text Marcion *transmitted* and the theology Marcion *constructed*. The text is correspondential — proto-Luke contains parables that yield full correspondential depth under Swedenborg's key. The theology is Marcion's own construction from that text and from the Pauline epistles. The question of awareness applies to the theology, not the text.
 
 ### 3.2 Marcion's Paul
@@ -162,7 +164,9 @@ Marcion did not arise in a vacuum. He knew no apostle but Paul, and he found the
 
 **A likeness.** Christ was "born in the likeness of human beings" (Phil 2:7), and Marcion had him come down in a body that only seemed to be one (Tertullian, *Marc.* 5.20). The hymn he quotes goes on to a death on a cross.
 
-The letters contain sharp opposites, and they contain one God. Marcion kept the opposites. What Tertullian and Epiphanius quote from his own copy shows that the other half was there for him to read (*Marc.* 5.7, 5.11, 5.13; *Pan.* 42.11.8).
+The letters contain sharp opposites, and they contain one God. Marcion built on the opposites. What Tertullian and Epiphanius quote from his own copy shows that the other half was there for him to read (*Marc.* 5.7, 5.11, 5.13; *Pan.* 42.11.8), and that he had left it standing.
+
+Tertullian says that Marcion had dug many "ditches" in the letters (*Marc.* 5.13). This is the same charge as the one about the Gospel, by the same accuser, who compares Marcion's copy with his own and takes his own to be the original. Of the Gospel he admits that each side says the same of the other: he calls Marcion's falsified, and Marcion calls his falsified (4.4). Tertullian has to explain why so much that speaks against Marcion is still in his text, and he puts it down to "carelessness and blindness" (5.13). The simpler explanation is that he did not cut. That his copy of the letters was shorter in places is attested. That he shortened it is not.
 
 ### 3.3 The Reader Who Understood and Misunderstood
 
@@ -172,7 +176,7 @@ Harnack, the most thorough modern student of Marcion, thought highly of him. In 
 
 Marcion placed Galatians first in his *Apostolikon* — the letter with Paul's sharpest opposition of law and grace, his strongest claim to independence, and his hardest words about circumcision. The order tells how he read. He took the angry letter as the key to the calm ones. Whoever begins with Romans, where the Law is holy and the root carries the branches, comes to another Paul.
 
-So the seed of the two gods is in the reading. Paul's opposition of law and grace describes, in the language of this framework, the difference between the natural degree, where truth stands outside as a law, and the inner degrees, where the same truth has become life. Paul himself read the Scriptures by their inner sense: Hagar and Sarah are two covenants (Gal 4:24), the rock was Christ (1 Cor 10:4), the true circumcision is of the heart (Rom 2:29). Marcion read Paul as he read the Old Testament, by the letter. The same step turned two states into two gods in both.
+So the seed of the two gods is in the reading. Paul's opposition of law and grace describes, in the language of this framework, the difference between the natural degree, where truth stands outside as a law, and the inner degrees, where the same truth has become life. Paul's letters do not have an inner sense. They are doctrine, argued in the terms of doctrine (*Whoever Speaks from Himself* §II). He says in plain words that flesh and spirit are ways of living (Gal 5:19–23; Rom 8:9). The Scriptures and the parables do have such a sense, and it came from those who had the key. Marcion read all of them in one way, by the letter. The same step turned two states into two gods in both.
 
 ### 3.4 The Prohibition of Allegory as the Self's Defense
 
@@ -257,25 +261,35 @@ This is significant. Marcion transmitted correspondential material. His Gospel c
 
 The *Evangelion* also preserves the core Markan narrative backbone (exorcisms, healings, calming the storm, feeding of the five thousand), the Sermon on the Plain with its beatitudes and woes, the Lord's Prayer (in a variant form that may be more original), and the passion-resurrection narrative. The Transfiguration is present, though modified — Moses and Elijah are present but their conversation with Jesus about his "departure" is absent or altered (Tertullian, *Marc.* 4.22).
 
-### 5.2 What Marcion's Gospel Lacks: The Regeneration Parables
+### 5.2 What Canonical Luke Has and Marcion's Gospel Does Not
 
-The absences are equally significant. Two parables that yield the deepest correspondential depth in Swedenborg's analysis — the **Good Samaritan** (Luke 10:29–37) and the **Prodigal Son** (Luke 15:11–32) — are not in the *Evangelion*: Epiphanius reports that it lacked "the whole parable of the two sons" (Epiphanius, *Pan.* 42.11.6, sch. 42), and neither he nor Tertullian cites the Samaritan, both closing the lawyer's exchange at 10:28. The **Temptation narrative** (Luke 4:1–13), the **Triumphal Entry** (Luke 19:28–44), and the **Parable of the Wicked Tenants** (Luke 20:9–18) are also absent.
+Some passages of canonical Luke were not in the *Evangelion*. Epiphanius reports that it did not have "the whole parable of the two sons" (*Pan.* 42.11.6, sch. 42). Neither he nor Tertullian cites the Good Samaritan, and both close the lawyer's exchange at 10:28. The Temptation (Luke 4:1–13), the Entry into Jerusalem (19:29–46) and the Tenants of the Vineyard (20:9–17) were not there either.
 
-Under the New Marcionite Paradigm, these absences may reflect the state of the text Marcion received — proto-Luke as it circulated in Gentile communities — rather than deliberate editorial removal. BeDuhn's "Myth of Marcion as Redactor" (BeDuhn 2012) argues that no consistent editorial principle explains all the absences, and that many can be attributed to normal textual variation in early manuscripts. Tyson, counting from Harnack's reconstruction, finds that "about 12 percent of Lukan material with synoptic parallels is probably absent from Marcion's Gospel. But 41-43 percent of Lukan Sondergut material is omitted"; with the birth narratives and Luke 24 set aside, the rate is "still about 12 percent for material with synoptic parallels" and "about 22 percent for material peculiar to Luke" (Tyson 2006, 87, quoted in Roth 2009, 29–30) — consistent with Luke having added this special material later, not Marcion having removed it.
+Epiphanius calls this cutting. What he could observe is that his own Luke had these passages and Marcion's Gospel did not. The evidence speaks against a cut.
 
-This is a genuine scholarly uncertainty that this thesis does not pretend to resolve. Whether the Prodigal Son was removed by Marcion or was never in his text is not determinable from the evidence we have. What IS determinable is the **structural consequence** of its absence from Marcion's canon, regardless of the cause.
+- **No doctrine explains the differences.** BeDuhn finds nothing in the absent material that is contrary to Marcion's teaching and is not also found in passages that stayed (BeDuhn 2013, 77; cf. BeDuhn 2012).
+- **Tertullian notices it himself.** He refutes Marcion out of Marcion's own Gospel, and can explain that so much against him stands in it only as a ruse (*Marc.* 4.43.7).
+- **The proportions fit an addition.** Tyson, counting from Harnack's reconstruction, finds that "about 12 percent of Lukan material with synoptic parallels is probably absent from Marcion's Gospel. But 41-43 percent of Lukan Sondergut material is omitted"; with the birth narratives and Luke 24 set aside, the rate is "still about 12 percent for material with synoptic parallels" and "about 22 percent for material peculiar to Luke" (Tyson 2006, 87, quoted in Roth 2009, 29–30). It is what canonical Luke has of its own that is missing most.
+- **The seam is in canonical Luke** (4:23, §3.1).
 
-The Prodigal Son describes regeneration within a single divine economy: one father, two sons, the journey to the "far country" (the ego-world), and the return to the same father. The Good Samaritan describes the Lord operating within the Creator's world — on the road from Jerusalem to Jericho, within the geography of the Old Testament. The Temptation describes the ego/Lord confrontation within a single consciousness. The Wicked Tenants describes one God's economy spanning both Testaments.
+This library therefore takes the *Evangelion* as the text that Marcion received. In single words a copy always differs from its original, and he may have changed some. The passages were not there to be cut. The Good Samaritan and the Prodigal Son yield their full depth all the same (§2.4). They too come from people who had the key, by another way than this Gospel.
 
-Every one of these absent passages presupposes **unity** — one God, one economy, one process of transformation from the ego-orientation to the Lord-orientation. Their absence means Marcion's canon, whether by editorial choice or textual accident, lacks the narrative material that most powerfully describes the **dynamics** of regeneration.
+### 5.3 He Had the Bridge
 
-### 5.3 The Pattern: Content Without Dynamics
+Marcion's system has two worlds and no way from one to the other. It might be thought that his Gospel gave him no such way. It did. Among the passages that Tertullian and Epiphanius attest for it are these.
 
-The retained parables describe **states**: the ego-world's relationship to material goods (Rich Fool), the Lord's search for what is lost (Lost Sheep, Lost Coin), the reversal of worldly values (Rich Man and Lazarus), the self's self-justification (Pharisee and Tax Collector). The absent parables describe **process**: the journey from the ego-world to the Lord-world within a single economy (Prodigal Son), the Lord intervening within the Creator's world (Good Samaritan), the confrontation between the two orientations within one consciousness (Temptation).
+| Passage | What happens in it |
+|---|---|
+| The lost sheep and the lost coin (15:4–10) | What is lost belongs already to the one who seeks it, and there is joy in heaven over one who changes |
+| The woman who was a sinner (7:36–50) | She is let go of her sins, and she loves |
+| Zacchaeus (19:2–10) | A man gives back what he has taken, and salvation comes to his house on that day |
+| The tax collector in the temple (18:13–14) | He asks for mercy from the God whose temple it is, and goes home justified |
+| "Whoever loses his life … will save it" (9:24) | The self gives up its claim, and lives |
+| "The kingdom of God is within you" (17:20–21) | It is in no other place, and under no other god |
 
-Marcion's canon preserves the **contrast** between two experiential worlds. It lacks the **bridge** between them. The content is present. The dynamics are absent. The parables that decode are there — describing what the two worlds look like. The parables that describe how one world transforms into the other are not.
+Each of these is regeneration, and each takes place in one house and under one God. The companion reconstruction (*Proto-Luke Reconstruction*, preface), which read the whole attested text for its inner story, found no gap in it that would need a passage it does not have.
 
-This pattern — content without dynamics — is the diagnostic signature identified by *The Literalized Fall* and *Reversing the Arrow*. The Sethian texts preserve the architecture of the fall (Sophia acting without her consort produces distorted consciousness) but lose the dynamics (regeneration as transformation, not escape). Marcion's canon preserves the phenomenology of the ego/Lord duality but loses the process by which one becomes the other. Both preserve the **what**. Both lose the **how**. Both produce systems where the only option is escape — flee the Demiurge's jurisdiction for the Good God's protection — because the transformative process (regeneration within one economy, under one God) is structurally absent from the source material as they possess it.
+So the content was there, and so were the dynamics. What was missing was the reader who could see that the two worlds are two states, and that one passes into the other. This is the pattern that *The Literalized Fall* and *Reversing the Arrow* describe. The text comes down whole, and the key does not come with it. Marcion then did with it what a mind without the key must do. He took the states for places and the ways of receiving for gods.
 
 ---
 
@@ -320,7 +334,7 @@ The self wants exactly this: mercy without conditions. Grace without transformat
 
 ### 6.4 The Prodigal Son and the Father Who Is Both
 
-Whether or not the Prodigal Son was in Marcion's text, the parable crystallizes what Marcion's system cannot accommodate. The father in the parable is **both** the lord of the estate (authority, structure, the household's order) **and** the one who runs to embrace the returning son (mercy, love, unconditional welcome). He is one father. He did not split into two beings when the son left. The "far country" is not a different god's jurisdiction — it is the same father's world, experienced from the orientation of alienation.
+The Prodigal Son was not in Marcion's text. The parable crystallizes what Marcion's system cannot accommodate. The father in the parable is **both** the lord of the estate (authority, structure, the household's order) **and** the one who runs to embrace the returning son (mercy, love, unconditional welcome). He is one father. He did not split into two beings when the son left. The "far country" is not a different god's jurisdiction — it is the same father's world, experienced from the orientation of alienation.
 
 The prodigal's journey IS the process the correspondential framework calls regeneration: the self that has oriented toward the ego-world (the "far country") recognizes its condition ("he came to himself"), turns back toward the source, and is received by the same God whose authority it fled. The father does not become a different person when the son returns. He was always both: the lord of the vineyard and the lover of the lost. The authority and the mercy are one.
 
@@ -362,7 +376,7 @@ What he could not see — what the self prevents — is that the solution is not
 
 The evidence reviewed in this thesis points to a conclusion more layered than "Marcion was wrong." He perceived something real. The ego/Lord duality that his *Antitheses* catalogue IS the fundamental duality at the heart of the correspondential framework. Two ruling loves. Two experiential worlds. Two irreconcilable phenomenologies. Marcion's precision in mapping this contrast — every pair in the *Antitheses* corresponding to a genuine contrast between the self's world and the Lord's world — exceeds what mere literal reading would produce. A careless literalist would find random contradictions. Marcion found a systematic pattern. The pattern is real.
 
-His Harrowing of Hell contains a genuine correspondential insight: self-righteousness blocks reception, while awareness of one's condition opens it. His master proof-text (the two trees) is a correspondential statement. His canonical choice (proto-Luke) preserved correspondential text. His preservation of Paul's law/grace distinction preserved the distinction between discrete degrees, even if he misidentified it as a distinction between gods. At the content level, Marcion was operating within the field of correspondential reality.
+His Harrowing of Hell contains a genuine correspondential insight: self-righteousness blocks reception, while awareness of one's condition opens it. His master proof-text (the two trees) is a correspondential statement. His Gospel, which he handed on as he had received it, is correspondential text. His preservation of Paul's law/grace distinction preserved the distinction between discrete degrees, even if he misidentified it as a distinction between gods. At the content level, Marcion was operating within the field of correspondential reality.
 
 ### 8.2 What Marcion Built: The Self's Theology of Escape
 
@@ -372,7 +386,7 @@ The self perceived its own enemy (the commanding God of the Old Testament — di
 
 The self prohibited allegory because allegorical or correspondential reading reveals unity — and unity means the self must submit to both the love and the law, because they are one. The self chose Paul because his opposites, read by the letter, provide the words for the split, and because he denied having received his gospel from anyone. The self placed Galatians first because Galatians is the sharpest instrument against the law's authority. The self's theology is internally consistent — given its premises, every conclusion follows logically — but its premises serve the self's survival, not the truth.
 
-The diagnostic signature is the absence of dynamics. Marcion's system has no regeneration — no process by which the self is transformed from one orientation to the other within a single divine economy. It has only escape — flight from the Demiurge's jurisdiction to the Alien God's protection. This absence is structurally necessary: if regeneration exists, the self must die and be reborn under the same God. The self cannot afford this. It can only afford relocation.
+The diagnostic signature is the absence of dynamics, in the system and not in the Gospel. Marcion's system has no regeneration — no process by which the self is transformed from one orientation to the other within a single divine economy. It has only escape — flight from the Demiurge's jurisdiction to the Alien God's protection. This absence is structurally necessary: if regeneration exists, the self must die and be reborn under the same God. The self cannot afford this. It can only afford relocation.
 
 ### 8.3 Why the Prohibition of Allegory Is Foundational
 
@@ -386,7 +400,7 @@ Marcion could not allow any of these methods because any of them would dissolve 
 
 The companion thesis *The Literalized Fall* demonstrates that the Sethian corpus preserves correspondential architecture — the fall narrative, the emanation hierarchy, discrete degrees — that resolves completely under the correspondential key, but that downstream communities literalized into mythology. The self (a state) became Yaldabaoth (a deity). Influx (a flow) became a spark (a substance). Regeneration (a process) became escape (a spatial operation).
 
-Marcion performs the same operation from a different starting point. The Sethians literalized correspondential **architecture** (inherited from Egyptian and Enochic traditions). Marcion literalized correspondential **text** (inherited from the Jamesian/Pauline tradition). Both preserved the content. Both lost the dynamics. Both produced systems of escape rather than transformation.
+Marcion performs the same operation from a different starting point. The Sethians literalized correspondential **architecture** (inherited from Egyptian and Enochic traditions). Marcion literalized correspondential **text** (inherited from the Jamesian/Pauline tradition). Both handed on what they had received. Both missed the dynamics in it. Both produced systems of escape rather than transformation.
 
 The key difference is that the Sethian composers — the community that compiled the NHL — appear to have possessed the correspondential key and composed in correspondences deliberately. The literalization happened downstream, in communities that received the compositions without the key. Marcion, by contrast, was the downstream recipient himself — he received proto-Luke and Paul's epistles and read them at the natural level. He is an instance of what the Sethian composers described in the thirteen kingdoms passage of the Apocalypse of Adam: a "kingdom" that perceives the Illuminator through its own filter and generates an explanation that fits its framework. He is not the "generation without a king" — those who perceive directly, without filtering. He is one more kingdom among the thirteen — perceiving the same reality, generating his own explanation, adding his own layer of literalization.
 
@@ -404,13 +418,13 @@ First, the analysis is **framework-internal**. The correspondential resolutions 
 
 Second, our access to Marcion's thought is **mediated entirely through his opponents**. Everything we know of Marcion comes from Tertullian, Epiphanius, and other church fathers who quoted him to refute him. This introduces inevitable distortion. The revisionist scholarship of BeDuhn and Klinghardt, which this library adopts, has challenged many traditional assumptions about Marcion — but even the revisionist view relies on the same adversarial source material.
 
-Third, the **textual question remains genuinely open**. Whether Marcion edited proto-Luke or received an already-shorter text; whether the Prodigal Son and Good Samaritan were ever in his copy; whether his Pauline text represents earlier readings or deliberate alteration — these are questions where the evidence supports multiple interpretations. This thesis has argued on the basis of the structural consequences of the absences, regardless of their cause, but the causal question matters and is not resolved.
+Third, **the text of Marcion's copies is known only from quotations**, and only in part. That a passage is not cited does not always mean that it was absent. What is said here of cutting rests on the evidence in §5.2. It cannot exclude that he changed single words, in the Gospel or in the letters. For the letters no reconstruction of this library's own exists.
 
 Fourth, the **analysis by receiving and claiming** (§2.3) could be accused of unfalsifiability — any theological position can be diagnosed as serving the self. The analysis gains credibility from its *specificity* (the self's profile matches Marcion's system point for point) and from its *predictive power* (the framework predicts that literal reading of correspondential text will produce the Marcionite outcome, and it does). But the charge of circularity is not trivial.
 
 Fifth, the attribution of Marcion's hermeneutic choices to the self does not address his **sincerity**. Marcion may have been a deeply sincere seeker who followed his best understanding of truth. The framework diagnoses his method and its structural consequences, not his heart. Selfhood operates in every human being, including the most sincere. The analysis is diagnostic, not moral.
 
-Sixth, the thesis does not engage with the **Marcionite priority hypothesis** in detail. If Marcion's texts are genuinely earlier than the canonical versions — if canonical Luke expanded proto-Luke rather than Marcion cutting it — the theological landscape of early Christianity is significantly more complex than this thesis can address. The implications for how we understand the relationship between the Jamesian tradition, the Pauline tradition, and the canonical formation are enormous and deserve their own treatment.
+Sixth, the relation between Marcion's Gospel and canonical Luke is argued in the companion documents (*No Original Exists*; *The Jamesian Protograph*) and only summarized here. Whether canonical Luke expanded exactly this text, or both go back to a common original, does not change what is said of Marcion.
 
 ---
 
@@ -418,7 +432,7 @@ Sixth, the thesis does not engage with the **Marcionite priority hypothesis** in
 
 Was Marcion of Sinope aware of correspondences?
 
-He was aware of their **content** — the ego/Lord duality, the two experiential worlds, the irreconcilable difference between the self's phenomenology and the Lord's. His *Antitheses* catalogue this duality with a precision that goes beyond accidental literalism. His Harrowing of Hell contains a genuine correspondential insight about self-righteousness blocking reception. His master proof-text is a correspondential statement about ruling loves. His canonical choice preserved correspondential text composed by people who possessed the key.
+He was aware of their **content** — the ego/Lord duality, the two experiential worlds, the irreconcilable difference between the self's phenomenology and the Lord's. His *Antitheses* catalogue this duality with a precision that goes beyond accidental literalism. His Harrowing of Hell contains a genuine correspondential insight about self-righteousness blocking reception. His master proof-text is a correspondential statement about ruling loves. He preserved a Gospel composed by people who possessed the key.
 
 He was not aware of their **mechanism** — the opposite sense, discrete degrees, the unity behind the apparent duality, the process of regeneration that transforms one orientation into the other within a single divine economy. He was not aware because the self forecloses this awareness. The mechanism reveals that the commanding God and the loving God are one — and the self cannot survive that revelation. It needs them separate. It needs the escape route. It needs the Alien God.
 
@@ -479,21 +493,16 @@ Content without dynamics. Perception without the key. The self's theology, const
 | Pharisee and Tax Collector | 18:9–14 | Full — self-righteousness vs. humility; the self's disguise | Present |
 | Persistent Friend | 11:5–8 | Full — persistent seeking opens what is closed | Present |
 
-**Parables absent from Marcion's Gospel (regeneration material):**
+**Passages of canonical Luke that Marcion's Gospel did not have:**
 
-| Parable | Luke Ref. | Correspondential Depth | Status | Significance of Absence |
-|:---|:---|:---|:---|:---|
-| Good Samaritan | 10:29–37 | Full — the Lord operating within the Creator's world; oil = good, wine = truth | Absent | Presupposes one economy; the Lord operates within OT geography |
-| Prodigal Son | 15:11–32 | Full — regeneration; one father, two sons, return from "far country" | Absent | Presupposes one God, one household; transformation, not escape |
-| Wicked Tenants | 20:9–18 | Full — one vineyard, one owner spanning both Testaments | Absent | Presupposes one God who sent both prophets and son |
-
-**Narrative material absent:**
-
-| Passage | Luke Ref. | Status | Significance |
+| Passage | Luke Ref. | Evidence | Correspondential Depth |
 |:---|:---|:---|:---|
-| Temptation | 4:1–13 | Absent | Ego/Lord confrontation within single consciousness |
-| Birth narratives | 1–2 | Absent | Incarnation as full participation in creation |
-| Triumphal Entry | 19:28–44 | Absent | Jesus claiming Davidic/Israelite continuity |
+| Good Samaritan | 10:29–37 | Not cited; both witnesses end at 10:28 | Full — oil = good, wine = truth |
+| Prodigal Son | 15:11–32 | Epiphanius, sch. 42 | Full — one father, two sons, return from the "far country" |
+| Tenants of the Vineyard | 20:9–17 | Epiphanius, sch. 55 | Full — one vineyard, one owner |
+| Temptation | 4:1–13 | The text passes from 3:1 to 4:31 | Narrative |
+| Birth narratives | 1–2 | The text begins at 3:1 | Narrative |
+| Entry into Jerusalem | 19:29–46 | Epiphanius, sch. 53 | Narrative |
 
 ---
 
@@ -531,7 +540,7 @@ Content without dynamics. Perception without the key. The self's theology, const
 
 23. [Reversing the Arrow: "Gnosticism" as the Downstream Literalization of Correspondential Composition](../08_Correspondential_Texts/Reversing%20the%20Arrow_%20%27Gnosticism%27%20as%20the%20Downstream%20Literalization%20of%20Correspondential%20Composition.md). Establishes the literalization diagnostic and the reversed arrow of development; diagnoses "Gnosticism" as the downstream product of correspondential composition received without the key.
 24. [The Architecture of Autonomy: How the Self That Claims Builds Its World](../05_The_Self/The%20Architecture%20of%20Autonomy_%20How%20the%20Self%20That%20Claims%20Builds%20Its%20World.md). What the claim cannot bear (§1.3), the self as vessel (§1.4), and receiving and claiming as opposites (§3.3). Its companion, [The Architecture of Hidden Divinity: What Works in Secret and the Self That Claims It](../05_The_Self/The%20Architecture%20of%20Hidden%20Divinity_%20What%20Works%20in%20Secret%20and%20the%20Self%20That%20Claims%20It.md), shows the claim in the prophets, Philo and the Nag Hammadi books.
-25. [The Pauline Matrix: What Later Readers Took from Paul's Letters](../04_Early_Christian_History/The%20Pauline%20Matrix_%20What%20Later%20Readers%20Took%20from%20Paul%27s%20Letters.md). The sentences of Paul that Marcion built on, read in their place, and what he left out.
+25. [The Pauline Matrix: What Later Readers Took from Paul's Letters](../04_Early_Christian_History/The%20Pauline%20Matrix_%20What%20Later%20Readers%20Took%20from%20Paul%27s%20Letters.md). The sentences of Paul that Marcion built on, read in their place, and what he passed over.
 26. [Swedenborg's Key and the Proto-Lukan Hypothesis: How Correspondential Exegesis Reveals Compositional Strata in the Canonical Gospels](../02_Swedenborgian_Theology/Swedenborg%27s%20Key%20and%20the%20Proto-Lukan%20Hypothesis_%20How%20Correspondential%20Exegesis%20Reveals%20Compositional%20Strata%20in%20the%20Canonical%20Gospels.md). Establishes the correspondential depth test; demonstrates that parables decode and narratives don't.
 27. [The Jamesian Protograph: A Forensic Reconstruction of the Proto-Lukan Nexus, the Q Source, and the Politics of Resurrection](../04_Early_Christian_History/The%20Jamesian%20Protograph_%20A%20Forensic%20Reconstruction%20of%20the%20Proto-Lukan%20Nexus%2C%20the%20Q%20Source%2C%20and%20the%20Politics%20of%20Resurrection.md). Identifies proto-Luke with the Jamesian Jerusalem Gospel; positions Marcion as the "accidental archivist."
 28. [No Original Exists: The Universal Reconstruction of Biblical Texts and the Forensic Recovery of Proto-Luke](../03_Biblical_Scholarship/No%20Original%20Exists_%20The%20Universal%20Reconstruction%20of%20Biblical%20Texts%20and%20the%20Forensic%20Recovery%20of%20Proto-Luke.md). Establishes the epistemological parity of the Proto-Luke reconstruction with canonical textual criticism.
@@ -539,3 +548,7 @@ Content without dynamics. Perception without the key. The self's theology, const
 30. [The Semiotic Architecture of Revelation: An Empirical Validation of the Swedenborgian Canon Through Comparative Hermeneutics and Structural Isomorphism](../02_Swedenborgian_Theology/The%20Semiotic%20Architecture%20of%20Revelation_%20An%20Empirical%20Validation%20of%20the%20Swedenborgian%20Canon%20Through%20Comparative%20Hermeneutics%20and%20Structural.md). Demonstrates the correspondential analysis of Elisha's bears and validates the Swedenborgian canon through structural isomorphism.
 31. [Whoever Speaks from Himself: Paul Between Receiving and Claiming](Whoever%20Speaks%20from%20Himself_%20Paul%20Between%20Receiving%20and%20Claiming.md). Paul's claim to have his gospel from no human being (§IV).
 32. [The Imperial Gnosis: A Forensic Validation of the Displacement of Early Heterodoxies by the Roman Ecclesiastical Machine](../04_Early_Christian_History/The%20Imperial%20Gnosis_%20A%20Forensic%20Validation%20of%20the%20Displacement%20of%20Early%20Heterodoxies%20by%20the%20Roman%20Ecclesiastical%20Machine.md). Establishes the historical dominance of Marcionite and Gnostic Christianity in Edessa, Egypt, and Asia Minor before Roman institutional displacement.
+
+**Data Sources:**
+
+33. *Proto-Luke Reconstruction*. Reconstructed text with a verse-by-verse apparatus of the witnesses. https://github.com/kayna-of-light/proto-luke-reconstruction. The preface, and the records for Luke 4, 7, 9, 10, 15, 17–20.

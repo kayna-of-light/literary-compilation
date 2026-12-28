@@ -4,7 +4,7 @@
 
 Paul had two kinds of heirs. One was called his destroyer and the other his church.
 
-The Valentinians called him the Apostle. They read his words from within, and for that they were accused of twisting him. The bishops kept his letters, wrote others in his name, and built an order on them. In the fourth century this order became the religion of the state, and it closed the houses of those who had read him inwardly.
+The Valentinians called him the Apostle. They had the key to the names that he used, and they opened them. For that they were accused of twisting him. The bishops kept his letters, wrote others in his name, and built an order on them. In the fourth century this order became the religion of the state, and it closed the houses of those who had honored him in this way.
 
 He has a sentence about rulers that can be put to the church as well. "None of the **rulers** (*archontes*) of this age knew it, for if they had known, they would not have crucified the Lord of glory" (1 Cor 2:8). A ruler, by what he does, is a power that thinks it acts from itself and does not know from whom it has its strength (*Gospel of Philip* II 55,14–19). This can be a prefect. It can be a love in the soul. It can also be a church.
 
@@ -83,7 +83,7 @@ That is said of a church as a power. It is not said of the people in it. In ever
 
 ## **VII. By Function**
 
-A word that is heard serves the love that has it (*Whoever Speaks from Himself* §X). When love of the neighbor has it, it becomes bread for the poor. When it is opened from within, it becomes rising. When the love of ruling has it, it becomes a law for others. The words can remain the same through all of this.
+A word that is heard serves the love that has it (*Whoever Speaks from Himself* §X). When love of the neighbor has it, it becomes bread for the poor. When it comes to those who have the key to its names, it becomes rising. When the love of ruling has it, it becomes a law for others. The words can remain the same through all of this.
 
 Swedenborg calls the love of ruling by holy things *Babylon*, "all who wish to have dominion by religion" (*Last Judgment* §54). He says that the doctrine of faith without love rests on "a single saying of Paul falsely understood" (*Apocalypse Revealed* §675). The *Apocalypse of Paul* has the same name for that place. When the old man at the seventh gate stops him, Paul says that he is going down to free "the captivity that was led captive in the captivity of **Babylon**" (V 23,13–17). If the reader may take it as a state, it was a promise about his own words.
 

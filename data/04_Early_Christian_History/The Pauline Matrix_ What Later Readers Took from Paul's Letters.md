@@ -4,6 +4,8 @@
 
 A matrix is a mold. Marcion cast two gods in the letters of Paul. The bishops of the empire cast obedience in them, the Reformers a faith that saves without works, and modern scholars a Paul for whom the world is a prison. The school of Valentinus read the same letters, and none of these things came out.
 
+The letters have no hidden sense that explains this. They are doctrine. Swedenborg did not count them among the books that have an inner sense, and nothing found in reading them speaks against him (*Whoever Speaks from Himself* §II). The books that have one came from the community from which Paul was sent.
+
 So the question is not only what Paul wrote. It is what a sentence becomes in the hand that takes it. A word serves the love that has it. The same sentence can be followed from one reader to the next, and what each of them makes of it shows what he was looking for.
 
 This document does that. Section II asks what Paul's hard sentences do in the place where they stand. Section III asks what he himself left closed. Section IV follows single sentences through three hands.
@@ -54,7 +56,7 @@ Christ "did not count it a thing to be seized to be equal to God, but **emptied 
 
 ## **III. What He Left Closed**
 
-So far the letters can be opened from within, and there they agree with James. Paul also gave the later readers their hold. There are four places.
+In all this Paul speaks plainly of how a person lives, and there he agrees with James. No sense lies beneath the words. He also gave the later readers their hold. There are four places.
 
 **The names stay outside.** Adam is the first of two men, Hagar is the present Jerusalem that is to be cast out, Esau is rejected before he had done anything, Pharaoh is a man whom God hardened (Rom 5:12–19; Gal 4:24–30; Rom 9:10–18). An earlier event points to a later one on the same plane. When a name is not opened to a state it stays with somebody, and then there are peoples whom God has rejected. Paul himself ends elsewhere. God "has shut up all in disobedience, so that he may have mercy on all" (11:32). His readers seldom went that far with him.
 
@@ -69,6 +71,8 @@ These four belong to what is told in *Whoever Speaks from Himself* (§§IV, VII,
 ## **IV. One Sentence in Three Hands**
 
 Heracleon was, in Clement's words, "the most esteemed of the school of Valentinus" (*Strom.* 4.9). Some fifty fragments of his work on the Gospels survive, most of them because Origen quoted them in order to refute them. In them, in the *Excerpts of Theodotus*, in Ptolemy and in the Coptic books one can see what the school did with single sentences of Paul.
+
+What it finds there is not something that Paul had laid in them. Israel, the Passover, the lawgiver and the body are names and images from the Scriptures and from the common teaching, and Paul had carried them along. The school had the key to these from elsewhere. It opened them wherever it met them, and it met them in his letters too.
 
 | Paul's words | In the hands of Marcion or the church | In the hands of the school |
 |---|---|---|
@@ -95,7 +99,7 @@ The first line is the plainest. The church took Romans 13 and laid it on people'
 
 Three things stand in the letters as plainly as the opposites do, and every system built on Paul has to pass over at least one of them.
 
-- **One God, from whom everything is.** "For us there is one God, the Father, from whom are all things" (1 Cor 8:6). "From him and through him and to him are all things" (Rom 11:36). Marcion's own copy still refuted him on this (Tertullian, *Marc.* 5.7, 5.11, 5.13; Epiphanius, *Pan.* 42.11.8).
+- **One God, from whom everything is.** "For us there is one God, the Father, from whom are all things" (1 Cor 8:6). "From him and through him and to him are all things" (Rom 11:36). These sentences stood in the copy that Marcion kept and handed on, and his opponents refuted him from it (Tertullian, *Marc.* 5.7, 5.11, 5.13; Epiphanius, *Pan.* 42.11.8). They charged him with cutting out what did not suit him. That so much of it was still there speaks against the charge (*Dancing with Fire* §§3.2, 5.2).
 - **The creation speaks of him.** "His unseen being … is seen since the creation of the world, being understood through the things that are made" (Rom 1:20). This is the principle on which every correspondence rests. The Gnostic Paul of modern scholarship, for whom the world is a prison, has no place for it.
 - **Love is what counts.** "If I have all faith … and have not love, I am nothing" (1 Cor 13:2). Swedenborg called the doctrine of faith without love one built on "a single saying of Paul falsely understood" (*Apocalypse Revealed* §675).
 
@@ -116,7 +120,7 @@ Those who wrote in his name passed over "neither slave nor free, no male and fem
 | The old and the new human being | Two natures | The self that claims, and the self that receives |
 | Vessels of clay | A body that is worth nothing | What holds the treasure and did not make it |
 
-A mold does not choose what is poured into it. The one who wanted another god found him here, and the one who wanted obedience found obedience. Those who already had the inner sense from elsewhere found it here as well (*When We Were Hebrews* §§4–6). The letters gave each of them back what he brought. Paul knew that he had carried a treasure in a vessel of clay (2 Cor 4:7). He could not know who would pick up the vessel.
+A mold does not choose what is poured into it. The one who wanted another god found him here, and the one who wanted obedience found obedience. Those who had the inner sense from the community of James brought it with them, and gave it to his words (*When We Were Hebrews* §§4–6). The letters gave each of them back what he brought. Paul knew that he had carried a treasure in a vessel of clay (2 Cor 4:7). He could not know who would pick up the vessel.
 
 ## **VII. Limits**
 
@@ -150,6 +154,6 @@ A mold does not choose what is poured into it. The one who wanted another god fo
 **Internal Library Documents:**
 
 14. [The Apostle of the Archons: How an Empire Put Paul to Use](The%20Apostle%20of%20the%20Archons_%20How%20an%20Empire%20Put%20Paul%20to%20Use.md). The use of Romans 13 by the church of the empire, and the letters in Paul's name.
-15. [Dancing with Fire: Marcion of Sinope and the Correspondential Key He Never Possessed](../05_The_Self/Dancing%20with%20Fire_%20Marcion%20of%20Sinope%20and%20the%20Correspondential%20Key%20He%20Never%20Possessed.md). Marcion, who read the opposites as two gods.
+15. [Dancing with Fire: Marcion of Sinope and the Correspondential Key He Never Possessed](../05_The_Self/Dancing%20with%20Fire_%20Marcion%20of%20Sinope%20and%20the%20Correspondential%20Key%20He%20Never%20Possessed.md). Marcion, who read the opposites as two gods, and who preserved the texts he had received (§§3.1, 5.2).
 16. [When We Were Hebrews: The Valentinian Teaching as an Inheritance of the Community of James](When%20We%20Were%20Hebrews_%20The%20Valentinian%20Teaching%20as%20an%20Inheritance%20of%20the%20Community%20of%20James.md). The Valentinian teaching and its source.
 17. [Whoever Speaks from Himself: Paul Between Receiving and Claiming](../05_The_Self/Whoever%20Speaks%20from%20Himself_%20Paul%20Between%20Receiving%20and%20Claiming.md). The second reading of Paul: the names, works, the claim (§§IV, VII, VIII), and what the Valentinians saw in him (§IX).

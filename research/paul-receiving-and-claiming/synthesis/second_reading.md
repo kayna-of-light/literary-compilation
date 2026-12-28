@@ -32,3 +32,13 @@ Anything about his ruling love. Only the Lord sees it.
 - **They open his names**: Israel is the spiritual human being, the slave's son the soulish on the way to freedom, the olive tree the soul coming to faith (*Exc.* 56.4–57); flesh is weakness (67.1); the law in the members is the lower soul (52.1).
 - **The charge reversed**: 2 Tim 2:18 condemns in Paul's name that the resurrection has already happened. The *Treatise* had this from "the Apostle".
 - **Strained uses** are reported by Irenaeus (*Haer.* 1.3.1). *Exc.* 56 also has "saved by nature".
+
+## Why they revere him and do not follow his doctrine (added the same day)
+
+- Not cited for justification without works in the texts read (Coptic books, *Exc.*, *Flora*, *Haer.* 1.3 and 1.8). Mere faith belongs to those on the way (*Haer.* 1.6.2).
+- His preaching of the passible Christ is "for the sake of those on the left" (*Exc.* 23.3).
+- 1 Cor 15:8, the untimely birth, is read as Wisdom outside (*Haer.* 1.4.1, 1.8.2). His sending is in the type of the Paraclete who comes to her (*Exc.* 23.2). Both ends of one event.
+- *Interpretation of Knowledge* XI 16-18 takes his body and members and turns zeal for gifts round. *Tripartite Tractate* I 100-101: the hand that does not know who moves it (said of the maker).
+- Heirs of James divide over him: Ebionites reject, Nazarenes praise his reach, Valentinians open his words. None takes its teaching from him.
+- Gal 2:9: James first; D F G, part of the Old Latin and Tertullian put Peter first.
+- **Open**: Heracleon's fragments on this point. Revelation 12 as the community's own experience: Swedenborg applies it to the church to come (*AR* §§533, 546), the library to the first century (*The Book That Swedenborg Could Not Finish* §7).

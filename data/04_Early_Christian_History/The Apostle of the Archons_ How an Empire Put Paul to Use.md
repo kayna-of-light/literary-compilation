@@ -35,6 +35,8 @@ Two letters to Timothy and one to Titus bear his name and are, in the judgment o
 
 In the last line the two heirs meet. The *Treatise on the Resurrection* says "already you have the resurrection", and appeals to the Apostle for it: "we suffered with him, and we rose with him, and we went to heaven with him" (I 49,15–16; 45,24–28; cf. Eph 2:5–6). For the Valentinians Paul *is* the Apostle of the Resurrection (*Exc.* 23.2). In a letter that bears his name he is made to condemn it.
 
+The order of the pillars was changed as well. Paul writes: "**James** and Cephas and John, who were thought to be pillars" (Gal 2:9). A Western group of witnesses (D, F, G, a part of the Old Latin, Tertullian) has "**Peter** and James and John" (Nestle-Aland, 28th ed., apparatus). James stands first in the older text, and in these copies Peter has taken his place.
+
 One thing must be added. 1 Corinthians itself has a sentence that tells women to be silent (14:34–35). It contradicts what the same letter says three chapters earlier, and many regard it as an addition.
 
 ## **IV. Whom He Was Said to Belong To**
@@ -48,7 +50,7 @@ The charge against the Valentinians was that they destroyed him. It can be teste
 - He says *when we rise*. They say: rise.
 - He says that Passover and unleavened bread mean sincerity and truth. They quote him, and add what the rest of the Law asks for in the same way: praise, sharing, and doing good to one's neighbor (Ptolemy, *Letter to Flora*, in Epiphanius, *Pan.* 33.5).
 
-Irenaeus reports other uses that are strained, as that Paul names the Aeons when he writes "to the ages of ages" (*Haer.* 1.3.1). They may have said so. It took nothing from what he taught.
+Irenaeus reports other uses that are strained, as that Paul names the Aeons when he writes "to the ages of ages" (*Haer.* 1.3.1). They may have said so. It took nothing from what he taught. They did not hold it for their own teaching either: they honored him as the one who carried it to those outside (*Whoever Speaks from Himself* §IX).
 
 The bishops gave Paul what he had said he did not need, witnesses beside him: the Acts of the Apostles, with Ananias, Barnabas and James. In part this was just, for he had received from others. But the ones who now vouched for him were they.
 

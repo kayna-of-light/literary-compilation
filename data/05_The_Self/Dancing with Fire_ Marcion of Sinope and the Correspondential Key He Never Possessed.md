@@ -272,7 +272,7 @@ Epiphanius calls this cutting. What he could observe is that his own Luke had th
 - **The proportions fit an addition.** Tyson, counting from Harnack's reconstruction, finds that "about 12 percent of Lukan material with synoptic parallels is probably absent from Marcion's Gospel. But 41-43 percent of Lukan Sondergut material is omitted"; with the birth narratives and Luke 24 set aside, the rate is "still about 12 percent for material with synoptic parallels" and "about 22 percent for material peculiar to Luke" (Tyson 2006, 87, quoted in Roth 2009, 29–30). It is what canonical Luke has of its own that is missing most.
 - **The seam is in canonical Luke** (4:23, §3.1).
 
-This library therefore takes the *Evangelion* as the text that Marcion received. In single words a copy always differs from its original, and he may have changed some. The passages were not there to be cut. The Good Samaritan and the Prodigal Son yield their full depth all the same (§2.4). They too come from people who had the key, by another way than this Gospel.
+This library therefore takes the *Evangelion* as the text that Marcion received. The passages were not there to be cut. The Good Samaritan and the Prodigal Son yield their full depth all the same (§2.4). They too come from people who had the key, by another way than this Gospel.
 
 ### 5.3 He Had the Bridge
 
@@ -418,7 +418,7 @@ First, the analysis is **framework-internal**. The correspondential resolutions 
 
 Second, our access to Marcion's thought is **mediated entirely through his opponents**. Everything we know of Marcion comes from Tertullian, Epiphanius, and other church fathers who quoted him to refute him. This introduces inevitable distortion. The revisionist scholarship of BeDuhn and Klinghardt, which this library adopts, has challenged many traditional assumptions about Marcion — but even the revisionist view relies on the same adversarial source material.
 
-Third, **the text of Marcion's copies is known only from quotations**, and only in part. That a passage is not cited does not always mean that it was absent. What is said here of cutting rests on the evidence in §5.2. It cannot exclude that he changed single words, in the Gospel or in the letters. For the letters no reconstruction of this library's own exists.
+Third, **the text of Marcion's copies is known only from quotations**, and only in part. That a passage is not cited does not always mean that it was absent.
 
 Fourth, the **analysis by receiving and claiming** (§2.3) could be accused of unfalsifiability — any theological position can be diagnosed as serving the self. The analysis gains credibility from its *specificity* (the self's profile matches Marcion's system point for point) and from its *predictive power* (the framework predicts that literal reading of correspondential text will produce the Marcionite outcome, and it does). But the charge of circularity is not trivial.
 

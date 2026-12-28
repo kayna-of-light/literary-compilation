@@ -721,6 +721,8 @@ CROSS-006 requires revision:
 
 ### [EARLY] Paul's Humility vs. Authority: Balanced Scholarly Assessment
 
+> **Superseded 2026-12-27.** *The Paradox of the Pneumatic Ego* has been rebuilt as *Whoever Speaks from Himself: Paul Between Receiving and Claiming*. The verdict below read every humble sentence as a hidden claim, so that no sentence of Paul's could have counted against it. That is not a test. Read whole, the letters teach receiving, break the rule at one point, and say so.
+
 **Target**: `[NLM]`  
 **Status**: ✅ RESOLVED  
 **Date Added**: 2025-12-27  
@@ -774,6 +776,8 @@ GNOS-007 ("Proprium of the Spirit") already captures this synthesis.
 ---
 
 ### [GNOS] Paul as Proto-Gnostic: External Scholarly Assessment
+
+> **Superseded 2026-12-27.** The letters do not support a "proto-Gnostic" Paul (*The Pauline Matrix: What Later Readers Took from Paul's Letters*). What stands of the table below is that 1 Cor 15 speaks of a spiritual body, that Marcion and the Valentinians are his earliest known interpreters, and that 1 and 2 Timothy and Titus are not his.
 
 **Target**: `[GDR]`  
 **Status**: ✅ RESOLVED (Substantially Addressed by Internal Sources)  
@@ -1941,8 +1945,6 @@ Leads to verify (from general knowledge, unchecked — none is to be cited until
 
 ---
 
----
-
 ### [GDR] *From Planets to Constellations* — the post-1975 per-star profiles in the published channelled literature
 
 **Priority**: MEDIUM
@@ -2120,20 +2122,64 @@ Identify the publication behind each figure and cite it; if none states it, the 
 
 ---
 
+### [NLM] Do Paul's letters reject the world? The documents that rest on the "Gnostic Paul"
+
+**Priority**: HIGH
+**Related Documents**: main argument: `The Pauline Matrix` (`04`), `The Apostle of the Archons` (`04`), `Dancing with Fire` §3.2 (`05`), `The Scandal of the Flesh` §3.1.1, `The Correction of the Archons` §§2.1.1, 4.1, `The Carriers of Living Water` §§5.5, 10.2 (`00_Master_Theses`). One or two passages: `Rome's Gravity`, `The Architectural Suppression`, `The Damascus Divergence`, `Speaking in Tongues`, `The Jamesian Protograph`, `A Prophet Mighty in Deed and Word` §5.2
+
+**Context**: These documents hold that Paul's letters contain an anti-cosmic dualism and that Marcion only drew the conclusion. The claim was tested on the Greek letters and on what Marcion's own copy still said according to Tertullian and Epiphanius (`research/valentinians-and-the-family-tradition/store/source_028_paul_and_marcion_tested.md`). It did not hold. One example lies inside *The Pauline Matrix* §2.2: the "god of this age" of 2 Cor 4:4 is read as the maker, while the same section notes that the Father of Christ is the God who said "Let light shine" (4:6), who is the maker of Genesis. The letters set letter against spirit and flesh against spirit under one God. Marcion took the terms at the letter. *The Transmission of the Ancient Word* §VII.H and *When We Were Hebrews* §11.2 now say this. The library's finding that Paul claims for himself what he received was tested as well and is confirmed: 1 Cor 15:3 ("what I also received") against Gal 1:12 ("I did not receive it"), with his words on those who check him (Gal 2:4, 6; 2 Cor 3:1; 11:13–15).
+
+**Research Question**: Which parts of the case for the "Gnostic Paul" stand when the claim to reject the world is taken out, and how should the listed documents be restated? In particular, does the finding about self-sourcing carry their argument by itself?
+
+**Status**: ✅ RESOLVED (2026-12-27)
+
+**Resolution**: The seven undisputed letters were read whole in Greek with the test of John 7:16–18, then the other witnesses, then the library's own documents (`research/paul-receiving-and-claiming/`).
+- **Rejecting the world**: does not stand. Every sentence quoted for it says something else in its place (*The Pauline Matrix* §II).
+- **Claiming**: stands, at one point, his own standing (Gal 1:12 against 1 Cor 15:3; Gal 2:4–6; 2 Cor 11:13–15; 1 Cor 4:3; 14:37–38). It carries no argument about his teaching, which agrees with James on how to live. He names the claim as his own fault (2 Cor 11:17; 12:7) and acknowledges the debt (Rom 15:27).
+- **By function**: truth that goes out (*Whoever Speaks from Himself* §X). An interpretation; it holds in five witnesses that disagree about him.
+- **Restated**: five documents rebuilt and thirty corrected; `plan.md` lists them. "Gnostic Impulse" no longer occurs in `data/`.
+- **Not settled**: what James's people asked for at Antioch; the date of Galatians.
+
+---
+
+### [GNOS] "Gnostic Impulse" Category: Historical Heterogeneity
+
+**Target**: `[GDR]`  
+**Status**: ✅ RESOLVED (2026-12-27): the category has been given up  
+**Date Added**: 2025-12-27  
+**Priority**: High  
+**Related Nodes**: GNOS-001, GNOS-004, GNOS-006
+
+**Context**:
+Critical analysis Section 8 identifies "Gnostic Impulse" as problematic category encompassing radically heterogeneous phenomena (ancient Valentinianism, SBNR spirituality, simulation hypothesis, UFO religions). Functions as polemical catch-all for positions framework opposes. Risks anachronism and essentialism.
+
+**Research Question**:
+How do scholars of Gnosticism define "gnostic" as historical movement vs. typological category? Investigate: (1) Michael Williams's critique in *Rethinking "Gnosticism"*—why he argues category is incoherent, (2) Karen King's *What is Gnosticism?*—problems with applying modern construct to ancient diversity, (3) Is "gnostic impulse" a recognized scholarly category or framework's neologism?, (4) What structural features MUST be present for something to be "gnostic" (material evil? divine spark? Demiurge? secret knowledge?)—do modern SBNR movements meet these criteria?, (5) Could framework's pattern be better described as "anti-institutionalism" or "autonomous spirituality" without gnostic baggage?
+
+**Expected Impact**:
+If scholarly consensus is moving away from "gnostic" as transhistorical category, framework needs tighter definition or different terminology. If structural parallels are robust, usage defended.
+
+**Notes**:
+Critical analysis Section 8 and Action 2.3 in improvement plan. High priority—affects large swath of framework's polemical architecture.
+
+**Resolution**: The question asked whether one "impulse" can cover movements so different. The library no longer claims it. *Non-Religious Christologies*, the two *Architecture* documents and the Paul documents were rebuilt on one question that can be asked of any text, whether it receives or claims (John 7:16–18). The ancient books that had been gathered under the name describe the claim and answer it (*The Architecture of Hidden Divinity* §IV; *Reversing the Arrow*).
+
+---
+
 ## Statistics
 
 | Category | Count |
 |----------|-------|
-| **Total Resolved** | 56 |
+| **Total Resolved** | 58 |
 | **NDE Domain** | 14 |
 | **BIBL Domain** | 6 |
 | **SWED Domain** | 3 |
 | **CROSS Domain** | 1 |
 | **EARLY Domain** | 2 |
-| **GNOS Domain** | 3 |
+| **GNOS Domain** | 5 |
 | **GDR Domain** | 23 |
 | **Critical Priority** | 3 |
-| **High Priority** | 17 |
+| **High Priority** | 19 |
 | **Medium Priority** | 24 |
 | **Low Priority** | 9 |
 

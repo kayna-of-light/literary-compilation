@@ -224,7 +224,7 @@ It remains to explain *why* and *how* Rome won. The Roman Church offered what th
 
 ### **6.1 The Spiritual Technology of Empire**
 
-Pauline Christianity (in its domesticated form) triumphed because it offered a "spiritual technology capable of unifying a fracturing state" (*The Apostle of the Archons*).
+Pauline Christianity (in its domesticated form) triumphed because it offered what a fracturing state could use (*The Apostle of the Archons*).
 
 * **Universalism:** The Valentinian spiritual were few by definition (Clement of Alexandria, *Exc.* 56). The Great Church offered salvation to everyone who would believe and obey, and it prayed for the government in the same breath: prayers "for kings and all who are in high positions, that we may lead a peaceful and quiet life," for God "desires all people to be saved" (1 Tim 2:1–4, ESV).
 * **Hierarchy:** One bishop in each city, in communion with the others, gave the emperor a structure he could address. Constantine's first letters to the African church go to bishops and governors together (Eusebius, *Hist. eccl.* 10.5–7).
@@ -232,7 +232,7 @@ Pauline Christianity (in its domesticated form) triumphed because it offered a "
 
 ### **6.2 The Weaponization of Paul**
 
-Paul was first the hero of the Valentinians and Marcionites, and the Orthodox "rescued" him (*The Apostle of the Archons*, Chapter VI):
+Paul was first the hero of the Valentinians and Marcionites, and the Orthodox "rescued" him (*The Apostle of the Archons* §§III–V):
 
 * **First Interpreters:** The earliest sustained interpretation of Paul's letters that survives is Valentinian, and by the end of the second century Paul could be called "the apostle of the heretics" (Pagels 1975, 157).
 * **First Canon:** Marcion is the first person known to have had a collection of Paul's letters as scripture, and his followers held "that Paul alone knew the truth" (Irenaeus, *Haer.* 3.13.1; BeDuhn 2013).
@@ -328,7 +328,7 @@ The "Victory of Orthodoxy" was the victory of an ecclesiastical machine: of stru
 
 **Internal Library Documents:**
 
-41. [The Apostle of the Archons: A Forensic Validation of the Gnostic Substrate in the Pauline Corpus and the Imperial Co-optation of the Pneuma](The%20Apostle%20of%20the%20Archons_%20A%20Forensic%20Validation%20of%20the%20Gnostic%20Substrate%20in%20the%20Pauline%20Corpus%20and%20the%20Imperial%20Co-optation%20of%20the%20Pneuma.md). The reception of Paul among Valentinians and Marcionites and the political use of the domesticated Paul (Part VI).
+41. [The Apostle of the Archons: How an Empire Put Paul to Use](The%20Apostle%20of%20the%20Archons_%20How%20an%20Empire%20Put%20Paul%20to%20Use.md). The reception of Paul in the second century, and the use the empire made of him (Part VI).
 42. [The Beast That Wears the Lamb: A History of Truth Captured](../00_Master_Theses/The%20Beast%20That%20Wears%20the%20Lamb_%20A%20History%20of%20Truth%20Captured.md). Institutional authority as the form self-love takes when it organizes itself (Part V.4).
 43. [The Carriers of Living Water: A Forensic Reconstruction of the Jesus Movement from the Jamesian Community to the Three Surviving Witnesses](../00_Master_Theses/The%20Carriers%20of%20Living%20Water_%20A%20Forensic%20Reconstruction%20of%20the%20Jesus%20Movement%20from%20the%20Jamesian%20Community%20to%20the%20Three%20Surviving%20Witnesses.md). The production and burial of the Nag Hammadi codices (Part II.4).
 44. [Dancing with Fire: Marcion of Sinope and the Correspondential Key He Never Possessed](../05_The_Self/Dancing%20with%20Fire_%20Marcion%20of%20Sinope%20and%20the%20Correspondential%20Key%20He%20Never%20Possessed.md). Marcion's Gospel as witness to an older text, and what his two Gods describe (Part IV.1).

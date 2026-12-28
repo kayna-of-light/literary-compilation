@@ -41,4 +41,4 @@ Anything about his ruling love. Only the Lord sees it.
 - *Interpretation of Knowledge* XI 16-18 takes his body and members and turns zeal for gifts round. *Tripartite Tractate* I 100-101: the hand that does not know who moves it (said of the maker).
 - Heirs of James divide over him: Ebionites reject, Nazarenes praise his reach, Valentinians open his words. None takes its teaching from him.
 - Gal 2:9: James first; D F G, part of the Old Latin and Tertullian put Peter first.
-- **Open**: Heracleon's fragments on this point. Revelation 12 as the community's own experience: Swedenborg applies it to the church to come (*AR* §§533, 546), the library to the first century (*The Book That Swedenborg Could Not Finish* §7).
+- Heracleon and Revelation 12, open until then, were taken up the same day: `store/heracleon_and_revelation_12.md`.

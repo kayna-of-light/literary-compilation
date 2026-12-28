@@ -48,6 +48,7 @@ The charge against the Valentinians was that they destroyed him. It can be teste
 - He says that Hagar and Sarah are two covenants, and that the slave woman is to be cast out. They say that Israel is "the spiritual human being who will see God", and that the slave's son is the soul on its way from slavery to freedom (*Exc.* 56.5–57). **Nobody is cast out.**
 - He says *flesh*. They say: weakness (67.1).
 - He says *when we rise*. They say: rise.
+- He says that whoever has authority "does not bear the sword in vain" (Rom 13:4). Heracleon takes the words, and the one with the sword is **Moses**, "the lawgiver himself", the servant who judges in the soul (fr. 48). No emperor is in it.
 - He says that Passover and unleavened bread mean sincerity and truth. They quote him, and add what the rest of the Law asks for in the same way: praise, sharing, and doing good to one's neighbor (Ptolemy, *Letter to Flora*, in Epiphanius, *Pan.* 33.5).
 
 Irenaeus reports other uses that are strained, as that Paul names the Aeons when he writes "to the ages of ages" (*Haer.* 1.3.1). They may have said so. It took nothing from what he taught. They did not hold it for their own teaching either: they honored him as the one who carried it to those outside (*Whoever Speaks from Himself* §IX).
@@ -107,24 +108,25 @@ Those who were driven out for misreading him had read: "You saw Christ, you beca
 2. Clement of Alexandria. *The Excerpta ex Theodoto.* Translated by Robert Pierce Casey. Studies and Documents 1. London: Christophers, 1934. Cited by section (*Exc.*).
 3. *Codex Theodosianus* 16.1.2. Cited by book, title and law.
 4. Eusebius. *The Church History* and *The Life of Constantine.* Translated by Arthur Cushman McGiffert and Ernest Cushing Richardson. In *Nicene and Post-Nicene Fathers*, 2nd ser., vol. 1. New York: Christian Literature Publishing Co., 1890. Cited by book, chapter and section (*Hist. eccl.*; *Vit. Const.*).
-5. Irenaeus. *Against Heresies.* Translated by Alexander Roberts and William Rambaut. In *Ante-Nicene Fathers*, vol. 1. Buffalo, NY: Christian Literature Publishing Co., 1885. Cited by book, chapter and section (*Haer.*).
-6. Linssen, Martijn A. T. *Nag Hammadi Library Complete Transcription.* Thomas Miscellaneous, Part X. 2024. The Coptic is quoted from it, in this document's own translation, by codex page and line.
-7. *Novum Testamentum Graece.* Edited by Barbara Aland, Kurt Aland, Johannes Karavidopoulos, Carlo M. Martini, and Bruce M. Metzger. 28th rev. ed. Stuttgart: Deutsche Bibelgesellschaft, 2012. Quoted in this document's own translation.
-8. Ptolemy. *Letter to Flora.* In Epiphanius, *Panarion* 33.3–7. English translation of the Gnostic Society Library, http://www.gnosis.org/library/flora.htm.
-9. Swedenborg, Emanuel. *Apocalypse Revealed.* Translated by John Whitehead. Standard Edition. 2 vols. West Chester, PA: Swedenborg Foundation, 2009. Cited by section number (§).
-10. Swedenborg, Emanuel. *The Last Judgment and Babylon Destroyed.* Standard Edition. West Chester, PA: Swedenborg Foundation, 2009. Cited by section number (§).
-11. Tertullian. *Against Marcion.* Translated by Peter Holmes. In *Ante-Nicene Fathers*, vol. 3. Buffalo, NY: Christian Literature Publishing Co., 1885. Cited by book and chapter (*Marc.*).
+5. Heracleon. *The Fragments of Heracleon.* Edited by A. E. Brooke. Texts and Studies 1, no. 4. Cambridge: Cambridge University Press, 1891. Cited by Brooke's fragment numbers (fr.), in this document's own translation.
+6. Irenaeus. *Against Heresies.* Translated by Alexander Roberts and William Rambaut. In *Ante-Nicene Fathers*, vol. 1. Buffalo, NY: Christian Literature Publishing Co., 1885. Cited by book, chapter and section (*Haer.*).
+7. Linssen, Martijn A. T. *Nag Hammadi Library Complete Transcription.* Thomas Miscellaneous, Part X. 2024. The Coptic is quoted from it, in this document's own translation, by codex page and line.
+8. *Novum Testamentum Graece.* Edited by Barbara Aland, Kurt Aland, Johannes Karavidopoulos, Carlo M. Martini, and Bruce M. Metzger. 28th rev. ed. Stuttgart: Deutsche Bibelgesellschaft, 2012. Quoted in this document's own translation.
+9. Ptolemy. *Letter to Flora.* In Epiphanius, *Panarion* 33.3–7. English translation of the Gnostic Society Library, http://www.gnosis.org/library/flora.htm.
+10. Swedenborg, Emanuel. *Apocalypse Revealed.* Translated by John Whitehead. Standard Edition. 2 vols. West Chester, PA: Swedenborg Foundation, 2009. Cited by section number (§).
+11. Swedenborg, Emanuel. *The Last Judgment and Babylon Destroyed.* Standard Edition. West Chester, PA: Swedenborg Foundation, 2009. Cited by section number (§).
+12. Tertullian. *Against Marcion.* Translated by Peter Holmes. In *Ante-Nicene Fathers*, vol. 3. Buffalo, NY: Christian Literature Publishing Co., 1885. Cited by book and chapter (*Marc.*).
 
 **Scholarly Works:**
 
-12. Hensler, Louis W., III. "Flexible Interpretations of 'The Powers That Be' from Constantine to Mandela and Beyond." *Regent University Law Review* 27, no. 1 (2014): 43–102.
-13. Pagels, Elaine H. *The Gnostic Paul: Gnostic Exegesis of the Pauline Letters.* Philadelphia: Fortress Press, 1975.
+13. Hensler, Louis W., III. "Flexible Interpretations of 'The Powers That Be' from Constantine to Mandela and Beyond." *Regent University Law Review* 27, no. 1 (2014): 43–102.
+14. Pagels, Elaine H. *The Gnostic Paul: Gnostic Exegesis of the Pauline Letters.* Philadelphia: Fortress Press, 1975.
 
 **Internal Library Documents:**
 
-14. [The Architecture of Hidden Divinity: What Works in Secret and the Self That Claims It](../05_The_Self/The%20Architecture%20of%20Hidden%20Divinity_%20What%20Works%20in%20Secret%20and%20the%20Self%20That%20Claims%20It.md). The claim "I am God, and there is no other" in the prophets, in Philo and in the Nag Hammadi books (§IV).
-15. [The Pastoral Epistles in Modern Scholarship: A Critical Validation of Authorship and Dating Consensus](../03_Biblical_Scholarship/The%20Pastoral%20Epistles%20in%20Modern%20Scholarship_%20A%20Critical%20Validation%20of%20Authorship%20and%20Dating%20Consensus.md). The authorship and date of 1 and 2 Timothy and Titus.
-16. [Rome's Gravity: The Imperial Substrate of the Jesus Movement's Textual History, 62 BCE – 325 CE](Rome%27s%20Gravity_%20The%20Imperial%20Substrate%20of%20the%20Jesus%20Movement%27s%20Textual%20History.md). The conditions Rome set for what could survive.
-17. [They Killed His Brother and Took His Name: A Forensic Reconstruction of the Suppression of the Jamesian Church and the Editorial Invention of Pauline Christianity](They%20Killed%20His%20Brother%20and%20Took%20His%20Name_%20A%20Forensic%20Reconstruction%20of%20the%20Suppression%20of%20the%20Jamesian%20Church%20and%20the%20Editorial%20Invention%20of%20Pauline%20Christianity.md). The end of the community of James.
-18. [When We Were Hebrews: The Valentinian Teaching as an Inheritance of the Community of James](When%20We%20Were%20Hebrews_%20The%20Valentinian%20Teaching%20as%20an%20Inheritance%20of%20the%20Community%20of%20James.md). The Valentinian teaching and its source; "saved by nature" (§10.2).
-19. [Whoever Speaks from Himself: Paul Between Receiving and Claiming](../05_The_Self/Whoever%20Speaks%20from%20Himself_%20Paul%20Between%20Receiving%20and%20Claiming.md). Paul in his letters, and in the eyes of the Valentinians (§§IV, IX, X).
+15. [The Architecture of Hidden Divinity: What Works in Secret and the Self That Claims It](../05_The_Self/The%20Architecture%20of%20Hidden%20Divinity_%20What%20Works%20in%20Secret%20and%20the%20Self%20That%20Claims%20It.md). The claim "I am God, and there is no other" in the prophets, in Philo and in the Nag Hammadi books (§IV).
+16. [The Pastoral Epistles in Modern Scholarship: A Critical Validation of Authorship and Dating Consensus](../03_Biblical_Scholarship/The%20Pastoral%20Epistles%20in%20Modern%20Scholarship_%20A%20Critical%20Validation%20of%20Authorship%20and%20Dating%20Consensus.md). The authorship and date of 1 and 2 Timothy and Titus.
+17. [Rome's Gravity: The Imperial Substrate of the Jesus Movement's Textual History, 62 BCE – 325 CE](Rome%27s%20Gravity_%20The%20Imperial%20Substrate%20of%20the%20Jesus%20Movement%27s%20Textual%20History.md). The conditions Rome set for what could survive.
+18. [They Killed His Brother and Took His Name: A Forensic Reconstruction of the Suppression of the Jamesian Church and the Editorial Invention of Pauline Christianity](They%20Killed%20His%20Brother%20and%20Took%20His%20Name_%20A%20Forensic%20Reconstruction%20of%20the%20Suppression%20of%20the%20Jamesian%20Church%20and%20the%20Editorial%20Invention%20of%20Pauline%20Christianity.md). The end of the community of James.
+19. [When We Were Hebrews: The Valentinian Teaching as an Inheritance of the Community of James](When%20We%20Were%20Hebrews_%20The%20Valentinian%20Teaching%20as%20an%20Inheritance%20of%20the%20Community%20of%20James.md). The Valentinian teaching and its source; "saved by nature" (§10.2).
+20. [Whoever Speaks from Himself: Paul Between Receiving and Claiming](../05_The_Self/Whoever%20Speaks%20from%20Himself_%20Paul%20Between%20Receiving%20and%20Claiming.md). Paul in his letters, and in the eyes of the Valentinians (§§IV, IX, X).

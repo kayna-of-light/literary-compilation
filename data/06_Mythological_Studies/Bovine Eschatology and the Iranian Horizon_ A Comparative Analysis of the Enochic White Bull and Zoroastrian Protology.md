@@ -64,7 +64,7 @@ After the judgment God brings a new house for the sheep, and the surviving beast
 
 > "And I saw that a white bull was born, with large horns and all the beasts of the field and all the birds of the air feared him and made petition to him all the time. And I saw till all their generations were transformed, and they all became white bulls" (90:37–38).
 
-The next words are damaged. The Ethiopic says that the first among them became "a word" (*nagar*), and that this became a great animal with great black horns. Dillmann explained "word" as the trace of a Semitic name for the wild ox, *re'em*. Goldschmidt and Charles restored "lamb", and Nickelsburg proposes "leader" (Charles 1912, 215–16; Nickelsburg 2001, 403). If Dillmann is right, the seer ends with the wild ox whose horns are the strength of Joseph in Deuteronomy 33:17.
+The next words are strange, and editors have changed them. The Ethiopic, the only witness, says that the first among them became "a word" (*nagar*), and that this became a great animal with great black horns. Dillmann explained "word" as the trace of a Semitic name for the wild ox, *re'em*. Goldschmidt and Charles put "lamb", and Nickelsburg proposes "leader" (Charles 1912, 215–16; Nickelsburg 2001, 403). None of the three has a manuscript behind it, and nothing below rests on them.
 
 Who the bull is has been answered in several ways: the Messiah, a new Adam, the patriarch of a new age. All agree on what his coming does. Humanity goes back to its first form, and with "no black ones to perpetrate violence and no red ones to be victimized" (Tiller 1993, 17), the harm with which history began cannot happen again. Some hold that the sheep too become bulls, others that only the nations do (Turpin 2026).
 

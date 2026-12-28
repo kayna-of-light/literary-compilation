@@ -4,9 +4,9 @@
 
 ---
 
-> **Abstract.** The Animal Apocalypse (1 Enoch 85–90) tells the history of the world with animals for people. The library reads it as a text composed in correspondence, in which the animal is the quality it shows. If that is so, the details have to carry meaning as well as the outline: which animal has eyes, who cries and who answers, what is born and what is changed, what has horns and of what color. This report follows those details through the whole vision and reads each by its function. Seven patterns appear. The animals fall into two classes, those that live by their affection and those that belong to knowledge, and the offspring of the fallen stars are all of the second class, which puts back into the vision the teaching of Asael that commentators have found absent from it. The cattle of the first age are never said to see, and the last cattle come only after every eye is open, so that the end is the first innocence with sight added. Help comes when the sufferer cries, and pleading on the sufferer's behalf is met with silence. Creatures come down in kind by birth and rise in kind during their lives. The final fire receives only those who had been given light. The seer's last figure, over whom the Lord rejoices, carries on its head the color of the first murderer. And the outlived house is folded and kept in the south. Swedenborg, who could not have known the vision, describes the same relations in the *Arcana Coelestia*.
+> **Abstract.** The Animal Apocalypse (1 Enoch 85–90) tells the history of the world with animals for people. The library reads it as a text composed in correspondence, in which the animal is the quality it shows. If that is so, the details have to carry meaning as well as the outline: which animal has eyes, who cries and who answers, what is born and what is changed, what has horns and of what color. This report follows those details through the whole vision and reads each by its function. Seven patterns appear. The animals fall into two classes, those that live by their affection and those that belong to knowledge, and the offspring of the fallen stars are all of the second class, which puts back into the vision the teaching of Asael that commentators have found absent from it. The cattle of the first age are never said to see, and the last cattle come only after every eye is open, so that the end is the first innocence with sight added. Help comes when the sufferer cries, and pleading on the sufferer's behalf is met with silence. Creatures come down in kind by birth and rise in kind during their lives. The final fire receives only those who had been given light. The seer's last figure, over whom the Lord rejoices, carries on its head the color of the first murderer. And the outlived house is folded and kept in the south. Other witnesses to the same knowledge show the same relations: the *Gospel of Philip*, the *Exegesis on the Soul* and the *Apocalypse of Adam* from Nag Hammadi, the *Kephalaia*, the hymns of Iran, and Swedenborg, who could not have known the vision.
 
-> **Keywords.** Animal Apocalypse, 1 Enoch 85–90, correspondence, Asael, black horns, eyes, innocence, selfhood, the cry, regeneration, Swedenborg
+> **Keywords.** Animal Apocalypse, 1 Enoch 85–90, correspondence, Asael, black horns, eyes, innocence, selfhood, the cry, regeneration, *Gospel of Philip*, *Exegesis on the Soul*
 
 ---
 
@@ -20,9 +20,19 @@ This report goes a step further into the text. A writer who composes in correspo
 
 A correspondence rests on function. A wolf tears, a sheep follows, an eye tells one thing from another, and the inner quality is read from the act. The act must be there in the text. For that reason each section below first says what stands in the vision, and only then what it expresses.
 
-Quotations follow the translation of George Nickelsburg (2001, 364–402). Chapter 90 is preserved only in Ethiopic, and for the earlier chapters the Aramaic fragments from Qumran are named where they differ.
+This way of reading belongs to no single author. The library finds it at work in cave, hymn, rite and codex, and it says of the writer who described it most fully that the key "is not Swedenborg's taxonomy, though that taxonomy documents the key with extraordinary precision". The key is "the perception that the natural carries the spiritual" (*The Living Book* §5.2).
 
-Swedenborg serves as a second witness. He finished the *Arcana Coelestia* in 1756, and the Book of Enoch came to Europe in 1773, the year after his death. Where his account of an animal or an organ agrees with what it does in this vision, the agreement was not taken from it. The readings do not rest on him. They rest on the acts in the text, and he is quoted for what he saw independently.
+One ancient text states it for animals in so many words. "There are animals that submit to man, like the calf and the ass and others of this kind", says the *Gospel of Philip*, "and there are others that do not submit, and live apart in the deserts." With those that submit he ploughs. "So it is with the perfect man: through powers that submit he ploughs", and the Holy Spirit "shepherds everyone, and rules all the powers, those that submit and those that do not" (II 60,15–31). The tame animal and the wild one are powers in the human being, and they are named by what they do. In the vision of Enoch these animals walk about and act.
+
+The witnesses set beside the vision below are of different kinds, and an agreement means something different with each.
+
+* **The texts from Nag Hammadi** were written down centuries after the vision. The library takes them for heirs of the same tradition (*Reversing the Arrow* §3.3). Where they agree with the vision, they show how such images were understood by people who still used them. The *Kephalaia* stands beside them.
+* **The hymns of Iran** are older than the vision and come from its neighbors.
+* **Swedenborg** stands apart from both. He finished the *Arcana Coelestia* in 1756, and the Book of Enoch came to Europe in 1773, the year after his death. Neither can have learned from the other.
+
+The readings rest on none of them. They rest on the acts in the text.
+
+Quotations of the vision follow the translation of George Nickelsburg (2001, 364–402). Chapter 90 is preserved only in Ethiopic, and for the earlier chapters the Aramaic fragments from Qumran are named where they differ. The Coptic texts are quoted in this report's own translation, by codex, page and line.
 
 ## 3. Light That Came Down to Eat
 
@@ -37,6 +47,8 @@ Commentators explain the three animals by wordplay. In Aramaic their names sound
 They are the great bearers. The elephant, the camel and the ass are the animals that human beings load. They carry goods, water and riders over long roads. They are strong and they serve. In the vision they stop serving. All the cattle fear them, and "they began to devour those bulls" (86:5–6).
 
 A star gives light and shows the way at night. When it leaves its place in order to eat, what should have shone becomes an appetite among appetites. What it begets on the cows is neither light nor cattle. It is strong and it can carry a great deal, and it consumes the life it was fit to serve. That is what knowledge becomes when it is joined to desire and serves it.
+
+The *Gospel of Philip* tells what happens to such powers when nobody leads them. "When man parts from them, they kill one another and bite one another" (II 64,17–19). The children of the stars "began to gore one another and devour one another" (87:1), and the first thing the beasts do after the flood is to "bite one another" (89:11).
 
 ### 3.2 The Teaching of Asael
 
@@ -82,6 +94,8 @@ The vision closes in that order. First every eye is opened (90:35). Two verses l
 
 The commentaries speak of a return. The end "indicates a return to the beginning" (Nickelsburg 2001, 407). It is the first age restored (Tiller 1993, 19), or repeated, "completely perfect this time" (Milik 1976, 45). The library too has called it the celestial state restored (*Reversing the Arrow* §3.2). The eyes show what this return contains. The form is the first form. The ones who wear it have been led, have gone blind, have been torn, and have been made to see. The flock's whole history lies between the first innocence and the last, and it is the way from the one to the other.
 
+In the *Gospel of Thomas* the disciples ask what their end will be, and Jesus asks in return whether they have uncovered the beginning. "In the place where the beginning is, there the end will be. Blessed is the one who will stand in the beginning, and he will know the end" (Saying 18, II 36,11–16). The place is the same. What the second standing adds is knowing.
+
 There is a second side to this. In Swedenborg's usage the herd is good in the outer, natural person and the flock is good in the inner (*AC* §5913). The vision begins in the outer, goes inward, and ends in the outer again. Its last scene is neither in heaven nor among angels. It stands on the earth, among animals, and what has become good there is nature itself, wolves and ravens included.
 
 ## 5. Who Cries, and Who Comes
@@ -109,6 +123,8 @@ Nickelsburg connects single members of this series: the earth's cry with the cry
 
 After Egypt the flock does not call on its Lord again. The place where it stops can be found. He stands before the sheep in the wilderness, great and fearful, and they turn to the sheep that leads them: "We cannot stand before our Lord or look at him" (89:31). In the next verse they begin to be blinded.
 
+The *Apocalypse of Adam* has the same moment. Adam and Eve, who have come to serve "in fear and slavery", sigh in their hearts. "And the Lord, the God who had created us, stood before us", and after his words "darkness came upon our eyes" (V 65,20–21; 66,14–25). The God who stands there is the lower maker, and in the vision it is the Lord of the sheep himself. What fear does to sight is the same in both.
+
 From then on they speak to the one between. They weep for Moses when he dies (89:38). Prophets cry over them (89:52–53), Enoch cries for them, and the scribe pleads for them. The flock is torn to the bone, and when at last it cries out, it cries only because it hurts (90:3). While the rams lament, "the sheep were silent" (90:11). Then one ram, fighting alone against all the birds, cries that its help might come, and help comes down.
 
 Those verses about the ram are often taken for a later addition (Nickelsburg 2001, 397–98). If so, the hand that added them had understood the vision. Without them the order is the same: the rams cry out (90:11), and the Lord comes (90:18).
@@ -116,6 +132,10 @@ Those verses about the ram are often taken for a later addition (Nickelsburg 200
 ### 5.3 What the Silence Is
 
 The Lord is said to be silent twice (89:58, 75), and the sheep are said to be silent as well. The two silences belong together. A cry does not inform the one who hears it, for "he saw it" all along. It opens the one who cries. Swedenborg says that the Lord "sees all, and thus is merciful to all, but it is not said that He is merciful with respect to any but those who receive His mercy" (*AC* §6851), and that he "appears to everyone according to his quality" (*AC* §8819). So the vision's hardest line, that the Lord rejoiced when the sheep were devoured (89:58), tells how he looked from where they stood. In the house, when they are all good and have come back, he rejoices with great joy (90:33).
+
+The *Exegesis on the Soul* tells this whole story about one soul, and it reads like a key to the vision. The soul has left her house. She has taken "many shepherds", as Jeremiah says, and has not called on the one to whom she belongs. The children she bears in that time are deaf and blind. So she stays until she sees her state, and "begins to call upon his name, that he may help her". Then the Father has mercy on her (II 128,23–129,5; 129,18–21; 131,16–19). The flock has abandoned its house (89:51, 54). It is given to seventy shepherds. It is "extremely deaf" and its eyes are blinded (90:7). The turn comes with a cry for help. The two texts share no plot and no figures. They share the sequence, because both describe the same thing.
+
+In the oldest Iranian hymns it is the soul of the cow that cries, and a herdsman is found for her (*Yasna* 29).
 
 The library holds that the inflowing of life is continuous and that receiving is what varies (*The Bridge That Became the Path* §3.1). This vision tells the history of a people by that measure.
 
@@ -145,13 +165,15 @@ There are two exceptions, and each has its reason. The stars go down in their ow
 
 Birth gives a person a kind that was never chosen. Swedenborg writes that "man receives by inheritance the evil successively accumulated by his progenitors" (*AC* §3993). Rebirth takes place when a person "comes to mature age" (*AC* §10021), within that person's own life. The vision has the same two movements. For that reason it can end as it does. If the wolf were a wolf by creation, it could only be destroyed. It became one by descent, and what came about in this way can be undone in the living animal.
 
+The *Gospel of Philip* knows the first half of this. "Two trees grow in Paradise. The one bears animals, the other bears men. Adam ate from the tree that bore animals. He became an animal, and he begot animals" (II 71,22–26). That is what the bulls of the vision do after the flood. The *Gospel of Thomas* knows the second half: "Blessed is the lion that the man eats, and the lion becomes man" (Saying 7, II 33,23–26). The beast is not destroyed. It is taken up into what is human.
+
 A word tends to come first. The bull is taught before it becomes a man. The Lord summons the sheep that will become a man, and speaks to it (89:17). The sheep that will be king is spoken to when no one else is by.
 
 ### 6.3 Who Goes into the Fire
 
 The last judgment gives the same distinction from the other side. Three groups are "judged and found to be sinners" and thrown into the burning abyss: the stars, the seventy shepherds, and the blinded sheep (90:24–27). No lion is there, no wolf and no raven. The beasts that attack are swallowed by the earth in the battle (90:18), and those that remain are changed (90:30, 38). They are never put on trial.
 
-The three groups have one thing in common. The stars were light. The shepherds had a command. The sheep had been given eyes. The beasts had been given nothing of the kind. They tore because it was their inherited nature. Swedenborg says that those who lack the teaching of faith "may be in a kind of innocence" even while they act against it, and that the case "is entirely different with those who have the doctrine of faith among them" (*AC* §593). The Gospel of John has it in one sentence: "If ye were blind, ye should have no sin: but now ye say, We see; therefore your sin remaineth" (John 9:41).
+The three groups have one thing in common. The stars were light. The shepherds had a command. The sheep had been given eyes. The beasts had been given nothing of the kind. They tore because it was their inherited nature. Swedenborg says that those who lack the teaching of faith "may be in a kind of innocence" even while they act against it, and that the case "is entirely different with those who have the doctrine of faith among them" (*AC* §593). The *Gospel of Philip* gives the reason in an image. "A blind man and one who sees, when both are in darkness, do not differ from each other. When the light comes, the one who sees will see the light, and the one who is blind will stay in the darkness" (II 64,5–9). The Gospel of John has it in one sentence: "If ye were blind, ye should have no sin: but now ye say, We see; therefore your sin remaineth" (John 9:41).
 
 ## 7. The Black Horns
 
@@ -175,7 +197,7 @@ A horn is the outermost part of the animal. It is hard, it feels nothing, and it
 
 Black, he says, is "what is man's own" (*AC* §3993). He comes to it through Jacob's wages, the black among Laban's lambs. Jacob chooses the black lambs and leaves the white, because white there would be merit that a person ascribes to himself. The black lamb is "an own that is innocent", and he explains what that is: "to know, acknowledge, and believe, not with the mouth but with the heart, that nothing but evil is from one's self, and that all good is from the Lord" (*AC* §3994).
 
-So the end of the vision does not wipe out what Cain was. Selfhood, which once was the whole creature and struck, is now the outermost thing on a creature that is white. It carries that creature's strength to its edge and harms no one. The library has argued that the self does not disappear when a person becomes transparent to the Lord. It turns to its right place, as the vessel that receives (*The Bridge That Became the Path* §4.3). On this reading the seer put the same thing into a color. A last figure without any black would have been a figure without a self. Over this one the Lord rejoices.
+So the end of the vision does not wipe out what Cain was. Selfhood, which once was the whole creature and struck, is now the outermost thing on a creature that is white. It carries that creature's strength to its edge and harms no one. The library has argued that the self does not disappear when a person becomes transparent to the Lord. It turns to its right place, as the vessel that receives (*The Bridge That Became the Path* §4.3). The *Gospel of Philip* says it of all the powers, the tame and the wild. The Spirit rules them, and by this the whole place stands, "both the good and the evil" (II 60,26–31). On this reading the seer put the same thing into a color. A last figure without any black would have been a figure without a self. Over this one the Lord rejoices.
 
 The natural explanation may be right as well. If the animal is the wild ox, its horns were black in the field. A correspondence needs the thing to be what it is.
 
@@ -183,7 +205,7 @@ The natural explanation may be right as well. If the animal is the wild ox, its 
 
 **The look that opens eyes.** When the great horn has sprouted, the text as we have it says of the ram: "And it looked on them, and their eyes were opened" (90:10). The ram does not explain and does not command. It sees, and by being looked at the others begin to see. In the Avesta the savior heals in the same way: "his look shall deliver to immortality the whole of the living creatures" (*Yasht* 19.94). The library has compared the two traditions through their bulls (*Bovine Eschatology and the Iranian Horizon*). This is a second point at which they touch.
 
-**Down to the bone, and then lambs.** The birds leave the sheep "neither flesh nor skin nor sinew, until only their bones remained; and their bones fell on the earth" (90:4). It is Ezekiel's valley told backward, for there the bones receive sinews, flesh and skin (Ezek 37:6–8). Bone, says Swedenborg, is what is a person's own, which has the least life in it and is made alive by the Lord (*AC* §§148–149). When nothing else is left, "lambs were born of those white sheep, and they began to open their eyes" (90:6). Sight returns first in the young.
+**Down to the bone, and then lambs.** The birds leave the sheep "neither flesh nor skin nor sinew, until only their bones remained; and their bones fell on the earth" (90:4). It is Ezekiel's valley told backward, for there the bones receive sinews, flesh and skin (Ezek 37:6–8). Bone, says Swedenborg, is what is a person's own, which has the least life in it and is made alive by the Lord (*AC* §§148–149). The *Kephalaia* adds which part of the soul lives there. There sin binds the soul into the body, the consideration in skin, the counsel in flesh, the thought in sinew, and "the mind in bone" (*Keph.* 95.17–19). So the birds take every outer member, and what they cannot take is the seat of the mind. When nothing else is left, "lambs were born of those white sheep, and they began to open their eyes" (90:6). Sight returns first in the young.
 
 **On their own.** The seventy shepherds are ordered to destroy a number of the sheep, and they are not condemned for that. The scribe is told to write down "how many they destroy at my command, and how many they destroy on their own" (89:62), and the second number convicts them (90:22). The vision defines wrong here with great exactness. It is the part of a deed that comes from oneself and is added to what was given. This is the distinction between receiving and claiming on which the library's account of the self rests (*Whoever Speaks from Himself*).
 
@@ -230,6 +252,7 @@ Not everything in the vision has yielded.
 * **Egypt.** In Swedenborg Egypt is memory-knowledge. By the rule of §3 one would expect a bearer. The vision gives wolves, and in the Aramaic bears (Tiller 1993, 28 n. 20). It has kept Egypt's cruelty and left its learning aside.
 * **The dogs among the birds.** In 90:4 dogs devour the sheep together with eagles and kites, at a time when only birds should be at work. The dogs are the Philistines, and here the history of the nations seems to be stronger than the pattern.
 * **The one cry without an answer.** The sheep under the birds cry out and no one comes (90:3). They call on no one, and they are blind and soon said to be deaf. Whether that is the reason, the text does not say.
+* **The witnesses.** The Nag Hammadi texts are later than the vision. Their agreement shows how the tradition used such images. It does not prove what this seer had in mind.
 * **The numbers.** The shepherds serve in groups of twelve, twenty-three, twenty-three and twelve. The symmetry is plain. What twenty-three expresses is not.
 * **The text.** Chapter 90 exists only in Ethiopic, a translation of a translation. The name of the last animal is lost. If it was a lamb, as Goldschmidt and Charles thought (Charles 1912, 216), the link with Jacob's black lambs would be closer still. Nothing here depends on it.
 
@@ -243,26 +266,28 @@ They say that light can be taken or received, and that everything after depends 
 
 **Primary Sources:**
 
-1. *The Avesta.* *Yasht* 19, translated by James Darmesteter. *Sacred Books of the East* 23. American edition, 1898.
+1. *The Avesta.* *Yasht* 19, translated by James Darmesteter. *Sacred Books of the East* 23. American edition, 1898. *Yasna* 29, as given in Joseph H. Peterson's digital edition, avesta.org.
 2. Charles, R. H., trans. *The Book of Enoch, or 1 Enoch. Translated from the Editor's Ethiopic Text.* Oxford: Clarendon Press, 1912. Quoted for chapters 7–10, and by page for the commentary.
-3. *The Holy Bible: King James Version.* 1611. Quoted for John 9:41.
-4. Milik, J. T., ed. *The Books of Enoch: Aramaic Fragments of Qumrân Cave 4.* With the collaboration of Matthew Black. Oxford: Clarendon Press, 1976.
-5. Swedenborg, Emanuel. *Arcana Coelestia.* Translated by John Clowes, revised and edited by John Faulkner Potts. 12 vols. Standard Edition. West Chester, PA: Swedenborg Foundation, 2009. Cited by section number as *AC*.
-6. Swedenborg, Emanuel. *Heaven and Hell.* Translated by John C. Ager. Standard Edition. West Chester, PA: Swedenborg Foundation, 2009. Cited by section number as *HH*.
+3. Gardner, Iain, trans. *The Kephalaia of the Teacher: The Edited Coptic Manichaean Texts in Translation with Commentary.* Nag Hammadi and Manichaean Studies 37. Leiden: Brill, 1995. Cited by page and line of the Coptic as *Keph.*
+4. *The Holy Bible: King James Version.* 1611. Quoted for John 9:41.
+5. Linssen, Martijn A. T. *Nag Hammadi Library Complete Transcription.* Thomas Miscellaneous, Part X. 2024. The Coptic of the *Gospel of Thomas* (II,2), the *Gospel of Philip* (II,3), the *Exegesis on the Soul* (II,6) and the *Apocalypse of Adam* (V,5) is quoted from it, in this report's own translation, by codex, page and line.
+6. Milik, J. T., ed. *The Books of Enoch: Aramaic Fragments of Qumrân Cave 4.* With the collaboration of Matthew Black. Oxford: Clarendon Press, 1976.
+7. Swedenborg, Emanuel. *Arcana Coelestia.* Translated by John Clowes, revised and edited by John Faulkner Potts. 12 vols. Standard Edition. West Chester, PA: Swedenborg Foundation, 2009. Cited by section number as *AC*.
+8. Swedenborg, Emanuel. *Heaven and Hell.* Translated by John C. Ager. Standard Edition. West Chester, PA: Swedenborg Foundation, 2009. Cited by section number as *HH*.
 
 **Scholarly Works:**
 
-7. Dugan, Elena. "The Nature of the Beast: The Animal Apocalypse(s) of Enoch." PhD diss., Princeton University, 2021. http://arks.princeton.edu/ark:/88435/dsp01sx61dq363.
-8. Mitchell, David C. "Firstborn *Shor* and *Rem*: A Sacrificial Josephite Messiah in *1 Enoch* 90.37–38 and Deuteronomy 33.17." *Journal for the Study of the Pseudepigrapha* 15.3 (2006): 211–28. https://doi.org/10.1177/0951820706066641.
-9. Nickelsburg, George W. E. *1 Enoch 1: A Commentary on the Book of 1 Enoch, Chapters 1–36; 81–108.* Hermeneia. Minneapolis: Fortress Press, 2001. Quotations of the vision follow its translation; cited by chapter and verse, and by page for the commentary.
-10. Tiller, Patrick A. *A Commentary on the Animal Apocalypse of I Enoch.* Early Judaism and Its Literature 4. Atlanta: Scholars Press, 1993.
+9. Dugan, Elena. "The Nature of the Beast: The Animal Apocalypse(s) of Enoch." PhD diss., Princeton University, 2021. http://arks.princeton.edu/ark:/88435/dsp01sx61dq363.
+10. Mitchell, David C. "Firstborn *Shor* and *Rem*: A Sacrificial Josephite Messiah in *1 Enoch* 90.37–38 and Deuteronomy 33.17." *Journal for the Study of the Pseudepigrapha* 15.3 (2006): 211–28. https://doi.org/10.1177/0951820706066641.
+11. Nickelsburg, George W. E. *1 Enoch 1: A Commentary on the Book of 1 Enoch, Chapters 1–36; 81–108.* Hermeneia. Minneapolis: Fortress Press, 2001. Quotations of the vision follow its translation; cited by chapter and verse, and by page for the commentary.
+12. Tiller, Patrick A. *A Commentary on the Animal Apocalypse of I Enoch.* Early Judaism and Its Literature 4. Atlanta: Scholars Press, 1993.
 
 **Internal Library Documents:**
 
-11. [The Animal Apocalypse of 1 Enoch (Chapters 85-90): An Analysis of Symbolism and Historical Correlation](../06_Mythological_Studies/The%20Animal%20Apocalypse%20of%201%20Enoch%20%28Chapters%2085-90%29_%20An%20Analysis%20of%20Symbolism%20and%20Historical%20Correlation.md). The course of the vision, its date and the scholarly readings, on which this report builds.
-12. [Bovine Eschatology and the Iranian Horizon: A Comparative Analysis of the Enochic White Bull and Zoroastrian Protology](../06_Mythological_Studies/Bovine%20Eschatology%20and%20the%20Iranian%20Horizon_%20A%20Comparative%20Analysis%20of%20the%20Enochic%20White%20Bull%20and%20Zoroastrian%20Protology.md). The Enochic and the Iranian bull, and the savior whose look heals (§8).
-13. [The Bridge That Became the Path: The Lord's Operation Through the Vessel, and the Error of Making One Soul the Exception](../02_Swedenborgian_Theology/The%20Bridge%20That%20Became%20the%20Path_%20The%20Lord%27s%20Operation%20Through%20the%20Vessel,%20and%20the%20Error%20of%20Making%20One%20Soul%20the%20Exception.md). Continuous influx and varying reception (§3.1), the self that orients and does not disappear (§4.3), and the break under Alexander (§5.1).
-14. [The Living Book: The Ancient Word as Correspondential Knowledge Preserved in Form](../00_Framework/The%20Living%20Book_%20The%20Ancient%20Word%20as%20Correspondential%20Knowledge%20Preserved%20in%20Form.md). The vision as composition in correspondence (§2.3), and the Ancient Word as knowledge preserved in form (§1.1).
-15. [Reversing the Arrow: "Gnosticism" as the Downstream Literalization of Correspondential Composition](Reversing%20the%20Arrow_%20%27Gnosticism%27%20as%20the%20Downstream%20Literalization%20of%20Correspondential%20Composition.md). The vision beside the Apocalypse of Adam, with the last bull as the celestial state restored (§3.2).
-16. [The Semiotic Architecture of the Ancient Word: An Empirical Validation of 1 Enoch Through Swedenborgian Correspondences](../02_Swedenborgian_Theology/The%20Semiotic%20Architecture%20of%20the%20Ancient%20Word_%20An%20Empirical%20Validation%20of%201%20Enoch%20Through%20Swedenborgian%20Correspondences.md). The sequence of bull, sheep and bull as a sequence of states (§4).
-17. [Whoever Speaks from Himself: Paul Between Receiving and Claiming](../05_The_Self/Whoever%20Speaks%20from%20Himself_%20Paul%20Between%20Receiving%20and%20Claiming.md). The distinction between receiving and claiming.
+13. [The Animal Apocalypse of 1 Enoch (Chapters 85-90): An Analysis of Symbolism and Historical Correlation](../06_Mythological_Studies/The%20Animal%20Apocalypse%20of%201%20Enoch%20%28Chapters%2085-90%29_%20An%20Analysis%20of%20Symbolism%20and%20Historical%20Correlation.md). The course of the vision, its date and the scholarly readings, on which this report builds.
+14. [Bovine Eschatology and the Iranian Horizon: A Comparative Analysis of the Enochic White Bull and Zoroastrian Protology](../06_Mythological_Studies/Bovine%20Eschatology%20and%20the%20Iranian%20Horizon_%20A%20Comparative%20Analysis%20of%20the%20Enochic%20White%20Bull%20and%20Zoroastrian%20Protology.md). The Enochic and the Iranian bull, and the savior whose look heals (§8).
+15. [The Bridge That Became the Path: The Lord's Operation Through the Vessel, and the Error of Making One Soul the Exception](../02_Swedenborgian_Theology/The%20Bridge%20That%20Became%20the%20Path_%20The%20Lord%27s%20Operation%20Through%20the%20Vessel,%20and%20the%20Error%20of%20Making%20One%20Soul%20the%20Exception.md). Continuous influx and varying reception (§3.1), the self that orients and does not disappear (§4.3), and the break under Alexander (§5.1).
+16. [The Living Book: The Ancient Word as Correspondential Knowledge Preserved in Form](../00_Framework/The%20Living%20Book_%20The%20Ancient%20Word%20as%20Correspondential%20Knowledge%20Preserved%20in%20Form.md). The vision as composition in correspondence (§2.3), the Ancient Word as knowledge preserved in form (§1.1), and the key as an act of reading (§5.2).
+17. [Reversing the Arrow: "Gnosticism" as the Downstream Literalization of Correspondential Composition](Reversing%20the%20Arrow_%20%27Gnosticism%27%20as%20the%20Downstream%20Literalization%20of%20Correspondential%20Composition.md). The vision beside the Apocalypse of Adam, with the last bull as the celestial state restored (§3.2), and the line from the Enochic books to Nag Hammadi (§3.3).
+18. [The Semiotic Architecture of the Ancient Word: An Empirical Validation of 1 Enoch Through Swedenborgian Correspondences](../02_Swedenborgian_Theology/The%20Semiotic%20Architecture%20of%20the%20Ancient%20Word_%20An%20Empirical%20Validation%20of%201%20Enoch%20Through%20Swedenborgian%20Correspondences.md). The sequence of bull, sheep and bull as a sequence of states (§4).
+19. [Whoever Speaks from Himself: Paul Between Receiving and Claiming](../05_The_Self/Whoever%20Speaks%20from%20Himself_%20Paul%20Between%20Receiving%20and%20Claiming.md). The distinction between receiving and claiming.

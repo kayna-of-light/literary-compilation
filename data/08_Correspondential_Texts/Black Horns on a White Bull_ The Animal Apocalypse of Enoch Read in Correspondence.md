@@ -157,7 +157,7 @@ What such a reading makes possible has been described for a later work. The auth
 
 > "Behold, a bull came forth from the earth, and that bull was white." (85:3)
 
-Nothing is said about where its life comes from. It does not ask, and nobody tells it. In the whole first age, from this bull to the flood, no animal is said to see, and none is said to be blind. Scholars have studied the opening and closing of eyes in the later history of the flock and have explained blindness as apostasy (Nickelsburg 2001, 380–81; Dugan 2021, 279). What has drawn less notice is that the theme is absent from the beginning. The only eyes in the first age are those of the seer. The Lord is not mentioned either until the flock is in Egypt (Nickelsburg 2001, 356). Nothing suggests that he is far away. No one here knows that there is a giver.
+Nothing is said about where its life comes from. It does not ask, and nobody tells it. In the whole first age, from this bull to the flood, no animal is said to see, and none is said to be blind. Scholars have studied the opening and closing of eyes in the later history of the flock and have explained blindness as apostasy (Nickelsburg 2001, 380–81; Dugan 2021, 279). What has drawn less notice is that the theme is absent from the beginning. The only eyes in the first age are those of the seer. The Lord is not mentioned either, until there are sheep (cf. Nickelsburg 2001, 356). Nothing suggests that he is far away. No one here knows that there is a giver.
 
 What a bull does, it does from what it loves. It is never led. The Ethiopic verb for leading (*marḥa*) occurs for the first time when the sheep leave Egypt (89:22), and it is not used of cattle anywhere. The bull is therefore the figure of a goodness that acts from itself, in the sense that it needs no instruction. It does what is good because it loves it, and has never asked what good is. This is the affection for good. *The Semiotic Architecture of the Ancient Word* describes the same state as celestial and lived in nature (§4.2), and the text agrees with both halves of the description. The bull stands at the source of everything that follows, and it comes forth from the earth.
 
@@ -216,7 +216,7 @@ Three bulls come out of the vessel, one white, one "red like blood" and one blac
 
 > "And they began to beget wild beasts and birds, so that there arose from them every kind of species: lions, leopards, wolves, dogs, hyenas, wild boars, foxes, conies, pigs, falcons, vultures, kites, eagles, and ravens. But among them a white bull was born." (89:10)
 
-This is the most far-reaching statement in the vision, and it is made without a word of comment. There is no second maker and no second stock. Everything that will tear and blind and devour goes back to the white bull that came forth from the earth. Commentators have noted the irregular births as an oddity of the allegory. They are its foundation. If the affection for good is what everything else comes forth from, then every other affection is that one, received in some manner or turned. A lion is strength and a dog is attachment to its own. A raven is sharp sight. None of them has brought anything into the world that was not in the first bull.
+This is the most far-reaching statement in the vision, and it is made without a word of comment. There is no second maker and no second stock. Everything that will tear and blind and devour goes back to the white bull that came forth from the earth. Commentators have noted the irregular births as an oddity of the allegory. They are its foundation. If the affection for good is what everything else comes forth from, then every other affection is that one, received in some manner or turned. The strength of the lion is strength, and the sight of the raven is sight. None of the beasts has brought anything into the world that was not in the first bull.
 
 The next two births repeat the first one. A white bull begets a wild ass and a white bull (89:11). That one begets a black boar and a white sheep (89:12). As with the black calf and the red, two come forth together. Wherever life is given it can go two ways, and the two are always brothers.
 
@@ -236,7 +236,7 @@ These three belong together. A bull lives from its affection for good, and what 
 
 The twelve hand over one of themselves. He grows up among the wolves, and the others are brought to him there and "became many flocks of sheep" (89:13–14). The one they gave away becomes the one through whom they live.
 
-When the wolves destroy their young, the sheep cry out, "petitioning their Lord with all their might, until that Lord of the sheep descended from a lofty chamber at the voice of the sheep" (89:16). No one had called on him before, and he had not been mentioned before. Nothing had kept him away. But whoever asks for life has understood that it is given, and in this understanding it can be given in a new way.
+When the wolves destroy their young, the sheep cry out, "petitioning their Lord with all their might, until that Lord of the sheep descended from a lofty chamber at the voice of the sheep" (89:16). No one had called on him before. The Ethiopic names him only once earlier, two verses back, as the one who brings the eleven to their brother (89:14), and there the Aramaic has the ram. Nothing had kept him away. But whoever asks for life has understood that it is given, and in this understanding it can be given in a new way.
 
 The wolves are told as well. Two sheep go to them together at the Lord's command and testify (89:17–18). They hear it and deal more harshly than before, and then their eyes are blinded (89:19, 21). Something had therefore been asked of them too. What follows sets the two manners of following side by side. The wolves, in the literal wording of the Ethiopic, went out *following* the sheep with all their might (89:21), and "with all their might" is what had just been said of the crying of the sheep (89:16). In the next verse the Lord "went with them, leading them, and all his sheep followed him" (89:22). In the Ethiopic the verb is the same, *talawa*, in both sentences, and it is the verb of the two calves. Five times in seven verses someone follows (89:21, 22, 23, 25, 27). The water parts for those who follow the one who leads them, and it closes over those who follow in order to take (89:24–27). It is one water, for the second time.
 
@@ -250,7 +250,7 @@ Beyond it lies a desert, "where there was no water or grass, and they began to o
 | Beasts and birds | Tear, bite, take | Affections turned toward themselves |
 | Two born together | Go two ways | The same life, received and claimed |
 | Sheep | Must be led, must see, beget only sheep | The affection for truth, which comes to good through truth |
-| The one handed over | Becomes the one through whom they live | What was given away as worthless was what they lived from |
+| The one handed over | Becomes the one through whom they live | What was given away was what they lived from |
 | The cry | Opens the way for a coming | Understanding that life is given |
 | Wolves that are told and refuse | Follow to destroy, and sink | Truth heard and used against what it asks |
 | Following | Leads through the water or into it | The same act, received or claimed |
@@ -272,7 +272,7 @@ When the leader falls asleep they search for *him* and cry for him (89:38). "And
 
 ### 5.2 Strength Given and Taken
 
-The dogs, the boars and the foxes devour the sheep, and a ram is raised up from among them (89:42). His horns are given for the sake of the flock, and he drives the beasts away (89:43). Then he turns. The Ethiopic says that he "forsook his glory" and began to strike the sheep and to trample on them (89:44; the Aramaic followed by Nickelsburg has "forsook its path"). The strength that he had been given is now his own.
+The dogs, the boars and the foxes devour the sheep, and a ram is raised up from among them (89:42). His horns are given for the sake of the flock, and he turns them against the beasts (89:43). Then he turns. The Ethiopic says that he "forsook his glory" and began to strike the sheep and to trample on them (89:44; the Aramaic followed by Nickelsburg has "forsook its path"). The strength that he had been given is now his own.
 
 The verb for his striking is again an old one. *Gʷadʾa*, "to strike", is what the black calf did to the red (85:4). It is what the first ram now does to the sheep (89:44), and it is what the second ram will do to the beasts (89:49). The vision has one word for the blow that murders, the blow that oppresses and the blow that protects.
 
@@ -382,7 +382,7 @@ The verses about this ram are widely regarded as an addition made when Judas Mac
 
 A throne is set up "in the pleasant land", which means on the earth, and the sealed books are opened (90:20). Nothing new is brought against anyone. What was written down is read. First the stars are judged, then the seventy shepherds, then the blinded sheep, and each group is thrown into an abyss of fire (90:24–27).
 
-No lion is among them, no wolf and no raven. The most violent creatures of the vision have fallen in battle or remain alive, and none of them is put on trial. The three who are judged have one thing in common. The stars had light. The shepherds had been entrusted with the flock and given a command. The sheep had been given eyes. The charge against the shepherds is stated: they "took and killed more than I commanded them" (90:22). What is judged is the claiming of what had been given, and it can only be found where something had been given. Only what is holy can be profaned, and only by one who has received it.
+No lion is among them, no wolf and no raven. The most violent creatures of the vision have sunk into the earth in the last battle (90:18) or remain alive, and none of them is put on trial. The three who are judged have one thing in common. The stars had light. The shepherds had been entrusted with the flock and given a command. The sheep had been given eyes. The charge against the shepherds is stated: they "took and killed more than I commanded them" (90:22). What is judged is the claiming of what had been given, and it can only be found where something had been given. Only what is holy can be profaned, and only by one who has received it.
 
 The abyss is full of fire (90:24). A star is a fire. What was given to shine and would not is left with what it is.
 
@@ -493,7 +493,7 @@ The second expectation was that the deepest fall would belong to those who had b
 
 The judgment draws the line in the same place. Its fire receives the stars, the shepherds and the blinded sheep (90:24–27). Their deeds are not the most violent in the vision. Lions and boars have devoured the flock for generations (89:66), and no lion or boar is brought before the throne. What the three share is that they had received something which they could profane: light, a charge, and sight. The Gospel of John states the principle in one sentence. "If you were blind, you would have no sin. But now you say, 'We see', and your sin remains" (John 9:41).
 
-There is a case that seems to go against this, and it confirms it on inspection. The wolves of Egypt are beasts, and between the flood and the last battle they are the only beasts that perish together. But they are also the only beasts to whom anything was ever said. Two sheep had come to them by the command of the Lord and testified (89:17–18). They heard it, and dealt more harshly than before.
+There is a case that seems to go against this, and it confirms it on inspection. The wolves of Egypt are beasts, and before the last battle they are the only ones whom the Lord himself destroys (89:26). But they are also the only beasts to whom anything was ever said. Two sheep had come to them by the command of the Lord and testified (89:17–18). They heard it, and dealt more harshly than before.
 
 ### 8.3 What Has Turned Returns
 
@@ -503,7 +503,7 @@ The return has a condition, and the text is careful about it. The beasts that pe
 
 ### 8.4 Who Cries, and Who Comes
 
-The vision has a law of prayer as well. It appears when all its voices are set side by side.
+The vision has a law of prayer as well. It appears when the cries in it are set side by side. The mourning for the leader who has died (89:38) is left out, since nothing is asked in it.
 
 | Who cries | To whom | What follows |
 | :---- | :---- | :---- |
@@ -516,7 +516,7 @@ The vision has a law of prayer as well. It appears when all its voices are set s
 | The scribe (89:76–77) | The Lord, for the sheep | No answer |
 | The sheep under the birds (90:3) | No one is named | No one comes |
 | The lambs (90:6–7) | The sheep | They are deaf |
-| The ram (90:13–15) | "That its help might come" | Help comes down, and then the Lord |
+| The rams (90:11), and the one with the great horn (90:13–15) | "That its help might come" | Help comes down, and then the Lord |
 
 Nickelsburg connects single members of this series (2001, 374, 385). The whole shows a rule. In five cases out of six, when the one who suffers cries out, someone comes. When another pleads for the sufferers, no one does, although the two who plead are the best advocates the vision has, a seer in paradise and an angel with the evidence in his hand.
 
@@ -615,7 +615,7 @@ What a writer omits shows what he is looking for. The Animal Apocalypse leaves o
 
 These omissions have been explained one at a time, by the interests of the Enochic circles or by the economy of the allegory. They have a single explanation if the writer was mapping a state. The law on tablets is an object. What the vision keeps from Sinai is that the flock could not bear to look at its Lord and asked for someone else to stand there, that it went blind while he stood there, and that it was afterwards made to stand in a house. That is the state in which truth becomes a law. The king of Egypt is a person. What the vision keeps is that the wolves were told and that they dealt more harshly. Josiah's reform was a great event in the history of worship, and it changed nothing in the movement of the state, since the house was already forsaken.
 
-The reverse is just as telling. There are things that the vision never leaves out. No leader appears without a word on whether the eyes of the flock were open. No strength is given without its being shown for whom it was used. And there are details in it that serve no historical purpose at all: that the first cow searched for her calf, that the shepherds were not to be told that they were watched, that the restored tower was *called* high. A chronicler would have no use for them. A reader of states could not do without them.
+The reverse is just as telling. There are things that the vision never leaves out. From the desert to the last house the eyes of the flock are watched, and it is said again and again whether they are open or blind (89:28, 32, 41, 54, 74; 90:2, 6, 10, 26, 35). No strength is given without its being shown for whom it was used. And there are details in it that serve no historical purpose at all: that the first cow searched for her calf, that the shepherds were not to be told that they were watched, that the restored tower was *called* high. A chronicler would have no use for them. A reader of states could not do without them.
 
 ### 10.3 What Was Missing
 
@@ -651,7 +651,7 @@ It is easy to see why. What is precious and little understood has to be guarded.
 
 ### 11.3 The State in One Life
 
-In the first century the flock was in fact being stripped. *A Prophet Mighty in Deed and Word* has described the economy of Galilee under three layers of taxation, Roman, Herodian and priestly, and the passing of family land into the hands of creditors (§§12.1–12.2). Among the people who lived under it a man began to teach in the open. The oldest form of his teaching that can be recovered is, on the library's reconstruction, the Gospel that underlies canonical Luke. The sayings quoted here belong to it, and each of them is attested for that text by its early witnesses.
+In the first century the flock was in fact being stripped. *A Prophet Mighty in Deed and Word* has described the economy of Galilee under three layers of taxation, Roman, Herodian and priestly, and the passing of family land into the hands of creditors (§§12.1–12.2). Among the people who lived under it a man began to teach in the open. The oldest form of his teaching that can be recovered is, on the library's reconstruction, the Gospel that underlies canonical Luke. The sayings quoted here belong to it and are given in its wording, and each of them is attested for that text by its early witnesses.
 
 He begins with those from whom everything has been taken. "Blessed are the poor, because theirs is the kingdom of God" (Luke 6:20). In the vision the lambs are born after the bones have fallen to the earth. The state of having nothing one can call one's own is the state in which the eyes open, in the desert and again at the end, and he says so to people who were living in it.
 
@@ -659,7 +659,7 @@ He denies that the kingdom can be watched for. "The kingdom of God does not come
 
 He speaks of the wall. "Woe to you, experts in the law, because you took away the key of knowledge. You did not go in yourselves, and you hindered those who were going in" (Luke 11:52). The knowledge exists, there is a key to it, and those who hold it keep others out. He does not say that it should be guarded better.
 
-He calls those around him a flock, and he does not appoint himself its owner. "Do not be afraid, little flock, because the Father has been pleased to give you the kingdom" (Luke 12:32). When someone calls him good he turns it away: "Why do you call me good? No one is good except one, God" (Luke 18:19). This is the one act of the vision that separates bull from shepherd. What he has is given, and he says so, and he has no wall around it.
+He calls those around him a flock, and he does not appoint himself its owner. "Do not be afraid, little flock, because the Father has been pleased to give you the kingdom" (Luke 12:32). When someone calls him good he turns it away: "Why do you call me good? No one is good except one, God the Father" (Luke 18:19). This is the one act of the vision that separates bull from shepherd. What he has is given, and he says so, and he has no wall around it.
 
 And he describes a joy. A shepherd has lost one sheep out of a hundred and goes after it until he finds it. "Rejoice with me, because I have found my sheep that was lost" (Luke 15:4–6). In the vision the Lord rejoices with the same joy when all that had been scattered has come into the house (90:33).
 
@@ -688,7 +688,7 @@ There is a further question here, about how such an understanding is given to so
 
 ## 12. Other Witnesses
 
-The reading above rests on the acts and words of the vision. Other texts show that the understanding it presupposes is not a modern one. They are witnesses of different kinds. The prophets of the exile are older than the vision, and its writer had read them. The writings from Nag Hammadi are later, and the library takes them for heirs of the same tradition (*Reversing the Arrow* §3.3). The hymns of Iran are older and come from the vision's neighbors. Swedenborg stands apart from all of them. He finished the *Arcana Coelestia* in 1756, and the Book of Enoch came to Europe in 1773, the year after his death, so that neither can have learned from the other. None of them is used here as proof of what the writer meant. They show the same relations at work elsewhere.
+The reading above rests on the acts and words of the vision. Other texts show that the understanding it presupposes is not a modern one. They are witnesses of different kinds. The prophets of the exile are older than the vision, and its writer had read them. The writings from Nag Hammadi are later, and the library takes them for heirs of the same tradition (*Reversing the Arrow* §3.3). The hymns of Iran are older and come from the vision's neighbors. Swedenborg stands apart from all of them. He finished the *Arcana Coelestia* in 1756, and the Ethiopic Book of Enoch came to Europe in 1773, the year after his death, so that he cannot have known the vision. None of them is used here as proof of what the writer meant. They show the same relations at work elsewhere.
 
 ### 12.1 The Prophets of the Exile and the Return
 
@@ -700,7 +700,7 @@ The reading above rests on the acts and words of the vision. Other texts show th
 
 ### 12.2 The Nag Hammadi Texts
 
-**The *Gospel of Philip*** states in plain words what the animals are. "There are animals that submit to man, like the calf and the ass and others of this kind", and others that do not submit and live apart in the deserts. With those that submit he ploughs. "So it is with the perfect man: through powers that submit he ploughs", and the Holy Spirit "shepherds everyone, and rules all the powers, those that submit and those that do not" (II 60,15–31). The powers of the human being are called animals here, and the wild ones are ruled and not destroyed. Of the time after the fall it is said that Adam "became an animal, and he begot animals" (II 71,22–26), which is what the bulls of the vision do after the flood. And the reason why only those who saw are judged is given in an image. "A blind man and one who sees, when both are in darkness, do not differ from each other. When the light comes, the one who sees will see the light, and the one who is blind will stay in the darkness" (II 64,5–9).
+**The *Gospel of Philip*** states in plain words what the animals are. "There are animals that submit to man, like the calf and the ass and others of this kind", and others that do not submit and live apart in the deserts. With those that submit he ploughs. "So it is with the perfect man: through powers that submit he ploughs", and the Holy Spirit "shepherds everyone, and rules all the powers, those that submit and those that do not" (II 60,15–31). The powers of the human being are called animals here, and the wild ones are ruled and not destroyed. Of the time after the fall it is said that Adam "became an animal, and he begot animals" (II 71,22–26, partly restored), which is what the bulls of the vision do after the flood. And the reason why only those who saw are judged is given in an image. "A blind man and one who sees, when both are in darkness, do not differ from each other. When the light comes, the one who sees will see the light, and the one who is blind will stay in the darkness" (II 64,5–9).
 
 **The *Exegesis on the Soul*** tells the history of the flock as the history of one soul. She has left her house. She has taken "many shepherds" and has not called on the one to whom she belongs, and the children she bears in that time are deaf and blind. So she stays until she sees her state and "begins to call upon his name, that he may help her". Then the Father has mercy on her (II 128,23–129,5; 129,18–21; 131,16–19). The two texts share no plot and almost no figures. They share the sequence, because they describe the same thing.
 
@@ -786,7 +786,7 @@ It asked also how the writer could know. He knew because he had traced one state
 
 What the framework has said of correspondence is that it is a perception and not a code, and that those who had it could see in outward things the state that shapes them. The Animal Apocalypse is that perception applied to history. It was applied by someone who stood in the middle of it, and who was right.
 
-At the end there are black horns on a white bull. The editors thought that this must be a mistake, since black had been the color of the first murderer. It was. The power that once struck a brother has not been taken from the one who had it. It has found the love that it was made to serve. The word has become a living creature, and the Lord rejoices over it, as he had been rejoicing all along.
+At the end there are black horns on a white bull. Charles thought that the color seemed wrong. It had been the color of the first murderer. The power that once struck a brother has not been taken from the one who had it. It has found the love that it was made to serve. The word has become a living creature, and the Lord rejoices over it, as he had been rejoicing all along.
 
 Given, claimed, and given again.
 
@@ -834,7 +834,7 @@ The Ethiopic is given from the text of the *Beta maṣāḥǝft* corpus. The for
 | :---- | :---- | :---- |
 | ተለወ *talawa*, to follow | 85:10 ወተለዎ ፩ ለካልኡ, "each followed the other"; 89:22 ወኵሎሙ አባግዒሁ ተለውዎ, "and all his sheep followed him" | 85:4 ወተለዎ ዲበ ምድር, "and he followed him over the earth"; 89:21 እንዘ ይተልውዎሙ ለአባግዕ, "following the sheep" (of the wolves) |
 | መርሐ *marḥa*, to lead | 89:22 እንዘ ይመርሖሙ, "leading them" (of the Lord) | 90:2 ወአንስርት ይመርሕዎሙ, "and the eagles led them" |
-| ጐድአ *gʷadʾa*, to strike | 89:49 ጐድአ ወቀተለ ኵሎ አራዊተ, "he struck and killed all the beasts" (of the second ram) | 85:4 ወጐድኦ, "and he struck him" (of the black calf); 89:44 ይጕድኦሙ ለእሙንቱ አባግዕ, "he struck those sheep" (of the first ram) |
+| ጐድአ *gʷadʾa*, to strike | 89:49 ጐድአ ወቀተለ ኵሎ አራዊተ, "he struck and killed all the beasts" (of the second ram) | 85:4 ወጐድኦ, "and he struck him" (of the black calf); 89:44 ወአኀዘ ይጕድኦሙ ለእሙንቱ አባግዕ, "and he began to strike those sheep" (of the first ram) |
 | ኀደገ *ḫadaga*, to forsake | | 89:44 ዘኀደገ ስብሐቶ, "who forsook his glory"; 89:51 ወኀደጉ ዝኰ ቤተ ዚኣሆሙ, "and they forsook that house of theirs"; 89:55 ወኀደጎሙ, "and he forsook them"; 89:65 ወኀደጉ እልክተ አባግዐ, "and they forsook those sheep" (of the shepherds) |
 | ማኅፈድ ነዊኅ *māḫfad nawiḫ*, high tower | 89:50 ወኮነ ነዊኀ ወእግዚአ አባግዕ ቆመ ዲበ ውእቱ ማኅፈድ, "and it was high, and the Lord of the sheep stood upon that tower" | 89:73 ወይሰመይ ማኅፈደ ነዊኀ, "and it was called the high tower" |
 | ማእድ *maʾədd*, table | 89:50 ወማእደ ምልእተ አቅረቡ በቅድሜሁ, "and they offered a full table before him" | 89:73 ያነብሩ ቅድመ ማኅፈድ ማእደ, "they placed a table before the tower" |
@@ -857,7 +857,7 @@ The Ethiopic is given from the text of the *Beta maṣāḥǝft* corpus. The for
 7. Josephus, Flavius. *The Antiquities of the Jews* and *The Wars of the Jews.* Translated by William Whiston. Project Gutenberg, nos. 2848 and 2850. Cited as *Ant.* and *War* by book, chapter and section.
 8. Linssen, Martijn A. T. *Nag Hammadi Library Complete Transcription.* Thomas Miscellaneous, Part X. 2024. The Coptic of the *Gospel of Thomas* (II,2), the *Gospel of Philip* (II,3), the *Exegesis on the Soul* (II,6) and the *Apocalypse of Adam* (V,5) is quoted from it, in this thesis's own translation, by codex, page and line.
 9. Milik, J. T., ed. *The Books of Enoch: Aramaic Fragments of Qumrân Cave 4.* With the collaboration of Matthew Black. Oxford: Clarendon Press, 1976.
-10. *Novum Testamentum Graece.* Edited by Barbara Aland, Kurt Aland et al. 28th ed. Stuttgart: Deutsche Bibelgesellschaft, 2012. John 9:41 and the sayings from Luke are given in this thesis's own translation.
+10. *Novum Testamentum Graece.* Edited by Barbara Aland, Kurt Aland et al. 28th ed. Stuttgart: Deutsche Bibelgesellschaft, 2012. John 9:41 is given in this thesis's own translation.
 11. Swedenborg, Emanuel. *Arcana Coelestia.* Translated by John Clowes, revised and edited by John Faulkner Potts. 12 vols. Standard Edition. West Chester, PA: Swedenborg Foundation, 2009. Cited by section number as *AC*.
 12. Swedenborg, Emanuel. *Heaven and Hell.* Translated by John C. Ager. Standard Edition. West Chester, PA: Swedenborg Foundation, 2009. Cited by section number as *HH*.
 
@@ -883,4 +883,4 @@ The Ethiopic is given from the text of the *Beta maṣāḥǝft* corpus. The for
 
 **Data Sources:**
 
-27. *The Gospel (Proto-Luke).* Reconstruction with a verse-by-verse apparatus of the witnesses. https://github.com/kayna-of-light/proto-luke-reconstruction. The sayings quoted in §11.3 and the attestation of each are taken from it.
+27. *The Gospel (Proto-Luke).* Reconstruction with a verse-by-verse apparatus of the witnesses. https://github.com/kayna-of-light/proto-luke-reconstruction. The sayings from Luke in §§11.3 and 11.4 are translated from its Greek, and the attestation of each is taken from its apparatus.

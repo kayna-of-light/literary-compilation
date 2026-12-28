@@ -4,7 +4,7 @@
 
 ---
 
-> **Abstract.** The Animal Apocalypse (1 Enoch 85–90) tells the history of the world with animals for people. The library reads it as a text composed in correspondence. This report reads it from the first verse to the last with a single understanding and without a list of meanings. There is one life, and no creature has any of its own. Life can be received and it can be claimed, and what is claimed is the same thing turned. If that is so, three things should be found. The opposite of a thing will look like the thing itself. The deepest fall will belong to those who were given most. And whatever has turned will be able to return. The vision shows all three, largely in its own words. The black line and the white live by the same likeness and the same following. A light comes down to eat, and at the end one looks at the others and they see. The rebuilt tower is *called* high, and no one stands on it. All the beasts descend from one white bull, and they come back into the house. Only those who had been given light go into the fire. And the last figure is a word that has become a living creature, and its horns have the color of the first murderer: the power of the self, which has not been taken away and strikes no one.
+> **Abstract.** The Animal Apocalypse (1 Enoch 85–90) tells the history of the world with animals for people. The library reads it as a text composed in correspondence. This report reads it from the first verse to the last with a single understanding and without a list of meanings. There is one life, and no creature has any of its own. Life can be received and it can be claimed, and what is claimed is the same thing turned. If that is so, three things should be found. The opposite of a thing will look like the thing itself. The deepest fall will belong to those who were given most. And whatever has turned will be able to return. The vision shows all three, largely in its own words. The bull is the affection for good, and everything comes forth from it. The sheep is the affection for truth, which comes to good by being led. The black line and the white live by the same likeness and the same following. A light comes down to eat, and at the end one looks at the others and they see. The rebuilt tower is *called* high, and no one stands on it. All the beasts descend from one white bull, and they come back into the house. Only those who had been given light go into the fire. And the last figure is a word that has become a living creature, and its horns have the color of the first murderer: the power of the self, which has not been taken away and is now wielded by good.
 
 > **Keywords.** Animal Apocalypse, 1 Enoch 85–90, correspondence, receiving and claiming, selfhood, opposite sense, the holy and the profane, black horns, number as quality, Jeremiah, *Gospel of Philip*, *Exegesis on the Soul*
 
@@ -48,6 +48,8 @@ A bull comes forth from the earth, and it is white. Nothing is said about where 
 
 In the whole first age, from this bull to the flood, no animal is said to see, and none is said to be blind. Neither is any white bull after the flood. The Lord is not mentioned until the flock is in Egypt (Nickelsburg 2001, 356). Nothing suggests that he is far away. No one here knows that there is a giver.
 
+What a bull does, it does from what it loves. In the whole first age nobody leads the cattle, and nobody shows them a way. This is the affection for good, which does what is good because it loves it, and has never asked what good is. The library calls this state celestial, lived in nature (*The Semiotic Architecture of the Ancient Word* §4.2). Everything else in the vision will come forth from it.
+
 ### 3.2 The First Claim (85:3–10)
 
 With the heifer come two calves, one black and one red. "And that black calf struck the red one" (85:4). Here for the first time a creature holds its life as its own, against another. The gentle one goes out of sight. The first cow searches for him and laments, and she does not get him back. She is quieted, and she bears another white bull (85:6–8). What was lost is not recovered. It is given again.
@@ -82,7 +84,9 @@ This is the most exact statement in the vision, and it is made without a word of
 
 The next births repeat the first one. A white bull begets a wild ass and a white bull (89:11). That one begets a black boar and a white sheep (89:12). Wherever life is given it can go two ways, and the two are always brothers.
 
-With the sheep the manner of life changes. A bull lives by his own strength. A sheep has to be led.
+With the sheep the manner of life changes. A bull lives from its affection for good. A sheep has an affection for truth, and through truth it comes to good. It listens and follows, and it has to see where it is led. So from here on there are eyes and blindness, hearing and deafness, straying and return, a house, a law and shepherds. None of this had been said of the cattle.
+
+And from here on nothing new comes forth. The bulls have begotten every kind there is. The sheep beget only sheep, down to the end, when a white bull is born again.
 
 ### 3.6 Those Who Ask (89:13–28)
 
@@ -92,7 +96,7 @@ When the wolves destroy their young, the sheep cry out, "petitioning their Lord 
 
 The wolves are told as well. Two sheep go to them at the Lord's command (89:17–18). They hear it and deal more harshly than before, and then their eyes are blinded (89:19, 21). So something had been asked of them too. The water parts for the sheep and closes over the wolves (89:24–27). It is one water, for the second time.
 
-Beyond it lies a desert "where there was no water or grass, and they began to open their eyes and see" (89:28). These two things are said in one breath. Where nothing is one's own it can be seen that everything is given. He himself pastures them there.
+Beyond it lies a desert "where there was no water or grass, and they began to open their eyes and see" (89:28). These two things are said in one breath. Where nothing is one's own it can be seen that everything is given. He himself pastures them there. No one stands between the flock and the truth it lives on.
 
 ### 3.7 The One Between (89:29–41)
 
@@ -120,6 +124,8 @@ Enoch cries out "with all my might" (89:57), as the sheep had done in Egypt. But
 
 Now the vision says openly what has been at work since the first calf. Seventy shepherds are called. The sheep are handed to them "duly numbered", with a command (89:60). Someone else is told to write down "how many they destroy at my command, and how many they destroy on their own" (89:62). Two things are to be kept apart in one and the same deed: what was given, and what the doer added from himself.
 
+A shepherd is the truth that leads a flock to what is good. The sheep cannot be without it, because they live from their affection for it. In the desert the Lord pastured them himself. Now truth is put into other hands. Where it does what is commanded, it is truth brought to the flock. Where it acts on its own, it is the same truth perverted. It no longer leads to good. It rules, and it hands the sheep over to the beasts (89:65, 68).
+
 And then: "do not let them know it, and do not show them or rebuke them" (89:64). The shepherds are left free. If they were held back, nothing would be received from them or by them. It would only be carried out. The possibility of claiming is not an oversight. It is the price of receiving.
 
 They kill more than was commanded. The tower is burned and the house torn down (89:66).
@@ -136,7 +142,7 @@ Three come back, and "they began again to build as before" (89:73). Everything i
 
 Nickelsburg has noticed that the presence of the Lord is not mentioned here (2001, 394). The rest belongs with it. The form has been kept, and it has been kept faithfully, against resistance. But the one for whom it was made has dropped out, and the form has taken his place. "All the bread on it was polluted and not pure." This is what profane means. It is not that the holy is missing. The holy thing is there, and it is held as one's own.
 
-No one sees it, neither the sheep nor their shepherds (89:74). The scribe pleads for them, and there is no answer. He sets the book down and goes out (89:76–77).
+No one sees it, neither the sheep nor their shepherds (89:74). A blind shepherd is a truth that no longer sees the good to which it was to lead. The scribe pleads for them, and there is no answer. He sets the book down and goes out (89:76–77).
 
 ### 3.12 Down to the Bone (90:2–5)
 
@@ -164,7 +170,7 @@ The abyss is "full of fire" (90:24). A star is fire. What was given to shine and
 
 The old house is folded up with its pillars, beams and ornaments and laid in a place in the south (90:28). It is not burned. A house claims nothing. Those who lived in it did.
 
-The first vessel was built by the one who was taught, and the house by the one who was called. Now "the Lord of the sheep brought a new house" (90:29). Nobody builds this one. It has no tower (Tiller 1993, 46–47). The manuscripts are divided about the end of the verse. In some, all the sheep are within it. In others, "the Lord of the sheep (was) in the middle of it" (Dugan 2021, 350; Nickelsburg 2001, 403). He had stood on a tower above a low house. Now he is among them.
+The first vessel was built by the one who was taught, and the house by the one who was called. Now "the Lord of the sheep brought a new house" (90:29). Nobody builds this one. It has no tower (Tiller 1993, 46–47). The manuscripts are divided about the end of the verse. In some, all the sheep are within it. In others, "the Lord of the sheep (was) in the middle of it" (Dugan 2021, 350; Nickelsburg 2001, 403). He had stood on a tower above a low house. Now he is among them. There are no shepherds any more.
 
 And the beasts come home. "And all those which had been destroyed and scattered and all the wild animals and all the birds of heaven gathered together in that house, and the Lord of the sheep rejoiced very much because they were all good and had returned to his house" (90:33, in Dugan 2021, 351). Every manuscript has the beasts in the house. Nickelsburg changes "and all" to "by all", so that they are only the ones who did the scattering, because the Gentiles "have not 'returned' to the house" (2001, 403). But they have. The wolf and the raven come from the bull that was in the vessel. They are called good before any of them has changed its shape, because a wolf was never anything but that life, turned.
 
@@ -172,7 +178,9 @@ The sword is laid down and sealed. "And the eyes of all were opened, and they sa
 
 ### 3.16 The Word (90:37–42)
 
-A white bull is born, with large horns, and he strikes no one with them. The beasts come and ask of him (90:37). Then all are changed. "And the first among them was the word, and the word became a great animal, and had great black horns on its head, and the Lord of the Sheep rejoiced over them and over all the bulls" (90:38, in Dugan 2021, 183).
+A white bull is born, with large horns, and he strikes no one with them. The beasts come and ask of him (90:37). He is born among the sheep, "evidently from a sheep" (Nickelsburg 2001, 407), and this is what the whole history of the flock was for. The affection for truth has been led through everything, and it brings forth good.
+
+Then all are changed into what he is. They no longer come to good by way of truth. They live from the affection for good itself, as the first bull did. Truth is not lost in this, for the text goes on: "And the first among them was the word, and the word became a great animal, and had great black horns on its head, and the Lord of the Sheep rejoiced over them and over all the bulls" (90:38, in Dugan 2021, 183).
 
 Editors have not let this stand. Since a word among bulls made no sense to them, they have put a lamb in its place, or a wild ox, or a leader (Dugan 2021, 182). The manuscripts have none of these. They have *nagar*, "word", which can also mean "thing". About the color Charles wrote: "I cannot understand the epithet 'black' here. It seems wrong" (1912, 216). Elena Dugan argues against changing the text. It has to be accounted for as it is, she writes, "without effacing or emending details that seem, at first, to defy our categories", and she sets the line beside the Gospel of John: there "the Word became Flesh", and here "the Word became Animal" (2021, 184, 187).
 
@@ -182,7 +190,9 @@ Read from the beginning, both the word and the color are where they belong.
 
 **The black horns.** Black came in as a whole creature, and its first act was to strike (85:4). There the self and its power were one, and the power was used for itself. After Esau the color is not named again (89:12). A horn has been the same thing all through the vision: power. Horns are given to a ram for the sake of the flock, they serve him against another, they are cast down, and one of them cannot be broken (89:43, 47; 90:9, 12).
 
-Now the first among the white has black horns, and only the horns are black. They are the power of the self: the strength to act as from oneself. It is what the calf struck with, and it is what the shepherds were left with when they were told nothing and not held back (89:64). It has not been taken away. Without it no one could answer what he is given, and so no one could receive it. It is there in full, "great", and it strikes no one.
+Now the first among the white has black horns, and only the horns are black. They are the power of the self: the strength to act as from oneself. It is what the calf struck with, and it is what the shepherds were left with when they were told nothing and not held back (89:64). Without it no one could answer what he is given, and so no one could receive it.
+
+A horn does nothing by itself. It is wielded by the animal that bears it. On the calf the self wielded its own power. Here the power is borne by a bull, by the affection for good that comes from the Lord, and good wields it. The Lord does not take the self away. He sets its power to good use. That is why it is there in full, "great", and why he rejoices over it.
 
 So the end has the form of the beginning. A white bull lives, and nobody leads him. The first one did not know that his life was given. The last ones have been taught, called, commanded and strengthened. They have claimed all of it, they have lost all of it, and it has been given to them again. They know. They are what the first were, grown up.
 
@@ -199,6 +209,7 @@ The first thing to be expected (§2.2) was that the opposite would come in the f
 | Likeness and following | The white cattle "were like it", "and each one followed the other" (85:9–10) | The black cattle "were like it and were following after it" (85:5) |
 | Light | One looks on the others, "and their eyes were opened" (90:10) | A star comes down "eating and pasturing" (86:1) |
 | Water | It bears the vessel, and it stands aside for the sheep (89:6, 24) | It drowns the cattle, and it covers the wolves (89:5–6, 26) |
+| Shepherding | The Lord pastures them himself (89:28), and there is what is done at his command (89:62) | The shepherds kill "on their own" and hand the flock over (89:62, 65) |
 | Horns | They drive off the beasts for the flock (89:43, 49) | They serve the first ram to pursue the second (89:47) |
 | The tower | It "was high", and the Lord stood on it (89:50) | It "was called the high tower" (89:73) |
 | The table | "a full table before him" (89:50) | "a table before the tower", with polluted bread (89:73) |
@@ -264,7 +275,7 @@ Where birth changes the kind, it leads down, or away from the first bull. What c
 
 This too follows. Birth passes on what the parents have made of life, and nobody has chosen it. Receiving can only be done by oneself, while one lives. So what comes by birth is a turning already made, and it can be turned back in the living animal.
 
-There are two exceptions, and each has its reason. The stars go down in their own lives, by their own act (86:3). They have no parents in the vision, and there is nothing they could have inherited. And the last white bull is *born*, "evidently from a sheep", as Nickelsburg says, who sees in him the counterpart of the irregular births at the beginning (2001, 407). Once in the whole history something higher comes by birth, and through him all the others are changed in their lives.
+There are two exceptions, and each has its reason. The stars go down in their own lives, by their own act (86:3). They have no parents in the vision, and there is nothing they could have inherited. And the last white bull is *born*, "evidently from a sheep", as Nickelsburg says, who sees in him the counterpart of the irregular births at the beginning (2001, 407). Once in the whole history something higher comes by birth. It is what the sheep were for. The affection for truth brings forth good, and through that good all the others are changed in their lives.
 
 ## 6. The Numbers
 
@@ -311,7 +322,7 @@ Editors print thirty-five in 90:1, so that the figures make a sum of seventy (Ch
 
 ### 6.5 The Two Made One
 
-At the end the two does not return. Its healing stands in the last line. A word is wisdom, and an animal is what it loves and lives by. "The word became a great animal" (90:38). At the beginning love and wisdom were two calves, and one struck the other. Now they are one living creature. After this the vision counts nothing. Numbers belong to a mind that receives by distinguishing. They are "a scaffold — necessary during construction, removed when the building stands" (*The Resolution of the Finite Mind* §7.3).
+At the end the two does not return. Its healing stands in the last line. A word is truth, and an animal is an affection, what it loves and lives by. "The word became a great animal" (90:38). At the beginning love and wisdom were two calves, and one struck the other. Now they are one living creature: truth that lives in the affection for good. After this the vision counts nothing. Numbers belong to a mind that receives by distinguishing. They are "a scaffold — necessary during construction, removed when the building stands" (*The Resolution of the Finite Mind* §7.3).
 
 ## 7. Others Who Knew It
 
@@ -333,7 +344,7 @@ The reading above rests on the acts in the text. Other texts show that it is not
 
 **Iran.** In the oldest hymns the soul of the cow cries, and a herdsman is found for her (*Yasna* 29). In a later one the savior does what the great horn does: "his look shall deliver to immortality the whole of the living creatures" (*Yasht* 19.94). The library has compared the two traditions through their bulls (*Bovine Eschatology and the Iranian Horizon*).
 
-**Swedenborg** states the principle in his own terms. The Lord "appears to everyone according to his quality" (*AC* §8819). Seven "signifies what is holy", and "in the opposite sense it signifies what is profane" (*AC* §5268). "No one can profane that of which he does not know the nature or the existence" (*AC* §1059). The first people "had the Word written on their hearts" (*AC* §2896), and so have the angels nearest to the Lord, who "perceive them, and as it were see them, in themselves" (*HH* §25). Between the two lies the difference of age: "the innocence of children is not genuine innocence, because as yet it is without wisdom" (*HH* §341). He knows both halves of the black horns, and separately. A horn is power (*AC* §2832). Black is "what is man's own". Jacob takes for himself the black lambs of Laban's flock, and they are "an own that is innocent": "to know, acknowledge, and believe, not with the mouth but with the heart, that nothing but evil is from one's self, and that all good is from the Lord" (*AC* §§3993–3994).
+**Swedenborg** states the principle in his own terms. The Lord "appears to everyone according to his quality" (*AC* §8819). Seven "signifies what is holy", and "in the opposite sense it signifies what is profane" (*AC* §5268). "No one can profane that of which he does not know the nature or the existence" (*AC* §1059). The first people "had the Word written on their hearts" (*AC* §2896), and so have the angels nearest to the Lord, who "perceive them, and as it were see them, in themselves" (*HH* §25). Of shepherds he says what the seventy show: "He who leads and teaches is called a 'shepherd'", and whoever does not lead to the good of charity "is not a true shepherd" (*AC* §343). Between the first people and the angels lies the difference of age: "the innocence of children is not genuine innocence, because as yet it is without wisdom" (*HH* §341). He knows both halves of the black horns, and separately. A horn is power (*AC* §2832). Black is "what is man's own". Jacob takes for himself the black lambs of Laban's flock, and they are "an own that is innocent": "to know, acknowledge, and believe, not with the mouth but with the heart, that nothing but evil is from one's self, and that all good is from the Lord" (*AC* §§3993–3994). In one point the vision speaks differently. For him the herd is good in the outer, natural person, and the flock is good in the inner (*AC* §5913). The bull of the vision lives in nature too, for it comes forth from the earth. But it is the first and the last, and the sheep come from it.
 
 ## 8. What Remains Open
 
@@ -377,4 +388,5 @@ Life is given. Whoever receives it must feel it as his own, and so he can also c
 15. [The Living Book: The Ancient Word as Correspondential Knowledge Preserved in Form](../00_Framework/The%20Living%20Book_%20The%20Ancient%20Word%20as%20Correspondential%20Knowledge%20Preserved%20in%20Form.md). The vision as composition in correspondence (§2.3) and the key as an act of reading (§5.2).
 16. [The Resolution of the Finite Mind: Celestial Perception, Numerical Architecture, and the Limit of Spiritual Analysis](../02_Swedenborgian_Theology/The%20Resolution%20of%20the%20Finite%20Mind_%20Celestial%20Perception,%20Numerical%20Architecture,%20and%20the%20Limit%20of%20Spiritual%20Analysis.md). Number as it arises in a finite mind (§2.4), the four undivided qualities (§§4–6), and the return to one (§7.3).
 17. [Reversing the Arrow: "Gnosticism" as the Downstream Literalization of Correspondential Composition](Reversing%20the%20Arrow_%20%27Gnosticism%27%20as%20the%20Downstream%20Literalization%20of%20Correspondential%20Composition.md). The line from the Enochic books to Nag Hammadi (§3.3).
-18. [Whoever Speaks from Himself: Paul Between Receiving and Claiming](../05_The_Self/Whoever%20Speaks%20from%20Himself_%20Paul%20Between%20Receiving%20and%20Claiming.md). The distinction between receiving and claiming.
+18. [The Semiotic Architecture of the Ancient Word: An Empirical Validation of 1 Enoch Through Swedenborgian Correspondences](../02_Swedenborgian_Theology/The%20Semiotic%20Architecture%20of%20the%20Ancient%20Word_%20An%20Empirical%20Validation%20of%201%20Enoch%20Through%20Swedenborgian%20Correspondences.md). The white bull as the celestial state lived in nature (§4.2).
+19. [Whoever Speaks from Himself: Paul Between Receiving and Claiming](../05_The_Self/Whoever%20Speaks%20from%20Himself_%20Paul%20Between%20Receiving%20and%20Claiming.md). The distinction between receiving and claiming.

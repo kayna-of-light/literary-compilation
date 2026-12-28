@@ -188,7 +188,7 @@ Read from the beginning, both the word and the color are where they belong.
 
 **The word.** Until now it has always come to someone. One from heaven taught it to Noah, and he made a vessel. The Lord spoke it to Moses, and he built a house and made the flock stand in it. It was said to David secretly, and he was given strength. The lambs cried it to the sheep. Each time one received it and the others had it through him, and when he was gone they lost it. Now it comes to no one. It has become a living creature and stands among them as the first of their kind. It has not become a man, as Noah and Moses did, for both of these were parted from the others (89:9, 38). It is what they are. No one needs to be told any more, because what used to be said to them is now their own life.
 
-The order is part of what is said. One is born out of their midst. He is not sent down to them from heaven, as the seven were, and he is not set above them. Then all become what he is. He is the first, and he is not the exception. The library has argued the same of the life that people have most often set apart: what it showed was not another kind of being but a way that is open (*The Bridge That Became the Path* §§8.2, 8.4). The vision does not say who he is. It says what happens after him.
+The order is part of what is said. One is born out of their midst. He is not sent down to them from heaven, as the seven were, and he is not set above them. Then all become what he is. He is the first, and he is not the exception. The library has argued the same of the life that people have most often set apart: what it showed was not another kind of being but a way that is open (*The Bridge That Became the Path* §§8.2, 8.4). The vision names no one. What its writer saw, and how he could see it, is taken up in §8.
 
 **The black horns.** Black came in as a whole creature, and its first act was to strike (85:4). There the self and its power were one, and the power was used for itself. After Esau the color is not named again (89:12). A horn has been the same thing all through the vision: power. Horns are given to a ram for the sake of the flock, they serve him against another, they are cast down, and one of them cannot be broken (89:43, 47; 90:9, 12).
 
@@ -348,29 +348,60 @@ The reading above rests on the acts in the text. Other texts show that it is not
 
 **Swedenborg** states the principle in his own terms. The Lord "appears to everyone according to his quality" (*AC* §8819). Seven "signifies what is holy", and "in the opposite sense it signifies what is profane" (*AC* §5268). "No one can profane that of which he does not know the nature or the existence" (*AC* §1059). The first people "had the Word written on their hearts" (*AC* §2896), and so have the angels nearest to the Lord, who "perceive them, and as it were see them, in themselves" (*HH* §25). Of shepherds he says what the seventy show: "He who leads and teaches is called a 'shepherd'", and whoever does not lead to the good of charity "is not a true shepherd" (*AC* §343). Between the first people and the angels lies the difference of age: "the innocence of children is not genuine innocence, because as yet it is without wisdom" (*HH* §341). He knows both halves of the black horns, and separately. A horn is power (*AC* §2832). Black is "what is man's own". Jacob takes for himself the black lambs of Laban's flock, and they are "an own that is innocent": "to know, acknowledge, and believe, not with the mouth but with the heart, that nothing but evil is from one's self, and that all good is from the Lord" (*AC* §§3993–3994). In one point the vision speaks differently. For him the herd is good in the outer, natural person, and the flock is good in the inner (*AC* §5913). The bull of the vision lives in nature too, for it comes forth from the earth. But it is the first and the last, and the sheep come from it.
 
-## 8. What Remains Open
+## 8. What the Seer Saw
+
+### 8.1 His Own Moment
+
+The vision was written, as most scholars date it, in the 160s BCE, while the great horn was still fighting (*The Animal Apocalypse of 1 Enoch* §2.2). Up to that point it tells what had happened. From there on it tells what had not happened yet. The manner does not change. The same creatures go on doing what follows from what they are.
+
+This is not a claim to have looked into the future. The library has described the same thing in Revelation. Its authors understood "how spiritual states develop", and so they could follow the arc. They "know the law, they observe the initial conditions, and they describe the necessary trajectory" (*The Book That Swedenborg Could Not Finish* §2.3). Someone who knows how one state comes out of another can read the present as one reads a clock. He sees which hour it is, and which hour comes after it.
+
+### 8.2 What Was Missing
+
+The vision shows what its writer found when he looked at his own time. There were lambs who saw. There was a cry, and there was a horn that could not be broken. Truth had woken up, and it had strength. One thing was not there, and it had not been there for a very long time. After Isaac no bull appears in the vision (89:11–12) until the end (90:37). Between the two lies almost three quarters of the whole text. The affection for good, from which everything had come forth, is absent from the entire history of the flock.
+
+Whoever saw that knew what had to come. He also knew where it would have to come from. It could not come from the beasts. It could not be sent down once more as a teaching, for that had been done again and again, and each time it had stayed outside. It had to be born out of the sheep themselves, as the fruit of their affection for truth. And it could not come by the horn. The writer was in the middle of a war that his side was winning, and he wrote that the sword would be laid down and sealed (90:34) before the bull was born (90:37).
+
+He wrote down the state that was missing.
+
+### 8.3 What Developed
+
+The horn won, and its house became high priests and kings. The state did not come with them. Those who had the knowledge kept it, and they kept it inside a wall, with years of trial for whoever wished to enter (*A Prophet Mighty in Deed and Word* §12.4).
+
+Then it began to develop as it had been written. In a country from which nearly everything was being taken (*A Prophet Mighty in Deed and Word* §12.1), a man from among the people taught openly what had been guarded. "Blessed be ye poor" (Luke 6:20). "The kingdom of God is within you" (Luke 17:21). "Put up again thy sword into his place" (Matt 26:52). He could do nothing of himself, he said (John 5:19), and what he had he did not keep. What had been known became a life that could be seen, and others could enter it. The library has described why it was then and there: a vacuum in which "the specific shape of the inner need determines the specific shape of what can answer it" (*The Bridge That Became the Path* §5.3).
+
+That this began then is a matter of record. Nothing of the kind is on record before it. The seer did not see Jesus. He saw the state that was missing, and Jesus is the one in whom it came. That is the remarkable fact, and nothing miraculous has to be added to it. A state was understood so exactly that history, two centuries later, took the shape that had been written down.
+
+### 8.4 A Clock and Not a Calendar
+
+A state has a quality and no date. The library distinguishes it for that reason from a coordinate (*The Future That Cannot Be Remembered Until It Arrives* §2.1). So the vision says what follows from what, and it does not say when. In the text the old house is folded up before the bull is born. In history the Temple stood for another forty years. In the text all are changed. In history that has begun and is not finished. Those who looked for a day and an hour in these chapters were looking for something that is not there.
+
+## 9. What Remains Open
 
 * **Thirty-seven and twenty-three.** The states in which they stand can be read, and the qualities have no word yet (§6.4).
 * **The one cry without an answer.** The sheep under the birds cry out and no one comes (90:3). They cry because it hurts, and they call on no one. Whether that is the reason, the text does not say.
 * **The dogs among the birds.** In 90:4 dogs devour the sheep together with eagles and kites, at a time when only birds should be at work. The dogs are the Philistines, and here the history of the nations seems to be stronger than the pattern.
+* **The date.** What is said in §8 rests on the date most scholars give, the 160s BCE or earlier. No copy from Qumran has any part of chapter 90, and Dugan places the chapters from 89:59 on in the first century CE (*The Animal Apocalypse of 1 Enoch* §§2.2, 4.2). If she is right, their writer stood in the middle of what he describes.
 * **The south.** The old house is laid in the south, and the abyss of the blinded sheep lies south of the house as well (90:26, 28). For the abyss the direction is that of the Valley of Hinnom. Nickelsburg finds the reason for the house uncertain (2001, 404). It is uncertain here too.
 * **The colors of the three bulls.** One line is white, and from all three come beasts. Which beasts come from which bull the text does not say.
 * **The text.** Chapter 90 exists only in Ethiopic, a translation of a translation, and slips in it are possible. So is the hand of Christian readers in the line about the word, which is close to John 1:14. Dugan leaves open where that line began (2021, 186). Where the wording is strange, this report has preferred to read it.
 
-## 9. Conclusion
+## 10. Conclusion
 
 The vision has been read as history in costume, and it is history. But nobody needs to know, in order to recognize Adam or the Seleucids, that the black cattle follow as the white ones do, that the high tower is only called high, that no wolf is thrown into the fire, that pleading goes unanswered while the sufferer's own cry brings help, or that the last horns are black. These things are consistent from one end to the other, and they say one thing.
 
 Life is given. Whoever receives it must feel it as his own, and so he can also claim it. Everything that goes wrong in these chapters is the good thing itself, held fast: likeness, light, strength, a house, a table. That is why it is so hard to see from within, and why the sheep and the shepherds are blind together. It is also why nothing has to be destroyed in order to be healed. In the last scene the wolves are there, and the ravens, and the power that was in Cain. The Lord of the sheep rejoices over them all.
 
-## 10. Works Cited
+The one who wrote this looked at his own time and saw what was not in it. What he wrote down was not a wish. It was the next state.
+
+## 11. Works Cited
 
 **Primary Sources:**
 
 1. *The Avesta.* *Yasht* 19, translated by James Darmesteter. *Sacred Books of the East* 23. American edition, 1898. *Yasna* 29, as given in Joseph H. Peterson's digital edition, avesta.org.
 2. Charles, R. H., trans. *The Book of Enoch, or 1 Enoch. Translated from the Editor's Ethiopic Text.* Oxford: Clarendon Press, 1912. Cited for chapters 9 and 10, compared for the wording of chapters 85–90, and cited by page for the commentary.
 3. Gardner, Iain, trans. *The Kephalaia of the Teacher: The Edited Coptic Manichaean Texts in Translation with Commentary.* Nag Hammadi and Manichaean Studies 37. Leiden: Brill, 1995. Cited by page and line of the Coptic as *Keph.*
-4. *The Holy Bible: King James Version.* 1611. Quoted for Jeremiah, 2 Chronicles 7 and Malachi 1:12.
+4. *The Holy Bible: King James Version.* 1611. Quoted for Jeremiah, 2 Chronicles 7, Malachi 1:12, Matthew 26:52, Luke 6:20 and 17:21, and cited for John 5:19.
 5. Linssen, Martijn A. T. *Nag Hammadi Library Complete Transcription.* Thomas Miscellaneous, Part X. 2024. The Coptic of the *Gospel of Thomas* (II,2), the *Gospel of Philip* (II,3), the *Exegesis on the Soul* (II,6) and the *Apocalypse of Adam* (V,5) is quoted from it, in this report's own translation, by codex, page and line.
 6. Milik, J. T., ed. *The Books of Enoch: Aramaic Fragments of Qumrân Cave 4.* With the collaboration of Matthew Black. Oxford: Clarendon Press, 1976.
 7. Swedenborg, Emanuel. *Arcana Coelestia.* Translated by John Clowes, revised and edited by John Faulkner Potts. 12 vols. Standard Edition. West Chester, PA: Swedenborg Foundation, 2009. Cited by section number as *AC*.
@@ -386,9 +417,12 @@ Life is given. Whoever receives it must feel it as his own, and so he can also c
 
 12. [The Animal Apocalypse of 1 Enoch (Chapters 85-90): An Analysis of Symbolism and Historical Correlation](../06_Mythological_Studies/The%20Animal%20Apocalypse%20of%201%20Enoch%20%28Chapters%2085-90%29_%20An%20Analysis%20of%20Symbolism%20and%20Historical%20Correlation.md). The course of the vision, its date and the scholarly readings, on which this report builds.
 13. [Bovine Eschatology and the Iranian Horizon: A Comparative Analysis of the Enochic White Bull and Zoroastrian Protology](../06_Mythological_Studies/Bovine%20Eschatology%20and%20the%20Iranian%20Horizon_%20A%20Comparative%20Analysis%20of%20the%20Enochic%20White%20Bull%20and%20Zoroastrian%20Protology.md). The Enochic and the Iranian bull, and the savior whose look heals (§7).
-14. [The Bridge That Became the Path: The Lord's Operation Through the Vessel, and the Error of Making One Soul the Exception](../02_Swedenborgian_Theology/The%20Bridge%20That%20Became%20the%20Path_%20The%20Lord%27s%20Operation%20Through%20the%20Vessel,%20and%20the%20Error%20of%20Making%20One%20Soul%20the%20Exception.md). Continuous influx and varying reception (§3.1), and the first who is not the exception (§§8.2, 8.4).
+14. [The Bridge That Became the Path: The Lord's Operation Through the Vessel, and the Error of Making One Soul the Exception](../02_Swedenborgian_Theology/The%20Bridge%20That%20Became%20the%20Path_%20The%20Lord%27s%20Operation%20Through%20the%20Vessel,%20and%20the%20Error%20of%20Making%20One%20Soul%20the%20Exception.md). Continuous influx and varying reception (§3.1), the vacuum and its shape (§5.3), and the first who is not the exception (§§8.2, 8.4).
 15. [The Living Book: The Ancient Word as Correspondential Knowledge Preserved in Form](../00_Framework/The%20Living%20Book_%20The%20Ancient%20Word%20as%20Correspondential%20Knowledge%20Preserved%20in%20Form.md). The vision as composition in correspondence (§2.3) and the key as an act of reading (§5.2).
 16. [The Resolution of the Finite Mind: Celestial Perception, Numerical Architecture, and the Limit of Spiritual Analysis](../02_Swedenborgian_Theology/The%20Resolution%20of%20the%20Finite%20Mind_%20Celestial%20Perception,%20Numerical%20Architecture,%20and%20the%20Limit%20of%20Spiritual%20Analysis.md). Number as it arises in a finite mind (§2.4), the four undivided qualities (§§4–6), and the return to one (§7.3).
 17. [Reversing the Arrow: "Gnosticism" as the Downstream Literalization of Correspondential Composition](Reversing%20the%20Arrow_%20%27Gnosticism%27%20as%20the%20Downstream%20Literalization%20of%20Correspondential%20Composition.md). The line from the Enochic books to Nag Hammadi (§3.3).
 18. [The Semiotic Architecture of the Ancient Word: An Empirical Validation of 1 Enoch Through Swedenborgian Correspondences](../02_Swedenborgian_Theology/The%20Semiotic%20Architecture%20of%20the%20Ancient%20Word_%20An%20Empirical%20Validation%20of%201%20Enoch%20Through%20Swedenborgian%20Correspondences.md). The white bull as the celestial state lived in nature (§4.2).
 19. [Whoever Speaks from Himself: Paul Between Receiving and Claiming](../05_The_Self/Whoever%20Speaks%20from%20Himself_%20Paul%20Between%20Receiving%20and%20Claiming.md). The distinction between receiving and claiming.
+20. [The Book That Swedenborg Could Not Finish: The Correspondential Architecture of Revelation and the Ancient Word](../03_Biblical_Scholarship/The%20Book%20That%20Swedenborg%20Could%20Not%20Finish_%20The%20Correspondential%20Architecture%20of%20Revelation%20and%20the%20Ancient%20Word.md). Prophecy as knowledge of how states develop (§2.3).
+21. [The Future That Cannot Be Remembered Until It Arrives: Temporal Preview in Near-Death Experience as State-Perception](../01_Consciousness_Studies/The%20Future%20That%20Cannot%20Be%20Remembered%20Until%20It%20Arrives_%20Temporal%20Preview%20in%20Near-Death%20Experience%20as%20State-Perception.md). State and coordinate (§2.1).
+22. [A Prophet Mighty in Deed and Word: Understanding Jesus Through Proto-Luke, Consciousness Studies, and the Doctrine of Correspondences](../00_Framework/A%20Prophet%20Mighty%20in%20Deed%20and%20Word_%20Understanding%20Jesus%20Through%20Proto-Luke%2C%20Consciousness%20Studies%2C%20and%20the%20Doctrine%20of%20Correspondences.md). The economy of extraction in Galilee (§12.1) and the Essene model behind its wall (§12.4).

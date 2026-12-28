@@ -4,7 +4,7 @@
 
 ---
 
-> **Abstract.** The Animal Apocalypse (1 Enoch 85–90) tells the history of the world with animals for people. The library reads it as a text composed in correspondence, in which the animal is the quality it shows. If that is so, the details have to carry meaning as well as the outline: which animal has eyes, who cries and who answers, what is born and what is changed, what has horns and of what color. This report follows those details through the whole vision and reads each by its function. Seven patterns appear. The animals fall into two classes, those that live by their affection and those that belong to knowledge, and the offspring of the fallen stars are all of the second class, which puts back into the vision the teaching of Asael that commentators have found absent from it. The cattle of the first age are never said to see, and the last cattle come only after every eye is open, so that the end is the first innocence with sight added. Help comes when the sufferer cries, and pleading on the sufferer's behalf is met with silence. Creatures come down in kind by birth and rise in kind during their lives. The final fire receives only those who had been given light. The seer's last figure is a word that becomes a living creature, and it carries on its head the color of the first murderer. And the outlived house is folded and kept in the south. Other witnesses to the same knowledge show the same relations: the *Gospel of Philip*, the *Exegesis on the Soul* and the *Apocalypse of Adam* from Nag Hammadi, the *Kephalaia*, the hymns of Iran, and Swedenborg, who could not have known the vision.
+> **Abstract.** The Animal Apocalypse (1 Enoch 85–90) tells the history of the world with animals for people. The library reads it as a text composed in correspondence, in which the animal is the quality it shows. If that is so, the details have to carry meaning as well as the outline: which animal has eyes, who cries and who answers, what is born and what is changed, what has horns and of what color. This report follows those details through the whole vision and reads each by its function. Eight patterns appear. The animals fall into two classes, those that live by their affection and those that belong to knowledge, and the offspring of the fallen stars are all of the second class, which puts back into the vision the teaching of Asael that commentators have found absent from it. The cattle of the first age are never said to see, and the last cattle come only after every eye is open, so that the end is the first innocence with sight added. Help comes when the sufferer cries, and pleading on the sufferer's behalf is met with silence. Creatures come down in kind by birth and rise in kind during their lives. The final fire receives only those who had been given light. The word that is taught to Noah, spoken to Moses and brought in secret to David becomes at the end a living creature, the first among them, and it carries on its head the color of the first murderer. The numbers that measure the shepherds' time stand as parts within a larger whole, and seventy, thirty-seven and twenty-three all stand in Jeremiah's account of the exile. And the outlived house is folded and kept in the south. Other witnesses to the same knowledge show the same relations: the *Gospel of Philip*, the *Exegesis on the Soul* and the *Apocalypse of Adam* from Nag Hammadi, the *Kephalaia*, the hymns of Iran, and Swedenborg, who could not have known the vision.
 
 > **Keywords.** Animal Apocalypse, 1 Enoch 85–90, correspondence, Asael, black horns, eyes, innocence, selfhood, the cry, regeneration, *Gospel of Philip*, *Exegesis on the Soul*
 
@@ -135,6 +135,8 @@ The Lord is said to be silent twice (89:58, 75), and the sheep are said to be si
 
 The *Exegesis on the Soul* tells this whole story about one soul, and it reads like a key to the vision. The soul has left her house. She has taken "many shepherds", as Jeremiah says, and has not called on the one to whom she belongs. The children she bears in that time are deaf and blind. So she stays until she sees her state, and "begins to call upon his name, that he may help her". Then the Father has mercy on her (II 128,23–129,5; 129,18–21; 131,16–19). The flock has abandoned its house (89:51, 54). It is given to seventy shepherds. It is "extremely deaf" and its eyes are blinded (90:7). The turn comes with a cry for help. The two texts share no plot and no figures. They share the sequence, because both describe the same thing.
 
+Jeremiah had promised it in this order in his letter to the captives. When seventy years are accomplished, "then shall ye call upon me, and ye shall go and pray unto me, and I will hearken unto you" (Jer 29:10–12). The seventy shepherds of the vision come from this prophecy (Nickelsburg 2001, 391), and so, it seems, does what happens when their time is over.
+
 In the oldest Iranian hymns it is the soul of the cow that cries, and a herdsman is found for her (*Yasna* 29).
 
 The library holds that the inflowing of life is continuous and that receiving is what varies (*The Bridge That Became the Path* §3.1). This vision tells the history of a people by that measure.
@@ -169,7 +171,7 @@ The manuscripts say this outright, in a verse that editors have altered. "And al
 
 The *Gospel of Philip* knows the first half of this. "Two trees grow in Paradise. The one bears animals, the other bears men. Adam ate from the tree that bore animals. He became an animal, and he begot animals" (II 71,22–26). That is what the bulls of the vision do after the flood. The *Gospel of Thomas* knows the second half: "Blessed is the lion that the man eats, and the lion becomes man" (Saying 7, II 33,23–26). The beast is not destroyed. It is taken up into what is human.
 
-A word comes first. The bull is taught before it becomes a man. The Lord summons the sheep that will become a man, and speaks to it (89:17). The sheep that will be king is spoken to when no one else is by. And when all have been changed, the first among them is the word itself (§7.1).
+A word comes first. The bull is taught before it becomes a man. The Lord summons the sheep that will become a man, and speaks to it (89:17). The sheep that will be king is spoken to when no one else is by. And when all have been changed, the first among them is the word itself (§7.2).
 
 ### 6.3 Who Goes into the Fire
 
@@ -185,9 +187,29 @@ When all have become white bulls, the text goes on: "And the first among them wa
 
 Editors have not let this stand. Since a word among bulls made no sense to them, they have put a lamb in its place, or a wild ox, or a leader (Dugan 2021, 182). The manuscripts have none of these. They have *nagar*, "word", which can also mean "thing". The horns have fared little better. "I cannot understand the epithet 'black' here", wrote Charles. "It seems wrong" (1912, 216). Tiller calls the color "peculiar for this context", since black elsewhere in the vision has a bad meaning, and asks whether the text is corrupt (1993, note on 90:38). The Ethiopian commentators, who kept the word, took the animal for the Antichrist, and then had to explain why the Lord rejoices over it (Dugan 2021, 181). Elena Dugan argues against changing the word. The text has to be accounted for as it is, she writes, "without effacing or emending details that seem, at first, to defy our categories". She sets the line beside the Gospel of John: there "the Word became Flesh", and here "the Word became Animal" (2021, 184, 187).
 
-Read as it stands, the line completes what the vision has been doing all along. A word has come before its great rises. It was taught to the bull that became a man, spoken to the sheep that led the flock out, and said in secret to the one that would be king. The lambs cried it to the sheep, and the sheep were deaf (90:7). Each time it was a word that came *to* someone. At the end it comes to no one any more. It has become a living creature and stands among them as the first of their kind.
+Read as it stands, the line completes what the vision has been doing all along.
 
-### 7.2 The Way of the Color
+### 7.2 How the Word Comes
+
+Three times before this a word comes to one among the animals, and the one it comes to is changed by it.
+
+| To whom | How it comes | What follows |
+| :---- | :---- | :---- |
+| The bull that is Noah | One from heaven goes to him and teaches him a mystery (89:1) | He builds a vessel, and a few are carried over the water |
+| The sheep that is Moses | The Lord summons it and speaks to it, and it goes up the rock while the flock stays below (89:17, 29–32) | It builds a house, and the whole flock is brought into it (89:36) |
+| The sheep that is David | Another sheep is sent to it and speaks "secretly, alone" (89:45–46) | It becomes a ram and leads the flock (89:48) |
+
+These are three states in which the word is present among people. With Noah it is a teaching, and those who live by it are saved. With Moses it is a law, given from above to one for the sake of all, because the others cannot bear to stand there. With David it is a rule, and it gives the strength to lead. Swedenborg reads the three in the same direction. The church called Noah could no longer live by a will of good, and was to come to charity "through an understanding of truth" (*AC* §640). Moses represents "the law Divine" (*AC* §6752). By David "is not meant David, but the Lord" as king (*AC* §1888).
+
+In all three the word comes from outside. One receives it, and the others have it through him. When he is away their eyes close, and when he is gone they open and close by turns (89:32, 41). The lambs, who see for themselves, cry it to the sheep, and the sheep are deaf (90:6–7).
+
+At the end the word comes to no one. It has become a living creature and stands among them as the first of their kind. It does not become a man, as Noah and Moses did. In this vision the form of a man lifts its bearer above the flock, and an animal is what human beings are (cf. Dugan 2021, 184). The word is now one of them, and nobody has to be told what it says.
+
+Jeremiah describes the same change. There was a covenant made in the day when the Lord "took them by the hand to bring them out of the land of Egypt", and it was broken. In the new one, "I will put my law in their inward parts, and write it in their hearts", and "they shall teach no more every man his neighbour, and every man his brother, saying, Know the LORD: for they shall all know me" (Jer 31:32–34). Swedenborg takes these verses as a description of the angels nearest to the Lord. They "have Divine truths written in their hearts, and they perceive them, and as it were see them, in themselves" (*HH* §25). He says the same of the first people on earth. Their Word "was not a written Word, but was revealed to everyone", and "they had the Word written on their hearts" (*AC* §2896).
+
+So the white cattle of the beginning and those of the end have the word in the same way, from within. The difference is one of age. The first had it as children have what they are given, and "the innocence of children is not genuine innocence, because as yet it is without wisdom" (*HH* §341). The last have been taught, commanded and ruled. They have lost their sight and received it back. They are what the first were, grown up.
+
+### 7.3 The Way of the Color
 
 Black enters with Cain. "One of them was black, and one was red", and the black calf strikes the red one (85:3–4). It is the color of his line, and it mingles with the white before the flood (85:5, 8; 86:2). It comes out of the ark on one of the three bulls (89:9). Esau is black too, although Genesis calls him red (89:12; Gen 25:25; Nickelsburg 2001, 377). After him the color is not named again. For the whole history of the flock nothing is called black, until the last lines.
 
@@ -195,7 +217,7 @@ Horns have their own way. The black calf's blow, which Charles translates "gored
 
 In the last figure, the word that has become an animal, the two ways meet. At the beginning black was a whole animal, and its first act was to kill its brother. At the end it is on the horns of the first among the white.
 
-### 7.3 What a Horn Is
+### 7.4 What a Horn Is
 
 A horn is the outermost part of the animal. It is hard, it feels nothing, and it grows out at the far end of the living head. There the strength of the whole body acts on what lies outside it. Swedenborg calls it the power of truth (*AC* §2832). Explaining the horns of the altar, he turns in the same breath to the Word by which all things were made: this too, he says, is the power of truth (*AC* §10182).
 
@@ -203,7 +225,45 @@ Black, he says, is "what is man's own" (*AC* §3993). He comes to it through Jac
 
 So the end of the vision does not wipe out what Cain was. Selfhood, which once was the whole creature and struck, is now the outermost thing on the first of the white ones. A word that becomes a living creature takes on what is a creature's own, and here it wears it at the edge, where its strength is, and harms no one. The library has argued that the self does not disappear when a person becomes transparent to the Lord. It turns to its right place, as the vessel that receives (*The Bridge That Became the Path* §4.3). The *Gospel of Philip* says it of all the powers, the tame and the wild. The Spirit rules them, and by this the whole place stands, "both the good and the evil" (II 60,26–31). On this reading the seer put the same thing into a color. A last figure without any black would have been a figure without a self. Over this one the Lord rejoices.
 
-## 8. Five Smaller Observations
+## 8. The Numbers and What They Count
+
+### 8.1 A Number Belongs to Its Subject
+
+The vision is sparing with numbers until the shepherds come, and then it says what a number does. The sheep are handed over "duly numbered" (89:60). Each shepherd, "in his time, was given over by number" (89:68). A number here is the measure set around a state. What lies within it is given, and what goes beyond it is the shepherds' own.
+
+The rule by which such numbers are read is stated by Swedenborg. "There are simple numbers that are more significative than others, and from which the greater numbers derive their significations, namely, the numbers two, three, five, and seven" (*AE* §430a). The library has asked what the four are, and finds in them the four cuts by which a finite mind takes hold of what is one: the two sides, the three degrees, the five faculties and the seven stages (*The Resolution of the Finite Mind* §§4.4, 7.1). The seventy shepherds whom the Lord calls are made of two, five and seven, and the twelve sheep and the twelve hours of two and three.
+
+### 8.2 Numbers Within a Whole
+
+A few numbers in the vision do not resolve in this way: eleven, thirty-seven, twenty-three, and the fifty-eight times that have been completed when the twenty-three are done (90:5). None of them stands alone. The eleven sheep are the twelve without the one that was given away (89:13–14). The others count shepherds out of the seventy. In each case the text has named the whole before it gives the part.
+
+Swedenborg reads numbers of this kind from the same relation. "Twelve" is truths and goods in their fullness, and beside it "'eleven' signifies a state not yet full, and yet a receptive state such as there is with well-disposed children and infants" (*AE* §194). That suits the eleven who are brought to live among the wolves, where the flock has its childhood. Ninety-nine, "because it precedes a hundred, signifies the time before" the union was full (*AC* §1988). The thirteenth year of a servitude "is intermediate between the twelfth and the fourteenth" (*AC* §1668), while the thirteen years of Ishmael's age are something else, ten and three together (*AC* §2109). The same number is read differently when it counts something different. Of the hundred and thirty-seven years of Levi and of Amram he says only that they signify "the quality and state" (*AC* §7230). Compound numbers, he writes elsewhere, "contain more things than can be reduced to a summary statement", and the knowledge of them was lost (*AC* §6175).
+
+So these numbers are to be read from what they count, and from the whole in which they stand. Each shepherd completes his time, and the seventy are not yet complete. Such a number marks a state that has run its course inside a larger one that has not.
+
+### 8.3 Thirty-Seven and Twenty-Three
+
+What the numbers count follows a clear order.
+
+| Measure | What happens in it | The state |
+| :---- | :---- | :---- |
+| Twelve hours (89:65–72) | The beasts devour the flock, the tower is burned and the house torn down | The outer form is lost |
+| Thirty-seven (89:72–90:1) | Three come back and build. The tower stands again with a table before it, and "all the bread on it was polluted". Sheep and shepherds are blind | The form is restored, and there is no life in it |
+| Twenty-three (90:2–5) | The birds take the eyes and the flesh, down to the bone | What was restored without life is taken away |
+| The last twelve (90:6–17) | Lambs are born who see. They cry and are not heard. A horn grows that cannot be broken, and help is called | New life begins in the young |
+
+The third state is the hardest, and the order shows what it is for. A house that has been rebuilt with unclean bread on its table cannot simply be improved. What was put up without sight has to fall before something can be born that sees. (Editors print thirty-five in 90:1, so that the figures make a sum of seventy: Charles 1912, 204; Nickelsburg 2001, 389. The manuscripts have thirty-seven: Dugan 2021, 138 n. 269.)
+
+Both numbers can be found where the seventy was found. They stand in Jeremiah's account of the exile.
+
+* **Twenty-three.** The chapter that announces the seventy years opens with the twenty-three years in which the prophet has spoken, "but ye have not hearkened, nor inclined your ear to hear" (Jer 25:3–4). In the twenty-third year of the king of Babylon the last captives are led away (52:30). In the vision the twenty-three end with a flock stripped to the bone, and when the lambs cry to it, it is "extremely deaf" (90:7).
+* **Thirty-seven.** In the thirty-seventh year of the captivity the king of Judah is brought out of prison. His clothes are changed, and he eats his bread before the king of Babylon until the day of his death (52:31–34). It is a relief within the captivity, and not its end. In the vision the thirty-seven are the time in which the house stands again, the table is set, and the bread on it is unclean.
+
+Commentators derive the seventy from Jeremiah (Nickelsburg 2001, 391). In the parts of Charles, Tiller, Nickelsburg and Dugan read for this report none was found that names the other two. With the cry that is heard after the seventy (§5.3) and the law that is written in the heart (§7.2), much of the last part of the vision can be followed in that one book.
+
+Why these states are measured by thirty-seven and twenty-three, and not by other numbers, is not known. What stands before and after them is known, and the gap has a shape. It is better left open than filled.
+
+## 9. Four Smaller Observations
 
 **The look that opens eyes.** When the great horn has sprouted, the text as we have it says of the ram: "And it looked on them, and their eyes were opened" (90:10). The ram does not explain and does not command. It sees, and by being looked at the others begin to see. In the Avesta the savior heals in the same way: "his look shall deliver to immortality the whole of the living creatures" (*Yasht* 19.94). The library has compared the two traditions through their bulls (*Bovine Eschatology and the Iranian Horizon*). This is a second point at which they touch.
 
@@ -211,13 +271,9 @@ So the end of the vision does not wipe out what Cain was. Selfhood, which once w
 
 **On their own.** The seventy shepherds are ordered to destroy a number of the sheep, and they are not condemned for that. The scribe is told to write down "how many they destroy at my command, and how many they destroy on their own" (89:62), and the second number convicts them (90:22). The vision defines wrong here with great exactness. It is the part of a deed that comes from oneself and is added to what was given. This is the distinction between receiving and claiming on which the library's account of the self rests (*Whoever Speaks from Himself*).
 
-**The measure.** The vision is sparing with numbers until the shepherds come, and then it says what a number does. The sheep are handed over "duly numbered" (89:60). Each shepherd, "in his time, was given over by number" (89:68). A number here is the measure set around a state. What lies within it is given, and what goes beyond it is the shepherds' own. So the shepherds pasture for twelve hours (89:72), thirty-seven complete their time (90:1), twenty-three complete theirs, "each in his time, fifty-eight times" (90:5, in Dugan 2021, 138), and twelve are the last (90:17). Editors have changed the thirty-seven to thirty-five, so that the figures make a sum of seventy (Charles 1912, 204; Nickelsburg 2001, 389). The text itself does not add them up. Each number stands at a state and says that it has been completed. The twenty-three stand where the eyes are taken and the flock is stripped to the bone. Even that has its measure. In the next verse the lambs are born.
-
-The library's study of number allows one more step. A number, it says, belongs to the mind that perceives. That mind sees what is one through a few cuts that cannot be reduced to each other, two, three, five and seven, and other numbers are read by what they are made of (*The Resolution of the Finite Mind* §§2.4, 4.4, 7.2). The seventy shepherds whom the Lord calls are made of two, five and seven, which the study reads as "both aspects, all faculties, full process" (§12 D). Twelve is made of two and three. Thirty-seven and twenty-three are made of nothing but themselves. So the shepherds' time opens and closes with a twelve that can be read, and between the two stand numbers that cannot. That is where the text says again that sight is gone: the sheep and their shepherds are blinded (89:74), and the birds pick out the eyes (90:2). The state has its measure, and those who are in it have nothing to read it by. The thirty-five of the editors is five times seven. It puts a number that can be read in the place of one that cannot.
-
 **The old house in the south.** Before the new house is brought, the old one is folded up with its pillars, beams and ornaments, and they "put it in a place to the south of the land" (90:28). Nickelsburg finds the reason uncertain (2001, 404). The stars, the shepherds and the blinded sheep are burned. The house is not. It is folded like a tent or a garment and kept. South in Swedenborg is "wisdom and intelligence in clear light" (*HH* §150). A form of worship that has served its time is no longer lived in, and it is not despised. It is kept whole, where there is light to understand it. That is how the library describes the Ancient Word: knowledge preserved in form (*The Living Book* §1.1). The reading is less certain than the others, since the abyss for the blinded sheep also lies south of the house (90:26), and there the direction is that of the Valley of Hinnom.
 
-## 9. The Story Underneath
+## 10. The Story Underneath
 
 Humanity begins in a goodness that it does not know it has. Something of its own appears beside it, and the first act of that something is to strike what is gentle. The gentle one is not seen again, and the first voice in the world is a mother's cry.
 
@@ -225,7 +281,7 @@ Light comes near. Part of it comes to take, and it becomes a clever strength tha
 
 After that, goodness has to learn to see. It is led by a voice, and its eyes open. It finds the presence of its Lord too much to bear and turns to one who can stand there in its place, and from that day its eyes open and close. It builds a house, and forgets for whom. Desire tears it, and then argument takes its sight. Others plead for it, and nothing changes. When everything has been taken down to the bone, something young is born in it that sees. It cries out for itself, and it is heard.
 
-Then what had shone and what had led, and had used it for themselves, are shown what they did. The old house is laid away in the light. All that had been scattered comes home, and every eye is open. Goodness is born again in its first shape, and this time it knows. Everything that had learned to tear becomes what it was made to be. The word that had been spoken to one and another now lives among them. The strength that once killed is still there, at the very edge, and it kills no more. The Lord is glad of it.
+Then what had shone and what had led, and had used it for themselves, are shown what they did. The old house is laid away in the light. All that had been scattered comes home, and every eye is open. Goodness is born again in its first shape, and this time it knows. Everything that had learned to tear becomes what it was made to be. The word that had been spoken to one and another now lives among them, and no one has to teach his neighbor any more. The strength that once killed is still there, at the very edge, and it kills no more. The Lord is glad of it.
 
 The seer slept among them and woke up weeping (90:39–41).
 
@@ -245,6 +301,7 @@ The seer slept among them and woke up weeping (90:39–41).
 | The cry | Is followed by a coming | The opening of the one who receives |
 | The rock | Where the flock turns from its Lord to its leader | The turn from direct to mediated reception |
 | Killing "on their own" | Is counted apart | What selfhood adds to what is given |
+| Thirty-seven, twenty-three | Complete their time within the seventy | A state that has run its course while the whole has not |
 | Bones | Remain when all else is gone | What is one's own, without life from itself |
 | Lambs that see | Are born when only bone is left | New innocence, in which sight begins |
 | The old house, folded | Is laid in the south | An outlived form kept in the light |
@@ -252,7 +309,7 @@ The seer slept among them and woke up weeping (90:39–41).
 | The word that becomes an animal | Comes to no one any more; is the first among them | Truth that has become life |
 | Black horns | Strength at the outermost edge, striking no one | Selfhood in its place |
 
-## 10. What Remains Open
+## 11. What Remains Open
 
 Not everything in the vision has yielded.
 
@@ -260,41 +317,42 @@ Not everything in the vision has yielded.
 * **The dogs among the birds.** In 90:4 dogs devour the sheep together with eagles and kites, at a time when only birds should be at work. The dogs are the Philistines, and here the history of the nations seems to be stronger than the pattern.
 * **The one cry without an answer.** The sheep under the birds cry out and no one comes (90:3). They call on no one, and they are blind and soon said to be deaf. Whether that is the reason, the text does not say.
 * **The witnesses.** The Nag Hammadi texts are later than the vision. Their agreement shows how the tradition used such images. It does not prove what this seer had in mind.
-* **The numbers twenty-three and thirty-seven.** The text shows what they do (§8). It does not say why the measure is this number and no other. That they cannot be resolved is a reading, and the vision is too small to test it, because it has few numbers above ten. The other two that contain such a number fit: the eleven sheep who are brought to live among the wolves (89:14), and the fifty-eight. The study of number on which the reading rests does not treat twenty-three, and it leaves open that further primes have a meaning of their own (*The Resolution of the Finite Mind* §10.5). Jeremiah may be a way in. The chapter that announces the seventy years opens with twenty-three years in which the prophet has spoken, "but ye have not hearkened" (Jer 25:3). At the end of the book the two numbers stand in neighboring verses. In the twenty-third year of the king of Babylon the last captives are carried away, and in the thirty-seventh year of the captivity the king of Judah is brought out of prison (Jer 52:30–31). Both are numbers of the exile there, as they are in the vision, though the order is reversed.
+* **The numbers thirty-seven and twenty-three.** Their place and their states can be read (§8.3). Their own meaning cannot. Swedenborg explains neither of them; a search of the *Arcana Coelestia* and the *Apocalypse Explained* finds the thirty-seven only within the hundred and thirty-seven years of Levi and Amram. In the rest of the Bible twenty-three does not always count a state like the one in the vision. In the twenty-third year of Joash the breaches of the house are still not repaired, though the money for them has been given (2 Kgs 12:6), and that is close to it. But on the twenty-third day of the seventh month Solomon sends the people home "glad and merry in heart" (2 Chr 7:10). The library leaves open that further prime numbers have a meaning of their own (*The Resolution of the Finite Mind* §10.5).
 * **The text.** Chapter 90 exists only in Ethiopic, a translation of a translation, and slips in it are possible. So is the hand of Christian readers in the line about the word, which is close to John 1:14. Dugan leaves open where that line began (2021, 186). Where the wording is strange, this report has preferred to read it.
 
-## 11. Conclusion
+## 12. Conclusion
 
-The vision has been read as history in costume, and it is history. The details followed here were not needed for that. Nobody has to know, in order to recognize Adam or the Seleucids, that the first cattle are never said to see, that the star's children are all beasts of burden, that pleading goes unanswered while the sufferer's own cry brings help, that kinds are lost by birth and regained in life, that no wolf is thrown into the fire, that the first among the changed is a word, or that the last horns are black. These things are consistent from one end of the vision to the other, and they say something the history alone does not say.
+The vision has been read as history in costume, and it is history. The details followed here were not needed for that. Nobody has to know, in order to recognize Adam or the Seleucids, that the first cattle are never said to see, that the star's children are all beasts of burden, that pleading goes unanswered while the sufferer's own cry brings help, that kinds are lost by birth and regained in life, that no wolf is thrown into the fire, that the first among the changed is a word, that two numbers of the exile return in their own states, or that the last horns are black. These things are consistent from one end of the vision to the other, and they say something the history alone does not say.
 
 They say that light can be taken or received, and that everything after depends on which. They say that the way back runs through sight, and that it opens from the side of the one who cries. They say that no one is lost through what he was born as. And they say that selfhood, which did the first harm, has a place in the end: small, at the edge, strong, and black, on the head of a white bull.
 
-## 12. Works Cited
+## 13. Works Cited
 
 **Primary Sources:**
 
 1. *The Avesta.* *Yasht* 19, translated by James Darmesteter. *Sacred Books of the East* 23. American edition, 1898. *Yasna* 29, as given in Joseph H. Peterson's digital edition, avesta.org.
 2. Charles, R. H., trans. *The Book of Enoch, or 1 Enoch. Translated from the Editor's Ethiopic Text.* Oxford: Clarendon Press, 1912. Quoted for chapters 7–10, and by page for the commentary.
 3. Gardner, Iain, trans. *The Kephalaia of the Teacher: The Edited Coptic Manichaean Texts in Translation with Commentary.* Nag Hammadi and Manichaean Studies 37. Leiden: Brill, 1995. Cited by page and line of the Coptic as *Keph.*
-4. *The Holy Bible: King James Version.* 1611. Quoted for Jeremiah 25:3 and John 9:41; Jeremiah 52 is cited from it.
+4. *The Holy Bible: King James Version.* 1611. Quoted for Jeremiah, 2 Chronicles 7:10 and John 9:41.
 5. Linssen, Martijn A. T. *Nag Hammadi Library Complete Transcription.* Thomas Miscellaneous, Part X. 2024. The Coptic of the *Gospel of Thomas* (II,2), the *Gospel of Philip* (II,3), the *Exegesis on the Soul* (II,6) and the *Apocalypse of Adam* (V,5) is quoted from it, in this report's own translation, by codex, page and line.
 6. Milik, J. T., ed. *The Books of Enoch: Aramaic Fragments of Qumrân Cave 4.* With the collaboration of Matthew Black. Oxford: Clarendon Press, 1976.
-7. Swedenborg, Emanuel. *Arcana Coelestia.* Translated by John Clowes, revised and edited by John Faulkner Potts. 12 vols. Standard Edition. West Chester, PA: Swedenborg Foundation, 2009. Cited by section number as *AC*.
-8. Swedenborg, Emanuel. *Heaven and Hell.* Translated by John C. Ager. Standard Edition. West Chester, PA: Swedenborg Foundation, 2009. Cited by section number as *HH*.
+7. Swedenborg, Emanuel. *Apocalypse Explained.* Translated by John C. Ager, revised by John Whitehead. 6 vols. Standard Edition. West Chester, PA: Swedenborg Foundation, 2009. Cited by section number as *AE*.
+8. Swedenborg, Emanuel. *Arcana Coelestia.* Translated by John Clowes, revised and edited by John Faulkner Potts. 12 vols. Standard Edition. West Chester, PA: Swedenborg Foundation, 2009. Cited by section number as *AC*.
+9. Swedenborg, Emanuel. *Heaven and Hell.* Translated by John C. Ager. Standard Edition. West Chester, PA: Swedenborg Foundation, 2009. Cited by section number as *HH*.
 
 **Scholarly Works:**
 
-9. Dugan, Elena. "The Nature of the Beast: The Animal Apocalypse(s) of Enoch." PhD diss., Princeton University, 2021. http://arks.princeton.edu/ark:/88435/dsp01sx61dq363.
-10. Nickelsburg, George W. E. *1 Enoch 1: A Commentary on the Book of 1 Enoch, Chapters 1–36; 81–108.* Hermeneia. Minneapolis: Fortress Press, 2001. Quotations of the vision follow its translation; cited by chapter and verse, and by page for the commentary.
-11. Tiller, Patrick A. *A Commentary on the Animal Apocalypse of I Enoch.* Early Judaism and Its Literature 4. Atlanta: Scholars Press, 1993.
+10. Dugan, Elena. "The Nature of the Beast: The Animal Apocalypse(s) of Enoch." PhD diss., Princeton University, 2021. http://arks.princeton.edu/ark:/88435/dsp01sx61dq363.
+11. Nickelsburg, George W. E. *1 Enoch 1: A Commentary on the Book of 1 Enoch, Chapters 1–36; 81–108.* Hermeneia. Minneapolis: Fortress Press, 2001. Quotations of the vision follow its translation; cited by chapter and verse, and by page for the commentary.
+12. Tiller, Patrick A. *A Commentary on the Animal Apocalypse of I Enoch.* Early Judaism and Its Literature 4. Atlanta: Scholars Press, 1993.
 
 **Internal Library Documents:**
 
-12. [The Animal Apocalypse of 1 Enoch (Chapters 85-90): An Analysis of Symbolism and Historical Correlation](../06_Mythological_Studies/The%20Animal%20Apocalypse%20of%201%20Enoch%20%28Chapters%2085-90%29_%20An%20Analysis%20of%20Symbolism%20and%20Historical%20Correlation.md). The course of the vision, its date and the scholarly readings, on which this report builds.
-13. [Bovine Eschatology and the Iranian Horizon: A Comparative Analysis of the Enochic White Bull and Zoroastrian Protology](../06_Mythological_Studies/Bovine%20Eschatology%20and%20the%20Iranian%20Horizon_%20A%20Comparative%20Analysis%20of%20the%20Enochic%20White%20Bull%20and%20Zoroastrian%20Protology.md). The Enochic and the Iranian bull, and the savior whose look heals (§8).
-14. [The Bridge That Became the Path: The Lord's Operation Through the Vessel, and the Error of Making One Soul the Exception](../02_Swedenborgian_Theology/The%20Bridge%20That%20Became%20the%20Path_%20The%20Lord%27s%20Operation%20Through%20the%20Vessel,%20and%20the%20Error%20of%20Making%20One%20Soul%20the%20Exception.md). Continuous influx and varying reception (§3.1), the self that orients and does not disappear (§4.3), and the break under Alexander (§5.1).
-15. [The Living Book: The Ancient Word as Correspondential Knowledge Preserved in Form](../00_Framework/The%20Living%20Book_%20The%20Ancient%20Word%20as%20Correspondential%20Knowledge%20Preserved%20in%20Form.md). The vision as composition in correspondence (§2.3), the Ancient Word as knowledge preserved in form (§1.1), and the key as an act of reading (§5.2).
-16. [The Resolution of the Finite Mind: Celestial Perception, Numerical Architecture, and the Limit of Spiritual Analysis](../02_Swedenborgian_Theology/The%20Resolution%20of%20the%20Finite%20Mind_%20Celestial%20Perception,%20Numerical%20Architecture,%20and%20the%20Limit%20of%20Spiritual%20Analysis.md). Number as a property of the perceiver (§2.4), the four primes (§4.4), numbers read by their factors (§7.2, §12 D), the order of the fall (§12 B), and the open question of further primes (§10.5).
-17. [Reversing the Arrow: "Gnosticism" as the Downstream Literalization of Correspondential Composition](Reversing%20the%20Arrow_%20%27Gnosticism%27%20as%20the%20Downstream%20Literalization%20of%20Correspondential%20Composition.md). The vision beside the Apocalypse of Adam, with the last bull as the celestial state restored (§3.2), and the line from the Enochic books to Nag Hammadi (§3.3).
-18. [The Semiotic Architecture of the Ancient Word: An Empirical Validation of 1 Enoch Through Swedenborgian Correspondences](../02_Swedenborgian_Theology/The%20Semiotic%20Architecture%20of%20the%20Ancient%20Word_%20An%20Empirical%20Validation%20of%201%20Enoch%20Through%20Swedenborgian%20Correspondences.md). The sequence of bull, sheep and bull as a sequence of states (§4).
-19. [Whoever Speaks from Himself: Paul Between Receiving and Claiming](../05_The_Self/Whoever%20Speaks%20from%20Himself_%20Paul%20Between%20Receiving%20and%20Claiming.md). The distinction between receiving and claiming.
+13. [The Animal Apocalypse of 1 Enoch (Chapters 85-90): An Analysis of Symbolism and Historical Correlation](../06_Mythological_Studies/The%20Animal%20Apocalypse%20of%201%20Enoch%20%28Chapters%2085-90%29_%20An%20Analysis%20of%20Symbolism%20and%20Historical%20Correlation.md). The course of the vision, its date and the scholarly readings, on which this report builds.
+14. [Bovine Eschatology and the Iranian Horizon: A Comparative Analysis of the Enochic White Bull and Zoroastrian Protology](../06_Mythological_Studies/Bovine%20Eschatology%20and%20the%20Iranian%20Horizon_%20A%20Comparative%20Analysis%20of%20the%20Enochic%20White%20Bull%20and%20Zoroastrian%20Protology.md). The Enochic and the Iranian bull, and the savior whose look heals (§9).
+15. [The Bridge That Became the Path: The Lord's Operation Through the Vessel, and the Error of Making One Soul the Exception](../02_Swedenborgian_Theology/The%20Bridge%20That%20Became%20the%20Path_%20The%20Lord%27s%20Operation%20Through%20the%20Vessel,%20and%20the%20Error%20of%20Making%20One%20Soul%20the%20Exception.md). Continuous influx and varying reception (§3.1), the self that orients and does not disappear (§4.3), and the break under Alexander (§5.1).
+16. [The Living Book: The Ancient Word as Correspondential Knowledge Preserved in Form](../00_Framework/The%20Living%20Book_%20The%20Ancient%20Word%20as%20Correspondential%20Knowledge%20Preserved%20in%20Form.md). The vision as composition in correspondence (§2.3), the Ancient Word as knowledge preserved in form (§1.1), and the key as an act of reading (§5.2).
+17. [The Resolution of the Finite Mind: Celestial Perception, Numerical Architecture, and the Limit of Spiritual Analysis](../02_Swedenborgian_Theology/The%20Resolution%20of%20the%20Finite%20Mind_%20Celestial%20Perception,%20Numerical%20Architecture,%20and%20the%20Limit%20of%20Spiritual%20Analysis.md). The four primes as the four cuts of a finite mind (§§4.4, 7.1), the order of the fall (§12 B), and the open question of further primes (§10.5).
+18. [Reversing the Arrow: "Gnosticism" as the Downstream Literalization of Correspondential Composition](Reversing%20the%20Arrow_%20%27Gnosticism%27%20as%20the%20Downstream%20Literalization%20of%20Correspondential%20Composition.md). The vision beside the Apocalypse of Adam, with the last bull as the celestial state restored (§3.2), and the line from the Enochic books to Nag Hammadi (§3.3).
+19. [The Semiotic Architecture of the Ancient Word: An Empirical Validation of 1 Enoch Through Swedenborgian Correspondences](../02_Swedenborgian_Theology/The%20Semiotic%20Architecture%20of%20the%20Ancient%20Word_%20An%20Empirical%20Validation%20of%201%20Enoch%20Through%20Swedenborgian%20Correspondences.md). The sequence of bull, sheep and bull as a sequence of states (§4).
+20. [Whoever Speaks from Himself: Paul Between Receiving and Claiming](../05_The_Self/Whoever%20Speaks%20from%20Himself_%20Paul%20Between%20Receiving%20and%20Claiming.md). The distinction between receiving and claiming.

@@ -150,7 +150,7 @@ One of the most striking parallels between Danielic and Persian thought is the s
 
 ### **5.4 Dualism and Angelology**
 
-Pre-exilic Israelite religion was largely monistic; YHWH caused both weal and woe (Isa 45:7). In Daniel, we see a developed dualism characteristic of Iranian thought.
+Earlier Israelite religion was largely monistic, and the prophet of the Exile still has YHWH cause both weal and woe (Isa 45:7). In Daniel, we see a developed dualism characteristic of Iranian thought.
 
 * **Cosmic Battle:** The universe is a battlefield between opposing spiritual forces. Daniel 10 introduces the "Prince of Persia" and the "Prince of Greece"—angelic patrons of nations fighting against Michael, the Prince of Israel (Dan 10:13, 20–21).  
 * **Zoroastrian Echoes:** This mirrors the Zoroastrian conflict between *Ahura Mazda* (and his *Amesha Spentas*) and *Angra Mainyu* (and his *Daevas*). The shift from YHWH fighting human enemies to Michael fighting spiritual "Princes" represents a synthesis where the political struggles of the Second Temple period are projected onto the cosmic screen.  

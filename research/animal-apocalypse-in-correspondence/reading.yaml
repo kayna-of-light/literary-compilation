@@ -17,6 +17,15 @@ meta:
   translation: charles1917, as an aid only; restored to the manuscript order where Charles rearranges,
     with his departures from the manuscripts listed per part. Verse numbers follow the Ethiopic as divided
     in Beta maṣāḥǝft ed. 2.
+  images: 'Per part, images lists every image and element of the part as the source text names it: term
+    is the Ethiopic word or phrase, verses where it stands in the part, gloss its lexical meaning (marked
+    where uncertain), and aramaic or greek the form preserved in a fragment, where there is one. swedenborg
+    gives the closest statements found in Arcana Coelestia, Apocalypse Explained and Heaven and Hell (Standard
+    Edition), quoted word for word with work and section; a quotation may begin or end inside his sentence.
+    passage names the passage of the Word the statement belongs to, where it belongs to his exposition
+    of a passage the vision retells (or one he cites there); the vision itself names no one. These lists
+    only report what he writes; they do not interpret the vision. Where none is given, none was found
+    by searching those three works, which does not mean he says nothing about it.'
   note_kinds:
   - text
   - source_language
@@ -173,6 +182,66 @@ parts:
     ref: 83–84
     note: The first dream (the flood) is told in chapters 83–84; 90:42 returns to it.
     source: charles1917
+  images:
+  - term: ሕልመ
+    gloss: dream
+    verses:
+    - '85:1'
+    - '85:2'
+    swedenborg:
+    - ref: AC 1975
+      text: As regards dreams, it is known that the Lord revealed the arcana of heaven to the prophets,
+        not only by visions, but also by dreams, and that the dreams were as fully representative and
+        significative as the visions, being almost of the same class
+  - term: ወልድ
+    gloss: son
+    verses:
+    - '85:1'
+    - '85:2'
+    swedenborg:
+    - ref: AC 8890
+      text: That “son” denotes the intellectual, is because “son” denotes truth, for truths constitute
+        the intellectual
+  - term: አብ (አቡከ)
+    gloss: father ("thy father")
+    verses:
+    - '85:2'
+    swedenborg:
+    - ref: AC 3794
+      text: from the signification of “father” as being good
+  - term: እዝነከ
+    gloss: ear ("incline thine ear")
+    verses:
+    - '85:2'
+    swedenborg:
+    - ref: AC 2942
+      text: from the signification of the “ear” as being obedience
+  - term: ነገር (ነገርየ)
+    gloss: word ("my word")
+    verses:
+    - '85:2'
+    swedenborg:
+    - ref: AC 4692
+      text: That “words” denote truths is because every word in heaven is from the Lord; therefore “words”
+        in the internal sense signify truths, and the “Word” in general signifies all Divine truth.
+  - term: ሄኖክ
+    gloss: Enoch
+    verses:
+    - '85:2'
+    swedenborg:
+    - ref: AC 519
+      passage: Gen 5:22
+      text: 'There were some at that time who framed doctrines from the things that had been matters of
+        perception in the most ancient and succeeding churches, in order that such doctrine might serve
+        as a rule whereby to know what was good and true: such persons were called “Enoch.”'
+  - term: ማቱሳላ
+    gloss: Methuselah
+    verses:
+    - '85:2'
+    swedenborg:
+    - ref: AC 523
+      passage: Gen 5:25
+      text: By “Methuselah” is signified an eighth church, and by “Lamech” a ninth.
   reading: null
 - id: '02'
   ref: 85:3–10
@@ -305,6 +374,199 @@ parts:
     ref: 85:3–8
     note: What the red calf, the heifer's searching and her being quieted are in this landscape has not
       been read yet.
+  images:
+  - term: ራእይ; ምስካብ
+    gloss: vision; bed
+    verses:
+    - '85:3'
+    swedenborg:
+    - ref: AC 6836
+      text: from the signification of a “vision” as being revelation
+    - ref: AC 6188
+      text: That a “bed” denotes what is natural, is because the natural is beneath the rational, and
+        serves it as a bed; for the rational as it were lies down upon the natural; and because the natural
+        is thus spread out underneath, it is called a “bed,”
+  - term: እድና
+    gloss: Edna, Enoch's wife
+    verses:
+    - '85:3'
+    swedenborg: []
+    note: A name not in the Word; no statement searched for.
+  - term: ላሕም; ላሕመ; ሦር; አልሕምት; አልሕምተ
+    gloss: ox (cattle, either sex), plural oxen; ሦር bull (85:9 only)
+    verses:
+    - '85:3'
+    - '85:6'
+    - '85:7'
+    - '85:8'
+    - '85:9'
+    - '85:10'
+    swedenborg:
+    - ref: AC 5198
+      text: Hence it is that a “cow” signifies the truth of the natural, for an “ox” signifies its good.
+    - ref: AC 9391
+      text: from the signification of “bullocks” as being the good of innocence and of charity in the
+        external or natural man
+  - term: ወፅአ እምድር
+    gloss: came out of the earth
+    verses:
+    - '85:3'
+    swedenborg:
+    - ref: AC 8935
+      passage: Exod 20:24, citing Gen 2:7; 3:19
+      text: Hence Adam was said to be “from the ground” (Gen. 2:7; 3:19), for by him was signified the
+        man of the celestial church, or the church which is in good (n. 478, 479).
+  - term: ጸዐዳ
+    gloss: white
+    verses:
+    - '85:3'
+    - '85:8'
+    - '85:9'
+    - '85:10'
+    swedenborg:
+    - ref: AC 3993
+      text: “White” in the internal sense signifies truth, properly the Lord’s righteousness and merit,
+        and derivatively the Lord’s righteousness and merit in man.
+    - ref: AE 372a
+      text: “Black” signifies what is not true, because “white” signifies what is true.
+  - term: ጣዕዋ
+    gloss: calf
+    verses:
+    - '85:3'
+    - '85:4'
+    - '85:5'
+    - '85:6'
+    swedenborg:
+    - ref: AE 279b
+      text: Since a “calf” signifies the good of the natural man and its truth, which is knowledge
+  - term: ጣዕዋ አንስቲያዊት
+    gloss: female calf
+    verses:
+    - '85:3'
+    - '85:5'
+    swedenborg:
+    - ref: AC 5198
+      text: for wherever in the Word the male signifies good, the female signifies truth; and on the other
+        hand where the male signifies truth, the female signifies good.
+  - term: ዕጐልት; ዕጐላተ
+    gloss: heifer; heifers
+    verses:
+    - '85:6'
+    - '85:8'
+    swedenborg:
+    - ref: AC 1824
+      text: That “a heifer” signifies the representatives of exterior celestial things
+    - ref: AC 5198
+      text: That “kine” or “heifers” signify truths of the natural may be seen from the fact that “oxen”
+        and “bullocks” signify goods of the natural (n. 2180, 2566, 2781, 2830)
+  - term: ጸሊም; ጸሊመ; ጸሊማነ
+    gloss: black
+    verses:
+    - '85:3'
+    - '85:4'
+    - '85:5'
+    - '85:8'
+    swedenborg:
+    - ref: AC 3993
+      text: in general “black” signifies evil, and specifically what is man’s own, because this is nothing
+        but evil.
+    - ref: AE 372a
+      text: “Black” signifies what is not true, because “white” signifies what is true.
+  - term: ቀይሕ; ቀይሐ
+    gloss: red
+    verses:
+    - '85:3'
+    - '85:4'
+    - '85:6'
+    swedenborg:
+    - ref: AC 3300
+      text: from the signification of “red” as being the good of life
+  - term: ጐድኦ
+    gloss: struck
+    verses:
+    - '85:4'
+    swedenborg:
+    - ref: AC 366
+      passage: Gen 4:8
+      text: “Cain,” as before stated, signifies faith separated from love; and “Abel” charity, the brother
+        of faith
+    - ref: AC 366
+      passage: Gen 4:8
+      text: “Cain rose up against Abel his brother, and slew him” signifies that separated faith extinguished
+        charity.
+  - term: ተለዎ; ይተልዉ; ተለዎ አሐዱ ለካልኡ
+    gloss: followed, pursued; followed him; one following the other
+    verses:
+    - '85:4'
+    - '85:5'
+    - '85:10'
+    swedenborg:
+    - ref: AC 5744
+      text: “to follow” denotes a disposition to adjoin
+  - term: ልህቀ
+    gloss: grew
+    verses:
+    - '85:5'
+    - '85:9'
+    swedenborg:
+    - ref: AC 6749
+      text: from the signification of “growing” as being increase
+  - term: ይመስልዎ
+    gloss: resembled him
+    verses:
+    - '85:5'
+    - '85:9'
+    - '85:10'
+    swedenborg: []
+    note: No statement found by keyword search in Arcana Coelestia, Apocalypse Explained and Heaven and
+      Hell.
+  - term: ቅድመ ገጹ
+    gloss: before his face
+    verses:
+    - '85:6'
+    swedenborg:
+    - ref: AC 9516
+      text: by the “face” are signified the interiors
+  - term: ኀሠሠቶ
+    gloss: sought him
+    verses:
+    - '85:6'
+    swedenborg: []
+    note: No statement found by keyword search in Arcana Coelestia, Apocalypse Explained and Heaven and
+      Hell.
+  - term: ዐውየወት … ዐውያተ ዐቢያተ
+    gloss: cried … a great crying
+    verses:
+    - '85:6'
+    swedenborg:
+    - ref: AE 459
+      text: it is from this that “crying” signifies in the Word all spiritual affection, whether of joy
+        or of grief, or some other affection
+  - term: አርመማ; ኢጸርሐት
+    gloss: quieted her; she cried no more
+    verses:
+    - '85:7'
+    swedenborg:
+    - ref: AC 8176
+      text: from the signification of “to be silent,” as being to acquiesce
+  - term: ወለደት ካልአ ላሕመ ጸዐዳ
+    gloss: she bore another white ox
+    verses:
+    - '85:8'
+    swedenborg:
+    - ref: AC 436
+      passage: Gen 4:25
+      text: That by her “son,” whom she named Seth, is signified a new faith, by which charity may be
+        attained
+  - term: ወለደት; ይወልዱ
+    gloss: bore; begetting
+    verses:
+    - '85:8'
+    - '85:10'
+    swedenborg:
+    - ref: AC 4070
+      text: That the nativities or births are those of faith may be seen above, n. 1145, 1255; and that
+        “to bring forth” denotes to acknowledge in faith and act, n. 3905, 3915.
   reading: null
 - id: '03'
   ref: 86:1–6
@@ -434,6 +696,227 @@ parts:
   - kind: open
     ref: 86:1–6
     note: Not yet read as a whole.
+  images:
+  - term: ሰማይ
+    gloss: heaven
+    verses:
+    - '86:1'
+    - '86:3'
+    swedenborg:
+    - ref: AC 31
+      text: That “heaven” signifies the internal man and “earth” the external man before regeneration
+  - term: ኮከብ; ከዋክብተ
+    gloss: star; stars
+    verses:
+    - '86:1'
+    - '86:3'
+    aramaic:
+    - כוכב° (4QEn^f 1 1)
+    - כוכבין (4QEn^f 1 4)
+    swedenborg:
+    - ref: AC 2849
+      text: from the signification of the “stars” as being the knowledges of good and truth
+    - ref: AE 72
+      text: That “stars” signify the knowledges of good and truth, thus goods and truths, is from the
+        appearance in the spiritual world; for there the Lord appears as a sun, and angels from afar off
+        as stars.
+  - term: ወድቀ እምሰማይ; ወረዱ ወተገድፉ እምሰማይ
+    gloss: fell from heaven; came down and were cast (or cast themselves) down from heaven
+    verses:
+    - '86:1'
+    - '86:3'
+    swedenborg:
+    - ref: AC 4060
+      passage: Matt 24:29
+      text: And the stars shall fall from heaven; signifies that the knowledges of good and truth will
+        perish.
+  - term: ይበልዕ
+    gloss: ate
+    verses:
+    - '86:1'
+    swedenborg:
+    - ref: AC 3813
+      text: That “to eat” signifies to be communicated, to be conjoined, and to be appropriated
+  - term: ይትረአይ ማእከለ
+    gloss: 'was seen (or: pastured) among; the gloss is uncertain'
+    verses:
+    - '86:1'
+    - '86:3'
+    aramaic:
+    - ביניהון "among them" (4QEn^f 1 2)
+    swedenborg:
+    - ref: AC 9297
+      text: from the signification of “to be seen” as being appearance and presence
+  - term: አልሕምት; አልሕምተ
+    gloss: oxen, cattle
+    verses:
+    - '86:1'
+    - '86:2'
+    - '86:3'
+    - '86:5'
+    - '86:6'
+    swedenborg:
+    - ref: AC 5198
+      text: Hence it is that a “cow” signifies the truth of the natural, for an “ox” signifies its good.
+    - ref: AC 9391
+      text: from the signification of “bullocks” as being the good of innocence and of charity in the
+        external or natural man
+  - term: ጸሊማነ
+    gloss: black
+    verses:
+    - '86:2'
+    swedenborg:
+    - ref: AC 3993
+      text: in general “black” signifies evil, and specifically what is man’s own, because this is nothing
+        but evil.
+    - ref: AE 372a
+      text: “Black” signifies what is not true, because “white” signifies what is true.
+  - term: ምዕያሞሙ; ምርአዮሙ
+    gloss: their dwellings (or stalls); their pastures
+    verses:
+    - '86:2'
+    aramaic:
+    - ודיריהון "and their dwellings" (4QEn^f 1 3)
+    swedenborg:
+    - ref: AC 6078
+      text: That “pasture” denotes the good and truth which restore and sustain the soul or spirit of
+        man
+  - term: የዐውይዉ
+    gloss: to cry out, lament
+    verses:
+    - '86:2'
+    swedenborg:
+    - ref: AE 459
+      text: it is from this that “crying” signifies in the Word all spiritual affection, whether of joy
+        or of grief, or some other affection
+  - term: ኀፍረታቲሆሙ
+    gloss: their privy members (literally "shame")
+    verses:
+    - '86:4'
+    swedenborg:
+    - ref: AC 3021
+      text: “loins” signify the things belonging to conjugial love
+  - term: አፍራስ
+    gloss: horses
+    verses:
+    - '86:4'
+    swedenborg:
+    - ref: AC 2762
+      text: That a “horse” signifies the faculty of understanding is from no other source than the representatives
+        in the other life.
+  - term: ዕጓላተ አልሕምት
+    gloss: the heifers (or young cows) of the oxen
+    verses:
+    - '86:4'
+    swedenborg:
+    - ref: AC 1824
+      text: That “a heifer” signifies the representatives of exterior celestial things
+    - ref: AC 5198
+      text: That “kine” or “heifers” signify truths of the natural may be seen from the fact that “oxen”
+        and “bullocks” signify goods of the natural (n. 2180, 2566, 2781, 2830)
+  - term: ፀንሳ; ወለዳ
+    gloss: conceived; bore
+    verses:
+    - '86:4'
+    swedenborg:
+    - ref: AC 580
+      passage: Gen 6:4
+      text: “and especially after the sons of God went in unto the daughters of man, and they bare to
+        them” signifies that this occurred when they immersed the doctrinals of faith in their yearnings
+    - ref: AC 582
+      passage: Gen 6:4
+      text: The birth thereby produced must needs make light of and profane the holy things of faith
+  - term: ነጌያተ
+    gloss: elephants
+    verses:
+    - '86:4'
+    swedenborg: []
+    note: No statement found by keyword search in Arcana Coelestia, Apocalypse Explained and Heaven and
+      Hell.
+  - term: አግማለ
+    gloss: camels
+    verses:
+    - '86:4'
+    swedenborg:
+    - ref: AC 3048
+      text: That “camels” signify general memory-knowledges
+    - ref: AC 2781
+      text: there are likewise beasts by which intellectual things, or those of truth, are signified,
+        namely, horses, mules, wild-asses, camels, asses, and also birds.
+  - term: አእዱገ
+    gloss: asses
+    verses:
+    - '86:4'
+    swedenborg:
+    - ref: AC 5492
+      text: from the signification of an “ass” as being memory-knowledge (n. 2781)
+  - term: ፈርህዎሙ; ደንገፁ
+    gloss: feared them; were terrified
+    verses:
+    - '86:5'
+    swedenborg:
+    - ref: AC 3718
+      text: from the signification of “fear” as being a sacred alteration
+    - ref: AC 8162
+      text: That “fear” denotes a horrible dread
+  - term: በስነኒሆሙ
+    gloss: with their teeth
+    verses:
+    - '86:5'
+    swedenborg:
+    - ref: AC 4424
+      text: For in the Word the “teeth” signify the lowest natural things, in the genuine sense the truths
+        of these natural things, and in the opposite sense their falsities.
+  - term: ይኔዝሩ
+    gloss: bite
+    verses:
+    - '86:5'
+    swedenborg:
+    - ref: AC 6400
+      passage: Gen 49:17
+      text: from the signification of “biting,” as being to adhere, and thereby do harm to
+  - term: ይውኅጡ
+    gloss: swallow
+    verses:
+    - '86:5'
+    swedenborg: []
+    note: No statement found by keyword search in Arcana Coelestia, Apocalypse Explained and Heaven and
+      Hell.
+  - term: ይወግኡ … በአቅርንቲሆሙ
+    gloss: gore with their horns
+    verses:
+    - '86:5'
+    swedenborg:
+    - ref: AC 2832
+      text: That a “horn” signifies the power of truth from good
+  - term: ይበልዕዎሙ
+    gloss: devour them
+    verses:
+    - '86:6'
+    swedenborg:
+    - ref: AE 722
+      text: from the signification of “to devour,” as being to destroy
+  - term: ውሉደ ምድር
+    gloss: children of the earth
+    verses:
+    - '86:6'
+    swedenborg: []
+    note: No statement found by keyword search in Arcana Coelestia, Apocalypse Explained and Heaven and
+      Hell.
+  - term: ይርዓዱ; ያድለቀልቁ
+    gloss: tremble; quake
+    verses:
+    - '86:6'
+    swedenborg:
+    - ref: AC 8822
+      text: from the signification of “to tremble,” as being commotion
+  - term: ይንፍጹ
+    gloss: flee
+    verses:
+    - '86:6'
+    swedenborg:
+    - ref: AC 4136
+      text: “to flee” denotes to be separated
   reading: null
 - id: '04'
   ref: 87:1–4
@@ -488,6 +971,109 @@ parts:
   - kind: open
     ref: '87:2'
     note: Four, three and seven are qualities (see the skill); not yet read here.
+  images:
+  - term: ይወግኦ; ይውኅጦ
+    gloss: gore; swallow
+    verses:
+    - '87:1'
+    swedenborg:
+    - ref: AC 4251
+      text: from the signification of “smiting” as being to destroy
+  - term: ምድር … ትጽራሕ
+    gloss: the earth cries out
+    verses:
+    - '87:1'
+    swedenborg:
+    - ref: AC 662
+      text: That the “earth” signifies the region where the church is, and therefore those who live there
+    - ref: AC 2240
+      passage: Gen 18:20
+      text: That a “cry” denotes falsity, and “sin” evil
+  - term: አንሣእኩ አዕይንትየ
+    gloss: I raised my eyes
+    verses:
+    - '87:2'
+    swedenborg:
+    - ref: AC 2789
+      text: hence to “lift up the eyes” denotes to elevate the intelligence, thus to think
+  - term: ሰማይ
+    gloss: heaven
+    verses:
+    - '87:2'
+    swedenborg:
+    - ref: AC 31
+      text: That “heaven” signifies the internal man and “earth” the external man before regeneration
+  - term: አምሳለ ሰብእ ጸዐዳ
+    gloss: the likeness of white men
+    verses:
+    - '87:2'
+    swedenborg:
+    - ref: AC 4287
+      text: That “man” denotes good is because the Lord is the only man
+    - ref: AC 3993
+      text: “White” in the internal sense signifies truth, properly the Lord’s righteousness and merit,
+        and derivatively the Lord’s righteousness and merit in man.
+    - ref: AE 372a
+      text: “Black” signifies what is not true, because “white” signifies what is true.
+  - term: አሐዱ … ወሠለስቱ
+    gloss: one … and three (ed. 2 "one"; see the manuscript note on 87:2)
+    verses:
+    - '87:2'
+    swedenborg:
+    - ref: AC 2906
+      text: That “three” denotes what is complete, and a beginning
+  - term: አኀዙኒ በእዴየ
+    gloss: took me by my hand
+    verses:
+    - '87:3'
+    swedenborg:
+    - ref: AC 878
+      text: That the “hand” signifies and represents power is evident from the representatives in the
+        world of spirits
+  - term: አልዐሉኒ ዲበ መካን ነዋኅ
+    gloss: raised me onto a high place
+    verses:
+    - '87:3'
+    swedenborg:
+    - ref: AE 1232
+      text: “high” signifies in the Word what is internal
+  - term: ትውልደ ምድር
+    gloss: the generations of the earth
+    verses:
+    - '87:3'
+    swedenborg:
+    - ref: AC 6239
+      text: from the signification of “generation,” as being the things that belong to faith and charity
+  - term: ማኅፈደ ነዋኀ
+    gloss: high tower
+    verses:
+    - '87:3'
+    swedenborg:
+    - ref: AC 4599
+      text: That “towers” signify interior things
+    - ref: AE 405b
+      text: “the towers which shall fall,” the falsities of doctrine that are from the love of self and
+        the world
+  - term: አውግር
+    gloss: hills ("all the hills were lower")
+    verses:
+    - '87:3'
+    swedenborg:
+    - ref: AC 6435
+      text: by a “hill” is signified the good of mutual love
+  - term: ነጌያት; አግማል; አእዱግ; ከዋክብት; አልሕምት
+    gloss: elephants; camels; asses; stars; oxen
+    verses:
+    - '87:4'
+    swedenborg:
+    - ref: AC 3048
+      text: That “camels” signify general memory-knowledges
+    - ref: AC 5492
+      text: from the signification of an “ass” as being memory-knowledge (n. 2781)
+    - ref: AC 2849
+      text: from the signification of the “stars” as being the knowledges of good and truth
+    - ref: AC 5198
+      text: Hence it is that a “cow” signifies the truth of the natural, for an “ox” signifies its good.
   reading: null
 - id: '05'
   ref: 88:1–3
@@ -545,6 +1131,106 @@ parts:
     ref: 1 En 10:4–12
     note: Asael bound; the giants destroy one another.
     source: charles1912
+  images:
+  - term: አሐደ እምእልኩ አርባዕቱ
+    gloss: one of those four
+    verses:
+    - '88:1'
+    - '88:3'
+    swedenborg:
+    - ref: AE 384
+      text: That “four” signifies the conjunction of good and truth
+  - term: ኮከብ ቀዳማዊ
+    gloss: the first star
+    verses:
+    - '88:1'
+    swedenborg:
+    - ref: AC 2849
+      text: from the signification of the “stars” as being the knowledges of good and truth
+  - term: አሰሮ እደዊሁ ወበእገሪሁ
+    gloss: bound it hand and foot
+    verses:
+    - '88:1'
+    - '88:3'
+    aramaic:
+    - ידין ורגלין (4QEn^e 4 i 12)
+    swedenborg:
+    - ref: AC 878
+      text: That the “hand” signifies and represents power is evident from the representatives in the
+        world of spirits
+    - ref: AC 2162
+      text: That “feet” signify natural things
+    - ref: AC 5483
+      text: from the signification of “binding” as being separation
+  - term: ማዕምቅ … ጸቢብ ወዕሙቅ ወዕጹብ ወጽልመት
+    gloss: abyss … narrow and deep and hard and dark
+    verses:
+    - '88:1'
+    swedenborg:
+    - ref: AC 8278
+      text: In these passages the “abyss” denotes the hells, thus also falsities from cupidities, for
+        these are in the hells and make them.
+    - ref: AE 538a
+      text: The “abyss” signifies the hells where and from which are falsities
+    - ref: AC 1860
+      text: That “darkness” signifies falsity, and “thick darkness” evil
+  - term: ሰይፎ
+    gloss: his sword
+    verses:
+    - '88:2'
+    swedenborg:
+    - ref: AC 2799
+      text: A “sword” in the internal sense signifies the truth of faith combating, and also the vastation
+        of truth; and in the opposite sense falsity combating, and the punishment of falsity.
+    - ref: AC 6353
+      text: That a “sword” signifies falsity combating and slaying
+  - term: ይወግኦ አሐዱ ለካልኡ
+    gloss: smite (gore) one another
+    verses:
+    - '88:2'
+    swedenborg:
+    - ref: AC 4251
+      text: from the signification of “smiting” as being to destroy
+  - term: ኵላ ምድር አድለቅለቀት
+    gloss: the whole earth quaked
+    verses:
+    - '88:2'
+    swedenborg:
+    - ref: AE 400a
+      text: from the signification of “earthquake,” as being a change of state of the church
+  - term: ወገረ
+    gloss: threw, stoned (the gloss of this verse is uncertain)
+    verses:
+    - '88:3'
+    swedenborg:
+    - ref: AC 7456
+      text: from the signification of “stoning” as being to extinguish and blot out falsities; but in
+        the opposite sense, when done by the evil, as being to extinguish and blot out the truths of faith.
+  - term: ከዋክብተ ዐቢያነ
+    gloss: great stars
+    verses:
+    - '88:3'
+    aramaic:
+    - כבי°א שגיאיא (4QEn^e 4 i 11)
+    swedenborg:
+    - ref: AC 2849
+      text: from the signification of the “stars” as being the knowledges of good and truth
+  - term: ኀፍረቶሙ ከመ ኀፍረተ አፍራስ
+    gloss: privy members like those of horses
+    verses:
+    - '88:3'
+    swedenborg:
+    - ref: AC 2762
+      text: That a “horse” signifies the faculty of understanding is from no other source than the representatives
+        in the other life.
+  - term: ንቅዓተ ምድር
+    gloss: cleft (chasm) of the earth
+    verses:
+    - '88:3'
+    swedenborg:
+    - ref: AC 8278
+      text: In these passages the “abyss” denotes the hells, thus also falsities from cupidities, for
+        these are in the hells and make them.
   reading: null
 - id: '06'
   ref: 89:1–9
@@ -702,6 +1388,245 @@ parts:
     ref: Gen 6–9
     note: 'Historical correlate: Noah and the flood; Shem, Ham, Japheth.'
     source: aa_report
+  images:
+  - term: ምሥጢረ
+    gloss: mystery, secret
+    verses:
+    - '89:1'
+    swedenborg:
+    - ref: AE 88
+      text: from the signification of “mystery,” as being what lies concealed in the vision that John
+        had
+  - term: ይርዕድ
+    gloss: 'trembling (Charles: "without his being terrified")'
+    verses:
+    - '89:1'
+    swedenborg:
+    - ref: AC 8822
+      text: from the signification of “to tremble,” as being commotion
+  - term: ተወልደ … ወኮነ ሰብአ
+    gloss: was born (an ox) and became a man
+    verses:
+    - '89:1'
+    aramaic:
+    - על חד מן תוריא "to one of the bulls" (4QEn^e 4 i 13)
+    swedenborg:
+    - ref: AC 4287
+      text: That “man” denotes good is because the Lord is the only man
+    - ref: AC 530
+      passage: Gen 5:29
+      text: by “Noah” is signified the ancient church, or the doctrine that remained from the most ancient
+        church
+  - term: መስቀረ ዐባየ; መስቀር
+    gloss: a great vessel; the vessel
+    verses:
+    - '89:1'
+    - '89:6'
+    - '89:8'
+    - '89:9'
+    aramaic:
+    - ערב חדה (4QEn^e 4 i 14)
+    - לערבא; וערבא (4QEn^e 4 i 15)
+    - וערבה (4QEn^e 4 i 20)
+    swedenborg:
+    - ref: AC 639
+      passage: Gen 6:14
+      text: That by the “ark” is signified the man of that church, or the church called “Noah,”
+  - term: ሠለስቱ አልሕምት
+    gloss: three oxen
+    verses:
+    - '89:1'
+    - '89:9'
+    swedenborg:
+    - ref: AC 764
+      passage: Gen 7:13
+      text: “Shem, Ham, and Japheth,” what was of the churches that were thence derived
+  - term: ተከድነ ላዕሌሆሙ
+    gloss: it was covered over them
+    verses:
+    - '89:1'
+    aramaic:
+    - חפית וכסית "covered and hidden" (4QEn^e 4 i 15)
+    swedenborg:
+    - ref: AC 781
+      passage: Gen 7:16
+      text: “and Jehovah shut after him” signifies that man no longer had such communication with heaven
+        as had the man of the celestial church
+  - term: ናሕሰ ልዑለ; ናሕስ ልዑል
+    gloss: a high roof
+    verses:
+    - '89:2'
+    - '89:7'
+    swedenborg:
+    - ref: AC 10184
+      text: A “roof” denotes the inmost because it is supreme or highest
+  - term: ሰብዐቱ አስራብ
+    gloss: seven torrents (channels)
+    verses:
+    - '89:2'
+    - '89:7'
+    aramaic:
+    - מרזבין שבעה שפכין "seven channels pouring" (4QEn^e 4 i 16)
+    swedenborg:
+    - ref: AC 716
+      text: That “seven” signifies what is holy, or holy things
+    - ref: AC 754
+      passage: Gen 7:11
+      text: “the cataracts of heaven were opened” signifies the extreme of temptation as to the things
+        of the understanding
+  - term: ዐጸድ
+    gloss: enclosure, court, fold
+    verses:
+    - '89:2'
+    - '89:3'
+    - '89:4'
+    - '89:5'
+    swedenborg: []
+    note: No statement found by keyword search in Arcana Coelestia, Apocalypse Explained and Heaven and
+      Hell.
+  - term: ማየ ብዙኀ; ማይ
+    gloss: much water; water
+    verses:
+    - '89:2'
+    - '89:3'
+    - '89:4'
+    - '89:5'
+    - '89:6'
+    - '89:8'
+    aramaic:
+    - מין (4QEn^e 4 i 18)
+    - מיא (4QEn^e 4 i 20)
+    swedenborg:
+    - ref: AC 739
+      text: For “waters” signify especially the spiritual things of man, the intellectual things of faith,
+        and the opposites of these, which are falsities; as may be confirmed by very many passages from
+        the Word.
+    - ref: AC 660
+      text: That by the “flood” is signified an inundation of evil and falsity
+  - term: አንቅዕታት ተርኅዉ
+    gloss: springs were opened
+    verses:
+    - '89:3'
+    aramaic:
+    - חדרין פתיחו "chambers were opened" (4QEn^e 4 i 17)
+    swedenborg:
+    - ref: AC 754
+      passage: Gen 7:11
+      text: “all the fountains of the great deep were broken up” signifies the extreme of temptation as
+        to the things of the will
+  - term: ጽልመት ወጊሜ
+    gloss: darkness and mist
+    verses:
+    - '89:4'
+    swedenborg:
+    - ref: AC 1860
+      text: That “darkness” signifies falsity, and “thick darkness” evil
+  - term: ይሰጠሙ ወይትወኀጡ ወይትሀጐሉ; ተሰጥሙ; ተሀጕሉ
+    gloss: they sank and were swallowed and perished; sank; perished
+    verses:
+    - '89:5'
+    - '89:6'
+    aramaic:
+    - שקעין וטבעין "sinking and drowning" (4QEn^e 4 i 19)
+    swedenborg:
+    - ref: AC 705
+      text: by which is signified not only the temptations which the man of the church called “Noah” had
+        to undergo before he could be regenerated, but also the desolation of those who could not be regenerated
+  - term: መስቀር ይደቢ ዲበ ማይ
+    gloss: the vessel floated on the water
+    verses:
+    - '89:6'
+    aramaic:
+    - וערבה פרחה עלא מן מיא "and the vessel flew (floated) above the water" (4QEn^e 4 i 20)
+    swedenborg: []
+    note: No statement found by keyword search in Arcana Coelestia, Apocalypse Explained and Heaven and
+      Hell.
+  - term: ቀላይ
+    gloss: the deep
+    verses:
+    - '89:6'
+    swedenborg:
+    - ref: AC 756
+      text: from the signification of the “deep,” namely, yearnings and the falsities thence derived
+  - term: ሰሰሉ እልኩ አስራብ; ንቅዓተ ምድር ዐረየ
+    gloss: the torrents were removed; the chasms of the earth were levelled
+    verses:
+    - '89:7'
+    aramaic:
+    - חדריא שכירו "the chambers were stopped" (4QEn^e 4 ii 2)
+    swedenborg:
+    - ref: AC 843
+      passage: Gen 8:2
+      text: These words signify that temptation ceased;
+  - term: ማዕምቃት ካልኣን ተፈትሑ
+    gloss: other abysses were opened
+    verses:
+    - '89:7'
+    swedenborg:
+    - ref: AC 8278
+      text: In these passages the “abyss” denotes the hells, thus also falsities from cupidities, for
+        these are in the hells and make them.
+  - term: ተከሥተ ምድር
+    gloss: the earth appeared (was uncovered)
+    verses:
+    - '89:8'
+    swedenborg:
+    - ref: AC 898
+      passage: Gen 8:13
+      text: The face of the ground is said to be “dry” when falsities no longer appear.
+  - term: መስቀር ነበረ ውስተ ምድር
+    gloss: the vessel settled on the earth
+    verses:
+    - '89:8'
+    swedenborg:
+    - ref: AC 850
+      passage: Gen 8:4
+      text: “The ark rested” signifies regeneration
+  - term: ተግሕሠት ጽልመት ወኮነ ብርሃን
+    gloss: the darkness withdrew and there was light
+    verses:
+    - '89:8'
+    swedenborg:
+    - ref: AC 1860
+      text: That “darkness” signifies falsity, and “thick darkness” evil
+    - ref: AE 27
+      text: “light” signifies Divine truth proceeding from the Lord
+  - term: ላሕም ጸዐዳ ዘኮነ ብእሴ ወፅአ
+    gloss: the white ox who had become a man came out
+    verses:
+    - '89:9'
+    swedenborg:
+    - ref: AC 1060
+      passage: Gen 9:18
+      text: “that went forth from the ark” signifies those who are regenerate
+  - term: ጸዐዳ; ቀይሕ ከመ ደም; ጸሊም
+    gloss: white; red as blood; black
+    verses:
+    - '89:9'
+    swedenborg:
+    - ref: AC 3993
+      text: “White” in the internal sense signifies truth, properly the Lord’s righteousness and merit,
+        and derivatively the Lord’s righteousness and merit in man.
+    - ref: AC 3300
+      text: from the signification of “red” as being the good of life
+    - ref: AC 3993
+      text: in general “black” signifies evil, and specifically what is man’s own, because this is nothing
+        but evil.
+    - ref: AC 1060
+      passage: Gen 9:18
+      text: “Shem” signifies the internal church; “Ham” signifies the church corrupted; “Japheth” signifies
+        the external church
+  - term: ደም
+    gloss: blood
+    verses:
+    - '89:9'
+    swedenborg:
+    - ref: AC 1001
+      text: That the “blood” signifies charity, is evident from many things. Thus it signifies the new
+        will part which the regenerate spiritual man receives from the Lord, and which is the same as
+        charity
+    - ref: AC 6978
+      text: That “blood” signifies the falsification of truth and its profanation
   reading: null
 - id: '07'
   ref: 89:10–12
@@ -826,6 +1751,212 @@ parts:
     ref: Gen 10–35
     note: 'Historical correlate: Abraham, Ishmael, Isaac, Esau, Jacob and his twelve sons.'
     source: aa_report
+  images:
+  - term: አራዊተ ገዳም
+    gloss: beasts of the field (wild beasts)
+    verses:
+    - '89:10'
+    swedenborg:
+    - ref: AE 650a
+      text: “beasts of the field” signify the affections of the natural man
+    - ref: AE 388a
+      text: from the signification of “wild beasts,” as being the lusts and falsities that spring from
+        the love of self and the world
+  - term: አዕዋፍ
+    gloss: birds
+    verses:
+    - '89:10'
+    swedenborg:
+    - ref: AC 1834
+      text: “Fowls” in the Word signify truth—as shown above —and also in the opposite sense falsity
+  - term: ኅብረ አሕዛብ
+    gloss: kinds (literally "variety of nations"); the gloss is uncertain
+    verses:
+    - '89:10'
+    swedenborg:
+    - ref: AC 1259
+      text: That the “nations” denote the goods of charity
+  - term: አናብስተ
+    gloss: lions
+    verses:
+    - '89:10'
+    swedenborg:
+    - ref: AC 6367
+      text: That a “lion” denotes the good of celestial love and the derivative truth, in its power, and
+        also that in the opposite sense it denotes the evil of the love of self in its power
+  - term: አናምርተ
+    gloss: leopards
+    verses:
+    - '89:10'
+    swedenborg:
+    - ref: AE 780a
+      text: from the signification of a “leopard,” as being reasonings that are discordant and yet appear
+        as if true
+  - term: አዝእብተ
+    gloss: wolves
+    verses:
+    - '89:10'
+    swedenborg:
+    - ref: AC 6441
+      text: from the signification of a “wolf,” as being one who seizes and scatters; and as in the Word
+        “beasts” signify cupidities, a “wolf” signifies the avidity of seizing
+  - term: አክልብተ
+    gloss: dogs
+    verses:
+    - '89:10'
+    swedenborg:
+    - ref: AC 9231
+      text: from the signification of “dogs,” as being those who render the good of faith unclean through
+        falsifications
+    - ref: AE 455b
+      text: a “dog” signifying appetite and eagerness
+  - term: አጽዕብተ
+    gloss: hyenas
+    verses:
+    - '89:10'
+    swedenborg: []
+    note: No statement found by keyword search in Arcana Coelestia, Apocalypse Explained and Heaven and
+      Hell.
+  - term: ሐራውያ ገዳም
+    gloss: wild boars
+    verses:
+    - '89:10'
+    swedenborg: []
+    note: No statement found by keyword search in Arcana Coelestia, Apocalypse Explained and Heaven and
+      Hell.
+  - term: ቈናጽለ
+    gloss: foxes (the Greek of 89:42 has ἀλώπεκες for this word)
+    verses:
+    - '89:10'
+    swedenborg: []
+    note: No statement found by keyword search in Arcana Coelestia, Apocalypse Explained and Heaven and
+      Hell.
+  - term: ግሔያተ
+    gloss: a small animal; the gloss is uncertain (Charles "squirrels")
+    verses:
+    - '89:10'
+    swedenborg: []
+    note: No statement found by keyword search in Arcana Coelestia, Apocalypse Explained and Heaven and
+      Hell.
+  - term: ሐንዘረ
+    gloss: swine
+    verses:
+    - '89:10'
+    swedenborg:
+    - ref: AE 1044
+      text: “swine” signify filthy loves, such as are those in the hells of adulterers
+  - term: ሲሲተ
+    gloss: a bird; the gloss is uncertain
+    verses:
+    - '89:10'
+    swedenborg: []
+    note: No statement found by keyword search in Arcana Coelestia, Apocalypse Explained and Heaven and
+      Hell.
+  - term: አንስርተ
+    gloss: eagles (or vultures)
+    verses:
+    - '89:10'
+    swedenborg:
+    - ref: AE 281b
+      text: “eagles” signify those who are in truths, and also those who are in falsities, thus those
+        who are in true intelligence and those who are in false intelligence
+  - term: አውስተ
+    gloss: a bird; the gloss is uncertain
+    verses:
+    - '89:10'
+    swedenborg: []
+    note: No statement found by keyword search in Arcana Coelestia, Apocalypse Explained and Heaven and
+      Hell.
+  - term: ሆባየ
+    gloss: a bird; the gloss is uncertain
+    verses:
+    - '89:10'
+    swedenborg: []
+    note: No statement found by keyword search in Arcana Coelestia, Apocalypse Explained and Heaven and
+      Hell.
+  - term: ፎቃንሰ
+    gloss: a bird; the gloss is uncertain
+    verses:
+    - '89:10'
+    swedenborg: []
+    note: No statement found by keyword search in Arcana Coelestia, Apocalypse Explained and Heaven and
+      Hell.
+  - term: ቋዓተ
+    gloss: ravens
+    verses:
+    - '89:10'
+    swedenborg:
+    - ref: AC 866
+      text: That a “raven” signifies falsities is evident in a general way from what has been said and
+        shown above concerning birds, that they signify things of understanding, of reason, and of memory-knowledge,
+        and also the opposite, which are reasonings and falsities.
+  - term: ላሕም ጸዐዳ
+    gloss: a white ox
+    verses:
+    - '89:10'
+    - '89:11'
+    - '89:12'
+    swedenborg:
+    - ref: AC 5198
+      text: Hence it is that a “cow” signifies the truth of the natural, for an “ox” signifies its good.
+    - ref: AC 3993
+      text: “White” in the internal sense signifies truth, properly the Lord’s righteousness and merit,
+        and derivatively the Lord’s righteousness and merit in man.
+  - term: ይትናሰኩ
+    gloss: bite one another
+    verses:
+    - '89:11'
+    swedenborg:
+    - ref: AC 6400
+      passage: Gen 49:17
+      text: from the signification of “biting,” as being to adhere, and thereby do harm to
+  - term: አድገ ገዳም; አእዱገ ገዳም
+    gloss: wild ass; wild asses
+    verses:
+    - '89:11'
+    aramaic:
+    - ערדין (4QEn^d 2 i 25)
+    swedenborg:
+    - ref: AC 1948
+      passage: Gen 16:12
+      text: “He shall be a wild-ass man” signifies rational truth
+    - ref: AC 2781
+      text: That by the “wild-ass” truth separate from good is signified
+  - term: ሐራውያ ገዳም ጸሊመ; አሕርወ
+    gloss: black wild boar; boars
+    verses:
+    - '89:12'
+    aramaic:
+    - חזי]ר אכום "black boar" (4QEn^d 2 i 26)
+    swedenborg:
+    - ref: AC 3993
+      text: in general “black” signifies evil, and specifically what is man’s own, because this is nothing
+        but evil.
+  - term: በግዕ ጸዐዳ
+    gloss: white sheep
+    verses:
+    - '89:12'
+    aramaic:
+    - דכר די ען "ram of the flock" (4QEn^d 2 i 26)
+    swedenborg:
+    - ref: AC 4169
+      text: That “sheep” signify goods
+    - ref: AC 3993
+      text: “White” in the internal sense signifies truth, properly the Lord’s righteousness and merit,
+        and derivatively the Lord’s righteousness and merit in man.
+  - term: ዐሠርተ ወክልኤተ አባግዐ
+    gloss: twelve sheep
+    verses:
+    - '89:12'
+    aramaic:
+    - ']עש°ר (4QEn^d 2 i 27)'
+    swedenborg:
+    - ref: AC 2089
+      text: That “twelve” signifies all the things of faith
+    - ref: AC 4603
+      passage: Gen 35:22
+      text: from the signification of “twelve” as being all, and when predicated of the sons of Jacob
+        or of the tribes named from them as being all things of truth and good
   reading: null
 - id: 08
   ref: 89:13–20
@@ -965,6 +2096,221 @@ parts:
     ref: Exod 1–12
     note: 'Historical correlate: Joseph, Egypt, Moses and Aaron, Pharaoh.'
     source: aa_report
+  images:
+  - term: ልህቁ; ልህቀ
+    gloss: grew up
+    verses:
+    - '89:13'
+    swedenborg:
+    - ref: AC 6755
+      text: from the signification of “to grow” as being increase
+  - term: ዐሠርቱ ወክልኤቱ አባግዕ
+    gloss: twelve sheep
+    verses:
+    - '89:13'
+    swedenborg:
+    - ref: AC 2089
+      text: That “twelve” signifies all the things of faith
+    - ref: AC 4169
+      text: That “sheep” signify goods
+  - term: መጠውዎ ለአእዱገ ገዳም
+    gloss: handed him over to the wild asses
+    verses:
+    - '89:13'
+    aramaic:
+    - וערד°יא יהב° "and the wild asses gave" (4QEn^e 4 ii 15)
+    - לערד°יא וערדיא "to the wild asses, and the wild asses" (4QEn^d 2 i 28)
+    swedenborg:
+    - ref: AC 4758
+      passage: Gen 37:28
+      text: from the signification of “selling” as being to alienate in respect to those who are in faith
+        separate, who here are Joseph’s brethren, for they sold him; and as being to be received in respect
+        to those who are in simple good, who are here the Ishmaelites, for they bought him.
+  - term: አእዱገ ገዳም
+    gloss: wild asses
+    verses:
+    - '89:13'
+    swedenborg:
+    - ref: AC 1948
+      passage: Gen 16:12
+      text: “He shall be a wild-ass man” signifies rational truth
+    - ref: AC 2781
+      text: That by the “wild-ass” truth separate from good is signified
+  - term: አዝእብት
+    gloss: wolves
+    verses:
+    - '89:13'
+    - '89:14'
+    - '89:15'
+    - '89:16'
+    - '89:17'
+    - '89:18'
+    - '89:19'
+    - '89:20'
+    aramaic:
+    - ד°ביא° (4QEn^e 4 ii 17)
+    swedenborg:
+    - ref: AC 6441
+      text: from the signification of a “wolf,” as being one who seizes and scatters; and as in the Word
+        “beasts” signify cupidities, a “wolf” signifies the avidity of seizing
+  - term: ዐሠርቱ ወአሐዱ አባግዕ
+    gloss: eleven sheep
+    verses:
+    - '89:14'
+    swedenborg:
+    - ref: AE 194
+      text: But “eleven” signifies a state not yet full, and yet a receptive state such as there is with
+        well-disposed children and infants.
+  - term: ይኅድሩ ምስሌሁ ወይትረዐዩ
+    gloss: dwell with him and pasture
+    verses:
+    - '89:14'
+    swedenborg:
+    - ref: AC 6078
+      text: That “pasture” denotes the good and truth which restore and sustain the soul or spirit of
+        man
+  - term: መራዕየ ብዙኃነ ዘአባግዕ
+    gloss: many flocks of sheep
+    verses:
+    - '89:14'
+    swedenborg:
+    - ref: AC 6827
+      text: from the signification of a “flock” as being one who learns and is led by means of truth to
+        the good of charity (n. 343)
+  - term: እግዚእ; እግዚኦሙ; እግዚአ አባግዕ
+    gloss: the Lord; their Lord; the Lord of the sheep
+    verses:
+    - '89:14'
+    - '89:15'
+    - '89:16'
+    - '89:20'
+    swedenborg: []
+    note: The vision's name for the Lord; no single statement selected.
+  - term: ይፈርህዎሙ
+    gloss: feared them
+    verses:
+    - '89:15'
+    swedenborg:
+    - ref: AC 3718
+      text: from the signification of “fear” as being a sacred alteration
+    - ref: AC 8162
+      text: That “fear” denotes a horrible dread
+  - term: አጠቅዎሙ
+    gloss: oppressed them
+    verses:
+    - '89:15'
+    aramaic:
+    - ש°ריו למלחץ "began to oppress" (4QEn^e 4 ii 18)
+    swedenborg:
+    - ref: AC 6800
+      passage: Exod 2:23
+      text: from the signification of “bondage” as being an attempt to subjugate
+  - term: ገደፉ ደቂቆሙ በውሒዘ ማይ ብዙኅ
+    gloss: cast their young into a river of much water
+    verses:
+    - '89:15'
+    aramaic:
+    - שקע מין "a sinking of water" (4QEn^e 4 ii 19)
+    swedenborg:
+    - ref: AC 6693
+      passage: Exod 1:22
+      text: That this signifies that they should immerse in falsities all truths which appear
+    - ref: AC 6693
+      passage: Exod 1:22
+      text: from the signification of “river” as being things that belong to intelligence (n. 108, 109,
+        2702, 3051), here in the opposite sense, things contrary, thus falsities.
+  - term: ይጽርሑ; ይስክዩ; ይጸርሑ
+    gloss: cry; complain (petition)
+    verses:
+    - '89:15'
+    - '89:16'
+    swedenborg:
+    - ref: AC 6801
+      passage: Exod 2:23
+      text: That this signifies entreaty is evident without explication.
+    - ref: AC 6802
+      passage: Exod 2:23
+      text: That this signifies that they were heard is also evident without explication
+  - term: በግዕ ዘድኅነ … ነፍጸ ወኀለፈ ውስተ አእዱገ ገዳም
+    gloss: the sheep that escaped fled and passed over to the wild asses
+    verses:
+    - '89:16'
+    swedenborg:
+    - ref: AC 4136
+      text: “to flee” denotes to be separated
+  - term: ወረደ … እምጽርሕ ልዑል
+    gloss: came down … from a high chamber
+    verses:
+    - '89:16'
+    aramaic:
+    - עד נחת "until (he) came down" (4QEn^e 4 ii 21)
+    swedenborg:
+    - ref: AC 6854
+      passage: Exod 3:8
+      text: from the signification of “coming down” as being to let himself down
+  - term: ጸውዖ; ተናግሮ
+    gloss: called; spoke with him
+    verses:
+    - '89:17'
+    swedenborg:
+    - ref: AC 6790
+      text: from the signification of “calling” as being to be conjoined
+    - ref: AC 2951
+      text: from the signification of “speaking” as being to think (n. 2271, 2287), and likewise to will
+        (n. 2626), and thus to flow in, because influx is thereby effected
+  - term: ያስምዕ; አስምዑ
+    gloss: testify (bear witness)
+    verses:
+    - '89:17'
+    - '89:18'
+    swedenborg:
+    - ref: AC 4197
+      text: That a “testimony” denotes the good from which is truth, and the truth which is from good
+  - term: ካልእ በግዕ ተራከቦ
+    gloss: another sheep met him
+    verses:
+    - '89:18'
+    swedenborg:
+    - ref: AC 7054
+      passage: Exod 4:27
+      text: from the signification of “going to meet” as being to be conjoined
+  - term: ማኅበሮሙ
+    gloss: their assembly
+    verses:
+    - '89:18'
+    swedenborg: []
+    note: No statement found by keyword search in Arcana Coelestia, Apocalypse Explained and Heaven and
+      Hell.
+  - term: ጸንዑ … በኵሉ ኀይሎሙ
+    gloss: grew harsher … with all their power
+    verses:
+    - '89:19'
+    swedenborg:
+    - ref: AC 6343
+      text: from the signification of “strength,” as being the power that is in good
+  - term: ይዝብጦሙ
+    gloss: smite them
+    verses:
+    - '89:20'
+    swedenborg:
+    - ref: AC 4251
+      text: from the signification of “smiting” as being to destroy
+  - term: አዝእብት … የዐውይዉ
+    gloss: the wolves lament (cry out)
+    verses:
+    - '89:20'
+    swedenborg:
+    - ref: AC 7953
+      passage: Exod 12:30
+      text: And there was a great cry in Egypt signifies interior lamentation
+  - term: አባግዕ አርመሙ ወእምሶቤሃ ኢጸርሑ
+    gloss: the sheep fell silent and from then on did not cry
+    verses:
+    - '89:20'
+    swedenborg:
+    - ref: AC 8176
+      passage: Exod 14:14
+      text: from the signification of “to be silent,” as being to acquiesce
   reading: null
 - id: 09
   ref: 89:21–27
@@ -1054,6 +2400,118 @@ parts:
     ref: Exod 14
     note: 'Historical correlate: the crossing of the sea.'
     source: aa_report
+  images:
+  - term: ተጸለሉ አዕይንቲሆሙ
+    gloss: their eyes were blinded (the wolves')
+    verses:
+    - '89:21'
+    swedenborg:
+    - ref: AC 2383
+      text: Here the “blind” denotes those who are in ignorance of truth, being chiefly those outside
+        the church.
+    - ref: AC 7711
+      passage: Exod 10:21
+      text: from the signification of “thick darkness” as being a complete privation of truth and good
+  - term: ይተልውዎሙ; ይትልውዎሙ; ተለውዎ; ሮጹ ድኅሬሆሙ
+    gloss: pursued; followed him; ran after them
+    verses:
+    - '89:21'
+    - '89:22'
+    - '89:23'
+    - '89:25'
+    swedenborg:
+    - ref: AC 5744
+      text: “to follow” denotes a disposition to adjoin
+  - term: ይመርሖሙ
+    gloss: leads them
+    verses:
+    - '89:22'
+    - '89:24'
+    swedenborg:
+    - ref: AC 8110
+      passage: Exod 13:22
+      text: That this signifies that the presence of the Lord was perpetual
+  - term: ገጹ ስቡሕ ወክቡር ወግሩም ራእዩ
+    gloss: his face glorious and honoured, and his appearance terrible
+    verses:
+    - '89:22'
+    swedenborg:
+    - ref: AE 74
+      text: from the signification of “face,” as being, in reference to the Lord, Divine love, from which
+        is all good
+    - ref: AC 8427
+      text: That “glory” denotes the presence and the advent of the Lord, is because in the supreme sense
+        “glory” denotes the Divine truth which proceeds from the Lord
+  - term: አይገ ማይ
+    gloss: a sea (a body of water)
+    verses:
+    - '89:23'
+    - '89:24'
+    - '89:25'
+    - '89:26'
+    aramaic:
+    - מ°י°א° (4QEn^e 4 iii 13)
+    swedenborg:
+    - ref: AC 8201
+      passage: Exod 14:21
+      text: from the signification of “the sea,” as being falsity, for by “the sea” are here signified
+        its waters, which denote falsities (see n. 8137, 8138)
+    - ref: AC 2850
+      text: from the signification of the “sea” as being memory-knowledges in general, or a gathering
+        of them
+  - term: ተሠጠ; ቆመ ማይ እምዝየ ወእምዝየ
+    gloss: was split; the water stood on this side and on that
+    verses:
+    - '89:24'
+    swedenborg:
+    - ref: AC 8185
+      passage: Exod 14:16
+      text: That this signifies that they who are of the spiritual church may pass safely and without
+        the influx of falsity
+  - term: ቆመ ማእከሎሙ ወማእከለ አዝእብት
+    gloss: stood between them and the wolves
+    verses:
+    - '89:24'
+    swedenborg:
+    - ref: AC 8195
+      passage: Exod 14:19
+      text: That this signifies the presence of the Lord protecting the things of the will, as it had
+        previously protected those of the understanding
+  - term: ገብኡ ከመ ይጕየዩ እምቅድመ ገጹ
+    gloss: turned to flee from before his face
+    verses:
+    - '89:26'
+    swedenborg:
+    - ref: AC 4136
+      text: “to flee” denotes to be separated
+  - term: ተጋብአ ወኮነ ከመ ፍጥረቱ
+    gloss: gathered and became as it was created
+    verses:
+    - '89:26'
+    swedenborg:
+    - ref: AC 8229
+      passage: Exod 14:28
+      text: That this signifies the return of the falsities into them
+  - term: ከደኖሙ
+    gloss: covered them
+    verses:
+    - '89:26'
+    aramaic:
+    - חפו עליהון "covered them" (4QEn^e 4 iii 15, 89:27)
+    swedenborg:
+    - ref: AC 8230
+      passage: Exod 14:28
+      text: That this signifies that their own falsities hid them
+  - term: ተሀጕሉ … ወተሰጥሙ
+    gloss: perished … and sank
+    verses:
+    - '89:27'
+    aramaic:
+    - ']ביא רדפין לענ[ "the wolves pursuing the sheep" (4QEn^e 4 iii 14)'
+    swedenborg:
+    - ref: AC 7655
+      text: from the signification of “to perish” as being to be cast down into hell, whence there is
+        no escape
   reading: null
 - id: '10'
   ref: 89:28–35
@@ -1152,7 +2610,7 @@ parts:
   - kind: manuscript
     ref: '89:29'
     note: 'Aramaic: "a high (rock)" (חד רם); "the summit" (לר[אש]).'
-    source: milik 4QEn^e 4 iii 19; 4QEn^d 2 ii 27
+    source: milik 4QEn^e 4 iii 19; milik 4QEn^d 2 ii 27
   - kind: manuscript
     ref: '89:31'
     note: The two Aramaic copies give "afraid and trembling" in opposite order (4QEn^c 4 1 against 4QEn^d
@@ -1213,6 +2671,188 @@ parts:
     ref: '89:31'
     note: Do not import Exod 20:19 (the people ask Moses to speak for them). The vision does not say it.
     source: check
+  images:
+  - term: ኀለፉ እምዝኩ ማይ
+    gloss: passed out of that water
+    verses:
+    - '89:28'
+    swedenborg:
+    - ref: AC 8185
+      passage: Exod 14:16
+      text: That this signifies that they who are of the spiritual church may pass safely and without
+        the influx of falsity
+  - term: በድው ኀበ አልቦ ማይ ወሣዕር
+    gloss: a wilderness where there is no water and grass
+    verses:
+    - '89:28'
+    aramaic:
+    - צדיותא אתר זי° "the wilderness, a place where" (4QEn^e 4 iii 16)
+    swedenborg:
+    - ref: AC 8346
+      passage: Exod 15:22
+      text: That a “wilderness” denotes a state of undergoing temptation
+    - ref: AC 8347
+      passage: Exod 15:22
+      text: consequently “not to find waters” denotes that truths failed
+  - term: ይክሥቱ አዕይንቲሆሙ ወይርአዩ
+    gloss: began to open their eyes and to see
+    verses:
+    - '89:28'
+    aramaic:
+    - ועיניהון התפתח° "and their eyes were opened" (4QEn^e 4 iii 17)
+    swedenborg:
+    - ref: AC 2701
+      text: It is said that “God opens the eyes” when he opens the interior sight or understanding
+  - term: ይርዕዮሙ
+    gloss: pastured them
+    verses:
+    - '89:28'
+    swedenborg:
+    - ref: AC 5201
+      text: That “to feed” denotes to be instructed
+  - term: ይሁቦሙ ማየ ወሣዕረ
+    gloss: gave them water and grass
+    verses:
+    - '89:28'
+    aramaic:
+    - ויהב לה° … מ°יא "and gave … water" (4QEn^e 4 iii 18)
+    swedenborg:
+    - ref: AC 739
+      text: For “waters” signify especially the spiritual things of man, the intellectual things of faith,
+        and the opposites of these, which are falsities; as may be confirmed by very many passages from
+        the Word.
+    - ref: AC 6723
+      text: That “grass” denotes true memory-knowledge
+  - term: ዝኩ በግዕ … ይመርሖሙ
+    gloss: that sheep … leading them
+    verses:
+    - '89:28'
+    - '89:32'
+    swedenborg: []
+    note: No statement found by keyword search in Arcana Coelestia, Apocalypse Explained and Heaven and
+      Hell.
+  - term: ዐርገ ዲበ ድማሑ ለዝኩ ኰኵሕ ነዊኅ
+    gloss: went up to the summit of that high rock
+    verses:
+    - '89:29'
+    - '89:32'
+    - '89:33'
+    aramaic:
+    - חד רם "one high" (4QEn^e 4 iii 19; 4QEn^d 2 ii 27)
+    - וסלק לראש כפא דן "and went up to the top of this rock" (4QEn^c 4 3)
+    swedenborg:
+    - ref: AC 8581
+      passage: Exod 17:6
+      text: from the signification of “a rock,” as being faith, here faith from the Lord, or the Lord
+        in respect to faith
+    - ref: AC 10580
+      text: That a “rock” denotes faith is from the appearances in the other life. There they who are
+        in faith dwell upon rocky heights, but they who are in love dwell upon mountains.
+  - term: ቆመ ቅድሜሆሙ ወራእዩ ዐቢይ ወግሩም ወኀያል
+    gloss: stood before them, and his appearance great and terrible and mighty
+    verses:
+    - '89:30'
+    aramaic:
+    - וחזיה תקיף ורב "and his appearance mighty and great" (4QEn^d 2 ii 29)
+    swedenborg:
+    - ref: AC 8598
+      text: from the signification of “standing,” as being to be conjoined and to flow in
+  - term: ፈርሁ; ይርዕዱ
+    gloss: feared; tremble
+    verses:
+    - '89:30'
+    - '89:31'
+    - '89:34'
+    - '89:35'
+    aramaic:
+    - ו°ד°ח°ל° "and feared" (4QEn^d 2 ii 30)
+    swedenborg:
+    - ref: AC 8822
+      passage: Exod 19:18
+      text: from the signification of “to tremble,” as being commotion
+    - ref: AC 3718
+      text: from the signification of “fear” as being a sacred alteration
+  - term: ኢንክል ቀዊመ ቅድመ እግዚእነ ወኢነጽሮቶ
+    gloss: we cannot stand before our Lord nor look on him
+    verses:
+    - '89:31'
+    aramaic:
+    - לא יכלי°ן° "(we) are not able" (4QEn^c 4 2)
+    swedenborg:
+    - ref: AC 8920
+      passage: Exod 20:19
+      text: That this signifies the reception of truth in an accommodated form which so they would obey
+  - term: ይጸለሉ አዕይንቲሆሙ
+    gloss: their eyes began to be blinded
+    verses:
+    - '89:32'
+    - '89:33'
+    swedenborg:
+    - ref: AC 2383
+      text: Here the “blind” denotes those who are in ignorance of truth, being chiefly those outside
+        the church.
+  - term: ይስሐቱ እምፍኖት እንተ አርአዮሙ; ስሕቱ
+    gloss: strayed from the way he had shown them; strayed
+    verses:
+    - '89:32'
+    - '89:33'
+    - '89:35'
+    aramaic:
+    - שגאהון "their straying" (4QEn^c 4 5)
+    - טע°יתא "the strayed" (4QEn^c 4 7, 8)
+    swedenborg:
+    - ref: AC 10422
+      text: from the signification of “going back from the way” as being to remove themselves from truths
+    - ref: AC 10422
+      passage: Exod 32:8
+      text: They have gone back suddenly from the way which I commanded them.
+  - term: ተምዕዐ ዐቢየ መዓተ
+    gloss: was angry with great wrath
+    verses:
+    - '89:33'
+    aramaic:
+    - ר°גז "was angry" (4QEn^c 4 4)
+    swedenborg:
+    - ref: AC 5798
+      text: “anger” and “wrath” denote a turning away and opposition on man’s part, and the attendant
+        punishing and not hearing appear like anger
+  - term: ወረደ እምነ ድማኁ ለኰኵሕ
+    gloss: came down from the summit of the rock
+    verses:
+    - '89:33'
+    swedenborg:
+    - ref: AC 8805
+      passage: Exod 19:14
+      text: from the signification of “going down,” when said of Moses, by whom is represented truth from
+        the Divine, as being application, and also preparation, through it
+  - term: ዐጸደ ዚኣሆሙ; አዕጻዲሆሙ
+    gloss: their fold; their folds (enclosures)
+    verses:
+    - '89:34'
+    - '89:35'
+    aramaic:
+    - לדיריהון "to their folds (dwellings)" (4QEn^c 4 6, 8)
+    swedenborg: []
+    note: No statement found by keyword search in Arcana Coelestia, Apocalypse Explained and Heaven and
+      Hell.
+  - term: እንዘ ይቅትሎሙ
+    gloss: slaying them
+    verses:
+    - '89:35'
+    swedenborg:
+    - ref: AC 10490
+      passage: Exod 32:27
+      text: That this signifies a closing in respect to the influx of good and truth and of that which
+        is related thereto
+  - term: አግብኦሙ
+    gloss: brought them back
+    verses:
+    - '89:35'
+    aramaic:
+    - אתיב° "brought back" (4QEn^c 4 8)
+    swedenborg:
+    - ref: AC 6518
+      text: from the signification of “returning,” as being presence
   reading: null
 - id: '11'
   ref: 89:36–40
@@ -1283,6 +2923,138 @@ parts:
     ref: Deut 34; Josh
     note: 'Historical correlate: the death of Moses and Aaron, Joshua and Caleb, the land.'
     source: aa_report
+  images:
+  - term: ኮነ ብእሴ
+    gloss: became a man
+    verses:
+    - '89:36'
+    aramaic:
+    - אתהפך והוא אנוש "was changed and became a man" (4QEn^c 4 10)
+    swedenborg:
+    - ref: AC 4287
+      text: That “man” denotes good is because the Lord is the only man
+  - term: ሐነጸ ቤተ ለእግዚአ አባግዕ
+    gloss: built a house for the Lord of the sheep
+    verses:
+    - '89:36'
+    swedenborg:
+    - ref: AC 3720
+      text: in the Word a “house” signifies good
+    - ref: AE 799a
+      text: from the signification of “tabernacle,” as being the church in respect to doctrine and worship
+    - ref: AC 153
+      text: to “build” is to raise up that which has fallen
+  - term: አቀሞሙ በውእቱ ቤት
+    gloss: made them stand in that house
+    verses:
+    - '89:36'
+    swedenborg:
+    - ref: AC 8598
+      text: from the signification of “standing,” as being to be conjoined and to flow in
+  - term: ሰከበ; ሰከቡ
+    gloss: lay down (slept)
+    verses:
+    - '89:37'
+    - '89:38'
+    - '89:39'
+    swedenborg:
+    - ref: AC 3696
+      text: That in the Word “to lie down” signifies a state of tranquillity
+  - term: ተሀጕሉ ኵሎሙ አባግዕ ዐቢያን
+    gloss: all the great sheep perished
+    verses:
+    - '89:37'
+    swedenborg:
+    - ref: AC 7655
+      text: from the signification of “to perish” as being to be cast down into hell, whence there is
+        no escape
+  - term: ንኡሳን ተንሥኡ ህየንቴሆሙ
+    gloss: small ones rose up in their place
+    verses:
+    - '89:37'
+    swedenborg: []
+    note: No statement found by keyword search in Arcana Coelestia, Apocalypse Explained and Heaven and
+      Hell.
+  - term: መርዔት
+    gloss: pasture
+    verses:
+    - '89:37'
+    swedenborg:
+    - ref: AC 6078
+      text: That “pasture” denotes the good and truth which restore and sustain the soul or spirit of
+        man
+  - term: ፈለገ ማይ; ውሒዘ ማይ
+    gloss: a stream of water; a river of water
+    verses:
+    - '89:37'
+    - '89:39'
+    swedenborg:
+    - ref: AC 5197
+      text: from the signification of a “river” as being a boundary
+    - ref: AE 518a
+      text: from the signification of “rivers,” as being the understanding of truth
+  - term: ተሌለየ እምኔሆሙ
+    gloss: was separated from them
+    verses:
+    - '89:38'
+    swedenborg: []
+    note: No statement found by keyword search in Arcana Coelestia, Apocalypse Explained and Heaven and
+      Hell.
+  - term: ኀሠሥዎ ወጸርሑ ዲቤሁ ዐቢየ ጽራሐ
+    gloss: sought him and cried over him with a great cry
+    verses:
+    - '89:38'
+    swedenborg:
+    - ref: AC 4786
+      text: Among the externals by which internals were represented in the ancient churches was wailing
+        and weeping over the dead, by which was signified interior mourning
+    - ref: AE 459
+      text: it is from this that “crying” signifies in the Word all spiritual affection, whether of joy
+        or of grief, or some other affection
+  - term: አርመሙ እምጽራሑ
+    gloss: ceased from their crying
+    verses:
+    - '89:39'
+    swedenborg:
+    - ref: AC 8176
+      text: from the signification of “to be silent,” as being to acquiesce
+  - term: ኀለፍዎ ለዝኩ ውሒዘ ማይ
+    gloss: crossed that river of water
+    verses:
+    - '89:39'
+    swedenborg:
+    - ref: AC 8321
+      passage: Exod 15:16
+      text: from the signification of “passing over,” as being to be saved without danger of infestation
+  - term: እለ ይመርሕዎሙ ተክሎሙ ለእለ ሰከቡ
+    gloss: those who lead them in place of those who lay down
+    verses:
+    - '89:39'
+    swedenborg: []
+    note: No statement found by keyword search in Arcana Coelestia, Apocalypse Explained and Heaven and
+      Hell.
+  - term: መካን ሠናይ ወምድር ሐዋዝ ወስብሕት
+    gloss: a good place and a pleasant and glorious land
+    verses:
+    - '89:40'
+    swedenborg:
+    - ref: AC 8011
+      text: That “land” denotes the church is because by “land” in the Word is meant the land of Canaan,
+        and by “the land of Canaan” is signified the Lord’s kingdom and church
+  - term: ጸግቡ
+    gloss: were satisfied
+    verses:
+    - '89:40'
+    swedenborg:
+    - ref: AE 376d
+      text: “satiety” reception of good
+  - term: ውእቱ ቤት ማእከሎሙ
+    gloss: that house in their midst
+    verses:
+    - '89:40'
+    swedenborg:
+    - ref: AC 1074
+      text: In the Word the “midst” signifies the inmost
   reading: null
 - id: '12'
   ref: 89:41–50
@@ -1514,6 +3286,293 @@ parts:
     ref: Judg; 1–2 Sam; 1 Kgs 6–8
     note: 'Historical correlate: the judges, Samuel, Saul, David, Solomon and the temple.'
     source: aa_report
+  images:
+  - term: ይትከሠታ አዕይንቲሆሙ; ይጼለሉ
+    gloss: their eyes are opened; are blinded
+    verses:
+    - '89:41'
+    swedenborg:
+    - ref: AC 2701
+      text: It is said that “God opens the eyes” when he opens the interior sight or understanding
+    - ref: AC 2383
+      text: Here the “blind” denotes those who are in ignorance of truth, being chiefly those outside
+        the church.
+  - term: ካልእ በግዕ ወመርሖሙ ወአግብኦሙ
+    gloss: another sheep led them and brought them back
+    verses:
+    - '89:41'
+    swedenborg:
+    - ref: AC 6518
+      text: from the signification of “returning,” as being presence
+  - term: አክላብ; አክላበ
+    gloss: dogs
+    verses:
+    - '89:42'
+    - '89:43'
+    - '89:46'
+    - '89:47'
+    - '89:49'
+    greek:
+    - οἱ κύνες (89:42, 46, 47, 49)
+    swedenborg:
+    - ref: AC 9231
+      text: from the signification of “dogs,” as being those who render the good of faith unclean through
+        falsifications
+    - ref: AE 455b
+      text: a “dog” signifying appetite and eagerness
+  - term: ቈናጽል; ቈናጽለ
+    gloss: foxes
+    verses:
+    - '89:42'
+    - '89:43'
+    - '89:49'
+    greek:
+    - οἱ ἀλώπεκες (89:42, 43, 49)
+    swedenborg: []
+    note: No statement found by keyword search in Arcana Coelestia, Apocalypse Explained and Heaven and
+      Hell.
+  - term: ሐራውያ ሐቅል; ሐራውያ ገዳም
+    gloss: wild boars
+    verses:
+    - '89:42'
+    - '89:43'
+    - '89:49'
+    aramaic:
+    - חזירין שגיא "many boars" (4QEn^d 2 iii 28)
+    greek:
+    - οἱ ὕες (89:42, 43)
+    swedenborg: []
+    note: No statement found by keyword search in Arcana Coelestia, Apocalypse Explained and Heaven and
+      Hell.
+  - term: ይብልዕዎሙ
+    gloss: devour them
+    verses:
+    - '89:42'
+    greek:
+    - κατεσθίειν (89:42)
+    swedenborg:
+    - ref: AE 722
+      text: from the signification of “to devour,” as being to destroy
+  - term: ሐርጌ
+    gloss: ram
+    verses:
+    - '89:42'
+    - '89:43'
+    - '89:44'
+    - '89:45'
+    - '89:46'
+    - '89:47'
+    - '89:48'
+    - '89:49'
+    aramaic:
+    - לדכרא די ענ[ "to the ram of the flock" (4QEn^d 2 iii 29)
+    greek:
+    - κριόν, κριός (89:42–47)
+    swedenborg:
+    - ref: AC 2830
+      text: That a “ram” signifies that which is spiritual, or what is the same, those who are spiritual
+    - ref: AC 4170
+      text: “rams,” because they belong to the sheep, signify the truths of good
+  - term: ይውጋእ እም ዝየ ወእም ዝየ
+    gloss: to butt on this side and on that
+    verses:
+    - '89:43'
+    aramaic:
+    - ב°ק°רנ°ו°הי° "with his horns" (4QEn^d 2 iii 27)
+    greek:
+    - κερατίζειν καὶ ἐπιδιώκειν ἐν τοῖς κέρασιν (89:43)
+    swedenborg:
+    - ref: AC 2832
+      text: That a “horn” signifies the power of truth from good
+  - term: ተፈትሐ አዕይንቲሁ
+    gloss: whose eyes were opened
+    verses:
+    - '89:44'
+    greek:
+    - ὧν οἱ ὀφθαλμοὶ ἠνοίγησαν (89:44)
+    swedenborg:
+    - ref: AC 2701
+      text: It is said that “God opens the eyes” when he opens the interior sight or understanding
+  - term: ኀደገ ስብሐቶ
+    gloss: forsook its glory
+    verses:
+    - '89:44'
+    - '89:45'
+    aramaic:
+    - בארח "in the way" (4QEn^d 2 iii 30)
+    greek:
+    - ἀφῆκεν τὴν ὁδὸν αὐτοῦ "left its way" (89:44, 45)
+    swedenborg:
+    - ref: AC 8427
+      text: That “glory” denotes the presence and the advent of the Lord, is because in the supreme sense
+        “glory” denotes the Divine truth which proceeds from the Lord
+    - ref: AC 10422
+      text: from the signification of “going back from the way” as being to remove themselves from truths
+  - term: ይጕድኦሙ; ኬዶሙ
+    gloss: strike them; trampled them
+    verses:
+    - '89:44'
+    swedenborg:
+    - ref: AE 632
+      text: “to trample down the sanctuary” signifies to destroy the truths of doctrine from the Word
+  - term: ሖረ ዘእንበለ ተድላ
+    gloss: went without dignity (the gloss is uncertain)
+    verses:
+    - '89:44'
+    greek:
+    - πορεύεσθαι ἀνοδίᾳ "to go where there is no way" (89:44)
+    swedenborg: []
+    note: No statement found by keyword search in Arcana Coelestia, Apocalypse Explained and Heaven and
+      Hell.
+  - term: ፈነዎ ለበግዕ ኀበ ካልእ በግዕ
+    gloss: sent the sheep to another sheep
+    verses:
+    - '89:45'
+    greek:
+    - τὸν ἄρνα τοῦτον ἐπὶ ἄρνα ἕτερον "this lamb to another lamb" (89:45)
+    swedenborg: []
+    note: No statement found by keyword search in Arcana Coelestia, Apocalypse Explained and Heaven and
+      Hell.
+  - term: ተናገሮ ለባሕቲቱ
+    gloss: spoke to him alone
+    verses:
+    - '89:46'
+    greek:
+    - ἐλάλησεν αὐτῷ σιγῇ κατὰ μόνας "spoke to him in silence, alone" (89:46)
+    swedenborg:
+    - ref: AC 2951
+      text: from the signification of “speaking” as being to think (n. 2271, 2287), and likewise to will
+        (n. 2626), and thus to flow in, because influx is thereby effected
+  - term: መኰንነ ወመራሔ
+    gloss: ruler (judge) and leader
+    verses:
+    - '89:46'
+    - '89:48'
+    greek:
+    - εἰς ἄρχοντα καὶ εἰς ἡγούμενον (89:46)
+    swedenborg:
+    - ref: AC 5044
+      text: That a “prince” denotes primary truth
+  - term: ያጽሕብዎሙ
+    gloss: oppressed them
+    verses:
+    - '89:46'
+    greek:
+    - ἔθλιβον (89:46)
+    swedenborg:
+    - ref: AC 9268
+      text: from the signification of “oppressing” as being to infest with evils of life
+  - term: ሰደዶ; ነፍጸ እምቅድመ ገጹ
+    gloss: drove him out; fled from before his face
+    verses:
+    - '89:47'
+    greek:
+    - ἐπεδίωκεν … ἔφυγεν ἀπὸ προσώπου αὐτοῦ (89:47)
+    swedenborg:
+    - ref: AC 4136
+      text: “to flee” denotes to be separated
+  - term: አውደቅዎ
+    gloss: made him fall
+    verses:
+    - '89:47'
+    greek:
+    - ἔπεσεν ἔμπροσθεν τῶν κυνῶν "fell before the dogs" (89:47)
+    swedenborg: []
+    note: No statement found by keyword search in Arcana Coelestia, Apocalypse Explained and Heaven and
+      Hell.
+  - term: ወለደ አባግዐ ብዙኃነ ወሰከበ
+    gloss: begat many sheep and lay down
+    verses:
+    - '89:48'
+    swedenborg:
+    - ref: AC 4070
+      text: That the nativities or births are those of faith may be seen above, n. 1145, 1255; and that
+        “to bring forth” denotes to acknowledge in faith and act, n. 3905, 3915.
+    - ref: AC 3696
+      text: That in the Word “to lie down” signifies a state of tranquillity
+  - term: በግዕ ንኡስ ኮነ ሐርጌ
+    gloss: a little sheep became ram
+    verses:
+    - '89:48'
+    swedenborg:
+    - ref: AC 2830
+      text: That a “ram” signifies that which is spiritual, or what is the same, those who are spiritual
+  - term: ልህቁ ወበዝኁ
+    gloss: grew and multiplied
+    verses:
+    - '89:49'
+    greek:
+    - ηὐξήθησαν καὶ ἐπληθύνθησαν (89:49)
+    swedenborg:
+    - ref: AC 6755
+      text: from the signification of “to grow” as being increase
+  - term: ፈርሁ ወነፍጹ እምኔሁ
+    gloss: feared and fled from him
+    verses:
+    - '89:49'
+    greek:
+    - ἔφυγον ἀπ᾽ αὐτοῦ καὶ ἐφοβοῦντο αὐτόν (89:49)
+    swedenborg:
+    - ref: AC 3718
+      text: from the signification of “fear” as being a sacred alteration
+    - ref: AC 4136
+      text: “to flee” denotes to be separated
+  - term: ጐድአ ወቀተለ ኵሎ አራዊተ
+    gloss: struck and killed all the beasts
+    verses:
+    - '89:49'
+    swedenborg:
+    - ref: AC 6767
+      text: That “to kill” denotes to take away spiritual life
+  - term: ኢምንተኒ ግሙራ ኢመሠጡ
+    gloss: snatched nothing at all
+    verses:
+    - '89:49'
+    swedenborg: []
+    note: No statement found by keyword search in Arcana Coelestia, Apocalypse Explained and Heaven and
+      Hell.
+  - term: ቤት … ዐቢየ ወርኂበ
+    gloss: the house … great and broad
+    verses:
+    - '89:50'
+    swedenborg:
+    - ref: AC 3720
+      text: in the Word a “house” signifies good
+    - ref: AC 3434
+      text: from the signification of “breadth” as being truth
+  - term: ማኅፈድ ነዊኅ ዲበ ዝኩ ቤት
+    gloss: a high tower on that house
+    verses:
+    - '89:50'
+    swedenborg:
+    - ref: AC 4599
+      text: That “towers” signify interior things
+    - ref: AE 405b
+      text: “the towers which shall fall,” the falsities of doctrine that are from the love of self and
+        the world
+  - term: ተትሕተ ዝኩ ቤት ወማኅፈድሰ ተለዐለ
+    gloss: that house was low, but the tower was raised
+    verses:
+    - '89:50'
+    swedenborg:
+    - ref: AE 1232
+      text: “high” signifies in the Word what is internal
+  - term: እግዚአ አባግዕ ቆመ ዲበ ውእቱ ማኅፈድ
+    gloss: the Lord of the sheep stood on that tower
+    verses:
+    - '89:50'
+    swedenborg:
+    - ref: AC 8598
+      text: from the signification of “standing,” as being to be conjoined and to flow in
+  - term: ማእደ ምልእተ
+    gloss: a full table
+    verses:
+    - '89:50'
+    swedenborg:
+    - ref: AC 9527
+      text: from the signification of the “table” as being heaven, in respect to the reception of such
+        things as are from the Lord there, which are the good of love and the good of faith, and the consequent
+        blessedness and happiness
   reading: null
 - id: '13'
   ref: 89:51–58
@@ -1635,6 +3694,178 @@ parts:
     ref: 1–2 Kgs
     note: 'Historical correlate: the divided kingdoms, the prophets, Elijah (89:52).'
     source: aa_report
+  images:
+  - term: ስሕቱ ወሖሩ በብዙኅ ፍናዋት
+    gloss: strayed and went in many ways
+    verses:
+    - '89:51'
+    swedenborg:
+    - ref: AC 10422
+      text: from the signification of “going back from the way” as being to remove themselves from truths
+  - term: ኀደጉ … ቤተ ዚኣሆሙ; ቤቶ … ወማኅፈደ
+    gloss: forsook their house; his house and tower
+    verses:
+    - '89:51'
+    - '89:54'
+    - '89:56'
+    swedenborg:
+    - ref: AC 3720
+      text: in the Word a “house” signifies good
+    - ref: AC 4599
+      text: That “towers” signify interior things
+  - term: ጸውዐ … ወለአኮሙ; ፈነወ
+    gloss: called … and sent them; sent
+    verses:
+    - '89:51'
+    - '89:53'
+    swedenborg:
+    - ref: AC 6790
+      text: from the signification of “calling” as being to be conjoined
+  - term: ይቅትልዎሙ; ይቅትልዎ
+    gloss: kill them; kill him
+    verses:
+    - '89:51'
+    - '89:52'
+    swedenborg:
+    - ref: AC 6767
+      text: That “to kill” denotes to take away spiritual life
+  - term: ድኅነ … ወቀነጸ
+    gloss: was saved … and leapt away
+    verses:
+    - '89:52'
+    swedenborg:
+    - ref: AC 5899
+      text: from the signification of “escape,” as being deliverance from damnation
+  - term: አዕረጎ ኀቤየ ወአንበሮ
+    gloss: brought him up to me and made him dwell
+    verses:
+    - '89:52'
+    swedenborg:
+    - ref: AC 2762
+      passage: citing 2 Kgs 2:11
+      text: From this I could see what is signified by the chariot of fire and horses of fire seen by
+        Elisha when Elijah went up by a whirlwind into heaven
+  - term: ያስምዑ ወየዐውይዉ ዲቤሆሙ
+    gloss: testify and lament over them
+    verses:
+    - '89:53'
+    swedenborg:
+    - ref: AC 4201
+      text: from the signification of “witness,” as being confirmation
+  - term: ተጸለለ አዕይንቲሆሙ
+    gloss: their eyes were blinded
+    verses:
+    - '89:54'
+    swedenborg:
+    - ref: AC 2383
+      text: Here the “blind” denotes those who are in ignorance of truth, being chiefly those outside
+        the church.
+  - term: ቀትለ ብዙኀ … በበ መራዕይሆሙ
+    gloss: great slaughter … among their flocks
+    verses:
+    - '89:54'
+    swedenborg:
+    - ref: AC 6827
+      text: from the signification of a “flock” as being one who learns and is led by means of truth to
+        the good of charity (n. 343)
+  - term: ኀደጎሙ ውስተ እደ
+    gloss: left them in the hand of
+    verses:
+    - '89:55'
+    - '89:56'
+    - '89:58'
+    swedenborg:
+    - ref: AC 878
+      text: That the “hand” signifies and represents power is evident from the representatives in the
+        world of spirits
+  - term: አናብስት
+    gloss: lions
+    verses:
+    - '89:55'
+    - '89:56'
+    swedenborg:
+    - ref: AC 6367
+      text: That a “lion” denotes the good of celestial love and the derivative truth, in its power, and
+        also that in the opposite sense it denotes the evil of the love of self in its power
+  - term: አናምርት
+    gloss: leopards
+    verses:
+    - '89:55'
+    swedenborg:
+    - ref: AE 780a
+      text: from the signification of a “leopard,” as being reasonings that are discordant and yet appear
+        as if true
+  - term: አዝእብት
+    gloss: wolves
+    verses:
+    - '89:55'
+    swedenborg:
+    - ref: AC 6441
+      text: from the signification of a “wolf,” as being one who seizes and scatters; and as in the Word
+        “beasts” signify cupidities, a “wolf” signifies the avidity of seizing
+  - term: አጽእብት
+    gloss: hyenas
+    verses:
+    - '89:55'
+    swedenborg: []
+    note: No statement found by keyword search in Arcana Coelestia, Apocalypse Explained and Heaven and
+      Hell.
+  - term: ቈናጽል
+    gloss: foxes
+    verses:
+    - '89:55'
+    swedenborg: []
+    note: No statement found by keyword search in Arcana Coelestia, Apocalypse Explained and Heaven and
+      Hell.
+  - term: አራዊተ ገዳም
+    gloss: wild beasts
+    verses:
+    - '89:55'
+    - '89:57'
+    swedenborg:
+    - ref: AE 388a
+      text: from the signification of “wild beasts,” as being the lusts and falsities that spring from
+        the love of self and the world
+  - term: ይምሥጥዎሙ
+    gloss: tear (snatch) them
+    verses:
+    - '89:55'
+    - '89:56'
+    swedenborg: []
+    note: No statement found by keyword search in Arcana Coelestia, Apocalypse Explained and Heaven and
+      Hell.
+  - term: እጽራሕ በኵሉ ኀይልየ ወእጸውዖ
+    gloss: I cried with all my strength and called him
+    verses:
+    - '89:57'
+    swedenborg:
+    - ref: AC 8573
+      passage: Exod 17:4
+      text: That this signifies interior lamentation and intercession
+  - term: ተበልዑ ወተውኅጡ
+    gloss: were devoured and swallowed
+    verses:
+    - '89:57'
+    - '89:58'
+    swedenborg:
+    - ref: AE 722
+      text: from the signification of “to devour,” as being to destroy
+  - term: አርመመ እንዘ ይሬኢ ወተፈሥሐ
+    gloss: he was silent while he saw, and rejoiced
+    verses:
+    - '89:58'
+    swedenborg:
+    - ref: AC 8176
+      text: from the signification of “to be silent,” as being to acquiesce
+    - ref: AE 751
+      text: from the signification of “rejoicing,” as being joy on account of salvation
+  - term: ለመብልዕ
+    gloss: for food
+    verses:
+    - '89:58'
+    swedenborg:
+    - ref: AC 5293
+      text: In the internal sense “food” properly signifies the things that nourish the soul of man
   reading: null
 - id: '14'
   ref: 89:59–64
@@ -1727,6 +3958,123 @@ parts:
       received and as claimed.'
     source: owner; resolution; AC 5268
     status: proposed
+  images:
+  - term: ሰብዐ ኖላውያን
+    gloss: seventy shepherds
+    verses:
+    - '89:59'
+    swedenborg:
+    - ref: AC 6508
+      text: That “seventy” denotes an entire period, thus a full state
+    - ref: AC 6508
+      text: numbers multiplied signify the like with the simple numbers from which they are compounded,
+        n. 5291, 5335, 5708; thus “seventy” the like with “seven.”
+    - ref: AC 6426
+      text: from the signification of a “shepherd,” as being one who leads to the good of charity by means
+        of the truth of faith
+    - ref: AC 6779
+      text: from the signification of “shepherds” as being those who teach and lead to the good of charity
+        (see n. 343, 3795, 6044), here those who teach, but as they are in evils do not lead to the good
+        of charity
+  - term: ይርዐይዎሙ
+    gloss: pasture them
+    verses:
+    - '89:59'
+    swedenborg:
+    - ref: AC 5201
+      text: That “to feed” denotes to be instructed
+  - term: ፀማዶሙ
+    gloss: their companions (associates); the gloss is uncertain
+    verses:
+    - '89:59'
+    swedenborg:
+    - ref: AC 6765
+      text: from the signification of “companion” as being one who is in the truth of faith
+  - term: ትእዛዝ; ኵሎ ዘእኤዝዘክሙ … ግበሩ
+    gloss: command; do all that I command you
+    verses:
+    - '89:59'
+    - 89:62
+    - 89:63
+    swedenborg:
+    - ref: AC 5732
+      text: from the signification of “commanding,” as being influx
+  - term: በኍልቍ
+    gloss: by number
+    verses:
+    - 89:60
+    - 89:63
+    swedenborg:
+    - ref: AE 429
+      text: from the signification of “number,” as being the quality of the thing treated of
+  - term: ዘይትሀጐል … አህጕሉ
+    gloss: what is to perish … destroy them
+    verses:
+    - 89:60
+    swedenborg:
+    - ref: AC 7655
+      text: from the signification of “to perish” as being to be cast down into hell, whence there is
+        no escape
+  - term: ካልእ
+    gloss: another (the one who writes)
+    verses:
+    - 89:61
+    swedenborg: []
+    note: No statement found by keyword search in Arcana Coelestia, Apocalypse Explained and Heaven and
+      Hell.
+  - term: ጽጋበ ወሀጕለ
+    gloss: excess and destruction (the gloss of ጽጋበ is uncertain)
+    verses:
+    - 89:62
+    swedenborg: []
+    note: No statement found by keyword search in Arcana Coelestia, Apocalypse Explained and Heaven and
+      Hell.
+  - term: ጸሐፍ
+    gloss: write
+    verses:
+    - 89:62
+    - 89:64
+    swedenborg:
+    - ref: AC 9386
+      text: That “to write” denotes to impress on the life is because the purpose of writings is remembrance
+        to all posterity.
+  - term: በርእሶሙ
+    gloss: of themselves (literally "by their head")
+    verses:
+    - 89:62
+    swedenborg:
+    - ref: AE 577a
+      text: That the “head” signifies in the Word intelligence and wisdom, and in the contrary sense knowledge
+        and fatuous thought therefrom
+  - term: አንብብ በቅድሜየ
+    gloss: read (recount) before me
+    verses:
+    - 89:63
+    swedenborg:
+    - ref: AE 306
+      text: therefore “to open the book” signifies to know these things; “to read the book” signifies
+        to recognize them, and “to look upon the book” signifies to explore them.
+  - term: ስምዐ
+    gloss: testimony
+    verses:
+    - 89:63
+    swedenborg:
+    - ref: AC 4197
+      text: That a “testimony” denotes the good from which is truth, and the truth which is from good
+  - term: ኢያእምሩ ወኢታርእዮሙ ወኢትዝልፎሙ
+    gloss: let them not know; do not show them, do not rebuke them
+    verses:
+    - 89:64
+    swedenborg:
+    - ref: AC 4700
+      text: from the signification of “rebuking” as being to be indignant
+  - term: አዕርግ ኀቤየ
+    gloss: bring it up to me
+    verses:
+    - 89:64
+    swedenborg: []
+    note: No statement found by keyword search in Arcana Coelestia, Apocalypse Explained and Heaven and
+      Hell.
   reading: null
 - id: '15'
   ref: 89:65–71
@@ -1798,6 +4146,131 @@ parts:
     ref: 2 Kgs 24–25
     note: 'Historical correlate: the fall of Jerusalem and the exile.'
     source: aa_report
+  images:
+  - term: በበ ጊዜሁ
+    gloss: each in his time
+    verses:
+    - 89:65
+    - 89:68
+    swedenborg:
+    - ref: AC 3814
+      text: That all “times” denote states
+  - term: ይቅትሉ ወያህጕሉ ብዙኃነ እምትእዛዞሙ; ይቀትል ወያሀጕል
+    gloss: killed and destroyed many beyond their command; kills and destroys
+    verses:
+    - 89:65
+    - 89:69
+    swedenborg:
+    - ref: AC 6767
+      text: That “to kill” denotes to take away spiritual life
+  - term: አናብስት; አናምርት; ሐራውያ ገዳም
+    gloss: lions; leopards; wild boars
+    verses:
+    - 89:65
+    - 89:66
+    swedenborg:
+    - ref: AC 6367
+      text: That a “lion” denotes the good of celestial love and the derivative truth, in its power, and
+        also that in the opposite sense it denotes the evil of the love of self in its power
+    - ref: AE 780a
+      text: from the signification of a “leopard,” as being reasonings that are discordant and yet appear
+        as if true
+  - term: አውዐይዎ ለዝኩ ማኅፈድ
+    gloss: burned that tower
+    verses:
+    - 89:66
+    swedenborg:
+    - ref: AE 405b
+      text: “the towers which shall fall,” the falsities of doctrine that are from the love of self and
+        the world
+    - ref: AE 911a
+      text: “to burn” signifies to deliver up to hell
+  - term: ከረይዎ ለዝኩ ቤት
+    gloss: dug down (demolished) that house
+    verses:
+    - 89:66
+    - 89:67
+    swedenborg:
+    - ref: AC 3720
+      text: in the Word a “house” signifies good
+  - term: ሐዘንኩ ብዙኀ ጥቀ
+    gloss: I grieved very much
+    verses:
+    - 89:67
+    swedenborg:
+    - ref: AC 5887
+      text: from the signification of “grief,” as being anxiety, and indeed of the heart or will
+  - term: ኢክህልኩ ርእዮቶሙ … ለእመ ይበውኡ ኀበ ዝኩ ቤት
+    gloss: I could not see … whether they entered that house
+    verses:
+    - 89:67
+    swedenborg: []
+    note: No statement found by keyword search in Arcana Coelestia, Apocalypse Explained and Heaven and
+      Hell.
+  - term: አራዊተ ገዳም … ከመ ይብልዕዎሙ
+    gloss: the wild beasts … to devour them
+    verses:
+    - 89:68
+    swedenborg:
+    - ref: AE 388a
+      text: from the signification of “wild beasts,” as being the lusts and falsities that spring from
+        the love of self and the world
+    - ref: AE 722
+      text: from the signification of “to devour,” as being to destroy
+  - term: መጽሐፍ; መጽሐፈ
+    gloss: book
+    verses:
+    - 89:68
+    - 89:70
+    - 89:71
+    swedenborg:
+    - ref: AE 306
+      text: for the “book” signifies all things with man, spirit, and angel, or all the states of their
+        life in respect to love and faith
+  - term: ይጽሕፍ
+    gloss: writes
+    verses:
+    - 89:68
+    - 89:70
+    swedenborg:
+    - ref: AC 9386
+      text: That “to write” denotes to impress on the life is because the purpose of writings is remembrance
+        to all posterity.
+  - term: እብኪ ወአዕዊ
+    gloss: I wept and lamented
+    verses:
+    - 89:69
+    swedenborg:
+    - ref: AC 4786
+      text: from the signification of “weeping” as being grief and sadness to the last degree, thus interior
+        mourning
+  - term: በኵሉ ዕለት
+    gloss: every day
+    verses:
+    - 89:70
+    swedenborg:
+    - ref: AC 7649
+      text: That “day” denotes state
+  - term: የዐርግ ወየዐርፍ
+    gloss: goes up and rests (the gloss is uncertain)
+    verses:
+    - 89:70
+    swedenborg: []
+    note: No statement found by keyword search in Arcana Coelestia, Apocalypse Explained and Heaven and
+      Hell.
+  - term: ነሥኣ … በእዱ ወአንበባ ወኀተማ ወአንበራ
+    gloss: took it in his hand, read it, sealed it and laid it down
+    verses:
+    - 89:71
+    swedenborg:
+    - ref: AC 878
+      text: That the “hand” signifies and represents power is evident from the representatives in the
+        world of spirits
+    - ref: AE 306
+      text: therefore “to open the book” signifies to know these things; “to read the book” signifies
+        to recognize them, and “to look upon the book” signifies to explore them.
+    - ref: AE 427a
+      text: from the signification of “to seal,” as being to distinguish and separate
   reading: null
 - id: '16'
   ref: 89:72–77
@@ -1898,6 +4371,131 @@ parts:
     ref: Ezra; Neh
     note: 'Historical correlate: the return and the second temple.'
     source: aa_report
+  images:
+  - term: ዐሠርተ ወክልኤተ ሰዓተ
+    gloss: twelve hours
+    verses:
+    - 89:72
+    swedenborg:
+    - ref: AC 2089
+      text: That “twelve” signifies all the things of faith
+    - ref: AE 571
+      text: That an “hour,” signifies state
+  - term: ሠለስቱ እምእልኩ አባግዕ ገብኡ
+    gloss: three of those sheep returned
+    verses:
+    - 89:72
+    swedenborg:
+    - ref: AC 2906
+      text: That “three” denotes what is complete, and a beginning
+    - ref: AC 6518
+      text: from the signification of “returning,” as being presence
+  - term: የሐንጹ ኵሎ ዘወድቀ
+    gloss: build up all that had fallen
+    verses:
+    - 89:72
+    - 89:73
+    swedenborg:
+    - ref: AC 153
+      text: to “build” is to raise up that which has fallen
+  - term: ሐራውያ ገዳም ከልእዎሙ
+    gloss: the wild boars hindered them
+    verses:
+    - 89:72
+    swedenborg: []
+    note: No statement found by keyword search in Arcana Coelestia, Apocalypse Explained and Heaven and
+      Hell.
+  - term: ይሰመይ ማኅፈደ ነዊኀ
+    gloss: is called the high tower
+    verses:
+    - 89:73
+    swedenborg:
+    - ref: AC 4599
+      text: That “towers” signify interior things
+    - ref: AE 405b
+      text: “the towers which shall fall,” the falsities of doctrine that are from the love of self and
+        the world
+  - term: ማእደ
+    gloss: table
+    verses:
+    - 89:73
+    swedenborg:
+    - ref: AC 9527
+      text: from the signification of the “table” as being heaven, in respect to the reception of such
+        things as are from the Lord there, which are the good of love and the good of faith, and the consequent
+        blessedness and happiness
+  - term: ኅብስት … ርኩስ ወኢኮነ ንጹሐ
+    gloss: bread … polluted and not pure
+    verses:
+    - 89:73
+    swedenborg:
+    - ref: AC 2165
+      text: That “bread” signifies what is celestial is because “bread” means all food in general, and
+        thus in the internal sense all celestial food.
+  - term: ጽሉላን አዕይንቲሆሙ ወኢይሬእዩ
+    gloss: their eyes blinded and they do not see
+    verses:
+    - 89:74
+    swedenborg:
+    - ref: AC 2383
+      text: Here the “blind” denotes those who are in ignorance of truth, being chiefly those outside
+        the church.
+  - term: ኖሎቶሙኒ ከማሁ
+    gloss: their shepherds likewise
+    verses:
+    - 89:74
+    swedenborg:
+    - ref: AC 6779
+      text: from the signification of “shepherds” as being those who teach and lead to the good of charity
+        (see n. 343, 3795, 6044), here those who teach, but as they are in evils do not lead to the good
+        of charity
+  - term: በእገሪሆሙ ይከይድዎሙ … ወይበልዕዎሙ
+    gloss: trample them with their feet … and devour them
+    verses:
+    - 89:74
+    swedenborg:
+    - ref: AE 632
+      text: “to trample down the sanctuary” signifies to destroy the truths of doctrine from the Word
+    - ref: AC 2162
+      text: That “feet” signify natural things
+  - term: ተዘርዘሩ … ገዳመ ወተደመሩ ምስሌሆሙ
+    gloss: were dispersed over the field and mingled with them
+    verses:
+    - 89:75
+    swedenborg:
+    - ref: AC 368
+      text: That a “field” signifies doctrine, and consequently whatever belongs to the doctrine of faith
+        and charity
+  - term: አብያተ እግዚአ አባግዕ
+    gloss: the houses (mansions) of the Lord of the sheep
+    verses:
+    - 89:76
+    swedenborg:
+    - ref: AC 7397
+      text: from the signification of “houses” as being the things of the natural mind
+  - term: ያስተበቍዖ … ወይስእሎ
+    gloss: entreated him … and besought him
+    verses:
+    - 89:76
+    swedenborg:
+    - ref: AC 8573
+      passage: Exod 17:4
+      text: That this signifies interior lamentation and intercession
+  - term: ያሰምዕ በቅድሜሁ ዲበ ኵሉ ኖላውያን
+    gloss: testified before him against all the shepherds
+    verses:
+    - 89:76
+    swedenborg:
+    - ref: AC 4201
+      text: from the signification of “witness,” as being confirmation
+  - term: ነሢኦ አንበረ ኀቤሁ … መጽሐፈ
+    gloss: took and laid the book beside him
+    verses:
+    - 89:77
+    swedenborg:
+    - ref: AE 306
+      text: for the “book” signifies all things with man, spirit, and angel, or all the states of their
+        life in respect to love and faith
   reading: null
 - id: '17'
   ref: 90:1–5
@@ -2022,6 +4620,180 @@ parts:
     ref: Dan; 1–2 Macc
     note: 'Historical correlate: the Greek rulers.'
     source: aa_report
+  images:
+  - term: ዘመን; በበ ጊዜሆሙ
+    gloss: time; each in their time
+    verses:
+    - '90:1'
+    - '90:5'
+    swedenborg:
+    - ref: AC 3814
+      text: That all “times” denote states
+  - term: ሠላሳ ወሰብዐቱ ኖላውያን
+    gloss: thirty-seven shepherds
+    verses:
+    - '90:1'
+    swedenborg: []
+    note: No statement on thirty-seven found in Arcana Coelestia, Apocalypse Explained or Heaven and Hell.
+  - term: ተመጠውዎሙ ውስተ እደዊሆሙ
+    gloss: received them into their hands
+    verses:
+    - '90:1'
+    swedenborg:
+    - ref: AC 878
+      text: That the “hand” signifies and represents power is evident from the representatives in the
+        world of spirits
+  - term: አዕዋፈ ሰማይ
+    gloss: birds of heaven
+    verses:
+    - '90:2'
+    swedenborg:
+    - ref: AE 281a
+      text: That “the birds of heaven” signify things intellectual and rational, in both senses
+    - ref: AC 1834
+      text: “Fowls” in the Word signify truth—as shown above —and also in the opposite sense falsity
+  - term: አንስርት
+    gloss: eagles (or vultures)
+    verses:
+    - '90:2'
+    - '90:4'
+    swedenborg:
+    - ref: AE 281b
+      text: “eagles” signify those who are in truths, and also those who are in falsities, thus those
+        who are in true intelligence and those who are in false intelligence
+  - term: አውስት; ሆባይ
+    gloss: birds whose glosses are uncertain
+    verses:
+    - '90:2'
+    - '90:4'
+    swedenborg: []
+    note: No statement found by keyword search in Arcana Coelestia, Apocalypse Explained and Heaven and
+      Hell.
+  - term: ቋዓት
+    gloss: ravens
+    verses:
+    - '90:2'
+    swedenborg:
+    - ref: AC 866
+      text: That a “raven” signifies falsities is evident in a general way from what has been said and
+        shown above concerning birds, that they signify things of understanding, of reason, and of memory-knowledge,
+        and also the opposite, which are reasonings and falsities.
+  - term: አንስርት ይመርሕዎሙ ለኵሎሙ አዕዋፍ
+    gloss: the eagles led all the birds
+    verses:
+    - '90:2'
+    swedenborg: []
+    note: No statement found by keyword search in Arcana Coelestia, Apocalypse Explained and Heaven and
+      Hell.
+  - term: ይክርዩ አዕይንቲሆሙ
+    gloss: pick out their eyes
+    verses:
+    - '90:2'
+    swedenborg:
+    - ref: AC 2701
+      text: It is said that “God opens the eyes” when he opens the interior sight or understanding
+  - term: ሥጋ
+    gloss: flesh
+    verses:
+    - '90:2'
+    - '90:3'
+    - '90:4'
+    swedenborg:
+    - ref: AC 3813
+      text: As regards “flesh,” in the supreme sense it signifies the own of the Lord’s Divine human,
+        which is Divine good, and in the relative sense it signifies the own of man’s will made alive
+        by the own of the Divine human, that is, by his Divine good.
+    - ref: AC 8409
+      text: That “flesh” denotes man’s own, thus evil of every kind
+  - term: ጸርሑ
+    gloss: cried
+    verses:
+    - '90:3'
+    swedenborg:
+    - ref: AE 459
+      text: it is from this that “crying” signifies in the Word all spiritual affection, whether of joy
+        or of grief, or some other affection
+  - term: ጸራሕኩ ወዐውየውኩ በንዋምየ
+    gloss: I cried and lamented in my sleep
+    verses:
+    - '90:3'
+    swedenborg:
+    - ref: AC 3715
+      text: from the signification of “sleep” as being an obscure state in comparison with waking, which
+        is a lucid state; hence “to awake out of sleep,” in the spiritual sense, denotes to be enlightened.
+  - term: ኖላዊ
+    gloss: shepherd
+    verses:
+    - '90:3'
+    swedenborg:
+    - ref: AC 6426
+      text: from the signification of a “shepherd,” as being one who leads to the good of charity by means
+        of the truth of faith
+    - ref: AC 6779
+      text: from the signification of “shepherds” as being those who teach and lead to the good of charity
+        (see n. 343, 3795, 6044), here those who teach, but as they are in evils do not lead to the good
+        of charity
+  - term: አክላብ
+    gloss: dogs
+    verses:
+    - '90:4'
+    swedenborg:
+    - ref: AC 9231
+      text: from the signification of “dogs,” as being those who render the good of faith unclean through
+        falsifications
+    - ref: AE 455b
+      text: a “dog” signifying appetite and eagerness
+  - term: ማእሰ
+    gloss: skin
+    verses:
+    - '90:4'
+    swedenborg:
+    - ref: AC 9215
+      text: from the signification of the “skin” as being what is exterior, which also clothes interior
+        things, but still within the sensuous
+  - term: ሥርወ
+    gloss: sinew
+    verses:
+    - '90:4'
+    swedenborg:
+    - ref: AE 666
+      passage: Rev 11:11, citing Ezek 37
+      text: “being clothed with sinews, flesh, and skin” signifies regeneration
+  - term: አዕፅምቲሆሙ … ወድቁ ዲበ ምድር
+    gloss: bones … fell upon the earth
+    verses:
+    - '90:4'
+    swedenborg:
+    - ref: AC 8005
+      text: from the signification of “bone” as being the ultimate in which interior things terminate
+        as in their base, that they may be supported and not spread asunder.
+    - ref: AC 6389
+      text: from the signification of “bone,” as being that which has little spiritual life
+    - ref: AE 659c
+      passage: citing Ezek 37
+      text: “bones” signify truths in the ultimate of order, upon which spiritual truths are based, and
+        “dry bones” signify falsities from evil
+  - term: ንእሱ
+    gloss: became few
+    verses:
+    - '90:4'
+    swedenborg: []
+    note: No statement found by keyword search in Arcana Coelestia, Apocalypse Explained and Heaven and
+      Hell.
+  - term: ዕሥራ ወሠለስቱ ኖላውያን
+    gloss: twenty-three shepherds
+    verses:
+    - '90:5'
+    swedenborg: []
+    note: No statement on twenty-three found in Arcana Coelestia, Apocalypse Explained or Heaven and Hell.
+  - term: ኀምሳ ወሰመንተ ጊዜያተ
+    gloss: fifty-eight times
+    verses:
+    - '90:5'
+    swedenborg:
+    - ref: AC 3814
+      text: That all “times” denote states
+    note: No statement on fifty-eight found; the statement given is on "times".
   reading: null
 - id: '18'
   ref: 90:6–12
@@ -2102,6 +4874,158 @@ parts:
     ref: 1 Macc
     note: 'Historical correlate: the pious, the Maccabean revolt, Judas.'
     source: aa_report
+  images:
+  - term: ንኡሳን መሓስዕት; መሓስዕ
+    gloss: small lambs; lambs
+    verses:
+    - '90:6'
+    - '90:8'
+    - '90:9'
+    swedenborg:
+    - ref: AC 3994
+      text: That “lambs” signify innocence
+  - term: ተወልዱ እምእልኩ አባግዕ ጸዐድው
+    gloss: were born of those white sheep
+    verses:
+    - '90:6'
+    swedenborg:
+    - ref: AC 4070
+      text: That the nativities or births are those of faith may be seen above, n. 1145, 1255; and that
+        “to bring forth” denotes to acknowledge in faith and act, n. 3905, 3915.
+  - term: ይክሥቱ አዕይንቲሆሙ ወይርአዩ
+    gloss: began to open their eyes and to see
+    verses:
+    - '90:6'
+    swedenborg:
+    - ref: AC 2701
+      text: It is said that “God opens the eyes” when he opens the interior sight or understanding
+  - term: ይጽርሑ ኀበ አባግዕ
+    gloss: cry to the sheep
+    verses:
+    - '90:6'
+    swedenborg:
+    - ref: AE 459
+      text: it is from this that “crying” signifies in the Word all spiritual affection, whether of joy
+        or of grief, or some other affection
+  - term: ኢጸርሕዎሙ ወኢያጽምኡ … ተጸመሙ
+    gloss: did not cry to them and did not listen … became deaf
+    verses:
+    - '90:7'
+    swedenborg:
+    - ref: AC 6989
+      text: from the signification of the “deaf” as being those who do not perceive what truth is, and
+        consequently do not obey
+  - term: ተጸለሉ አዕይንቲሆሙ ፈድፋደ
+    gloss: their eyes were blinded exceedingly
+    verses:
+    - '90:7'
+    swedenborg:
+    - ref: AC 2383
+      text: Here the “blind” denotes those who are in ignorance of truth, being chiefly those outside
+        the church.
+  - term: ቋዓት; ቋዓተ
+    gloss: ravens
+    verses:
+    - '90:8'
+    - '90:9'
+    - '90:11'
+    - '90:12'
+    swedenborg:
+    - ref: AC 866
+      text: That a “raven” signifies falsities is evident in a general way from what has been said and
+        shown above concerning birds, that they signify things of understanding, of reason, and of memory-knowledge,
+        and also the opposite, which are reasonings and falsities.
+  - term: ሰረሩ ዲበ; ይሰርሩ ዲቤሆሙ
+    gloss: flew upon; fly upon them
+    verses:
+    - '90:8'
+    - '90:11'
+    swedenborg:
+    - ref: AC 1834
+      text: “Fowls” in the Word signify truth—as shown above —and also in the opposite sense falsity
+  - term: ቀጥቀጥዎሙ
+    gloss: dashed them in pieces
+    verses:
+    - '90:8'
+    swedenborg: []
+    note: No statement found by keyword search in Arcana Coelestia, Apocalypse Explained and Heaven and
+      Hell.
+  - term: አቅርንት; ቀርን ዐቢይ; ቀርኖ
+    gloss: horns; a great horn; his horn
+    verses:
+    - '90:9'
+    - '90:12'
+    swedenborg:
+    - ref: AC 2832
+      text: That a “horn” signifies the power of truth from good
+  - term: ያውድቅዎሙ ለአቅርንቲሆሙ
+    gloss: cast down their horns
+    verses:
+    - '90:9'
+    swedenborg: []
+    note: No statement found by keyword search in Arcana Coelestia, Apocalypse Explained and Heaven and
+      Hell.
+  - term: በቈለ
+    gloss: sprouted
+    verses:
+    - '90:9'
+    swedenborg: []
+    note: No statement found by keyword search in Arcana Coelestia, Apocalypse Explained and Heaven and
+      Hell.
+  - term: ተከሥታ … ተፈትሑ አዕይንቲሆሙ
+    gloss: their eyes were opened
+    verses:
+    - '90:9'
+    - '90:10'
+    swedenborg:
+    - ref: AC 2701
+      text: It is said that “God opens the eyes” when he opens the interior sight or understanding
+  - term: ዳቤላት
+    gloss: rams
+    verses:
+    - '90:10'
+    - '90:11'
+    swedenborg:
+    - ref: AC 2830
+      text: That a “ram” signifies that which is spiritual, or what is the same, those who are spiritual
+  - term: ሮጹ ኀቤሁ
+    gloss: ran to him
+    verses:
+    - '90:10'
+    swedenborg: []
+    note: No statement found by keyword search in Arcana Coelestia, Apocalypse Explained and Heaven and
+      Hell.
+  - term: ይመሥጥዎሙ
+    gloss: snatch them
+    verses:
+    - '90:11'
+    swedenborg: []
+    note: No statement found by keyword search in Arcana Coelestia, Apocalypse Explained and Heaven and
+      Hell.
+  - term: አባግዕሰ ያረምሙ; ዳቤላት የዐወይዉ ወይጸርሑ
+    gloss: the sheep are silent; the rams lament and cry
+    verses:
+    - '90:11'
+    swedenborg:
+    - ref: AC 8176
+      text: from the signification of “to be silent,” as being to acquiesce
+    - ref: AE 459
+      text: it is from this that “crying” signifies in the Word all spiritual affection, whether of joy
+        or of grief, or some other affection
+  - term: ይትጋደሉ ወይትባአሱ
+    gloss: fight and struggle
+    verses:
+    - '90:12'
+    swedenborg:
+    - ref: AE 453b
+      text: “war” signifies spiritual combat
+  - term: ያእትቱ ቀርኖ
+    gloss: to remove his horn
+    verses:
+    - '90:12'
+    swedenborg: []
+    note: No statement found by keyword search in Arcana Coelestia, Apocalypse Explained and Heaven and
+      Hell.
   reading: null
 - id: '19'
   ref: 90:13–19
@@ -2222,6 +5146,153 @@ parts:
     ref: 90:17–18
     note: The scribe shows the book before the Lord, and in the next verse the Lord comes.
     source: check
+  images:
+  - term: ኖላውያን; አንስርት; ሆባይ; ቋዓት
+    gloss: shepherds; eagles; a bird of uncertain gloss; ravens
+    verses:
+    - '90:13'
+    swedenborg:
+    - ref: AC 6779
+      text: from the signification of “shepherds” as being those who teach and lead to the good of charity
+        (see n. 343, 3795, 6044), here those who teach, but as they are in evils do not lead to the good
+        of charity
+    - ref: AE 281b
+      text: “eagles” signify those who are in truths, and also those who are in falsities, thus those
+        who are in true intelligence and those who are in false intelligence
+    - ref: AC 866
+      text: That a “raven” signifies falsities is evident in a general way from what has been said and
+        shown above concerning birds, that they signify things of understanding, of reason, and of memory-knowledge,
+        and also the opposite, which are reasonings and falsities.
+  - term: ይቀጥቅጥዎ ለቀርነ
+    gloss: to break the horn
+    verses:
+    - '90:13'
+    - '90:16'
+    swedenborg:
+    - ref: AC 2832
+      text: That a “horn” signifies the power of truth from good
+  - term: ተቃተሉ; ይትበአስ
+    gloss: fought; he struggles
+    verses:
+    - '90:13'
+    swedenborg:
+    - ref: AE 453b
+      text: “war” signifies spiritual combat
+  - term: ጸርሐ ከመ ትምጽኦ ረድኤቱ
+    gloss: cried that his help might come
+    verses:
+    - '90:13'
+    swedenborg:
+    - ref: AE 459
+      text: it is from this that “crying” signifies in the Word all spiritual affection, whether of joy
+        or of grief, or some other affection
+  - term: ብእሲ ዘጸሐፈ አስማቲሆሙ ለኖሎት
+    gloss: the man who wrote down the names of the shepherds
+    verses:
+    - '90:14'
+    swedenborg:
+    - ref: AC 3302
+      text: from the signification of “calling a name,” or of “calling by name” as being to know what
+        the thing is, thus its quality
+    - ref: AC 9386
+      text: That “to write” denotes to impress on the life is because the purpose of writings is remembrance
+        to all posterity.
+  - term: ወረደ ረድኤቱ
+    gloss: his help came down
+    verses:
+    - '90:14'
+    swedenborg:
+    - ref: AC 6854
+      text: from the signification of “coming down” as being to let himself down
+  - term: በመዓት
+    gloss: in wrath
+    verses:
+    - '90:15'
+    swedenborg:
+    - ref: AC 5798
+      text: “anger” and “wrath” denote a turning away and opposition on man’s part, and the attendant
+        punishing and not hearing appear like anger
+  - term: ነፍጹ ወወድቁ … ውስተ ጽላሎት እምቅድመ ገጹ
+    gloss: fled and fell … into the shadow from before his face
+    verses:
+    - '90:15'
+    swedenborg:
+    - ref: AC 4136
+      text: “to flee” denotes to be separated
+  - term: አባግዐ ገዳም
+    gloss: sheep of the field (wild sheep)
+    verses:
+    - '90:16'
+    swedenborg:
+    - ref: AC 368
+      text: That a “field” signifies doctrine, and consequently whatever belongs to the doctrine of faith
+        and charity
+  - term: ዘይጽሕፍ መጽሐፈ በቃለ እግዚእ
+    gloss: who writes the book by the word of the Lord
+    verses:
+    - '90:17'
+    swedenborg:
+    - ref: AE 306
+      text: for the “book” signifies all things with man, spirit, and angel, or all the states of their
+        life in respect to love and faith
+    - ref: AC 9386
+      text: That “to write” denotes to impress on the life is because the purpose of writings is remembrance
+        to all posterity.
+  - term: ፈትሖ … መጽሐፈ ሀጕል
+    gloss: opened … the book of destruction
+    verses:
+    - '90:17'
+    swedenborg:
+    - ref: AE 306
+      text: therefore “to open the book” signifies to know these things; “to read the book” signifies
+        to recognize them, and “to look upon the book” signifies to explore them.
+  - term: ዐሠርቱ ወክልኤቱ ኖሎት ደኃርያን
+    gloss: the last twelve shepherds
+    verses:
+    - '90:17'
+    swedenborg:
+    - ref: AC 2089
+      text: That “twelve” signifies all the things of faith
+  - term: በትረ መዓቱ
+    gloss: the staff of his wrath
+    verses:
+    - '90:18'
+    swedenborg:
+    - ref: AC 4876
+      text: That a “staff” signifies power is because it is a support; for it supports the hand and arm,
+        and through them the whole body; wherefore a staff takes on the signification of the part which
+        it immediately supports, that is, the hand and arm, by both of which in the Word is signified
+        the power of truth.
+  - term: ዘበጣ ለምድር ወተሠጠት ምድር
+    gloss: struck the earth and the earth was split
+    verses:
+    - '90:18'
+    swedenborg: []
+    note: No statement found by keyword search in Arcana Coelestia, Apocalypse Explained and Heaven and
+      Hell.
+  - term: ተሰጥሙ በምድር ወተከድነት ዲቤሆሙ
+    gloss: sank into the earth and it closed over them
+    verses:
+    - '90:18'
+    swedenborg:
+    - ref: AC 8306
+      passage: Exod 15:12
+      text: from the signification of “to be swallowed by the earth,” as being damnation and hell
+  - term: ሰይፍ ዐቢይ
+    gloss: a great sword
+    verses:
+    - '90:19'
+    swedenborg:
+    - ref: AC 2799
+      text: A “sword” in the internal sense signifies the truth of faith combating, and also the vastation
+        of truth; and in the opposite sense falsity combating, and the punishment of falsity.
+  - term: ነፍጹ እምቅድመ ገጾሙ
+    gloss: fled from before their face
+    verses:
+    - '90:19'
+    swedenborg:
+    - ref: AC 4136
+      text: “to flee” denotes to be separated
   reading: null
 - id: '20'
   ref: 90:20–27
@@ -2325,6 +5396,139 @@ parts:
     note: '"If ye were blind, ye should have no sin: but now ye say, We see; therefore your sin remaineth."'
     source: KJV John 9:41
     status: proposed
+  images:
+  - term: መንበር … ተሐንጸ በምድር ሐዋዝ
+    gloss: a throne … was built in the pleasant land
+    verses:
+    - '90:20'
+    swedenborg:
+    - ref: AE 687a
+      text: That a “throne” signifies heaven in general, and in particular the heavens where the Lord’s
+        spiritual kingdom is, and in an abstract sense Divine truth proceeding from the Lord, and that
+        it is predicated of judgment
+    - ref: AC 8011
+      text: That “land” denotes the church is because by “land” in the Word is meant the land of Canaan,
+        and by “the land of Canaan” is signified the Lord’s kingdom and church
+    - ref: AC 153
+      text: to “build” is to raise up that which has fallen
+  - term: መጻሕፍተ ኅቱማተ … ፈትሖን
+    gloss: the sealed books … opened them
+    verses:
+    - '90:20'
+    swedenborg:
+    - ref: AE 303
+      text: “to open” signifies to know, and “to loose the seals” signifies to perceive what is altogether
+        hidden from others
+  - term: ሰብዓቱ ጸዐድው ቀዳማውያን
+    gloss: the seven first white ones
+    verses:
+    - '90:21'
+    - '90:22'
+    swedenborg:
+    - ref: AC 716
+      text: That “seven” signifies what is holy, or holy things
+    - ref: AC 3993
+      text: “White” in the internal sense signifies truth, properly the Lord’s righteousness and merit,
+        and derivatively the Lord’s righteousness and merit in man.
+  - term: ኮከብ ቀዳማዊ; ከዋክብት
+    gloss: the first star; the stars
+    verses:
+    - '90:21'
+    - '90:24'
+    swedenborg:
+    - ref: AC 2849
+      text: from the signification of the “stars” as being the knowledges of good and truth
+  - term: ኀፍረቶሙ ከመ ኀፍረተ አፍራስ
+    gloss: whose privy members are like those of horses
+    verses:
+    - '90:21'
+    swedenborg:
+    - ref: AC 2762
+      text: That a “horse” signifies the faculty of understanding is from no other source than the representatives
+        in the other life.
+  - term: ሰብዓ ኖሎት
+    gloss: seventy shepherds
+    verses:
+    - '90:22'
+    - '90:25'
+    swedenborg:
+    - ref: AC 6508
+      text: That “seventy” denotes an entire period, thus a full state
+    - ref: AC 6779
+      text: from the signification of “shepherds” as being those who teach and lead to the good of charity
+        (see n. 343, 3795, 6044), here those who teach, but as they are in evils do not lead to the good
+        of charity
+  - term: እሱራን; ቆሙ ቅድሜሁ
+    gloss: bound; stood before him
+    verses:
+    - '90:23'
+    swedenborg:
+    - ref: AC 5483
+      text: from the signification of “binding” as being separation
+  - term: ኵነኔ; ተኰነኑ ወኮኑ ኃጥኣነ
+    gloss: judgment; were judged and found guilty
+    verses:
+    - '90:24'
+    - '90:25'
+    - '90:26'
+    swedenborg:
+    - ref: AE 875
+      text: from the signification of “judgment,” as being the separation of the good from the evil
+  - term: ዕሙቅ ወምሉእ እሳተ ዘይልህብ ወምሉእ ዐምደ እሳት
+    gloss: a deep full of flaming fire and full of pillars of fire
+    verses:
+    - '90:24'
+    swedenborg:
+    - ref: AC 8278
+      text: In these passages the “abyss” denotes the hells, thus also falsities from cupidities, for
+        these are in the hells and make them.
+    - ref: HH 570
+      text: As infernal fire is the love of self and of the world it is also every lust of these loves,
+        since lust is love in its continuity, for what a man loves he continually lusts after.
+  - term: ማዕምቀ እሳት
+    gloss: abyss of fire
+    verses:
+    - '90:25'
+    - '90:26'
+    swedenborg:
+    - ref: HH 570
+      text: As infernal fire is the love of self and of the world it is also every lust of these loves,
+        since lust is love in its continuity, for what a man loves he continually lusts after.
+  - term: በማእከለ ምድር
+    gloss: in the midst of the earth
+    verses:
+    - '90:26'
+    swedenborg:
+    - ref: AC 1074
+      text: In the Word the “midst” signifies the inmost
+  - term: አባግዕ ጽሉላን
+    gloss: the blinded sheep
+    verses:
+    - '90:26'
+    - '90:27'
+    swedenborg:
+    - ref: AC 2383
+      text: Here the “blind” denotes those who are in ignorance of truth, being chiefly those outside
+        the church.
+  - term: በየማኑ ለዝኩ ቤት
+    gloss: on the right of that house
+    verses:
+    - '90:26'
+    swedenborg:
+    - ref: HH 142
+      text: to the angels the east is always before the face, the west behind, the south to the right,
+        and the north to the left.
+    - ref: AE 600a
+      text: It is from this way of facing that the “right” signifies truth in light, and the “left” truth
+        in shade
+  - term: ይውዕዩ ወአዕፅምቲሆሙ ይውዒ
+    gloss: burning, and their bones burning
+    verses:
+    - '90:27'
+    swedenborg:
+    - ref: AC 8005
+      text: from the signification of “bone” as being the ultimate in which interior things terminate
+        as in their base, that they may be supported and not spread asunder.
   reading: null
 - id: '21'
   ref: 90:28–36
@@ -2474,6 +5678,232 @@ parts:
     ref: Rev 21:22
     note: The new city without a temple.
     source: dugan
+  images:
+  - term: ጠወሞ; ተጠውመ; ተጠብለለት
+    gloss: folded (rolled) it up; was folded with it; was rolled up
+    verses:
+    - '90:28'
+    - '90:29'
+    swedenborg: []
+    note: No statement found by keyword search in Arcana Coelestia, Apocalypse Explained and Heaven and
+      Hell.
+  - term: ቤት ብሉይ; ቀዳሚት ብሊት
+    gloss: the old house; the first, old one
+    verses:
+    - '90:28'
+    - '90:29'
+    swedenborg:
+    - ref: AC 3720
+      text: in the Word a “house” signifies good
+    - ref: AC 3652
+      passage: Matt 24:17
+      text: In the Word the “housetop” signifies the higher state of man, thus his state as to good; but
+        those things which are below it signify the lower state of man, thus his state as to truth (n.
+        710, 1708, 2233, 2234, 3142, 3538).
+    - ref: AC 8505
+      passage: Exod 16:25, citing Matt 24:17
+      text: 'for he who acts from truth leads himself, whereas he who acts from good is led by the Lord.
+        This is what is meant by these words of the Lord: When ye see the abomination of desolation, let
+        him that is upon the house not go down to take anything out of his house'
+  - term: አዕማድ; አዕማደ
+    gloss: pillars
+    verses:
+    - '90:28'
+    - '90:29'
+    swedenborg:
+    - ref: AC 3727
+      text: the signification of a “pillar” as being a holy boundary, thus the ultimate of order
+  - term: ተክሉ
+    gloss: its planks (literally "plantings"); the gloss is uncertain
+    verses:
+    - '90:28'
+    swedenborg:
+    - ref: AC 9645
+      text: from the signification of a “plank” as being the good which supports
+  - term: ሥኑ; ሥና
+    gloss: its ornament (beauty)
+    verses:
+    - '90:28'
+    - '90:29'
+    swedenborg:
+    - ref: AC 10536
+      text: from the signification of “ornament” as being what is Divine in external things
+  - term: በአሐዱ መካን በየማነ ምድር
+    gloss: in a place at the right (south) of the land
+    verses:
+    - '90:28'
+    swedenborg:
+    - ref: HH 142
+      text: to the angels the east is always before the face, the west behind, the south to the right,
+        and the north to the left.
+    - ref: AE 600a
+      text: It is from this way of facing that the “right” signifies truth in light, and the “left” truth
+        in shade
+    - ref: AC 3708
+      text: from the signification of the “south” as being truth in the light
+  - term: ቤተ ሐዲሰ ወዐቢየ ወልዑለ
+    gloss: a new house, greater and higher
+    verses:
+    - '90:29'
+    swedenborg:
+    - ref: AC 3720
+      text: in the Word a “house” signifies good
+    - ref: AE 1232
+      text: “high” signifies in the Word what is internal
+  - term: አቀሞ ውስተ መካነ ቀዳሚት
+    gloss: set it up in the place of the first
+    verses:
+    - '90:29'
+    swedenborg: []
+    note: No statement found by keyword search in Arcana Coelestia, Apocalypse Explained and Heaven and
+      Hell.
+  - term: ኵሎሙ አባግዕ ማእከላ
+    gloss: all the sheep within it
+    verses:
+    - '90:29'
+    swedenborg:
+    - ref: AC 1074
+      text: In the Word the “midst” signifies the inmost
+  - term: አባግዕ እለ ተርፉ
+    gloss: the sheep that were left
+    verses:
+    - '90:30'
+    swedenborg:
+    - ref: AC 3654
+      text: “remains” are goods and truths from the Lord stored up in the interior man
+  - term: እንስሳ ዘዲበ ምድር; አዕዋፈ ሰማይ
+    gloss: the animals on the earth; the birds of heaven
+    verses:
+    - '90:30'
+    - '90:33'
+    swedenborg:
+    - ref: AC 7523
+      text: That a “beast” denotes the affection of good, and in the opposite sense the yearning of evil
+    - ref: AC 1834
+      text: “Fowls” in the Word signify truth—as shown above —and also in the opposite sense falsity
+  - term: ይወድቁ ወይሰግዱ
+    gloss: fall down and worship
+    verses:
+    - '90:30'
+    swedenborg:
+    - ref: AE 290
+      text: “to fall down” signifies humiliation, reception, and acknowledgment
+    - ref: AE 789
+      text: from the signification of “to worship,” as being to acknowledge and revere as Divine
+  - term: ያስተበቍዕዎሙ ወይሰምዕዎሙ በኵሉ ቃል
+    gloss: entreat them and obey them in every word
+    verses:
+    - '90:30'
+    swedenborg:
+    - ref: AC 9311
+      text: That “to hear” denotes to receive in the memory and to be instructed, also to receive in the
+        understanding and believe, likewise to receive in obedience and do
+  - term: ሠለስቱ እለ ይለብሱ ጸዐድው
+    gloss: the three clothed in white
+    verses:
+    - '90:31'
+    swedenborg:
+    - ref: AC 2906
+      text: That “three” denotes what is complete, and a beginning
+    - ref: AE 243
+      text: from the signification of “white garments,” as being genuine truths
+  - term: አኀዙኒ በእዴሁ … ወእዴሁ ለውእቱ ዳቤላ
+    gloss: took me by his hand … and the hand of that ram
+    verses:
+    - '90:31'
+    swedenborg:
+    - ref: AC 878
+      text: That the “hand” signifies and represents power is evident from the representatives in the
+        world of spirits
+    - ref: AC 2830
+      text: That a “ram” signifies that which is spiritual, or what is the same, those who are spiritual
+  - term: አንበሩኒ ማእከሎሙ ለእልኩ አባግዕ
+    gloss: set me in the midst of those sheep
+    verses:
+    - '90:31'
+    swedenborg:
+    - ref: AC 1074
+      text: In the Word the “midst” signifies the inmost
+  - term: ኮኑ ኵሎሙ ጸዐዳ
+    gloss: all became white
+    verses:
+    - '90:32'
+    swedenborg:
+    - ref: AC 3993
+      text: “White” in the internal sense signifies truth, properly the Lord’s righteousness and merit,
+        and derivatively the Lord’s righteousness and merit in man.
+    - ref: AE 372a
+      text: “Black” signifies what is not true, because “white” signifies what is true.
+  - term: ጸጕረ ዚኣሆሙ ዐቢይ ወንጹሕ
+    gloss: their wool great and clean
+    verses:
+    - '90:32'
+    swedenborg:
+    - ref: AE 67
+      text: Because “wool” signifies good in ultimates
+  - term: እለ ተሀጕሉ ወተዘርዘሩ … ተጋብኡ በውእቱ ቤት
+    gloss: those who had perished and been dispersed … gathered in that house
+    verses:
+    - '90:33'
+    swedenborg:
+    - ref: AC 5293
+      text: from the signification of “gathering” as being to bring together and preserve
+  - term: ተፈሥሐ ዐቢየ ፍሥሓ
+    gloss: rejoiced with great joy
+    verses:
+    - '90:33'
+    swedenborg:
+    - ref: AE 751
+      text: from the signification of “rejoicing,” as being joy on account of salvation
+  - term: ኮኑ ኵሎሙ ኄራነ ወገብኡ ውስተ ቤቱ
+    gloss: all were good and had returned to his house
+    verses:
+    - '90:33'
+    swedenborg:
+    - ref: AC 3720
+      text: in the Word a “house” signifies good
+    - ref: AC 6518
+      text: from the signification of “returning,” as being presence
+  - term: ሰይፍ … አስከብዎ … ኀተማ ቅድመ ገጹ
+    gloss: the sword … they laid it down … sealed it before his face
+    verses:
+    - '90:34'
+    swedenborg:
+    - ref: AC 2799
+      text: A “sword” in the internal sense signifies the truth of faith combating, and also the vastation
+        of truth; and in the opposite sense falsity combating, and the punishment of falsity.
+    - ref: AE 427a
+      text: from the signification of “to seal,” as being to distinguish and separate
+  - term: ተዐጽው በውእቱ ቤት ወኢያግመሮሙ
+    gloss: were enclosed in that house, and it did not hold them
+    verses:
+    - '90:34'
+    swedenborg: []
+    note: No statement found by keyword search in Arcana Coelestia, Apocalypse Explained and Heaven and
+      Hell.
+  - term: አዕይንቲሆሙ … ተከሥታ ወይኔጽሩ ሠናየ
+    gloss: their eyes … were opened and they see well (see the good)
+    verses:
+    - '90:35'
+    swedenborg:
+    - ref: AC 2701
+      text: It is said that “God opens the eyes” when he opens the interior sight or understanding
+  - term: ዘኢይሬኢ አልቦ
+    gloss: there was none that did not see
+    verses:
+    - '90:35'
+    swedenborg: []
+    note: No statement found by keyword search in Arcana Coelestia, Apocalypse Explained and Heaven and
+      Hell.
+  - term: ቤት ዐቢየ ወርኂበ ወምሉአ
+    gloss: the house great and broad and full
+    verses:
+    - '90:36'
+    swedenborg:
+    - ref: AC 3720
+      text: in the Word a “house” signifies good
+    - ref: AC 3434
+      text: from the signification of “breadth” as being truth
   reading: null
 - id: '22'
   ref: 90:37–38
@@ -2567,6 +5997,103 @@ parts:
     ref: Luke 6:40
     note: '"Everyone who has been fully trained will be like his teacher." Attested for Proto-Luke.'
     source: protoluke
+  images:
+  - term: ተወልደ … ላሕም ጸዐዳ
+    gloss: a white ox was born
+    verses:
+    - '90:37'
+    swedenborg:
+    - ref: AC 5198
+      text: Hence it is that a “cow” signifies the truth of the natural, for an “ox” signifies its good.
+    - ref: AC 3993
+      text: “White” in the internal sense signifies truth, properly the Lord’s righteousness and merit,
+        and derivatively the Lord’s righteousness and merit in man.
+  - term: አቅርንቲሁ ዐበይት
+    gloss: his horns great
+    verses:
+    - '90:37'
+    swedenborg:
+    - ref: AC 2832
+      text: That a “horn” signifies the power of truth from good
+  - term: አራዊተ ገዳም ወአዕዋፈ ሰማይ ይፈርህዎ ወያስተበቍዕዎ
+    gloss: the wild beasts and the birds of heaven fear him and entreat him
+    verses:
+    - '90:37'
+    swedenborg:
+    - ref: AE 650a
+      text: “beasts of the field” signify the affections of the natural man
+    - ref: AC 2826
+      text: they do not come into internal worship or into holy fear [timor sanctus] unless they are in
+        the good of life, and know what is internal, and believe it.
+  - term: ተወለጠ ኵሉ አዝማዲሆሙ
+    gloss: all their kinds (families) were changed
+    verses:
+    - '90:38'
+    swedenborg:
+    - ref: AC 5248
+      text: from the signification of “changing” as being to remove and reject
+  - term: ኮኑ ኵሎሙ አልሕምት ጸዐድወ
+    gloss: all became white oxen
+    verses:
+    - '90:38'
+    swedenborg:
+    - ref: AC 5198
+      text: Hence it is that a “cow” signifies the truth of the natural, for an “ox” signifies its good.
+    - ref: AC 3993
+      text: “White” in the internal sense signifies truth, properly the Lord’s righteousness and merit,
+        and derivatively the Lord’s righteousness and merit in man.
+  - term: ቀዳማዊ በማእከሎሙ
+    gloss: the first among them
+    verses:
+    - '90:38'
+    swedenborg:
+    - ref: AC 1074
+      text: In the Word the “midst” signifies the inmost
+  - term: ነገር
+    gloss: word (the Ethiopic reading; editors emend)
+    verses:
+    - '90:38'
+    swedenborg:
+    - ref: AC 9987
+      text: from the signification of a “word” as being Divine truth, and hence a law of order
+    - ref: AC 9267
+      text: That “words” denote truths is because in the original tongue “a word” signifies that which
+        is something, and which really exists; consequently it also signifies truth, for everything which
+        really exists from esse [being] bears relation to truth.
+  - term: አርዌ ዐቢየ
+    gloss: a great beast (animal)
+    verses:
+    - '90:38'
+    swedenborg:
+    - ref: AC 7523
+      text: That a “beast” denotes the affection of good, and in the opposite sense the yearning of evil
+  - term: ርእሱ
+    gloss: his head
+    verses:
+    - '90:38'
+    swedenborg:
+    - ref: AE 577a
+      text: That the “head” signifies in the Word intelligence and wisdom, and in the contrary sense knowledge
+        and fatuous thought therefrom
+  - term: አቅርንት ዐቢያት ወጸሊማት
+    gloss: great and black horns
+    verses:
+    - '90:38'
+    swedenborg:
+    - ref: AC 2832
+      text: That a “horn” signifies the power of truth from good
+    - ref: AC 3993
+      text: in general “black” signifies evil, and specifically what is man’s own, because this is nothing
+        but evil.
+    - ref: AE 372a
+      text: “Black” signifies what is not true, because “white” signifies what is true.
+  - term: ተፈሥሐ ዲቤሆሙ
+    gloss: rejoiced over them
+    verses:
+    - '90:38'
+    swedenborg:
+    - ref: AE 751
+      text: from the signification of “rejoicing,” as being joy on account of salvation
   reading: null
 - id: '23'
   ref: 90:39–42
@@ -2612,4 +6139,115 @@ parts:
       flows into such seeing is a further claim, not made here.
     source: owner; parables §8; unfinished §2.3; future §2.1
     status: owner
+  images:
+  - term: ሰከብኩ ማእከሎሙ
+    gloss: I lay down in their midst
+    verses:
+    - '90:39'
+    swedenborg:
+    - ref: AC 3696
+      text: That in the Word “to lie down” signifies a state of tranquillity
+    - ref: AC 1074
+      text: In the Word the “midst” signifies the inmost
+  - term: ነቃሕኩ
+    gloss: I awoke
+    verses:
+    - '90:39'
+    - '90:40'
+    swedenborg:
+    - ref: AC 3715
+      text: from the signification of “sleep” as being an obscure state in comparison with waking, which
+        is a lucid state; hence “to awake out of sleep,” in the spiritual sense, denotes to be enlightened.
+  - term: ራእይ … እንዘ እሰክብ
+    gloss: the vision … while I lay asleep
+    verses:
+    - '90:40'
+    swedenborg:
+    - ref: AC 6836
+      text: from the signification of a “vision” as being revelation
+  - term: ባረክዎ
+    gloss: I blessed him
+    verses:
+    - '90:40'
+    swedenborg:
+    - ref: AC 4297
+      text: from the signification of “to bless” as being conjunction
+  - term: እግዚአ ጽድቅ
+    gloss: the Lord of righteousness
+    verses:
+    - '90:40'
+    swedenborg:
+    - ref: AC 2235
+      text: in the internal sense “righteousness” denotes that which is from good, and “judgment” that
+        which is from truth
+  - term: ወሀብኩ ስብሐተ
+    gloss: I gave glory
+    verses:
+    - '90:40'
+    swedenborg:
+    - ref: AC 8427
+      text: That “glory” denotes the presence and the advent of the Lord, is because in the supreme sense
+        “glory” denotes the Divine truth which proceeds from the Lord
+  - term: በከይኩ ብካየ ዐቢየ
+    gloss: I wept a great weeping
+    verses:
+    - '90:41'
+    - '90:42'
+    swedenborg:
+    - ref: AC 4786
+      text: from the signification of “weeping” as being grief and sadness to the last degree, thus interior
+        mourning
+  - term: አንብዕ
+    gloss: tears
+    verses:
+    - '90:41'
+    swedenborg: []
+    note: No statement found by keyword search in Arcana Coelestia, Apocalypse Explained and Heaven and
+      Hell.
+  - term: ኢክህልኩ ተዐግሦተ
+    gloss: I could not endure it
+    verses:
+    - '90:41'
+    swedenborg: []
+    note: No statement found by keyword search in Arcana Coelestia, Apocalypse Explained and Heaven and
+      Hell.
+  - term: ኵሉ ይወፅእ ወይትፈጸም
+    gloss: all comes to pass and is fulfilled
+    verses:
+    - '90:41'
+    swedenborg:
+    - ref: AE 401c
+      text: “fulfilled” signifies ended
+  - term: ምግባረ ሰብእ
+    gloss: the deeds of men
+    verses:
+    - '90:41'
+    swedenborg:
+    - ref: AC 6048
+      text: That “works” are goods is because they are from the will, and things from the will are good
+        or evil, but things from the understanding, such as discourse, are true or false.
+  - term: ሌሊት
+    gloss: night
+    verses:
+    - '90:42'
+    swedenborg:
+    - ref: AC 2353
+      text: For in the Word “night” signifies the time and state when there is no longer any light of
+        truth, but merely falsity and evil.
+  - term: ሕልም ቀዳማዊ
+    gloss: the first dream
+    verses:
+    - '90:42'
+    swedenborg:
+    - ref: AC 1975
+      text: As regards dreams, it is known that the Lord revealed the arcana of heaven to the prophets,
+        not only by visions, but also by dreams, and that the dreams were as fully representative and
+        significative as the visions, being almost of the same class
+  - term: ተሀወኩ
+    gloss: I was troubled
+    verses:
+    - '90:42'
+    swedenborg:
+    - ref: AE 406b
+      text: “to be astonished,” “affrighted,” and “troubled,” signify to be entirely changed as to state
   reading: null

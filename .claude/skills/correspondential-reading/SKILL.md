@@ -122,6 +122,7 @@ One YAML file per text, at `research/<project>/reading.yaml`.
   - `translation`: the aid, in full;
   - `departures`: where the translation departs from the source text or the manuscripts;
   - `notes`;
+  - `images`: every image and element of the part, as the source text names it. Each has `term` (the source-language form as it stands in the text), `gloss`, `verses`, the form in other witnesses where it is preserved (`aramaic`, `greek`), and `swedenborg`: his closest statements, quoted word for word, with `ref` (work and section) and, where the statement belongs to his exposition of a passage the text retells, `passage`. This list reports what the sources say; it does not interpret. When `swedenborg` is empty, a `note` says whether nothing was found or nothing has been searched yet;
   - `reading` (empty until written).
 
 Each note has:

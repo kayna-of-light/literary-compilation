@@ -3,12 +3,16 @@
 meta:
   work: The Animal Apocalypse (1 Enoch 85–90)
   method: See .claude/skills/correspondential-reading/SKILL.md.
-  base_text: charles1917, restored to the manuscript order where Charles rearranges, with departures from
-    the manuscripts listed per part. Verse numbers follow the Ethiopic as divided in Beta maṣāḥǝft ed.
-    2 and Nickelsburg.
+  source_text: The Ethiopic (Gəʿəz) text of Beta maṣāḥǝft ed. 2, verse by verse, compared with Dillmann
+    1851 where noted. The Ethiopic is the only complete witness; it was translated from Greek, which was
+    translated from Aramaic. The Aramaic fragments from Qumran (4QEn, Milik 1976) and the Greek fragment
+    of 89:42–49 are not yet included. The analysis rests on the source text.
+  translation: charles1917, as an aid only; restored to the manuscript order where Charles rearranges,
+    with his departures from the manuscripts listed per part. Verse numbers follow the Ethiopic as divided
+    in Beta maṣāḥǝft ed. 2.
   note_kinds:
   - text
-  - ethiopic
+  - source_language
   - manuscript
   - parallel
   - reading
@@ -31,7 +35,9 @@ sources:
 - id: bm
   citation: 'Henok ((Ethiopic Book of) Enoch), LIT1340EnochE. In Beta maṣāḥǝft: Manuscripts of Ethiopia
     and Eritrea, edited by Alessandro Bausi et al. Hiob-Ludolf-Zentrum für Äthiopistik, Universität Hamburg.
-    https://betamasaheft.eu/works/LIT1340EnochE. "ed. 2" is its modern printed text, divided into verses.'
+    https://betamasaheft.eu/works/LIT1340EnochE. "ed. 2" is its modern printed text, divided into verses.
+    Licensed CC BY-SA 4.0 (http://creativecommons.org/licenses/by-sa/4.0/); the source_text fields of
+    this file are taken from it unchanged and are under that licence.'
 - id: dillmann
   citation: 'August Dillmann, ed. Liber Henoch aethiopice. Leipzig: Vogel, 1851. Read as edition 1 in
     Beta maṣāḥǝft.'
@@ -95,7 +101,7 @@ sources:
 - id: check
   citation: Independent check of the withdrawn thesis against the vision, 2026-12-29 (138 findings). Its
     points of fact are carried into the notes below.
-whole_vision_notes:
+whole_text_notes:
 - kind: text
   ref: 85:3–90:20
   note: About 85 percent of the vision (counted in Charles's translation) retells written history up to
@@ -130,11 +136,13 @@ parts:
 - id: '01'
   ref: 85:1–2
   title: Enoch tells the dream
-  text: |
+  source_text:
+    '85:1': ወእምድኅረ ዝ ካልአ ሕልመ ርኢኩ ወኵሎ አርእየከ ወልድየ።
+    '85:2': ወአንሥአ ሄኖክ ወይቤሎ ለወልዱ ማቱሳላ ለከ እብለከ ወልድየ ስማዕ ነገርየ ወአጽንን እዝነከ ለርእየ ሕልመ አቡከ።
+  translation: |
     And after this I saw another dream, and I will show the whole dream to thee, my son. And Enoch
     lifted up (his voice) and spake to his son Methuselah: ' To thee, my son, will I speak: hear my
-    words-incline thine ear to the dream-vision of thy father. Before I took thy mother Edna, I saw in a
-    vision on my bed,
+    words-incline thine ear to the dream-vision of thy father.
   notes:
   - kind: text
     ref: 85:1–2
@@ -149,18 +157,30 @@ parts:
 - id: '02'
   ref: 85:3–10
   title: The white bull, the heifer, the black and the red calf
-  text: |
-    and behold a bull came forth from the earth, and that bull was white; and after it came forth a
-    heifer, and along with this (latter) came forth two bulls, one of them black and the other red. And
-    that black bull gored the red one and pursued him over the earth, and thereupon I could no longer
-    see that red bull. But that black bull grew and that heifer went with him, and I saw that many oxen
-    proceeded from him which resembled and followed him. And that cow, that first one, went from the
-    presence of that first bull in order to seek that red one, but found him not, and lamented with a
-    great lamentation over him and sought him. And I looked till that first bull came to her and quieted
-    her, and from that time onward she cried no more. And after that she bore another white bull, and
-    after him she bore many bulls and black cows. And I saw in my sleep that white bull likewise grow
-    and become a great white bull, and from Him proceeded many white bulls, and they resembled him. And
-    they began to beget many white bulls, which resembled them, one following the other, (even) many.
+  source_text:
+    '85:3': እንበለ እንሥኣ ለእምከ እድና ርኢኩ በራእየ በምስካብየ ወናሁ ላሕም ወፅአ እምድር ወኮነ ዝኩ ላሕም ጸዐዳ ወእምድኅሬሁ ወፅአት ጣዕዋ አንስቲያዊት
+      አሐቲ ወምስሌሃ ወፅአ ካልእ ጣዕዋ ወአሐዱ እምኔሆሙ ኮነ ጸሊመ ወአሐዱ ቀይሐ።
+    '85:4': ወጐድኦ ዝኩ ጸሊም ጣዕዋ ለቀይሕ ወተለዎ ዲበ ምድር ወኢክህልኩ እምሶቤሃ ርእዮቶ ለዝኩ ቀይሕ ጣዕዋ።
+    '85:5': ወዝኩ ጸሊም ጣዕዋ ልህቀ ወመጽአት ምስሌሁ እንትኩ ጣዕዋ አንስትያዊት ወርኢኩ እምኔሁ ዘይወፅኡ አልሕምተ ብዙኃነ እንዘ ይመስልዎ ወይተልዉ ድኅሬሁ።
+    '85:6': ወእንታክቲ ዕጐልት አንስትያዊት ቀዳሚት ወፅአት እምቅድመ ገጹ ለዝኩ ላሕም ቀዳማዊ ወኀሠሠቶ ለውእቱ ጣዕዋ ቀይሕ ወኢረከበቶ ወዐውየወት ኀቤሁ ዐውያተ
+      ዐቢያተ ወኀሠሠቶ።
+    '85:7': ወርኢኩ እስከ ወፅአ ዝኩ ላሕም ቀዳማዊ ኀቤሃ ወአርመማ ወእምይእቲ ጊዜ ኢጸርሐት።
+    '85:8': ወእምድኅረ ዝንቱ ወለደት ካልአ ላሕመ ጸዐዳ ወእምድኅሬሁ ወለደት አልሕምተ ብዙኃነ ወዕጐላተ ጸሊማነ።
+    '85:9': ወርኢኩ በንዋምየ ዝኩ ሦር ጸዐዳ ዐቢየ ወከመ ዝ ልህቀ ወኮነ ሦረ ጸዐዳ ዐቢየ ወእምኔሁ ወፅኡ አልሕምት ብዙኃን ጸዐድው ወይመስልዎ።
+    '85:10': ወወጠኑ እንዘ ይወልዱ አልሕምተ ብዙኃነ ጸዐድወ ወእለ ይመስልዎሙ ወተለዎ አሐዱ ለካልኡ።
+  translation: |
+    Before I took thy mother Edna, I saw in a vision on my bed, and behold a bull came forth from the
+    earth, and that bull was white; and after it came forth a heifer, and along with this (latter) came
+    forth two bulls, one of them black and the other red. And that black bull gored the red one and
+    pursued him over the earth, and thereupon I could no longer see that red bull. But that black bull
+    grew and that heifer went with him, and I saw that many oxen proceeded from him which resembled and
+    followed him. And that cow, that first one, went from the presence of that first bull in order to
+    seek that red one, but found him not, and lamented with a great lamentation over him and sought him.
+    And I looked till that first bull came to her and quieted her, and from that time onward she cried
+    no more. And after that she bore another white bull, and after him she bore many bulls and black
+    cows. And I saw in my sleep that white bull likewise grow and become a great white bull, and from
+    Him proceeded many white bulls, and they resembled him. And they began to beget many white bulls,
+    which resembled them, one following the other, (even) many.
   departures:
   - '85:3 Charles "two bulls": the Ethiopic has calves (ṭaʿwā).'
   - '85:4 Charles "gored": the Ethiopic has "struck" (gʷadʾa); no horn is named.'
@@ -194,12 +214,12 @@ parts:
     note: That white bull grows great; many white cattle come from it, like it, and beget many, one following
       the other.
     source: charles1917
-  - kind: ethiopic
+  - kind: source_language
     ref: 85:4, 5, 10
     note: The black one's pursuing (85:4, wa-talawo dibā mədr), the black cattle following it (85:5) and
       the white cattle following one another (85:10) are one verb, talawa, "to follow".
     source: bm ed. 2; dillmann
-  - kind: ethiopic
+  - kind: source_language
     ref: '85:4'
     note: The striking is gʷadʾa. The same verb is used of the first ram striking the sheep (89:44) and
       of the second ram striking the beasts (89:49); Dillmann also has it in 88:2. Other verbs for striking
@@ -209,7 +229,7 @@ parts:
     ref: '85:4'
     note: Nickelsburg marks the clause "pursued it over the earth" as doubtful; Tiller proposed a passive.
     source: nickelsburg 371
-  - kind: ethiopic
+  - kind: source_language
     ref: '85:7'
     note: '"quieted her" is ʾarmama (causative). The same verb is used of the sheep falling silent (89:20;
       90:11) and of the Lord being silent (89:58, 75).'
@@ -248,7 +268,16 @@ parts:
 - id: '03'
   ref: 86:1–6
   title: The stars come down
-  text: |
+  source_text:
+    '86:1': ወካዕበ ርኢኩ በአዕይንትየ እንዘ እነውም ወርኢኩ ሰማየ መልዕልተ ወነዋ አሐዱ ኮከብ ወድቀ እምሰማይ ወይትሌዐል ወይበልዕ ወይትረአይ ማእከለ እልኩ
+      አልሕምት።
+    '86:2': ወእም ዝ ርኢኩ አልሕምተ ዐቢያነ ወጸሊማነ ወናሁ ኵሎሙ ወለጡ ምዕያሞሙ ወምርአዮሙ ወእምጣዕዋሆሙ ወአኀዙ የዐውይዉ አሐዱ ምስለ ካልኡ።
+    '86:3': ወካዕበ ርኢኩ በራእይ ወነጸርክዎ ለሰማይ ወነዋ ርኢኩ ከዋክብተ ብዙኃነ ወወረዱ ወተገድፉ እምሰማይ ኀበ ዝኩ ኮከብ ቀዳማዊ ወማእከለ እልኩ ጣዕዋ
+      ወአልሕምተ ኮኑ ምስሌሆሙ ይትረአዩ ማእከሎሙ።
+    '86:4': ወነጸርክዎሙ ወነዋ ኵሎሙ አውፅኡ ኀፍረታቲሆሙ ከመ አፍራስ ወአኀዙ ይዕርጉ ዲበ ዕጓላተ አልሕምት ወፀንሳ ኵሎን ወወለዳ ነጌያተ ወአግማለ ወአእዱገ።
+    '86:5': ወኵሎሙ አልሕምት ፈርህዎሙ ወደንገፁ እምኔሆሙ ወአኀዙ እንዘ ይኔዝሩ በስነኒሆሙ ወይውኅጡ ወይወግኡ በአቅርንቲሆሙ።
+    '86:6': ወአኀዙ እንከ ይበልዕዎሙ ለእልኩ አልሕምት ወነዋ ኵሎሙ ውሉደ ምድር አኀዙ ይርዓዱ ወያድለቀልቁ እምኔሆሙ ወይንፍጹ።
+  translation: |
     And again I saw with mine eyes as I slept, and I saw the heaven above, and behold a star fell from
     heaven, and it arose and eat and pastured amongst those oxen. And after that I saw the large and the
     black oxen, and behold they all changed their stalls and pastures and their cattle, and began to
@@ -289,7 +318,7 @@ parts:
     ref: '86:2'
     note: Charles has "began to live with each other"; the Ethiopic has "began to lament with one another".
     source: bm ed. 2; charles1917
-  - kind: ethiopic
+  - kind: source_language
     ref: '86:3'
     note: tagadfu can be reflexive ("cast themselves down") or passive ("were cast down").
     source: bm ed. 2; check
@@ -335,7 +364,14 @@ parts:
 - id: '04'
   ref: 87:1–4
   title: The earth cries; the white ones; Enoch raised up
-  text: |
+  source_text:
+    '87:1': ወካዕበ ርኢክዎሙ ወአኀዘ እንዘ ይወግኦ አሐዱ ለካልኡ ወይውኅጦ አሐዱ ለካልኡ ወምድርኒ አኀዘት ትጽራሕ።
+    '87:2': ወአንሣእኩ አዕይንትየ ካዕበ ውስተ ሰማይ ወርኢኩ በራእይ ወነዋ ወፅኡ እምሰማይ ከመ አምሳለ ሰብእ ጸዐዳ ወአሐዱ ወፅአ እምውእቱ መካን ወሠለስቱ
+      ምስሌሆሙ።
+    '87:3': ወእሙንቱ ሠለስቱ እለ ወፅኡ ድኅረ አኀዙኒ በእዴየ ወአንሥኡኒ እምትውልደ ምድር ወአልዐሉኒ ዲበ መካን ነዋኅ ወአርአዩኒ ማኅፈደ ነዋኀ እምድር ወኮነ
+      ሕጹጸ ኵሉ አውግር።
+    '87:4': ወይቤሉኒ ንበር ዝየ እስከ ትሬኢ ኵሎ ዘይመጽእ ዲበ እሉ ነጌያት ወአግማል ወአእዱግ ወዲበ ከዋክብት ወዲበ አልሕምት ኵሎሙ።
+  translation: |
     And again I saw how they began to gore each other and to devour each other, and the earth began to
     cry aloud. And I raised mine eyes again to heaven, and I saw in the vision, and behold there came
     forth from heaven beings who were like white men: and four went forth from that place and three with
@@ -371,7 +407,13 @@ parts:
 - id: '05'
   ref: 88:1–3
   title: The stars bound; the sword
-  text: |
+  source_text:
+    '88:1': ወርኢኩ አሐደ እምእልኩ አርባዕቱ እለ ወፅኡ እምቀዳሚ ወአኀዞ ለዝኩ ኮከብ ቀዳማዊ ዘወድቀ እምሰማይ ወአሰሮ እደዊሁ ወበእገሪሁ ወወደዮ ውስተ ማዕምቅ
+      ወዝንቱ ማዕምቅ ጸቢብ ወዕሙቅ ወዕጹብ ወጽልመት።
+    '88:2': ወአሐዱ እምእሉ መልኀ ሰይፎ ወወሀቦሙ ለእልኩ ነጌያት ወአግማል ወአእዱግ ወአኀዘ እንዘ ይወግኦ አሐዱ ለካልኡ ወኵላ ምድር አድለቅለቀት ዲቤሆሙ።
+    '88:3': ወሶበ ርኢኩ በራእይ ነዋ እንከ አሐዱ እምእልኩ አርባዕቱ እለ ወፅኡ ወወገረ እምሰማይ ወአስተጋብአ ወነሥአ ኵሎ ከዋክብተ ዐቢያነ እለ ኀፍረቶሙ
+      ከመ ኀፍረተ አፍራስ ወአሰሮሙ ለኵሎሙ በእደዊሆሙ ወበእገሪሆሙ ወወደዮሙ በንቅዓተ ምድር።
+  translation: |
     And I saw one of those four who had come forth first, and he seized that first star which had fallen
     from the heaven, and bound it hand and foot and cast it into an abyss: now that abyss was narrow and
     deep, and horrible and dark. And one of them drew a sword, and gave it to those elephants and camels
@@ -395,7 +437,7 @@ parts:
     note: One stones them from heaven, binds all the great stars and throws them into an abyss of the
       earth.
     source: charles1917
-  - kind: ethiopic
+  - kind: source_language
     ref: '88:2'
     note: '"strike one another" is gʷadʾa in Dillmann.'
     source: dillmann
@@ -407,7 +449,22 @@ parts:
 - id: '06'
   ref: 89:1–9
   title: The bull taught a mystery; the vessel; the water
-  text: |
+  source_text:
+    '89:1': ወአሐዱ እምእልኩ አርባዕቱ ሖረ ኀበ ዝኩ ላሕም ጸዐዳ ወመሀሮ ምሥጢረ እንዘ ይርዕድ ውእቱ ላሕም ተወልደ ወኮነ ሰብአ ወጸረበ ሎቱ መስቀረ ዐባየ
+      ወነበረ ዲቤሃ ወሠለስቱ አልሕምት ነበሩ ምስሌሁ በይእቲ መስቀር ወተከድነ ላዕሌሆሙ።
+    '89:2': ወአልዐልኩ ካዕበ አዕይንትየ መንገለ ሰማይ ወርኢኩ ናሕሰ ልዑለ ወሰብዐቱ አስራብ ዲቤሁ ወእልኩ አስራብ ይውሕዙ በአሐዱ ዐጸድ ማየ ብዙኀ።
+    '89:3': ወርኢኩ ካዕበ ወነዋ አንቅዕታት ተርኅዉ ዲበ ምድር በውእቱ ዐጸድ ዐቢይ ወአኀዘ ውእቱ ማይ ይፍላሕ ወይትነሣእ ዲበ ምድር ወኢያርአዮ ለውእቱ ዐጸድ
+      እስከ ኵሉ ምድሩ ተከድነ በማይ።
+    '89:4': ወበዝኀ ዲቤሁ ማይ ወጽልመት ወጊሜ ወእሬኢ መልዕልቶ ለዝኩ ማይ ወተለዐለ ውእቱ ማይ መልዕልቶ ለውእቱ ዐጸድ ወይክዑ መልዕልቶ ለውእቱ ዐጸድ ወቆመ
+      ዲበ ምድር።
+    '89:5': ወኵሎሙ አልሕምት እለ ውስተ ውእቱ ዐጸድ ተጋብኡ እስከነ ርኢክዎሙ ይሰጠሙ ወይትወኀጡ ወይትሀጐሉ በውእቱ ማይ።
+    '89:6': ወውእቱ መስቀር ይደቢ ዲበ ማይ ወኵሎሙ አልሕምት ወነጌያት ወአግማል ወአእዱግ ተሰጥሙ ውስተ ምድር ወኵሉ እንስሳ ወኢክህልኩ ርእዮቶሙ ወእሙንቱሂ
+      ስእኑ ወፂአ ወተሀጕሉ ወተሰጥሙ ውስተ ቀላይ።
+    '89:7': ወካዕበ ርኢኩ በራእይ እስከ ሰሰሉ እልኩ አስራብ እምዝኩ ናሕስ ልዑል ወንቅዓተ ምድር ዐረየ ወማዕምቃት ካልኣን ተፈትሑ።
+    '89:8': ወአኀዘ ማይ ይረድ ውስቴቶሙ እስከነ ተከሥተ ምድር ወውእቱ መስቀር ነበረ ውስተ ምድር ወተግሕሠት ጽልመት ወኮነ ብርሃን።
+    '89:9': ወውእቱ ላሕም ጸዐዳ ዘኮነ ብእሴ ወፅአ እምዝኩ መስቀር ወሠለስቱ አልሕምት ምስሌሁ ወኮነ አሐዱ ዝኩ እምሠለስቱ አልሕምት ጸዐዳ ይመስሎ ለዝኩ ላሕም
+      ወአሐዱ እምኔሆሙ ቀይሕ ከመ ደም ወአሐዱ ጸሊም ወውእቱ ዝኩ ላሕም ጸዐዳ ኀለፈ እምኔሆሙ።
+  translation: |
     And one of those four went to that white bull and instructed him in a secret, without his being
     terrified: he was born a bull and became a man, and built for himself a great vessel and dwelt
     thereon; and three bulls dwelt with him in that vessel and they were covered in. And again I raised
@@ -485,7 +542,14 @@ parts:
 - id: '07'
   ref: 89:10–12
   title: The beasts and birds; the white bull, the wild ass, the boar and the sheep
-  text: |
+  source_text:
+    '89:10': ወአኀዙ ይለዱ አራዊተ ገዳም ወአዕዋፈ ወኮነ እምኔሆሙ ዘእምኵሎሙ ኅብረ አሕዛብ አናብስተ ወአናምርተ አዝእብተ ወአክልብተ አጽዕብተ ወሐራውያ ገዳም
+      ቈናጽለ ወግሔያተ ሐንዘረ ወሲሲተ አንስርተ ወአውስተ ሆባየ ወፎቃንሰ ወቋዓተ ወተወልደ ማእከሎሙ ላሕም ጸዐዳ።
+    '89:11': ወአኀዙ ይትናሰኩ በበይናቲሆሙ አሐዱ ምስለ ካልኡ ወዝኩ ላሕም ጸዐዳ ዘተወልደ ማእከሎሙ ወለደ አድገ ገዳም ወላሕመ ጸዐዳ ምስሌሁ ወበዝኁ አእዱገ
+      ገዳም።
+    '89:12': ወውእቱ ላሕም ዘተወልደ እምኔሁ ወለደ ሐራውያ ገዳም ጸሊመ ወበግዐ ጸዐዳ ወውእቱ ሐራውያ ገዳም ወለደ አሕርወ ብዙኃነ ወውእቱ በግዕ ወለደ ዐሠርተ
+      ወክልኤተ አባግዐ።
+  translation: |
     And they began to bring forth beasts of the field and birds, so that there arose different genera:
     lions, tigers, wolves, dogs, hyenas, wild boars, foxes, squirrels, swine, falcons, vultures, kites,
     eagles, and ravens; and among them was born a white bull. And they began to bite one another; but
@@ -573,7 +637,20 @@ parts:
 - id: 08
   ref: 89:13–20
   title: The sheep among the wolves; the cry; the Lord comes down
-  text: |
+  source_text:
+    '89:13': ወሶበ ልህቁ እልክቱ እሙንቱ ዐሠርቱ ወክልኤቱ አባግዕ ለአሐዱ እምኔሆሙ መጠውዎ ለአእዱገ ገዳም ወእልክቱ አእዱገ ገዳም ካዕበ መጠውዎ ለዝኩ በግዕ
+      ለአዝእብት ወልህቀ ዝኩ በግዕ ማእከለ አዝእብት።
+    '89:14': ወእግዚእ አምጽኦሙ ለዐሠርቱ ወአሐዱ አባግዕ ከመ ይኅድሩ ምስሌሁ ወይትረዐዩ ምስሌሁ ማእከለ አዝእብት ወበዝኁ ወኮኑ መራዕየ ብዙኃነ ዘአባግዕ።
+    '89:15': ወወጠኑ አዝእብት እንዘ ይፈርህዎሙ ወአጠቅዎሙ እስከ የኀልቁ ደቂቆሙ ወገደፉ ደቂቆሙ በውሒዘ ማይ ብዙኅ ወእልኩ አባግዕ ወጠኑ ይጽርሑ በእንተ
+      ደቂቆሙ ወይስክዩ ኀበ እግዚኦሙ።
+    '89:16': ወበግዕ ዘድኅነ እምነ አዝእብት ነፍጸ ወኀለፈ ውስተ አእዱገ ገዳም ወርኢክዎሙ ለአባግዕ እንዘ የዐወይዉ ወይጸርሑ ወይስእልዎ ለእግዚኦሙ በኵሉ
+      ኀይሎሙ እስከ ወረደ ዝኩ እግዚአ አባግዕ ኀበ ቃሎሙ ለአባግዕ እምጽርሕ ልዑል ወበጽሐ ኀቤሆሙ ወርእዮሙ።
+    '89:17': ወጸውዖ ለዝኩ በግዕ ዘተኀጥአ እምአዝእብት ወተናግሮ በእንተ አዝእብት ከመ ያስምዕ ዲቤሆሙ ከመ ኢይግስስዎሙ ለአባግዕ።
+    '89:18': ወሖረ ዝኩ በግዕ ኀበ አዝእብት በቃለ እግዚእ ወካልእ በግዕ ተራከቦ ለውእቱ በግዕ ወሖረ ምስሌሁ ወቦኡ ክልኤሆሙ ኅቡረ ውስተ ማኅበሮሙ ለእልኩ
+      አዝእብት ወተናገርዎሙ ወአስምዑ ዲቤሆሙ ከመ እምይእዜ ኢይግስስዎሙ ለአባግዕ።
+    '89:19': ወእምኔሁ ርኢክዎሙ ለአዝእብት ወእፎ ጸንዑ ፈድፋደ ዲበ አባግዕ በኵሉ ኀይሎሙ ወጸርሑ አባግዕ።
+    '89:20': ወእግዚኦሙ መጽአ ኀቤሆሙ ለአባግዕ ወአኀዘ ይዝብጦሙ ለእልኩ አዝእብት ወአዝእብት አኀዙ የዐውይዉ ወአባግዕ አርመሙ ወእምሶቤሃ ኢጸርሑ።
+  translation: |
     And when those twelve sheep had grown, they gave up one of them to the asses, and those asses again
     gave up that sheep to the wolves, and that sheep grew up among the wolves. And the Lord brought the
     eleven sheep to live with it and to pasture with it among the wolves: and they multiplied and became
@@ -633,12 +710,12 @@ parts:
     note: The Lord comes to the sheep and begins to strike the wolves; the wolves lament; the sheep fall
       silent and cry no more.
     source: charles1917
-  - kind: ethiopic
+  - kind: source_language
     ref: 89:16, 19, 21, 57
     note: '"With all their might" (ba-kʷəllu ḫaylomu) is said of the sheep crying (89:16), of the wolves
       oppressing (89:19) and pursuing (89:21), and of Enoch crying (89:57).'
     source: bm ed. 2
-  - kind: ethiopic
+  - kind: source_language
     ref: '89:20'
     note: The Lord's striking of the wolves is zabaṭa, not gʷadʾa.
     source: bm ed. 2; check
@@ -657,7 +734,17 @@ parts:
 - id: 09
   ref: 89:21–27
   title: The sea
-  text: |
+  source_text:
+    '89:21': ወርኢክዎሙ ለአባግዕ እስከ ወፅኡ እምአዝእብት ወአዝእብት ተጸለሉ አዕይንቲሆሙ ወወፅኡ እንዘ ይተልውዎሙ ለአባግዕ እልኩ አዝእብት በኵሉ ኀይሎሙ።
+    '89:22': ወእግዚኦሙ ለአባግዕ ሖረ ምስሌሆሙ እንዘ ይመርሖሙ ወኵሎሙ አባግዒሁ ተለውዎ ወገጹ ስቡሕ ወክቡር ወግሩም ራእዩ ወክቡር።
+    '89:23': ወአዝእብተሰ አኀዙ ይትልውዎሙ ለእልኩ አባግዕ እስከ ተራከብዎሙ በአሐቲ አይገ ማይ።
+    '89:24': ወውእቱ አይገ ማይ ተሠጠ ወቆመ ማይ እምዝየ ወእምዝየ በቅድመ ገጾሙ ወእግዚኦሙ ለአባግዕ ይመርሖሙ ወቆመ ማእከሎሙ ወማእከለ አዝእብት።
+    '89:25': ወዓዲሆሙ እልክቱ አዝእብት ኢርእይዎሙ ለአባግዕ ወሖሩ ማእከለ ዝኩ አይገ ማይ ወአዝእብት ተለውዎሙ ለአባግዕ ወሮጹ ድኅሬሆሙ እልክቱ አዝእብት
+      በዝኩ አይገ ማይ።
+    '89:26': ወሶበ ርእይዎ ለእግዚኦሙ ለአባግዕ ገብኡ ከመ ይጕየዩ እምቅድመ ገጹ ወዝኩ አይገ ማይ ተጋብአ ወኮነ ከመ ፍጥረቱ ፍጡነ ወመልአ ማይ ወተለዐለ
+      እስከ ከደኖሙ ለእልክቱ አዝእብት።
+    '89:27': ወርኢኩ እስከ ተሀጕሉ ኵሎሙ አዝእብት እለ ተለውዎሙ ለእልክቱ አባግዕ ወተሰጥሙ።
+  translation: |
     And I saw the sheep till they departed from amongst the wolves; but the eyes of the wolves were
     blinded, and those wolves departed in pursuit of the sheep with all their power. And the Lord of the
     sheep went with them, as their leader, and all His sheep followed Him: and his face was dazzling and
@@ -690,12 +777,12 @@ parts:
     note: When they see the Lord of the sheep they turn to flee from before his face; the sea gathers
       itself and covers them; all the wolves that pursued perish.
     source: charles1917
-  - kind: ethiopic
+  - kind: source_language
     ref: 89:21–27
     note: 'talawa ("follow, pursue") five times: 89:21, 22, 23, 25, 27. In 89:22 it is the sheep following
       their Lord; in the others the wolves pursuing the sheep.'
     source: bm ed. 2; check
-  - kind: ethiopic
+  - kind: source_language
     ref: '89:22'
     note: marḥa ("lead") is used here for the first time, of the Lord.
     source: bm ed. 2; check
@@ -711,7 +798,21 @@ parts:
 - id: '10'
   ref: 89:28–35
   title: The wilderness; the rock; blindness
-  text: |
+  source_text:
+    '89:28': ወአባግዕሰ ኀለፉ እምዝኩ ማይ ወወፅኡ ውስተ በድው ኀበ አልቦ ማይ ወሣዕር ወአኀዙ ይክሥቱ አዕይንቲሆሙ ወይርአዩ ወርኢኩ እግዚኦሙ ለአባግዕ ይርዕዮሙ
+      ወይሁቦሙ ማየ ወሣዕረ ወዝኩ በግዕ እንዘ የሐውር ይመርሖሙ።
+    '89:29': ወዐርገ ዲበ ድማሑ ለዝኩ ኰኵሕ ነዊኅ ወእግዚኦሙ ለአባግዕ ፈነዎ ኀቤሆሙ።
+    '89:30': ወእምኔሁ ርኢክዎ ለእግዚአ አባግዕ ዘቆመ ቅድሜሆሙ ወራእዩ ዐቢይ ወግሩም ወኀያል ወኵሎሙ እልክቱ አባግዕ ርእይዎ ወፈርሁ እምገጹ።
+    '89:31': ወኵሎሙ እልክቱ ይፈርሁ ወይርዕዱ እምኔሁ ወይጸርሑ ድኅሬሁ ለዝኩ በግዕ ምስሌሁ ዘሀሎ ለካልእ በግዕ ዘኮነ ማእከሎሙ እስመ ኢንክል ቀዊመ ቅድመ
+      እግዚእነ ወኢነጽሮቶ።
+    '89:32': ወገብአ ዝኩ በግዕ ዘይመርሖሙ ወዐርገ በድማኀ ዝኩ ኰኵሕ ወአባግዕ አኀዙ ይጸለሉ አዕይንቲሆሙ ወይስሐቱ እምፍኖት እንተ አርአዮሙ ወዝኩ በግዕ
+      ኢያእመረ።
+    '89:33': ወእግዚኦሙ ለአባግዕ ተምዕዐ ዐቢየ መዓተ ዲቤሆሙ ወአእመረ ዝኩ በግዕ ወወረደ እምነ ድማኁ ለኰኵሕ ወመጽአ ኀበ አባግዕ ወረከበ መብዝኅቶሙ ዘጽሉላን
+      አዕይንቲሆሙ ወእለ ስሕቱ እምፍኖቱ።
+    '89:34': ወሶበ ርእይዎ ፈርሁ ወርዕዱ እምቅድመ ገጹ ወፈቀዱ ከመ ይግብኡ ለዐጸደ ዚኣሆሙ።
+    '89:35': ወዝኩ በግዕ ነሥአ ምስሌሁ አባግዐ ወቦኡ ኀበ እልክቱ አባግዕ እለ ስሕቱ ወእም ዝ እንዘ ይቅትሎሙ ወአባግዕ ፈርሁ እምገጹ ወአግብኦሙ ለእልኩ
+      አባግዕ እለ ስሕቱ ውእቱ በግዕ ወገብኡ ውስተ አዕጻዲሆሙ።
+  translation: |
     But the sheep escaped from that water and went forth into a wilderness, where there was no water and
     no grass; and they began to open their eyes and to see; and I saw the Lord of the sheep pasturing
     them and giving them water and grass, and that sheep going and leading them. And that sheep ascended
@@ -735,12 +836,12 @@ parts:
       their eyes and to see. The Lord pastures them and gives them water and grass, and that sheep goes
       and leads them.
     source: charles1917; bm ed. 2
-  - kind: ethiopic
+  - kind: source_language
     ref: 89:28; 90:6
     note: The sentence "and they began to open their eyes and to see" occurs here and in 90:6 and nowhere
       else.
     source: bm ed. 2; check
-  - kind: ethiopic
+  - kind: source_language
     ref: '89:28'
     note: The one who leads (marḥa) here is the sheep (Moses), not the Lord.
     source: bm ed. 2; check
@@ -788,7 +889,14 @@ parts:
 - id: '11'
   ref: 89:36–40
   title: The house; the leader sleeps; the land
-  text: |
+  source_text:
+    '89:36': ወርኢኩ በህየ ራእይ እስከ ውእቱ በግዕ ኮነ ብእሴ ወሐነጸ ቤተ ለእግዚአ አባግዕ ወለኵሎሙ አባግዕ አቀሞሙ በውእቱ ቤት።
+    '89:37': ወርኢኩ እስከ ሰከበ ውእቱ በግዕ ዘተራከቦ ለዝኩ በግዕ ዘመርሖሙ ለአባግዕ ወርኢኩ እስከ ተሀጕሉ ኵሎሙ አባግዕ ዐቢያን ወንኡሳን ተንሥኡ ህየንቴሆሙ
+      ወቦኡ ውስተ መርዔት ወቀርቡ ኀበ ፈለገ ማይ።
+    '89:38': ወዝኩ በግዕ ዘይመርሖሙ ወዘኮነ ብእሴ ተሌለየ እምኔሆሙ ወሰከበ ወኵሎሙ አባግዕ ኀሠሥዎ ወጸርሑ ዲቤሁ ዐቢየ ጽራሐ።
+    '89:39': ወርኢኩ እስከ አርመሙ እምጽራሑ ለዝኩ በግዕ ወኀለፍዎ ለዝኩ ውሒዘ ማይ ወቆሙ አባግዕ ኵሎሙ እለ ይመርሕዎሙ ተክሎሙ ለእለ ሰከቡ ወመርሕዎሙ።
+    '89:40': ወርኢኩ አባግዕ እስከ ይበውኡ ውስተ መካን ሠናይ ወምድር ሐዋዝ ወስብሕት ወርኢኩ እልኩ አባግዕ እስከ ጸግቡ ወውእቱ ቤት ማእከሎሙ በምድር ሐዋዝ።
+  translation: |
     And I saw in this vision till that sheep became a man and built a house for the Lord of the sheep,
     and placed all the sheep in that house. And I saw till this sheep which had met that sheep which led
     them fell asleep: and I saw till all the great sheep perished and little ones arose in their place,
@@ -831,7 +939,22 @@ parts:
 - id: '12'
   ref: 89:41–50
   title: Eyes opened and blinded; the rams; the house and the tower
-  text: |
+  source_text:
+    '89:41': ወቦ ሶበ ይትከሠታ አዕይንቲሆሙ ወቦ ኀበ ይጼለሉ እስከ ተንሥአ ካልእ በግዕ ወመርሖሙ ወአግብኦሙ ለኵሎሙ ወተከሥታ አዕይንቲሆሙ።
+    '89:42': ወአኀዙ አክላብ ወቈናጽል ወሐራውያ ሐቅል ይብልዕዎሙ ለእልኩ አባግዕ እስከ ተንሥአ ካልእ በግዕ አሐዱ እምኔሆሙ ሐርጌ ዘይመርሖሙ።
+    '89:43': ወዝኩ ሐርጌ አኀዘ ይውጋእ እም ዝየ ወእም ዝየ እልክተ አክላበ ወቈናጽለ ወሐራውያ ገዳም እስከ ለኵሎሙ አህጐሎሙ።
+    '89:44': ወውእቱ በግዕ ተፈትሐ አዕይንቲሁ ወርእየ ዝኰ ሐርጌ ዘማእከለ አባግዕ ዘኀደገ ስብሐቶ ወአኀዘ ይጕድኦሙ ለእሙንቱ አባግዕ ወኬዶሙ ወሖረ ዘእንበለ
+      ተድላ።
+    '89:45': ወእግዚኦሙ ለአባግዕ ፈነዎ ለበግዕ ኀበ ካልእ በግዕ ወአንሥኦ ከመ ይኩን ሐርጌ ወይምርሖሙ ለአባግዕ ህየንተ ዝኩ በግዕ ዘኀደገ ስብሐቶ።
+    '89:46': ወሖረ ኀቤሁ ወተናገሮ ለባሕቲቱ ወአንሥኦ ለውእቱ ሐርጌ ወገብሮ መኰንነ ወመራሔ ለአባግዕ ወበኵሉ ዝ እልክቱ አክላብ ያጽሕብዎሙ ለአባግዕ።
+    '89:47': ወሐርጌ ቀዳማዊ ሰደዶ ለዝኩ ሐርጌ ደኃራዊ ወተንሥአ ዝኩ ሐርጌ ደኃራዊ ወነፍጸ እምቅድመ ገጹ ወርኢኩ እስከ አውደቅዎ እልኩ አክላብ ለሐርጌ ቀዳማዊ።
+    '89:48': ወተንሥአ ዝኩ ሐርጌ ደኃራዊ ወመርሖሙ ለአባግዕ ንኡሳን ወዝ ሐርጌ ደኃራዊ ወለደ አባግዐ ብዙኃነ ወሰከበ ወበግዕ ንኡስ ኮነ ሐርጌ ህየንቴሁ ወኮነ
+      መኰንነ ወመራሔ ለእልክቱ አባግዕ።
+    '89:49': ወልህቁ ወበዝኁ እልክቱ አባግዕ ወኵሎሙ እልክቱ አክላብ ወቈናጽል ወሐራውያ ገዳም ፈርሁ ወነፍጹ እምኔሁ ወውእቱ ሐርጌ ጐድአ ወቀተለ ኵሎ አራዊተ
+      ወኢክህሉ ዳግመ እልኩ አራዊት ማእከለ አባግዕ ወኢምንተኒ ግሙራ ኢመሠጡ እምኔሆሙ።
+    '89:50': ወዝኩ ቤት ኮነ ዐቢየ ወርኂበ ወተሐንጸ ለእልኩ አባግዕ ማኅፈድ ነዊኅ ዲበ ዝኩ ቤት ለእግዚአ አባግዕ ወተትሕተ ዝኩ ቤት ወማኅፈድሰ ተለዐለ ወኮነ
+      ነዊኀ ወእግዚአ አባግዕ ቆመ ዲበ ውእቱ ማኅፈድ ወማእደ ምልእተ አቅረቡ በቅድሜሁ።
+  translation: |
     And sometimes their eyes were opened, and sometimes blinded, till another sheep arose and led them
     and brought them all back, and their eyes were opened. And the dogs and the foxes and the wild boars
     began to devour those sheep till the Lord of the sheep raised up [another sheep] a ram from their
@@ -867,7 +990,7 @@ parts:
       (Ethiopic: another sheep, one of them, a ram) which leads them. The ram butts the dogs, foxes and
       boars until it has destroyed them.'
     source: charles1917; bm ed. 2
-  - kind: ethiopic
+  - kind: source_language
     ref: '89:43'
     note: The first ram's butting is wagaʾa (yəwgāʾ), not gʷadʾa.
     source: bm ed. 2; dillmann; check
@@ -880,7 +1003,7 @@ parts:
     ref: '89:44'
     note: '"forsook its glory" is the Ethiopic; Nickelsburg''s "forsook its path" follows the Greek fragment.'
     source: nickelsburg note 44a; check
-  - kind: ethiopic
+  - kind: source_language
     ref: '89:44'
     note: '"forsook" is ḫadaga; "strike" is gʷadʾa, as in 85:4.'
     source: bm ed. 2
@@ -902,7 +1025,7 @@ parts:
     ref: '89:47'
     note: The first ram pursues the second, which flees; the dogs pull down the first ram.
     source: charles1917
-  - kind: ethiopic
+  - kind: source_language
     ref: '89:47'
     note: '"pursued" here is sadada ("drive out"), not talawa.'
     source: bm ed. 2
@@ -922,7 +1045,7 @@ parts:
       and kills the beasts; the beasts no longer prevail among the sheep and snatch nothing at all from
       them.
     source: charles1917; bm ed. 2
-  - kind: ethiopic
+  - kind: source_language
     ref: 89:49; 90:4
     note: gəmurā ("at all") occurs only in 89:49 (nothing at all snatched) and 90:4 (no flesh at all left).
     source: bm ed. 2; check
@@ -932,7 +1055,7 @@ parts:
       for the Lord; the house is low, the tower raised up and high; the Lord stands on the tower, and
       they offer a full table before him.
     source: charles1917
-  - kind: ethiopic
+  - kind: source_language
     ref: '89:50'
     note: '"it was high" (kona nawiḫa); "the Lord … stood upon that tower"; the table is "brought near
       before him" (ʾaqrabu ba-qədmehu), the word for offering.'
@@ -955,7 +1078,21 @@ parts:
 - id: '13'
   ref: 89:51–58
   title: The house forsaken; the Lord silent
-  text: |
+  source_text:
+    '89:51': ወርኢክዎሙ ካዕበ ለእልክቱ አባግዕ ካዕበ ከመ ስሕቱ ወሖሩ በብዙኅ ፍናዋት ወኀደጉ ዝኰ ቤተ ዚኣሆሙ ወእግዚኦሙ ለአባግዕ ጸውዐ እምውስቴቶሙ ለአባግዕ
+      ወለአኮሙ ኀበ አባግዕ ወአባግዕ አኀዙ ይቅትልዎሙ።
+    '89:52': ወአሐዱ እምኔሆሙ ድኅነ ወኢተቀትለ ወቀነጸ ወጸርሐ ዲበ አባግዕ ወፈቀዱ ይቅትልዎ ወእግዚኦሙ ለአባግዕ አድኀኖ እምእዴሆሙ ለአባግዕ ወአዕረጎ ኀቤየ
+      ወአንበሮ።
+    '89:53': ወካልኣነ አባግዐ ብዙኃነ ፈነወ ኀቤሆሙ ለእልኩ አባግዕ ያስምዑ ወየዐውይዉ ዲቤሆሙ።
+    '89:54': ወእምኔሁ ርኢኩ ሶበ ኀደጉ ቤቶ ለእግዚአ አባግዕ ወማኅፈደ ወእምኵሉ ስሕቱ ወተጸለለ አዕይንቲሆሙ ወርኢኩ እግዚአ አባግዕ ከመ ገብረ ቀትለ ብዙኀ
+      ዲቤሆሙ በበ መራዕይሆሙ እስከ ይጼውዕዎ እልኩ አባግዕ ለዝኩ ቀትል ወአግብኡ መካኖ።
+    '89:55': ወኀደጎሙ ውስተ እደ አናብስት ወአናምርት ወአዝእብት ወአጽእብት ወውስተ እደ ቈናጽል ወዲበ ኵሉ አራዊት ወአኀዙ እልክቱ አራዊተ ገዳም ይምሥጥዎሙ
+      ለእልኩ አባግዕ።
+    '89:56': ወርኢኩ ከመ ኀደጉ ዝኰ ቤተ ዚኣሆሙ ወማኅፈዶሙ ወወደዮሙ ለኵሎሙ ውስተ እደ አናብስት ከመ ይምሥጥዎሙ ወከመ ይብልዕዎሙ ውስተ እደዊሆሙ ለኵሎሙ
+      አራዊት።
+    '89:57': ወአነ አኀዝኩ እጽራሕ በኵሉ ኀይልየ ወእጸውዖ ለእግዚአ አባግዕ ወኣርእዮ በእንተ አባግዕ እስመ ተበልዑ ወተውኅጡ እምኵሎሙ አራዊተ ገዳም።
+    '89:58': ወውእቱ አርመመ እንዘ ይሬኢ ወተፈሥሐ እስመ ተበልዑ ወተውኅጡ ወተሀይዱ ወኀደጎሙ ውስተ እደ ኵሎሙ አራዊት ለመብልዕ።
+  translation: |
     And again I saw those sheep that they again erred and went many ways, and forsook that their house,
     and the Lord of the sheep called some from amongst the sheep and sent them to the sheep, but the
     sheep began to slay them. And one of them was saved and was not slain, and it sped away and cried
@@ -999,12 +1136,12 @@ parts:
     note: He is silent, though he sees it, and rejoices that they are devoured, swallowed and robbed,
       and leaves them to be devoured.
     source: charles1917; bm ed. 2
-  - kind: ethiopic
+  - kind: source_language
     ref: 89:44–65
     note: ḫadaga ("forsake, leave") is used of the ram (89:44), the sheep (89:51, 54), the Lord (89:55,
       56, 58) and the shepherds (89:65). In 89:56 Dillmann has the singular, ed. 2 the plural.
     source: bm ed. 2; dillmann
-  - kind: ethiopic
+  - kind: source_language
     ref: 89:58; 90:33; 90:38
     note: 'The Lord rejoices with one verb, tafaśśəḥa, three times: here, when all have returned (90:33),
       and over the first of the changed and all the bulls (90:38).'
@@ -1040,7 +1177,17 @@ parts:
 - id: '14'
   ref: 89:59–64
   title: The seventy shepherds commissioned
-  text: |
+  source_text:
+    '89:59': ወጸውዐ ሰብዐ ኖላውያነ ወገደፎሙ ለእልኩ አባግዕ ከመ ይርዐይዎሙ ወይቤሎሙ ለኖላውያን ወለፀማዶሙ ኵሉ አሐዱ አሐዱ እምኔክሙ እምይእዜ ይርዐይዎሙ
+      ለአባግዕ ወኵሎ ዘእኤዝዘክሙ አነ ግበሩ።
+    89:60: ወእሜጥወክሙ አነ በኍልቍ ወእነግረክሙ ዘይትሀጐል እምኔሆሙ ወኪያሆሙ አህጕሉ ወመጠወ ሎሙ እልክተ አባግዐ።
+    89:61: ወለካልእ ጸውዖ ወይቤሎ ለቡ ወርኢ ኵሎ ዘይገብሩ ኖሎት ዲበ እሉ አባግዕ እስመ ያሀጕሉ እምውስቴቶሙ ፈድፋደ እምዘአዘዝክዎሙ።
+    89:62: ወኵሎ ጽጋበ ወሀጕለ ዘይትገበር በኖሎት ጸሐፍ ሚ መጠነ ያሀጕልዎሙ በትእዛዝየ ወሚ መጠነ ያሀጕሉ በርእሶሙ ወኵሎሙ ለለ አሐዱ አሐዱ ኖላዊ ጸሐፍ
+      ዲቤሆሙ።
+    89:63: ወበኍልቍ አንብብ በቅድሜየ ወሚ መጠነ ያሀጕሉ ወሚ መጠነ ይሜጥውዎሙ ለሀጕል ከመ ይኩን ሊተ ዝንቱ ስምዐ ዲቤሆሙ ከመ ኣእምር ኵሎ ግብሮሙ ለኖላውያን
+      ወእመጥዎሙ ወእርአይ ዘይገብሩ ለእመ ይነብሩ በትእዛዝየ ዘአዘዝክዎሙ ወእመ አልቦ።
+    89:64: ወኢያእምሩ ወኢታርእዮሙ ወኢትዝልፎሙ አላ ጸሐፍ ኵሎ ሀጕሎሙ ለኖላውያን ለለ አሐዱ አሐዱ ወአዕርግ ኀቤየ ኵሎ።
+  translation: |
     And He called seventy shepherds, and cast those sheep to them that they might pasture them, and He
     spake to the shepherds and their companions: ' Let each individual of you pasture the sheep
     henceforward, and everything that I shall command you that do ye. And I will deliver them over unto
@@ -1106,7 +1253,18 @@ parts:
 - id: '15'
   ref: 89:65–71
   title: The tower burned, the house pulled down
-  text: |
+  source_text:
+    89:65: ወርኢኩ እስከ እልኩ ኖላውያን ይርዕዩ በበ ጊዜሁ ወአኀዙ ይቅትሉ ወያህጕሉ ብዙኃነ እምትእዛዞሙ ወኀደጉ እልክተ አባግዐ ውስተ እደ አናብስት።
+    89:66: ወበልዑ ወውኅጡ መብዝኅቶሙ ለእልኩ አባግዕ አናብስት ወአናምርት ወሐራውያ ገዳም በልዑ ምስሌሆሙ ወአውዐይዎ ለዝኩ ማኅፈድ ወከረይዎ ለዝኩ ቤት ዘአባግዕ።
+    89:67: ወሐዘንኩ ብዙኀ ጥቀ በእንተ ማኅፈድ እስመ ተከርየ ውእቱ ቤት ዘአባግዕ ወእምኔሁ ኢክህልኩ ርእዮቶሙ ለእልኩ አባግዕ ለእመ ይበውኡ ኀበ ዝኩ ቤት
+      ወለእመ ኢይበውኡ።
+    89:68: ወኖላውያን ወፀማዶሙ መጠውዎሙ ለእልኩ አባግዕ ለኵሎሙ አራዊተ ገዳም ከመ ይብልዕዎሙ ወኵሉ አሐዱ አሐዱ እምኔሆሙ በበ ጊዜሁ በኍልቍ ይትሜጠዉ ወኵሉ
+      አሐዱ አሐዱ እምኔሆሙ ለካልኡ በመጽሐፍ ይጽሕፍ ሚ መጠነ ያሀጕል እምኔሆሙ ለካልኡ በመጽሐፍ።
+    89:69: ወፈድፋደ እምሥርዐቶሙ አሐደ አሐደ ይቀትል ወያሀጕል ወአነ አኀዝኩ እብኪ ወአዕዊ በብዙኀ ጥቀ በእንተ እልኩ አባግዕ።
+    89:70: ወከመ ዝ በራእይ ርኢክዎ ለዝኩ ዘይጽሕፍ እፎ ይጽሕፍ ለአሐዱ ዘይትሀጐል እምነ እልኩ ኖላውያን በኵሉ ዕለት ወየዐርግ ወየዐርፍ ወያርኢ ኵሎ ኪያሁ
+      መጽሐፈ ለእግዚአ አባግዕ ኵሎ ዘገብሩ ወኵሎ ዘአእተቱ አሐዱ አሐዱ እምኔሆሙ ወኵሎ ዘመጠዉ ለሀጕል።
+    89:71: ወመጽሐፍ ተነበ በቅድመ እግዚአ አባግዕ ወነሥኣ ለመጽሐፍ በእዱ ወአንበባ ወኀተማ ወአንበራ።
+  translation: |
     And I saw till those shepherds pastured in their season, and they began to slay and to destroy more
     than they were bidden, and they delivered those sheep into the hand of the lions. And the lions and
     tigers eat and devoured the greater part of those sheep, and the wild boars eat along with them; and
@@ -1146,7 +1304,18 @@ parts:
 - id: '16'
   ref: 89:72–77
   title: The return; the tower called high; the polluted bread
-  text: |
+  source_text:
+    89:72: ወእምኔሁ ርኢኩ እንዘ ይርዕዩ ኖሎት ዐሠርተ ወክልኤተ ሰዓተ ወናሁ ሠለስቱ እምእልኩ አባግዕ ገብኡ ወመጽኡ ወቦኡ ወአኀዙ እንዘ የሐንጹ ኵሎ ዘወድቀ
+      እምውእቱ ቤት ወሐራውያ ገዳም ከልእዎሙ ወኢክህሉ።
+    89:73: ወአኀዙ ካዕበ ይሕንጹ ከመ ቀዳሚ ወአንሥእዎ ለውእቱ ማኅፈድ ወይሰመይ ማኅፈደ ነዊኀ ወርኢኩ ካዕበ እንዘ ያነብሩ ቅድመ ማኅፈድ ማእደ ወኵሎ ኅብስት
+      ዘዲቤሁ ርኩስ ወኢኮነ ንጹሐ።
+    89:74: ወዲበ ኵሉ እሉ አባግዕ ጽሉላን አዕይንቲሆሙ ወኢይሬእዩ ወኖሎቶሙኒ ከማሁ ወይሜጥውዎሙ ለኖሎቶሙሂ ለሀጕል ፈድፋደ ወበእገሪሆሙ ይከይድዎሙ ለአባግዕ
+      ወይበልዕዎሙ።
+    89:75: ወእግዚአ አባግዕ አርመመ እስከነ ተዘርዘሩ ኵሉ አባግዕ ገዳመ ወተደመሩ ምስሌሆሙ ወኢያድኀንዎሙ እምእደ አራዊት።
+    89:76: ወዝኩ ዘይጽሕፍ መጽሐፈ አዕረጎ ወአርአዮ ወአንበበ ኀበ አብያተ እግዚአ አባግዕ ወያስተበቍዖ በእንቲኣሆሙ ወይስእሎ እንዘ ያርእዮ ኵሎ ግብረ ኖሎቶሙ
+      ወያሰምዕ በቅድሜሁ ዲበ ኵሉ ኖላውያን።
+    89:77: ወነሢኦ አንበረ ኀቤሁ ኪያሁ መጽሐፈ ወወፅአ።
+  translation: |
     And forthwith I saw how the shepherds pastured for twelve hours, and behold three of those sheep
     turned back and came and entered and began to build up all that had fallen down of that house; but
     the wild boars tried to hinder them, but they were not able. And they began again to build as
@@ -1177,7 +1346,7 @@ parts:
     note: They build again as before; they raise up the tower, and it is called the high tower; they begin
       again to place a table before the tower, and all the bread on it is polluted and not pure.
     source: charles1917
-  - kind: ethiopic
+  - kind: source_language
     ref: 89:50; 89:73
     note: 'Tower: "it was high" (89:50) against "it was called the high tower" (yəssammay māḫfada nawiḫa,
       89:73). Table: "brought near before him" (89:50) against "placed before the tower" (yānabbəru qədma
@@ -1219,7 +1388,16 @@ parts:
 - id: '17'
   ref: 90:1–5
   title: Thirty-seven; the birds; the bones; twenty-three
-  text: |
+  source_text:
+    '90:1': ወርኢኩ እስከ ዘመን ከመ ከመ ዝ ይርዕዩ ሠላሳ ወሰብዐቱ ኖላውያን ወፈጸሙ ኵሎሙ በበ ጊዜሆሙ ከመ ቀዳምያን ወባዕዳን ተመጠውዎሙ ውስተ እደዊሆሙ
+      ከመ ይርዐይዎሙ በበ ጊዜሆሙ ኵሉ ኖላዊ በበ ጊዜሁ።
+    '90:2': ወእም ዝ በራእይ ርኢኩ ኵሉ አዕዋፈ ሰማይ ወመጽኡ አንስርት ወአውስት ወሆባይ ወቋዓት ወአንስርት ይመርሕዎሙ ለኵሎሙ አዕዋፍ ወአኀዙ ይብልዕዎሙ
+      ለእልኩ አባግዕ ወይክርዩ አዕይንቲሆሙ ወይብልዕዎ ለሥጋሆሙ።
+    '90:3': ወአባግዕ ጸርሑ እስመ ተበልዑ ሥጋሆሙ እምነ አዕዋፍ ወአነ ጸራሕኩ ወዐውየውኩ በንዋምየ ዲበ ውእቱ ኖላዊ ዘይርዕዮሙ ለአባግዕ።
+    '90:4': ወርኢኩ እስከ ተበልዑ አባግዕ እምአክላብ ወእምአንስርት ወእምሆባይ ወኢኀደጉ ሎሙ ሥጋ ግሙራ ወኢ ማእሰ ወኢ ሥርወ እስከ ቆሙ ባሕቲቶሙ አዕፅምቲሆሙ
+      ወአዕፅምቲሆሙኒ ወድቁ ዲበ ምድር ወንእሱ አባግዕ።
+    '90:5': ወርኢኩ እስከ ዘመን እስከ ይርዕዩ ዕሥራ ወሠለስቱ ኖላውያን ወፈጸሙ በበ ጊዜሆሙ ኀምሳ ወሰመንተ ጊዜያተ።
+  translation: |
     And I saw till that in this manner thirty-five shepherds undertook the pasturing (of the sheep), and
     they severally completed their periods as did the first; and others received them into their hands,
     to pasture them for their period, each shepherd in his own period. And after that I saw in my vision
@@ -1248,7 +1426,7 @@ parts:
     note: All the birds of heaven come, eagles, vultures, kites and ravens, the eagles leading all the
       birds; they devour the sheep, pick out their eyes and devour their flesh.
     source: charles1917
-  - kind: ethiopic
+  - kind: source_language
     ref: '90:2'
     note: The eagles "lead" with marḥa, the verb used of the Lord leading in 89:22.
     source: bm ed. 2
@@ -1320,7 +1498,17 @@ parts:
 - id: '18'
   ref: 90:6–12
   title: The lambs; the horns; the great horn
-  text: |
+  source_text:
+    '90:6': ወንኡሳን መሓስዕት ተወልዱ እምእልኩ አባግዕ ጸዐድው ወአኀዙ ይክሥቱ አዕይንቲሆሙ ወይርአዩ ወይጽርሑ ኀበ አባግዕ።
+    '90:7': ወአባግዕ ኢጸርሕዎሙ ወኢያጽምኡ ዘነገርዎሙ አላ ፈድፋደ ተጸመሙ ወተጸለሉ አዕይንቲሆሙ ፈድፋደ ወኀያለ።
+    '90:8': ወርኢኩ በራእይ ቋዓተ ከመ ሰረሩ ዲበ እልኩ መሓስዕ ወአኀዝዎ ለአሐዱ እምእልኩ መሓስዕ ወቀጥቀጥዎሙ ለአባግዕ ወበልዕዎሙ።
+    '90:9': ወርኢኩ እስከ ወፅአ ሎሙ አቅርንት ለእልኩ መሓስዕ ወቋዓት ያውድቅዎሙ ለአቅርንቲሆሙ ወርኢኩ እስከ በቈለ አሐዱ ቀርን ዐቢይ አሐዱ እምነ እልኩ
+      አባግዕ ወተከሥታ አዕይንቲሆሙ።
+    '90:10': ወርእየ ቦሙ ወተፈትሑ አዕይንቲሆሙ ወጸርሐ ሎሙ ለአባግዕ ወዳቤላት ርእይዎ ወሮጹ ኀቤሁ ኵሎሙ።
+    '90:11': ወምስለ ዝ ኵሉ እልኩ አንስርት ወአውስት ወቋዓት ወሆባይ እስከ ይመሥጥዎሙ ለአባግዕ ወይሰርሩ ዲቤሆሙ ወይበልዕዎሙ ወአባግዕሰ ያረምሙ ወዳቤላት
+      የዐወይዉ ወይጸርሑ።
+    '90:12': ወእልክቱ ቋዓት ይትጋደሉ ወይትባአሱ ምስሌሁ ወፈቀዱ ያእትቱ ቀርኖ ወኢክህልዎ።
+  translation: |
     But behold lambs were borne by those white sheep, and they began to open their eyes and to see, and
     to cry to the sheep. Yea, they cried to them, but they did not hearken to what they said to them,
     but were exceedingly deaf, and their eyes were very exceedingly blinded. And I saw in the vision how
@@ -1374,7 +1562,21 @@ parts:
 - id: '19'
   ref: 90:13–19
   title: The battle; the Lord comes; the sword
-  text: |
+  source_text:
+    '90:13': ወርኢክዎሙ እስከ መጽኡ ኖላውያን ወአንስርት ወእልኩ አንስርት ወሆባይ ወጸርሑ ቋዓት ከመ ይቀጥቅጥዎ ለቀርነ ዝኩ ዳቤላ ወተባአሱ ምስሌሁ ወተቃተሉ
+      ወውእቱ ይትበአስ ምስሌሆሙ ወጸርሐ ከመ ትምጽኦ ረድኤቱ።
+    '90:14': ወርኢኩ እስከ መጽአ ዝኩ ብእሲ ዘጸሐፈ አስማቲሆሙ ለኖሎት ወየዐርግ ቅድሜሁ ለእግዚአ አባግዕ ወውእቱ ረድኦ ወአርአዮ ኵሎ ወወረደ ረድኤቱ ለዝኩ
+      ዳቤላ።
+    '90:15': ወርኢኩ እስከ መጽአ ኀቤሆሙ ዝኩ እግዚአ አባግዕ በመዓት ወእለ ርእይዎ ኵሎሙ ነፍጹ ወወድቁ ኵሎሙ ውስተ ጽላሎት እምቅድመ ገጹ።
+    '90:16': ወኵሎሙ አንስርት ወአውስት ወቋዓት ወሆባይ ተጋብኡ ወአምጽኡ ምስሌሆሙ ኵሎ አባግዐ ገዳም ወመጽኡ ኵሎሙ ኅቡረ ወተራድኡ ከመ ይቀጥቅጥዎ ለዝኩ
+      ቀርነ ዳቤላ።
+    '90:17': ወርኢክዎ ለዝኩ ብእሲ ዘይጽሕፍ መጽሐፈ በቃለ እግዚእ እስከ ፈትሖ ለውእቱ መጽሐፈ ሀጕል ዘአህጐሉ እልኩ ዐሠርቱ ወክልኤቱ ኖሎት ደኃርያን ወአርአየ
+      ከመ ፈድፋደ እምቅድሜሆሙ አህጐሉ በቅድመ እግዚአ አባግዕ።
+    '90:18': ወርኢኩ እስከ መጽአ ኀቤሆሙ እግዚአ አባግዕ ወነሥአ በእዱ በትረ መዓቱ ወዘበጣ ለምድር ወተሠጠት ምድር ወኵሎሙ ወአዕዋፈ ሰማይ ወአራዊት ወድቁ
+      እምእልኩ አባግዕ ወተሰጥሙ በምድር ወተከድነት ዲቤሆሙ።
+    '90:19': ወርኢኩ እስከ ተውህበ ለአባግዕ ሰይፍ ዐቢይ ወወፅኡ አባግዕ ዲበ እሉ አራዊተ ገዳም ከመ ይቅትልዎሙ ወኵሎሙ አራዊት ወአዕዋፈ ሰማይ ነፍጹ እምቅድመ
+      ገጾሙ።
+  translation: |
     And I saw till the shepherds and eagles and those vultures and kites came, and they cried to the
     ravens that they should break the horn of that ram, and they battled and fought with it, and it
     battled with them and cried that its help might come. And I saw till that man, who wrote down the
@@ -1459,7 +1661,20 @@ parts:
 - id: '20'
   ref: 90:20–27
   title: The throne; the stars, the shepherds, the blinded sheep
-  text: |
+  source_text:
+    '90:20': ወርኢኩ እስከ መንበር ተሐንጸ በምድር ሐዋዝ ወነበረ ዲቤሁ እግዚአ አባግዕ ወነሥአ ኵሎን መጻሕፍተ ኅቱማተ ወፈትሖን ለእማንቱ መጻሕፍት በቅድመ
+      እግዚአ አባግዕ።
+    '90:21': ወጸውዖሙ እግዚእ ለእልኩ ሰብዓቱ ጸዐድው ቀዳማውያን ወአዘዘ ከመ ያምጽኡ ቅድሜሁ እምኮከብ ቀዳማዊ ዘይቀድም እምእልኩ ከዋክብት እለ ኀፍረቶሙ
+      ከመ ኀፍረተ አፍራስ ወለኮከብ ቀዳማዊ ዘወድቀ ቅድመ ወአምጽእዎሙ ለኵሎሙ ቅድሜሁ።
+    '90:22': ወይቤሎ ለዝኩ ብእሲ ዘይጽሕፍ በቅድሜሁ ዘውእቱ አሐዱ እምሰብዐቱ ጸዐድው ወይቤሎ ንሥኦሙ ለእሉ ሰብዓ ኖሎት እለ መጠውክዎሙ አባግዐ ወነሢኦሙ
+      ቀተሉ ብዙኀ እምዘአዘዝክዎሙ እሙንቱ።
+    '90:23': ወናሁ ለኵሎሙ እሱራን ርኢክዎሙ ወቆሙ ቅድሜሁ ኵሎሙ።
+    '90:24': ወኵነኔ ኮነ ቅድመ እምከዋክብት ወተኰነኑ ወኮኑ ኃጥኣነ ወሖሩ መካነ ኵነኔ ወወደይዎሙ ውስተ ዕሙቅ ወምሉእ እሳተ ዘይልህብ ወምሉእ ዐምደ እሳት።
+    '90:25': ወእልክቱ ሰብዓ ኖላውያን ተኰነኑ ወኮኑ ኃጥኣን ወተወድዩ እሙንቱ ውስተ ዝንቱ ማዕምቀ እሳት።
+    '90:26': ወርኢኩ በውእቱ ጊዜ ከመ ተርኅወ አሐዱ ማዕምቅ ከማሁ በማእከለ ምድር ዘምሉእ እሳተ ወአምጽእዎሙ ለእልኩ አባግዕ ጽሉላን ወተኰነኑ ኵሎሙ ወኮኑ
+      ኃጥኣነ ወተወድዩ ውስተ ዝንቱ ዕመቀ እሳት ወውዕዩ ወዝንቱ ማዕምቅ ኮነ በየማኑ ለዝኩ ቤት።
+    '90:27': ወርኢክዎሙ ለእልኩ አባግዕ እንዘ ይውዕዩ ወአዕፅምቲሆሙ ይውዒ።
+  translation: |
     And I saw till a throne was erected in the pleasant land, and the Lord of the sheep sat Himself
     thereon, and the other took the sealed books and opened those books before the Lord of the sheep.
     And the Lord called those men the seven first white ones, and commanded that they should bring
@@ -1506,7 +1721,7 @@ parts:
     ref: '90:20'
     note: The books are opened. What was recorded concerns the shepherds (89:62, 70; 90:17).
     source: check
-  - kind: ethiopic
+  - kind: source_language
     ref: 90:26; 90:28
     note: yamān ("right", also "south") occurs only here ("to the right of that house") and in 90:28 ("at
       the right of the land"). "Left" never occurs.
@@ -1527,7 +1742,23 @@ parts:
 - id: '21'
   ref: 90:28–36
   title: The old house; the new house; the gathering
-  text: |
+  source_text:
+    '90:28': ወቆምኩ እርአይ እስከ ጠወሞ ለዝኩ ቤት ብሉይ ወአውፅእዎሙ ለኵሎሙ አዕማድ ወኵሉ ተክሉ ወሥኑ ለውእቱ ቤት ተጠውመ ምስሌሁ ወአውፅእዎ ወወደይዎ
+      በአሐዱ መካን በየማነ ምድር።
+    '90:29': ወርኢኩ እግዚአ አባግዕ እስከ አምጽአ ቤተ ሐዲሰ ወዐቢየ ወልዑለ እምነ ዝንቱ ቤት ቀዳማይ ወአቀሞ ውስተ መካነ ቀዳሚት እንተ ተጠብለለት ወኵሎሙ
+      አዕማደ ዚኣሃ ሐዲሳን ወሥና ሐዲስ ወዐቢይ እምቀዳሚት ብሊት እንተ አውፅኣ ወኵሎሙ አባግዕ ማእከላ።
+    '90:30': ወርኢክዎሙ ለኵሎሙ አባግዕ እለ ተርፉ ወኵሎሙ እንስሳ ዘዲበ ምድር ወኵሎሙ አዕዋፈ ሰማይ ይወድቁ ወይሰግዱ ለእልኩ አባግዕ ወያስተበቍዕዎሙ ወይሰምዕዎሙ
+      በኵሉ ቃል።
+    '90:31': ወእምኔሁ እልክቱ ሠለስቱ እለ ይለብሱ ጸዐድው ወእለ ቀዲሙ አዕረጉኒ አኀዙኒ በእዴሁ ወእዴሁ ለውእቱ ዳቤላ እንዘ ትእኅዘኒ አዕረጉኒ ወአንበሩኒ
+      ማእከሎሙ ለእልኩ አባግዕ እንበለ ትኩን ኵነኔ።
+    '90:32': ወእልኩ አባግዕ ኮኑ ኵሎሙ ጸዐዳ ወጸጕረ ዚኣሆሙ ዐቢይ ወንጹሕ።
+    '90:33': ወኵሎሙ እለ ተሀጕሉ ወተዘርዘሩ ወኵሉ አራዊተ ገዳም ወኵሉ አዕዋፈ ሰማይ ተጋብኡ በውእቱ ቤት ወእግዚኦሙ ለአባግዕ ተፈሥሐ ዐቢየ ፍሥሓ እስመ
+      ኮኑ ኵሎሙ ኄራነ ወገብኡ ውስተ ቤቱ።
+    '90:34': ወርኢኩ እስከ አስከብዎ ለውእቱ ሰይፍ ዘተውህበ ለአባግዕ ወአግብእዎ ውስተ ቤቱ ወኀተማ ቅድመ ገጹ ለእግዚእ ወኵሎሙ አባግዕ ተዐጽው በውእቱ ቤት
+      ወኢያግመሮሙ።
+    '90:35': ወአዕይንቲሆሙ ለኵሎሙ ተከሥታ ወይኔጽሩ ሠናየ ወአሐዱ እምኔሆሙ ዘኢይሬኢ አልቦ በማእከሎሙ።
+    '90:36': ወርኢኩ ከመ ኮነ ውእቱ ቤት ዐቢየ ወርኂበ ወምሉአ ፈድፋደ።
+  translation: |
     And I stood up to see till they folded up that old house; and carried off all the pillars, and all
     the beams and ornaments of the house were at the same time folded up with it, and they carried it
     off and laid it in a place in the south of the land. And I saw till the Lord of the sheep brought a
@@ -1636,7 +1867,11 @@ parts:
 - id: '22'
   ref: 90:37–38
   title: The white bull; the change; the word with black horns
-  text: |
+  source_text:
+    '90:37': ወርኢኩ ከመ ተወልደ አሐዱ ላሕም ጸዐዳ ወአቅርንቲሁ ዐበይት ወኵሎሙ አራዊተ ገዳም ወአዕዋፈ ሰማይ ይፈርህዎ ወያስተበቍዕዎ በኵሉ ጊዜ።
+    '90:38': ወርኢኩ እስከ ተወለጠ ኵሉ አዝማዲሆሙ ወኮኑ ኵሎሙ አልሕምት ጸዐድወ ወኮነ ቀዳማዊ በማእከሎሙ ነገረ ወውእቱ ነገር ኮነ አርዌ ዐቢየ ወቦ ውስተ
+      ርእሱ አቅርንት ዐቢያት ወጸሊማት ወእግዚአ አባግዕ ተፈሥሐ ዲቤሆሙ ወዲበ ኵሎሙ አልሕምት።
+  translation: |
     And I saw that a white bull was born, with large horns and all the beasts of the field and all the
     birds of the air feared him and made petition to him all the time. And I saw till all their
     generations were transformed, and they all became white bulls; and the first among them became a
@@ -1663,7 +1898,7 @@ parts:
       are conjectures. Dugan keeps "word" and compares John 1:14: "the Word became Flesh", here "the Word
       became Animal".'
     source: dugan 183–184
-  - kind: ethiopic
+  - kind: source_language
     ref: '90:38'
     note: The great beast is ʾarwe ʿabiy. ʾArwe is the vision's word for the wild beasts (e.g. 89:10,
       55–58; 90:18, 33); it is not used of sheep, cattle or birds.
@@ -1719,7 +1954,13 @@ parts:
 - id: '23'
   ref: 90:39–42
   title: Enoch wakes and weeps
-  text: |
+  source_text:
+    '90:39': ወአነ ሰከብኩ ማእከሎሙ ወነቃሕኩ ወርኢኩ ኩሎ።
+    '90:40': ወዝንቱ ራእይ ዘርኢኩ እንዘ እሰክብ ወነቃሕኩ ወባረክዎ ለእግዚአ ጽድቅ ወሎቱ ወሀብኩ ስብሐተ።
+    '90:41': ወእምኔሁ በከይኩ ብካየ ዐቢየ ወአንብዕየ ኢቆመ እስከ ኢክህልኩ ተዐግሦተ ሶበ እሬኢ እምዘይወርዱ ዲበ ዝኩ ዘርኢኩ እስመ ኵሉ ይወፅእ ወይትፈጸም
+      ወኵሉ በበ ክፍሉ ምግባረ ሰብእ ተርእየ ሊተ።
+    '90:42': በይእቲ ሌሊት ተዘከርክዎ ለሕልምየ ቀዳማዊ ወበእንቲኣሁ በከይኩ ወተሀወኩ እስመ ርኢኩ ውእተ ራእየ።
+  translation: |
     And I slept in their midst: and I awoke and saw everything. This is the vision which I saw while I
     slept, and I awoke and blessed the Lord of righteousness and gave Him glory. Then I wept with a
     great weeping and my tears stayed not till I could no longer endure it: when I saw, they flowed on

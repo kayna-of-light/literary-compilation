@@ -117,7 +117,8 @@ One YAML file per text, at `research/<project>/reading.yaml`.
 - `parts`: one entry per natural part:
   - `id` and `ref` (verse range);
   - `title`, which only names what happens;
-  - `source_text`: the original or oldest witness, verse by verse;
+  - `source_text`: per verse, every available witness under its own key (original language, ancient versions, editions);
+  - witnesses whose text cannot be given (for example for copyright) listed with their siglum, extent and edition;
   - `translation`: the aid, in full;
   - `departures`: where the translation departs from the source text or the manuscripts;
   - `notes`;

@@ -84,7 +84,7 @@
     - The Essenes were not last Magi—they were a separate branch
     - When Persepolis fell (330 BCE), the Essene lineage was already self-sustaining
   - The transmission vector: Essene preservation of Enochic literature
-  - 1 Enoch written entirely in correspondences
+  - Passages of 1 Enoch composed in correspondences
   - The Qumran-Jesus connection
   - Why this matters: last to construct before the light goes out
   - **The catastrophic severance: why the darkness became total**
@@ -664,7 +664,7 @@ This explains:
 
 The library documents establish this chain:^[H2]
 
-1. **1 Enoch is written entirely in correspondences** — The Animal Apocalypse (1 Enoch 85-90) systematically encodes biblical history using animal symbols according to precise correspondential logic: White Bulls = Celestial state (Adam through Isaac); Sheep = Spiritual state (Jacob/Israel); the eschatological White Bull = return to Celestial state. This is not arbitrary allegory but rigorous application of the Science.
+1. **1 Enoch has passages composed in correspondences** — The Animal Apocalypse (1 Enoch 85-90) tells biblical history as a sequence of states: White Bulls, from Adam to Isaac, who stand and lead by themselves; Sheep, from Jacob on, who are led by a voice, lose their sight and are given it again; and a White Bull at the end, in whom the first state returns with open eyes. The animals follow what each does, and the order cannot be changed without loss. This is not arbitrary allegory (*The Semiotic Architecture of the Ancient Word* §4).
 
 2. **The Qumran/Essene community preserved Enochic literature with exceptional reverence** — Aramaic fragments of 1 Enoch were found at Qumran in greater quantity than almost any other non-biblical text. Scholars have puzzled over why this community valued Enoch so highly. The transmission thesis provides the answer: they recognized it as a repository of the Ancient Word.
 
@@ -674,7 +674,7 @@ The library documents establish this chain:^[H2]
 
 #### The Mechanism: Influx Meeting a Prepared Natural Base
 
-The Essene community had preserved Enochic literature—texts written entirely in correspondences—because they understood these texts as sacred science. The Qumran library included not only 1 Enoch but also the Book of Giants and other correspondential materials. The community practiced reading Scripture according to its "internal sense"—the *pesher* method of finding prophetic meanings embedded in the text.
+The Essene community had preserved Enochic literature—a collection with passages composed in correspondences—because they understood these texts as sacred science. The Qumran library included not only 1 Enoch but also the Book of Giants and other correspondential materials. The community practiced reading Scripture according to its "internal sense"—the *pesher* method of finding prophetic meanings embedded in the text.
 
 This tradition provided Jesus with the **natural base**—the correspondential vocabulary, the sacred texts, the interpretive framework. When spiritual truth flows into a soul, it can only be expressed through what the natural plane provides. The Essene milieu was the vessel: the preserved texts, the theological vocabulary, the living tradition of reading nature and Scripture as spiritual language. This is what Jesus absorbed as he "grew in wisdom and stature" (Luke 2:52).
 
@@ -995,7 +995,7 @@ Applying these markers across the historical record produces the following gradi
 
 *Quality markers*: Construction of multiple myths with consistent internal logic; no inconsistent interpretations; precise philosophical articulation of underlying principles.
 
-**Jesus of Nazareth (1st century CE)** — The last documented practitioner before the full darkness. Emerged from the Essene milieu that preserved Enochic literature (written entirely in correspondences). Taught exclusively in parables—new correspondential constructions with internal consistency.
+**Jesus of Nazareth (1st century CE)** — The last documented practitioner before the full darkness. Emerged from the Essene milieu that preserved Enochic literature (parts of it composed in correspondences). Taught exclusively in parables—new correspondential constructions with internal consistency.
 
 *Quality markers*: Construction of new correspondential narratives (parables); systematic method (spoke *only* in parables); connection to tradition that preserved correspondential texts (Qumran/Enoch).
 
@@ -1346,3 +1346,4 @@ The key is available again. The question is whether we will use it.
 64. Tertullian. *Adversus Marcionem*. Edited and translated by Ernest Evans. 2 vols. Oxford: Clarendon Press, 1972. Cited as *Marc.*; Marcion's text of Paul is examined in book 5.
 65. [The Beast That Wears the Lamb: A History of Truth Captured](../00_Master_Theses/The%20Beast%20That%20Wears%20the%20Lamb_%20A%20History%20of%20Truth%20Captured.md). Paul's claim to a gospel of his own and what it cost the community of James.
 66. [Whoever Speaks from Himself: Paul Between Receiving and Claiming](../05_The_Self/Whoever%20Speaks%20from%20Himself_%20Paul%20Between%20Receiving%20and%20Claiming.md). Paul between receiving and claiming, and the debt to Jerusalem (§VI).
+67. [The Semiotic Architecture of the Ancient Word: An Empirical Validation of 1 Enoch Through Swedenborgian Correspondences](../02_Swedenborgian_Theology/The%20Semiotic%20Architecture%20of%20the%20Ancient%20Word_%20An%20Empirical%20Validation%20of%201%20Enoch%20Through%20Swedenborgian%20Correspondences.md). Three passages of *1 Enoch* read for their composition in correspondence.

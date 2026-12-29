@@ -948,6 +948,9 @@ parts:
     the earth, and all the hills were lower. And one said unto me: ' Remain here till thou seest
     everything that befalls those elephants, camels, and asses, and the stars and the oxen, and all of
     them.'
+  departures:
+  - '87:2 Charles "four went forth … with them": the manuscripts divide between "four" and "one", and
+    between "with them" and "with him"; both editions given here read "one" (see the manuscript note).'
   notes:
   - kind: text
     ref: '87:1'
@@ -955,8 +958,16 @@ parts:
     source: charles1917
   - kind: text
     ref: '87:2'
-    note: 'Beings like white men come forth from heaven: four, and three with them.'
-    source: charles1917
+    note: 'Beings like white men come forth from heaven; one came forth from that place (other manuscripts:
+      four), and three with them.'
+    source: bm; dillmann; charles1912 188
+  - kind: manuscript
+    ref: '87:2'
+    note: 'The manuscripts divide. Charles 1912, 188 (note on 87:2): "Four (a), β ''one''"; and "With
+      them (m). a–m, β ''with him''". Both editions given here read "one" (ed. 2 ወአሐዱ; Dillmann ወ፩); ed.
+      2 has "with them" (ምስሌሆሙ), Dillmann "with him" (ምስሌሁ). Charles prints "four … with them". Later
+      verses speak of "those four" (88:1, 88:3, 89:1).'
+    source: charles1912 188; bm; dillmann
   - kind: text
     ref: 87:3–4
     note: The three take Enoch by the hand, raise him from the generations of the earth to a high place,

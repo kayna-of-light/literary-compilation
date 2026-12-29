@@ -8,10 +8,12 @@ meta:
     translated from Aramaic. Per verse: "ethiopic" is Beta maṣāḥǝft ed. 2; "ethiopic_dillmann" is Dillmann
     1851 (edition 1 in Beta maṣāḥǝft), divided into verses here by aligning it word by word with ed. 2,
     with the word divider ፡ written as a space; "greek" is the excerpt of 89:42–49 in Codex Vaticanus
-    graecus 1809, as printed by Flemming and Radermacher 1901 and checked against Swete. The Aramaic fragments
-    from Qumran are listed per part under aramaic_witnesses; their text is not given, because the only
-    transcription available (Milik 1976) is under copyright and its scan does not render the Aramaic legibly.
-    The analysis rests on the source text.'
+    graecus 1809, as printed by Flemming and Radermacher 1901 and checked against Swete. "aramaic" gives
+    the Qumran fragments (4QEn^c 4, 4QEn^d 2 i–iii, 4QEn^e 4 i–iii, 4QEn^f 1) by manuscript, fragment,
+    column and line: only the letters preserved on the fragments, read from Milik''s transcriptions (Milik
+    1976); […] marks a gap, where Milik''s restorations are left out; ° after a letter marks a letter
+    Milik prints as damaged or uncertain; vacat is a blank space in the manuscript. The fragments covering
+    each part are also listed under aramaic_witnesses. The analysis rests on the source text.'
   translation: charles1917, as an aid only; restored to the manuscript order where Charles rearranges,
     with his departures from the manuscripts listed per part. Verse numbers follow the Ethiopic as divided
     in Beta maṣāḥǝft ed. 2.
@@ -313,15 +315,24 @@ parts:
         እልኩ አልሕምት።
       ethiopic_dillmann: ወካዕበ ርኢኩ በአዕይንትየ እንዘ እነውም ወርኢኩ ሰማየ መልዕልተ ወነዋ ፩ኮከብ ወድቀ እምሰማይ ወይትሌዐል ወይበልዕ ወይትረዐይ
         ማእከለ እልኩ አልህምት ።
+      aramaic:
+      - '4QEn^f 1 1: מ°ן ע°ל°ה° […] כוכב° ח°[…]'
+      - '4QEn^f 1 2: […] ביניהון'
     '86:2':
       ethiopic: ወእም ዝ ርኢኩ አልሕምተ ዐቢያነ ወጸሊማነ ወናሁ ኵሎሙ ወለጡ ምዕያሞሙ ወምርአዮሙ ወእምጣዕዋሆሙ ወአኀዙ የዐውይዉ አሐዱ ምስለ ካልኡ።
       ethiopic_dillmann: ወእምዝ ርኢኩ አልህምተ ዐቢያነ ወጸሊማነ ወናሁ ኲሎሙ ወለጡ ምዕያሞሙ ወምርዓዮሙ ወአጣዕዋሆሙ ወአኀዙ የዓውይዉ ፩ምስለ ካልኡ
         ።
+      aramaic:
+      - '4QEn^f 1 2: הא באדין חז°[…]'
+      - '4QEn^f 1 3: […]ן ודיריהון […]ג°ל[…]ה°[…]'
     '86:3':
       ethiopic: ወካዕበ ርኢኩ በራእይ ወነጸርክዎ ለሰማይ ወነዋ ርኢኩ ከዋክብተ ብዙኃነ ወወረዱ ወተገድፉ እምሰማይ ኀበ ዝኩ ኮከብ ቀዳማዊ ወማእከለ እልኩ
         ጣዕዋ ወአልሕምተ ኮኑ ምስሌሆሙ ይትረአዩ ማእከሎሙ።
       ethiopic_dillmann: ወካዕበ ርኢኩ በራእይ ወነጸርክዎ ለሰማይ ወነዋ ርኢኩ ከዋክብተ ብዙኃነ ወወረዱ ወተገድፉ እምሰማይ ኀበ ዝኩ ኮከብ ቀዳማዊ
         ወማእከለ እልኩ ጣዕዋ ወአልህምት ኮኑ ምስሌሆሙ ይትረዐዩ ማእከሎሙ ።
+      aramaic:
+      - '4QEn^f 1 4: […]ו°הא כוכבין ש°ג°יא°[…]'
+      - '4QEn^f 1 5: […]ריא ב°מ°צ°[…]'
     '86:4':
       ethiopic: ወነጸርክዎሙ ወነዋ ኵሎሙ አውፅኡ ኀፍረታቲሆሙ ከመ አፍራስ ወአኀዙ ይዕርጉ ዲበ ዕጓላተ አልሕምት ወፀንሳ ኵሎን ወወለዳ ነጌያተ ወአግማለ
         ወአእዱገ።
@@ -351,6 +362,11 @@ parts:
   - '86:2 Charles "began to live with each other": Ethiopic "began to lament with one another".'
   - '86:3 Charles "they became bulls": not in Beta maṣāḥǝft ed. 2 (see notes).'
   notes:
+  - kind: manuscript
+    ref: '86:3'
+    note: The Aramaic preserves "…ריא" before "in the midst" (במצ[יע]); Milik restores "they turned into
+      bulls" (והתהפכו תו]ריא). The Ethiopic ed. 2 has "were with them".
+    source: milik 4QEn^f 1 5
   - kind: text
     ref: '86:1'
     note: A star falls from heaven, arises, and eats and pastures among the cattle. No light is said of
@@ -491,6 +507,10 @@ parts:
         ከመ ኀፍረተ አፍራስ ወአሰሮሙ ለኵሎሙ በእደዊሆሙ ወበእገሪሆሙ ወወደዮሙ በንቅዓተ ምድር።
       ethiopic_dillmann: ወሶበ ርኢኩ በራእይ ወነዋ እንከ ፩እምእልክቱ ፬እለ ወጽኡ ወገረ እምሰማይ ወአስተጋብአ ወነሥአ ኲሎ ከዋክብተ ዐቢያነ እለ
         ኀፍረቶሙ ከመ ኀፍረተ አፍራስ ወአሠሮሙ ለኲሎሙ በእደዊሆሙ ወበእገሪሆሙ ወወደዮሙ በንቅዐተ ምድር ።
+      aramaic:
+      - '4QEn^e 4 i 10: […]ן°'
+      - '4QEn^e 4 i 11: […]ו°כבי°א שגיאיא'
+      - '4QEn^e 4 i 12: […]כ°להון ידין ורגלין ורמא'
   aramaic_witnesses:
   - '4QEn^e (4Q206) 4 i: 88:3–89:6. Milik 1976, fifth copy, Pls. XVIII–XXI.'
   translation: |
@@ -535,39 +555,63 @@ parts:
         ዐባየ ወነበረ ዲቤሃ ወሠለስቱ አልሕምት ነበሩ ምስሌሁ በይእቲ መስቀር ወተከድነ ላዕሌሆሙ።
       ethiopic_dillmann: ወ ፩እምእልኩ ፬ሖረ ኀበ እልኩ አልህምት ጸዐዳ ወመሀሮ ምሥጢረ እንዘ ይርዕድ ውእቱ ላህም ተወልደ ወኮነ ሰብአ ወፀረበ ሎቱ
         መስቀረ ዐቢየ ወነበረ ዲቤሃ ወ፫አልህምት ነበሩ ምስሌሁ በይእቲ መስቀር ወተከድነ ላዕሌሆሙ ።
+      aramaic:
+      - '4QEn^e 4 i 13: […]ב°עתא ע°ל על חד מן תוריא'
+      - '4QEn^e 4 i 14: […]ב°ד° לה ערב חדה ויתב בגוה'
+      - '4QEn^e 4 i 15: […]ו עמה לערבא וערבא חפית וכסית'
     '89:2':
       ethiopic: ወአልዐልኩ ካዕበ አዕይንትየ መንገለ ሰማይ ወርኢኩ ናሕሰ ልዑለ ወሰብዐቱ አስራብ ዲቤሁ ወእልኩ አስራብ ይውሕዙ በአሐዱ ዐጸድ ማየ ብዙኀ።
       ethiopic_dillmann: ወአልዐልኩ ካዕበ አዕይንትየ መንገለ ሰማይ ወርኢኩ ናህሰ ልዑለ ወ፯አስራብ ዲቤሁ ወእልኩ አስራብ ያውኅዙ በ፩ዐፀድ ማየ ብዙኀ
         ።
+      aramaic:
+      - '4QEn^e 4 i 16: […]ח°זה והא מרזבין שבעה שפכין'
     '89:3':
       ethiopic: ወርኢኩ ካዕበ ወነዋ አንቅዕታት ተርኅዉ ዲበ ምድር በውእቱ ዐጸድ ዐቢይ ወአኀዘ ውእቱ ማይ ይፍላሕ ወይትነሣእ ዲበ ምድር ወኢያርአዮ ለውእቱ
         ዐጸድ እስከ ኵሉ ምድሩ ተከድነ በማይ።
       ethiopic_dillmann: ወርኢኩ ካዕበ ወነዋ አንቅዕታት ተርኊ ዲበ ምድር በውእቱ ዐጸድ ዐቢይ ወአኀዘ ውእቱ ማይ ይፍላኅ ወይትነሣእ ዲበ ምድር ወኢያርአዮ
         ለውእቱ ዐፀድ እስከ ኲሉ ምድሩ ተከድነ በማይ ።
+      aramaic:
+      - '4QEn^e 4 i 17: […] והא חדרין פתיחו בגוא ארעא ושריו'
+      - '4QEn^e 4 i 18: […]א°נה הוית חזה עד ארעא חפית מין'
     '89:4':
       ethiopic: ወበዝኀ ዲቤሁ ማይ ወጽልመት ወጊሜ ወእሬኢ መልዕልቶ ለዝኩ ማይ ወተለዐለ ውእቱ ማይ መልዕልቶ ለውእቱ ዐጸድ ወይክዑ መልዕልቶ ለውእቱ ዐጸድ
         ወቆመ ዲበ ምድር።
       ethiopic_dillmann: ወበዝኀ ዲቤሁ ማይ ወጽልመት ወጊሜ ወእሬኢ መልዕልቶ ለዝኩ ማይ ወተለዐለ ውእቱ ማይ መልዕልቶ ለውእቱ ዐጸድ ወይክዑ መልዕልቶ
         ለዐጸድ ወቆመ ዲበ ምድር ።
+      aramaic:
+      - '4QEn^e 4 i 19: […]ק°אמין עליה'
     '89:5':
       ethiopic: ወኵሎሙ አልሕምት እለ ውስተ ውእቱ ዐጸድ ተጋብኡ እስከነ ርኢክዎሙ ይሰጠሙ ወይትወኀጡ ወይትሀጐሉ በውእቱ ማይ።
       ethiopic_dillmann: ወኲሎሙ አልህምት እለ ውእቱ ዐጸድ ተጋብኡ እስከነ ርኢክዎሙ ይሠጠሙ ወይትወሐጡ ወይትሐጐሉ በውእቱ ማይ ።
+      aramaic:
+      - '4QEn^e 4 i 19: ותוריא שקעין וטבעין'
     '89:6':
       ethiopic: ወውእቱ መስቀር ይደቢ ዲበ ማይ ወኵሎሙ አልሕምት ወነጌያት ወአግማል ወአእዱግ ተሰጥሙ ውስተ ምድር ወኵሉ እንስሳ ወኢክህልኩ ርእዮቶሙ ወእሙንቱሂ
         ስእኑ ወፂአ ወተሀጕሉ ወተሰጥሙ ውስተ ቀላይ።
       ethiopic_dillmann: ወውእቱ መስቀር ይፀቢ ዲበ ማይ ወኲሎሙ አልህምት ወነጌያት ወአግማል ወአዕዱግ ተሰጥሙ ውስተ ምድር ወኲሉ እንስሳ ወኢክህልኩ
         ርእዮቶሙ ወእሙንቱ ስእኑ ወጺአ ወተኀጒሉ ወተሰጥሙ ውስተ ቀላይ ።
+      aramaic:
+      - '4QEn^e 4 i 20: […] וערבה פרחה עלא מן מיא וכל תוריא'
+      - '4QEn^e 4 i 21: […] ופיליא ירו מי°[…] vacat'
     '89:7':
       ethiopic: ወካዕበ ርኢኩ በራእይ እስከ ሰሰሉ እልኩ አስራብ እምዝኩ ናሕስ ልዑል ወንቅዓተ ምድር ዐረየ ወማዕምቃት ካልኣን ተፈትሑ።
       ethiopic_dillmann: ወካዕበ ርኢኩ በራእይ እስከ ሰሰሉ እልኩ አስራብ እምዝኩ ናህስ ልዑል ወንቅዐተ ምድር ዐረየ ወመዓምቃት ካልአት ተፈትሑ ።
+      aramaic:
+      - '4QEn^e 4 ii 1: […]מ°י עד מ°[…]'
+      - '4QEn^e 4 ii 2: […] חדריא שכירו ו°[…]'
     '89:8':
       ethiopic: ወአኀዘ ማይ ይረድ ውስቴቶሙ እስከነ ተከሥተ ምድር ወውእቱ መስቀር ነበረ ውስተ ምድር ወተግሕሠት ጽልመት ወኮነ ብርሃን።
       ethiopic_dillmann: ወአኀዘ ማይ ይረድ ውስቴቶሙ እስከነ ተከሥተ ምድር ወውእቱ መስቀር ነበረ ዲበ ምድር ወተግኅሠት ጽልመት ወኮነ ብርሃን ።
+      aramaic:
+      - '4QEn^e 4 ii 3: ו°נ°ח°תין בגוהון עד ספו° […]'
+      - '4QEn^e 4 ii 4: תקנת […]ל א°רעא […]'
     '89:9':
       ethiopic: ወውእቱ ላሕም ጸዐዳ ዘኮነ ብእሴ ወፅአ እምዝኩ መስቀር ወሠለስቱ አልሕምት ምስሌሁ ወኮነ አሐዱ ዝኩ እምሠለስቱ አልሕምት ጸዐዳ ይመስሎ ለዝኩ
         ላሕም ወአሐዱ እምኔሆሙ ቀይሕ ከመ ደም ወአሐዱ ጸሊም ወውእቱ ዝኩ ላሕም ጸዐዳ ኀለፈ እምኔሆሙ።
       ethiopic_dillmann: ወውእቱ ላህም ጸዐዳ ዘኮነ ብእሴ ወጽአ እምዝኩ መስቀር ወ፫አልህምት ምስሌሁ ወኮነ ፩ዝኩ እም ፫አልህምት ፀዐዳ ይመስሎ ለዝኩ
         ላህም ወ፩እምኔሆሙ ቀይሕ ከመ ደም ወ፩ጸሊም ወውእቱ ዝኩ ላህም ጸዐዳ ኀለፈ እምኔሆሙ ።
+      aramaic:
+      - '4QEn^e 4 ii 5: […]ל[…]'
   aramaic_witnesses:
   - '4QEn^e (4Q206) 4 i–ii: 89:1–6 and 89:7–9 (column ii runs 89:7–16). Milik 1976, fifth copy.'
   translation: |
@@ -593,6 +637,20 @@ parts:
   departures:
   - '89:1 Charles "without his being terrified": both Ethiopic editions "while it trembled".'
   notes:
+  - kind: manuscript
+    ref: '89:1'
+    note: 'Aramaic: the one of the four comes "to one of the bulls" (על חד מן תוריא); the vessel is ערב,
+      a boat ("he made for himself a boat", ע]בד לה ערב חדה).'
+    source: milik 4QEn^e 4 i 13–14
+  - kind: manuscript
+    ref: '89:2'
+    note: 'Aramaic: "seven sluices pouring out" (מרזבין שבעה שפכין).'
+    source: milik 4QEn^e 4 i 16
+  - kind: manuscript
+    ref: '89:6'
+    note: 'Aramaic: "and the boat floated above the waters, and all the bulls … and the elephants sank"
+      (ופיליא ירו).'
+    source: milik 4QEn^e 4 i 20–21
   - kind: text
     ref: '89:1'
     note: One of the four goes to the white bull and teaches it a mystery. It was born a bull and became
@@ -654,16 +712,28 @@ parts:
         ገዳም ቈናጽለ ወግሔያተ ሐንዘረ ወሲሲተ አንስርተ ወአውስተ ሆባየ ወፎቃንሰ ወቋዓተ ወተወልደ ማእከሎሙ ላሕም ጸዐዳ።
       ethiopic_dillmann: ወአኀዙ ይለዱ አራዊተ ገዳም ወአዕዋፍ ወኮነ እምኔሆሙ ዘእምኲሎሙ ኅብረ አሕዛብ አናብስተ ወአናምርተ ወአካልብተ ወአዝእብተ
         ወአጽዕብተ ወሐራውያ ገዳም ወቈናጽለ ወግሔያተ ወሐንዘረ ወሲሲተ ወአውስተ ወሆባየ ወፎንቃሰ ወቋዓተ ወተወልደ ማእከሎሙ ላህም ጸዐዳ ።
+      aramaic:
+      - '4QEn^e 4 ii 10: ל°מצ°[…]'
     '89:11':
       ethiopic: ወአኀዙ ይትናሰኩ በበይናቲሆሙ አሐዱ ምስለ ካልኡ ወዝኩ ላሕም ጸዐዳ ዘተወልደ ማእከሎሙ ወለደ አድገ ገዳም ወላሕመ ጸዐዳ ምስሌሁ ወበዝኁ
         አእዱገ ገዳም።
       ethiopic_dillmann: ወአኀዙ ይትናሰኩ በበይናቲሆሙ ፩ምስለ ካልኡ ወዝኩ ላህም ጸዐዳ ዘተወልደ ማእከሎሙ ወለደ አድገ ገዳም ወላህመ ጸዐዳ ምስሌሁ
         ወበዝኀ አድገ ገዳም ።
+      aramaic:
+      - '4QEn^e 4 ii 11: לאלן […]'
+      - '4QEn^d 2 i 24: […]למ°דבר אלן'
+      - '4QEn^d 2 i 25: […]ד°ה ו°ערדין'
     '89:12':
       ethiopic: ወውእቱ ላሕም ዘተወልደ እምኔሁ ወለደ ሐራውያ ገዳም ጸሊመ ወበግዐ ጸዐዳ ወውእቱ ሐራውያ ገዳም ወለደ አሕርወ ብዙኃነ ወውእቱ በግዕ ወለደ
         ዐሠርተ ወክልኤተ አባግዐ።
       ethiopic_dillmann: ወውእቱ ላህም ዘተወልደ እምኔሁ ወለደ ሐራውያ ገዳም ጸሊመ ወበግዐ ፀዐዳ ወውእቱ ሐራውያ ገዳም ወለደ አኅርወ ብዙኃነ ወውእቱ
         በግዕ ወለደ ፲ወ፪አባግዐ ።
+      aramaic:
+      - '4QEn^e 4 ii 12: ו°עגלא […]'
+      - '4QEn^e 4 ii 13: זי ע°[…]'
+      - '4QEn^e 4 ii 14: אמר°[…]ן ת°[…]'
+      - '4QEn^d 2 i 26: […]ר° א°כום ו°דכר די ען'
+      - '4QEn^d 2 i 27: […]עש°ר vacat'
   aramaic_witnesses:
   - '4QEn^e (4Q206) 4 ii: 89:10–12 (column runs 89:7–16). Milik 1976, fifth copy.'
   - '4QEn^d (4Q205) 2 i: 89:11–12 (column runs 89:11–14). Milik 1976, fourth copy, Pls. XVI–XVII.'
@@ -677,6 +747,11 @@ parts:
   departures:
   - '89:10 Charles "tigers", "squirrels": Nickelsburg "leopards", "conies".'
   notes:
+  - kind: manuscript
+    ref: '89:12'
+    note: 'Aramaic: the second birth is "a black boar" (חזי]ר אכום) and "a ram of the flock" (דכר די ען);
+      the Ethiopic has "a white sheep".'
+    source: milik 4QEn^d 2 i 26; milik 222–223
   - kind: text
     ref: '89:10'
     note: 'The three begin to beget beasts of the field and birds of every kind: lions, leopards, wolves,
@@ -761,20 +836,33 @@ parts:
         በግዕ ለአዝእብት ወልህቀ ዝኩ በግዕ ማእከለ አዝእብት።
       ethiopic_dillmann: ወሶበ ልህቁ እልክቱ ፲ወ፪አባግዕ ለ፩እምኔሆሙ መጠውዎ ለአዕዱግ ወእሉ አዕዱግ ካዕበ መጠውዎ ለዝኩ በግዕ ለአዝእብት ወልህቀ
         ዝኩ በግዕ ማእከለ አዝእብት ።
+      aramaic:
+      - '4QEn^e 4 ii 15: וערד°יא יהב°[…]'
+      - '4QEn^d 2 i 28: […]נ°הון לערד°יא וערדיא'
     '89:14':
       ethiopic: ወእግዚእ አምጽኦሙ ለዐሠርቱ ወአሐዱ አባግዕ ከመ ይኅድሩ ምስሌሁ ወይትረዐዩ ምስሌሁ ማእከለ አዝእብት ወበዝኁ ወኮኑ መራዕየ ብዙኃነ ዘአባግዕ።
       ethiopic_dillmann: ወእግዚእ አምጽኦሙ ለ፲ወ፩አባግዕ ከመ ይኅድሩ ምስሌሁ ወይትረዐዩ ምስሌሁ ማእከለ አዝእብት ወበዝኁ ወኮኑ መራዕየ ብዙኃነ ዘአባግዕ
         ።
+      aramaic:
+      - '4QEn^e 4 ii 16: ודבר דכרא ל[…]'
+      - '4QEn^e 4 ii 17: לות ד°ביא° והת°[…]'
+      - '4QEn^d 2 i 29: […]ל°[…]ד° ע°ש°ר° אמריא כ°ולהון'
     '89:15':
       ethiopic: ወወጠኑ አዝእብት እንዘ ይፈርህዎሙ ወአጠቅዎሙ እስከ የኀልቁ ደቂቆሙ ወገደፉ ደቂቆሙ በውሒዘ ማይ ብዙኅ ወእልኩ አባግዕ ወጠኑ ይጽርሑ በእንተ
         ደቂቆሙ ወይስክዩ ኀበ እግዚኦሙ።
       ethiopic_dillmann: ወወጠኑ አዝእብት እንዘ ይፈርሕዎሙ ወአጥወቅዎሙ እስከ ያሐልቁ ደቂቆሙ ወገደፉ ደቂቆሙ በውኂዘ ማይ ብዙኅ ወእልኩ አባግዕ ወጠኑ
         ይጽርሑ በእንተ ደቂቆሙ ወይሰክዩ ኀበ እግዚኦሙ ።
+      aramaic:
+      - '4QEn^e 4 ii 18: ש°ריו למלחץ לענ[…]'
+      - '4QEn^e 4 ii 19: […]שקע מין ב°[…]ן° […]'
     '89:16':
       ethiopic: ወበግዕ ዘድኅነ እምነ አዝእብት ነፍጸ ወኀለፈ ውስተ አእዱገ ገዳም ወርኢክዎሙ ለአባግዕ እንዘ የዐወይዉ ወይጸርሑ ወይስእልዎ ለእግዚኦሙ በኵሉ
         ኀይሎሙ እስከ ወረደ ዝኩ እግዚአ አባግዕ ኀበ ቃሎሙ ለአባግዕ እምጽርሕ ልዑል ወበጽሐ ኀቤሆሙ ወርእዮሙ።
       ethiopic_dillmann: ወበግዕ ዘድኅነ እምነ አዝእብት ነፍጸ ወኀለፈ ውስተ አዕዱገ ገዳም ወርኢክዎሙ ለአባግዕ እንዘ የዐወይዉ ወይጸርሑ ወይስእልዎ
         ለእግዚኦሙ በኲሉ ኃይሎሙ እስከ ወረደ ዝኩ እግዚአ አባግዕ ኀበ ቃሎሙ ለአባግዕ እምጽርሕ ልዑል ወበጽሐ ኀቤሆሙ ወርእዮሙ ።
+      aramaic:
+      - '4QEn^e 4 ii 20: […] אמר נת°[…]'
+      - '4QEn^e 4 ii 21: […]ית עד נחת מ°[…]'
     '89:17':
       ethiopic: ወጸውዖ ለዝኩ በግዕ ዘተኀጥአ እምአዝእብት ወተናግሮ በእንተ አዝእብት ከመ ያስምዕ ዲቤሆሙ ከመ ኢይግስስዎሙ ለአባግዕ።
       ethiopic_dillmann: ወጸውዖ ለዝኩ በግዕ ዘተኀጥአ እምአዝእብት ወተናገሮ በእንተ አዝእብት ከመ ያስምዕ ላዕሌሆሙ ከመ ኢይግሥሥዎሙ ለአባግዕ ።
@@ -812,6 +900,10 @@ parts:
     wolves: and the wolves began to make lamentation; but the sheep became quiet and forthwith ceased to
     cry out.
   notes:
+  - kind: manuscript
+    ref: '89:14'
+    note: 'Aramaic: "and the ram led" (ודבר דכרא) where the Ethiopic has "the Lord brought".'
+    source: milik 4QEn^e 4 ii 16; milik 223
   - kind: text
     ref: '89:13'
     note: The twelve give one of themselves to the wild asses; the wild asses give it to the wolves, and
@@ -902,9 +994,14 @@ parts:
         እስከ ከደኖሙ ለእልክቱ አዝእብት።
       ethiopic_dillmann: ወሶበ ርእይዎ ለእግዚኦሙ ለአባግዕ ገብኡ ከመ ይጒየዩ እምቅድመ ገጹ ወዝኩ አይገ ማይ ተጋብአ ወኮነ ከመ ፍጥረቱ ፍጡነ ወመልአ
         ማይ ወተለዐለ እስከ ከደኖሙ ለእልኩ አዝእብት ።
+      aramaic:
+      - '4QEn^e 4 iii 13: […]מ°י°א°[…]'
     '89:27':
       ethiopic: ወርኢኩ እስከ ተሀጕሉ ኵሎሙ አዝእብት እለ ተለውዎሙ ለእልክቱ አባግዕ ወተሰጥሙ።
       ethiopic_dillmann: ወርኢኩ እስከ ተሐጒሉ ኲሎሙ አዝእብት እለ ተለውዎሙ ለእልኩ አባግዕ ወተሰጥሙ ።
+      aramaic:
+      - '4QEn^e 4 iii 14: […]ביא רדפין לענ[…]'
+      - '4QEn^e 4 iii 15: […]מ°יא חפו עליהון'
   aramaic_witnesses:
   - '4QEn^e (4Q206) 4 iii: 89:26–27 (column runs 89:26–30). Milik 1976, fifth copy.'
   translation: |
@@ -967,35 +1064,64 @@ parts:
         ይርዕዮሙ ወይሁቦሙ ማየ ወሣዕረ ወዝኩ በግዕ እንዘ የሐውር ይመርሖሙ።
       ethiopic_dillmann: ወአባግዕሰ ኀለፉ እምዝኩ ማይ ወወጽኡ ውስተ በድው ኀበ አልቦ ማይ ወሣዕር ወአኀዙ ይክሥቱ አዕይንቲሆሙ ወይርአዩ ወርኢኩ እግዚኦሙ
         ለአባግዕ ይርእዮሙ ወይሁቦሙ ማየ ወሣዕረ ወዝኩ በግዕ እንዘ የሐውር ወይመርሖሙ ።
+      aramaic:
+      - '4QEn^e 4 iii 15: וע°[…]'
+      - '4QEn^e 4 iii 16: […]ו° צדיותא אתר זי° […]'
+      - '4QEn^e 4 iii 17: […]ן° ועיניהון התפתח°[…]'
+      - '4QEn^e 4 iii 18: […] להון ויהב לה°[…] מ°יא […]ת°[…]'
     '89:29':
       ethiopic: ወዐርገ ዲበ ድማሑ ለዝኩ ኰኵሕ ነዊኅ ወእግዚኦሙ ለአባግዕ ፈነዎ ኀቤሆሙ።
       ethiopic_dillmann: ወዐርገ ዝኩ በግዕ ዲበ ድማሑ ለዝኩ ኰኲሕ ነዋኅ ወእግዚኦሙ ለአባግዕ ፈነዎ ኀቤሆሙ ።
+      aramaic:
+      - '4QEn^e 4 iii 19: […]לק לר°[…]ף° חד רם ומ°[…]'
+      - '4QEn^e 4 iii 20: […]ל[…]מ°ו מ°ן […]'
+      - '4QEn^d 2 ii 27: […]ח°ד ר°אם ו°[…]'
+      - '4QEn^d 2 ii 28: […] va[cat]'
     '89:30':
       ethiopic: ወእምኔሁ ርኢክዎ ለእግዚአ አባግዕ ዘቆመ ቅድሜሆሙ ወራእዩ ዐቢይ ወግሩም ወኀያል ወኵሎሙ እልክቱ አባግዕ ርእይዎ ወፈርሁ እምገጹ።
       ethiopic_dillmann: ወእምኔሁ ርኢክዎ ለእግዚአ አባግዕ ዘቆመ ቅድሜሆሙ ወራእዩ ግሩም ወኀያል ወኲሎሙ እልኩ አባግዕ ርእይዎ ወፈርሁ እምገጹ ።
+      aramaic:
+      - '4QEn^e 4 iii 21: […]ה° וח°[…]'
+      - '4QEn^d 2 ii 29: […]ל ענא וחזיה תקיף ורב וד°[…]'
     '89:31':
       ethiopic: ወኵሎሙ እልክቱ ይፈርሁ ወይርዕዱ እምኔሁ ወይጸርሑ ድኅሬሁ ለዝኩ በግዕ ምስሌሁ ዘሀሎ ለካልእ በግዕ ዘኮነ ማእከሎሙ እስመ ኢንክል ቀዊመ
         ቅድመ እግዚእነ ወኢነጽሮቶ።
       ethiopic_dillmann: ወኲሎሙ እልኩ ይፈርሁ ወይርዕዱ እምኔሁ ወይጸርሑ ድኅሬሁ ለዝኩ በግዕ ምስሌሁ ዘሀሎ ለካልእ በግዕ ዘኮነ ማእከሎሙ እስመ ኢንክል
         ቅድመ እግዚእነ ወኢነጽሮቶ ።
+      aramaic:
+      - '4QEn^d 2 ii 30: […]ד°י°ן ו°ד°ח°ל°[…]'
+      - '4QEn^c 4 1: […] וכ°ולהון הווא ד°[…]ל°[…]ן […]מ°[…]'
+      - '4QEn^c 4 2: […] ד°י° הוה ביניהון לא יכלי°ן° אנ°ת°נא ל°מ°ק°[…] לקו°ב°ל° […]'
     '89:32':
       ethiopic: ወገብአ ዝኩ በግዕ ዘይመርሖሙ ወዐርገ በድማኀ ዝኩ ኰኵሕ ወአባግዕ አኀዙ ይጸለሉ አዕይንቲሆሙ ወይስሐቱ እምፍኖት እንተ አርአዮሙ ወዝኩ በግዕ
         ኢያእመረ።
       ethiopic_dillmann: ወገብአ ዝኩ በግዕ ዘይመርሖሙ ወዐርገ በድማሐ ዝኩ ኰኲሕ ወአባግዕ አኀዙ ይጸለሉ አዕይንቲሆሙ ወይስሐቱ እምፍኖት እንተ አርአዮሙ
         ወዝኩ በግዕ ኢያእመረ ።
+      aramaic:
+      - '4QEn^c 4 3: […]ת°נינא וסלק לראש כפא דן וענא שריוא° לא°ת°ס°[…]'
+      - '4QEn^c 4 4: […]ה°ון ואמרה לא ידע בהון'
     '89:33':
       ethiopic: ወእግዚኦሙ ለአባግዕ ተምዕዐ ዐቢየ መዓተ ዲቤሆሙ ወአእመረ ዝኩ በግዕ ወወረደ እምነ ድማኁ ለኰኵሕ ወመጽአ ኀበ አባግዕ ወረከበ መብዝኅቶሙ
         ዘጽሉላን አዕይንቲሆሙ ወእለ ስሕቱ እምፍኖቱ።
       ethiopic_dillmann: ወእግዚኦሙ ለአባግዕ ተምዐ ዲቤሆሙ ዐቢየ መዐተ ወአእመረ ዝኩ በግዕ ወወረደ እምነ ድማሑ ለኰኲሕ ወመጽአ ኀበ አባግዕ ወረከበ
         መብዝኅቶሙ ዘጽሉል አዕይንቲሆሙ ወእለ ስሕቱ እምፍኖቱ ።
+      aramaic:
+      - '4QEn^c 4 4: ומרא ענא ר°גז על […]'
+      - '4QEn^c 4 5: […] ד°ן° ואתה על ע°נ°א° ואשכח כול שגאהון מת°[…]'
     '89:34':
       ethiopic: ወሶበ ርእይዎ ፈርሁ ወርዕዱ እምቅድመ ገጹ ወፈቀዱ ከመ ይግብኡ ለዐጸደ ዚኣሆሙ።
       ethiopic_dillmann: ወሶበ ርእይዎ ፈርሁ ወርዕዱ እምቅድመ ገጹ ወፈቀዱ ከመ ይግብኡ ለዐጸደ ዚአሆሙ ።
+      aramaic:
+      - '4QEn^c 4 6: […]ו°דמוהי ולמ°ה°[…] צבין למ°[…]ב° לדיריהון'
     '89:35':
       ethiopic: ወዝኩ በግዕ ነሥአ ምስሌሁ አባግዐ ወቦኡ ኀበ እልክቱ አባግዕ እለ ስሕቱ ወእም ዝ እንዘ ይቅትሎሙ ወአባግዕ ፈርሁ እምገጹ ወአግብኦሙ ለእልኩ
         አባግዕ እለ ስሕቱ ውእቱ በግዕ ወገብኡ ውስተ አዕጻዲሆሙ።
       ethiopic_dillmann: ወዝኩ በግዕ ነሥአ ምስሌሁ ባዕዳነ አባግዐ ወቦአ ኀበ እልኩ አባግዕ እለ ስሕቱ ወእምዝ አኀዘ ይቅትሎሙ ወአባግዕ ፈርሁ እምገጹ
         ወአግብኦሙ ውእቱ በግዕ ለእልኩ አባግዕ እለ ስሕቱ ወገብኡ ውስተ አዕጻዲሆሙ ።
+      aramaic:
+      - '4QEn^c 4 7: […]ל ע°נ°א° וש°[…]ט°ו כ°ו°ל טע°יתא ושריו למר[…]'
+      - '4QEn^c 4 8: […] אתיב° א°מרא דן לכול ענא טעיתא לדיריה°[…]'
+      - '4QEn^c 4 9: […] דן לא[…]ב°גלא° ולבגעה ולא°עקה ימא ע°[…]'
   aramaic_witnesses:
   - '4QEn^e (4Q206) 4 iii: 89:28–30. Milik 1976, fifth copy.'
   - '4QEn^d (4Q205) 2 ii: 89:29–31. Milik 1976, fourth copy.'
@@ -1018,6 +1144,20 @@ parts:
     feared its presence, and thus that sheep brought back those sheep that had fallen away, and they
     returned to their folds.
   notes:
+  - kind: manuscript
+    ref: '89:28'
+    note: 'Aramaic: "[and they went to] the wilderness, a place where [there was no] …" (צדיותא אתר זי)
+      and "their eyes were opened" (ועיניהון התפתח[ו]).'
+    source: milik 4QEn^e 4 iii 16–17
+  - kind: manuscript
+    ref: '89:29'
+    note: 'Aramaic: "a high (rock)" (חד רם); "the summit" (לר[אש]).'
+    source: milik 4QEn^e 4 iii 19; 4QEn^d 2 ii 27
+  - kind: manuscript
+    ref: '89:31'
+    note: The two Aramaic copies give "afraid and trembling" in opposite order (4QEn^c 4 1 against 4QEn^d
+      2 ii 30).
+    source: milik 224
   - kind: text
     ref: '89:28'
     note: The sheep come into a wilderness where there is no water and no grass, and they begin to open
@@ -1081,11 +1221,15 @@ parts:
     '89:36':
       ethiopic: ወርኢኩ በህየ ራእይ እስከ ውእቱ በግዕ ኮነ ብእሴ ወሐነጸ ቤተ ለእግዚአ አባግዕ ወለኵሎሙ አባግዕ አቀሞሙ በውእቱ ቤት።
       ethiopic_dillmann: ወርኢኩ በህየ ራእየ እስከ ውእቱ በግዕ ኮነ ብእሴ ወሐነጸ ቤተ ለእግዚአ አባግዕ ወለኲሎሙ አባግዕ አቀሞሙ በውእቱ ቤት ።
+      aramaic:
+      - '4QEn^c 4 10: […]מ°ר°[…] ד°ן אתהפך והוא אנוש ועבד מ°[…]'
     '89:37':
       ethiopic: ወርኢኩ እስከ ሰከበ ውእቱ በግዕ ዘተራከቦ ለዝኩ በግዕ ዘመርሖሙ ለአባግዕ ወርኢኩ እስከ ተሀጕሉ ኵሎሙ አባግዕ ዐቢያን ወንኡሳን ተንሥኡ
         ህየንቴሆሙ ወቦኡ ውስተ መርዔት ወቀርቡ ኀበ ፈለገ ማይ።
       ethiopic_dillmann: ወርኢኩ እስከ ሰከበ ውእቱ በግዕ ዘተራከቦ ለዝኩ በግዕ ዘመርሖሙ ለአባግዕ ወርኢኩ እስከ ተኀጒሉ ኲሎሙ አባግዕ ዐቢያን ወንኡሳን
         ተንሥኡ ህየንቴሆሙ ወቦኡ ውስተ መርዔት ወቀርቡ ኀበ ፈለገ ማይ ።
+      aramaic:
+      - '4QEn^c 4 11: […] א°מ°[…] ד°ן° ד°י° א°ל°[…]'
     '89:38':
       ethiopic: ወዝኩ በግዕ ዘይመርሖሙ ወዘኮነ ብእሴ ተሌለየ እምኔሆሙ ወሰከበ ወኵሎሙ አባግዕ ኀሠሥዎ ወጸርሑ ዲቤሁ ዐቢየ ጽራሐ።
       ethiopic_dillmann: ወዝኩ በግዕ ዘይመርሆሙ ዘኮነ ብእሴ ተሌለየ እምኔሆሙ ወሰከበ ወኲሎሙ አባግዕ ኀሠሥዎ ወጸርሑ ዲቤሁ ዐቢየ ጽራሐ ።
@@ -1159,6 +1303,9 @@ parts:
       ethiopic_dillmann: ወዝኩ ሐርጌ አኀዘ ይውጋዕ እምዝየ ወእምዝየ እልክተ አክላበ ወቈናጽለ ወሐራውያ ገዳም እስከ ለኲሎሙ አኅጐሎሙ ።
       greek: καὶ ὁ κριὸς οὗτος ἤρξατο κερατίζειν καὶ ἐπιδιώκειν ἐν τοῖς κέρασιν, καὶ ἐνετίνασσεν εἰς τοὺς
         ἀλώπεκας καὶ μετ᾽ αὐτοὺς εἰς τοὺς ὕας, καὶ ἀπώλεσεν ὕας πολλούς, καὶ μετ᾽ αὐτοὺς …το τοὺς κύνας.
+      aramaic:
+      - '4QEn^d 2 iii 27: ב°ק°רנ°ו°הי° […]'
+      - '4QEn^d 2 iii 28: חזירין שגיא[…]'
     '89:44':
       ethiopic: ወውእቱ በግዕ ተፈትሐ አዕይንቲሁ ወርእየ ዝኰ ሐርጌ ዘማእከለ አባግዕ ዘኀደገ ስብሐቶ ወአኀዘ ይጕድኦሙ ለእሙንቱ አባግዕ ወኬዶሙ ወሖረ ዘእንበለ
         ተድላ።
@@ -1166,6 +1313,9 @@ parts:
         ወሖረ ዘእንበለ ተድላ ።
       greek: καὶ τὰ πρόβατα, ὧν οἱ ὀφθαλμοὶ ἠνοίγησαν, ἐθεάσαντο τὸν κριὸν τὸν ἐν τοῖς προβάτοις, ἕως
         οὗ ἀφῆκεν τὴν ὁδὸν αὐτοῦ καὶ ἤρξατο πορεύεσθαι ἀνοδίᾳ.
+      aramaic:
+      - '4QEn^d 2 iii 29: לדכרא די ענ[…]'
+      - '4QEn^d 2 iii 30: בארח va[cat]'
     '89:45':
       ethiopic: ወእግዚኦሙ ለአባግዕ ፈነዎ ለበግዕ ኀበ ካልእ በግዕ ወአንሥኦ ከመ ይኩን ሐርጌ ወይምርሖሙ ለአባግዕ ህየንተ ዝኩ በግዕ ዘኀደገ ስብሐቶ።
       ethiopic_dillmann: ወእግዚኦሙ ለአባግዕ ፈነዎ ለበግዕ ኀበ ካልእ በግዕ ወአንሥኦ ከመ ይኩን ሐርጌ ወይምርሆሙ ለአባግዕ ህየንተ ዝኩ በግዕ ዘኀደገ
@@ -1230,6 +1380,15 @@ parts:
   - '89:45 Charles "the lamb to another lamb": Ethiopic "sheep".'
   - 89:48–49 restored to the Ethiopic order (Charles moves part of 89:48 after 89:49).
   notes:
+  - kind: manuscript
+    ref: '89:43'
+    note: 'Aramaic: "with his horns" (בקרנוהי) is preserved.'
+    source: milik 4QEn^d 2 iii 27
+  - kind: manuscript
+    ref: '89:44'
+    note: 'Aramaic: the line ends "in the way" (בארח) before a blank; with the Greek "its way … no way"
+      (ὁδόν, ἀνοδίᾳ) against the Ethiopic "its glory".'
+    source: milik 4QEn^d 2 iii 30; milik 225
   - kind: text
     ref: '89:41'
     note: Sometimes their eyes are opened and sometimes blinded, until another sheep arises, leads them,

@@ -1,314 +1,233 @@
 # **The Semiotic Architecture of the Ancient Word: An Empirical Validation of 1 Enoch Through Swedenborgian Correspondences**
 
-## **1\. Introduction: The Epistemological Crisis of the Lost Canon**
+## **1\. Introduction: A Book Found Again**
 
-The theological corpus of Emanuel Swedenborg (1688–1772) posits one of the most audacious historiographical claims in the history of religious thought: the existence of a primordial, pre-Mosaic scripture known as the "Ancient Word" (*Verbum Vetustum*). According to Swedenborg, this text was not merely a collection of myths or moral fables, but a divinely inspired document written entirely in the language of "correspondences"—a universal semiotic code where natural objects, numbers, and historical events function as ontological containers for specific spiritual realities.1
+Emanuel Swedenborg (1688–1772) held that the Hebrew Scriptures were preceded by an older Word, written wholly in correspondences. Its histories were the "Wars of Jehovah" and its prophecies the "Enunciations", both of which Moses quotes (Num 21:14, 27; *Arcana Coelestia* [*AC*] §2897). It also held the Book of Jashar, and he reported that it was still kept among the peoples of Great Tartary (*True Christian Religion* [*TCR*] §279). At its source he placed a group of people. "There were some at that time who framed doctrines from the things that had been matters of perception … such persons were called 'Enoch'" (*AC* §519). They "collected correspondences from the lips of those men of the most ancient church, and transmitted the knowledge of them to posterity" (*Doctrine of the Sacred Scripture* [*SS*] §21).
 
-Swedenborg explicitly claimed that this Ancient Word was preserved in "Great Tartary" (Central Asia) and that specific books mentioned in the Hebrew Bible—such as the *Wars of Jehovah* and the *Book of Jashar*—were remnants of this lost canon.3 Crucially, for the purpose of this investigation, he also identified the "Book of Enoch" as a text derived from the perceptive tradition of the "Most Ancient Church," a text that preserved the doctrinal wisdom of the earliest epoch of human spirituality.1
+A Jewish book under Enoch's name had once been widely read. In the West it had been lost, apart from fragments that the chronicler Syncellus copied from the story of the fallen angels, and none of the chapters read in this report is among them (Charles 1912, xcii). James Bruce brought it back to Europe from Ethiopia in 1773, the year after Swedenborg's death. In the twentieth century parts of its Aramaic original were found at Qumran (Milik 1976). What Swedenborg wrote about Enoch, and about sun, moon, sheep and oxen, was written from other books, and the two can be set side by side.
 
-For nearly two centuries, this claim remained a matter of faith for the New Church and a curiosity for secular scholars. The "Book of Enoch" was assumed lost to the West, known only through patristic fragments. However, the rediscovery of the Ethiopic *1 Enoch* by James Bruce in 1773, and the subsequent discovery of Aramaic fragments among the Dead Sea Scrolls at Qumran, provided a material text upon which Swedenborg’s hermeneutic hypotheses could be tested.6
+This report takes three passages of *1 Enoch* and asks of each whether it is composed in correspondence: whether its images carry an inner sense that runs through the whole. *The Architecture of the Ancient Word* treats the history of the book and the purpose of its scribes. Here the question is how the passages are made.
 
-Traditional biblical criticism has largely disqualified *1 Enoch* from the canon based on two primary filters: **Dating** (classifying it as a pseudepigraphal work from the Hellenistic period, c. 300 BC–100 AD) and **Literacy** (viewing its wild imagery as the product of apocalyptic sectarianism rather than divine inspiration). However, Swedenborg’s "Science of Correspondences" offers a different metric for canonization. It ignores the historical date of the penman and focuses on the **Internal Sense**. If a text is truly part of the Ancient Word lineage, it must exhibit **Vertical Causality**—a structural property where every detail (number, animal, color, calendar day) is governed not by the author’s literary preference, but by the fixed relation of natural forms to spiritual realities, which the author knew and wrote by.2
+### **1.1 The Measure**
 
-This research report undertakes a rigorous, unbiased "stress test" of *1 Enoch* by removing the disqualifiers of dating and authorship. We accept the text as a given data set and apply Swedenborg’s correspondential keys directly to its most granular details. The objective is to determine if *1 Enoch* functions as a "Representative" text—a vessel of the Ancient Word’s internal sense—or if it fails the test of spiritual uniformity.
+The Letter of Jude quotes *1 Enoch* as prophecy (Jude 14–15), and the *Epistle of Barnabas* cites it as Scripture (*Barn.* 16.5; Nickelsburg 2001, 87). The Ethiopian church kept it in its Bible, and the other churches let it go. The date of a book and the name of its author settle its place in the history of literature. Whether it has an inner sense is another question, and it has to be answered from the text. Swedenborg uses the same measure: "The books of the Word are all those which have an internal sense" (*AC* §10325). He denies it to the Song of Songs because that book "does not contain within it heavenly and Divine things in a series, as do the holy books" (*AC* §9942:5).
 
-The investigation focuses on three specific hermeneutic pressure points:
+*A Garden Enclosed* (§2.1) makes three criteria of this, and they are used here.
 
-1. **The Uniformity Test:** We analyze the controversial identification of Enoch as the "Son of Man" in the *Book of Parables* (1 Enoch 37–71). Does this deification of a patriarch violate the Swedenborgian tenet that the "Son of Man" is a title exclusive to the Lord (Divine Truth), or can Enoch function as a "Representative" without breaking the internal consistency of the Word?.9  
-2. **The Astronomical Correspondence Test:** We perform a granular analysis of the *Astronomical Book* (1 Enoch 72–82). Instead of dismissing the 364-day calendar as "failed science," we test it as "Theology by Geometry." Can the 364-day year, the 4 intercalary days, and the lag of the moon be decoded using Swedenborg’s meanings for Sun (Love), Moon (Faith), and numbers (7, 52, 364)?.11  
-3. **The Compilation Test:** We compare the *Animal Apocalypse* (1 Enoch 85–90) with the redactive nature of the Pentateuch. Does the "Internal Sense" survive the compilation process in *1 Enoch*? Does the sequence of animals (White Bull → Sheep → White Bull) map onto the Swedenborgian cycle of churches (Celestial → Spiritual → New Church)?.12
+1. **Function.** The meaning of an image must lie in what the thing does, in nature and in the passage. The reading fails where the meaning has to be brought in from outside.  
+2. **Consistency.** The image must mean the same wherever the text uses it. The reading fails where one verse needs a different meaning from the next.  
+3. **Series.** The images must form a sequence in which one state leads to the next. The reading fails where the parts could change places without loss. Such a passage displays its images and tells nothing with them.
 
-If *1 Enoch* survives these tests, it validates Swedenborg’s claim regarding the existence and nature of the Ancient Word. If it fails, it confirms the text as a "human" apocryphon, devoid of the infinite series characteristic of the Divine style.
+### **1.2 The Procedure**
 
-## ---
+Each passage is read first from its own words, by what its figures do there. Swedenborg's readings of the same images in other books are then set beside it, with the places where they differ. The reading was made with his in view, so it is no blind test. Agreement shows that two descriptions, made of different books, meet in the same thing.
 
-**2\. Part I: The Uniformity Test — The ‘Son of Man’ Controversy**
+*1 Enoch* is a collection. The Astronomical Book (chapters 72–82) belongs to the third century BCE or earlier. The Animal Apocalypse (85–90) as it stands is placed by most scholars in the 160s BCE (*The Animal Apocalypse of 1 Enoch* §2.2). The Parables (37–71) are later, and no fragment of them was found at Qumran (Nickelsburg 2001). A result for one part does not hold for the others.
 
-The *Book of Parables* (1 Enoch 37–71) constitutes the theological core of the Enochic corpus. It presents a sophisticated messianic eschatology centered on a pre-existent figure known variously as the "Son of Man" (*Walda Sab’*), the "Elect One" (*Hirut*), and the "Righteous One" (*Tsadq*).14 Throughout the visions, Enoch observes this figure as distinct from himself—a heavenly judge who sits on the Throne of Glory, existent before the creation of the stars.15
+## **2\. Part I: "You Are That Son of Man" (1 Enoch 37–71)**
 
-However, the narrative arc concludes with a textual event that has scandalized theologians and confused translators for a century. In Chapter 71, Enoch is translated to the "heaven of heavens," where he is greeted by the Deity (the "Head of Days") and the angels. In verse 14, the angel Michael declares to Enoch:  
-"You are that Son of Man who was born for righteousness, and righteousness dwells on you, and the righteousness of the Head of Days will not forsake you." (1 Enoch 71:14).16  
-This direct identification ("You are") transforms the text from a vision *of* the Messiah into an apotheosis *of* the visionary. Early translators, most notably R.H. Charles, found this so theologically incompatible with the preceding chapters (and Christian theology) that he emended the text to read **"This is the Son of Man,"** arguing that a passage describing the Son of Man’s arrival must have been lost.16 However, the consensus of modern scholarship—based on the integrity of the Ethiopic manuscripts—is that "You are" is the original reading.14
+### **2.1 The Verse and Its Difficulty**
 
-For a Swedenborgian analysis, this presents a critical "Uniformity" problem. Swedenborg’s theology is emphatically monistic regarding the Human of the Lord. He teaches that the title "Son of Man" belongs **exclusively** to the Lord (Jesus Christ) as the Incarnate Word or Divine Truth.10 If *1 Enoch* attributes this title to a created being (Enoch), does it violate the internal sense? Or is there a deeper hermeneutic key—specifically the doctrine of **Representatives**—that resolves this tension?
+In the Parables Enoch is carried to the ends of the heavens and sees, beside the Head of Days, a figure "whose countenance had the appearance of a man" (46:1). He is called the Son of Man, and also the Righteous One, the Elect One and the Anointed. Enoch looks at him from a distance and asks who he is. In the last chapter Enoch's own spirit is taken up into the heaven of heavens, and there he is greeted with the words: "You (are) that Son of Man who was born for righteousness" (71:14; Nickelsburg and VanderKam 2012).
 
-### **2.1 The Swedenborgian Definition of the "Son of Man"**
+R. H. Charles thought that a passage had been lost before this verse. He wrote "This is the Son of Man" and changed the second person to the third all through it, noting that the text reads "Thou art" (Charles 1912, 144–45). The change "has no foundation in the MSS. and has been universally rejected by scholars" (Nickelsburg and VanderKam 2012, 328). The difficulty that moved him is real. Throughout the Parables the seer and the Son of Man are two. A chapter before the greeting, Enoch's name is still raised aloft "to that Son of Man" (70:1). Then the two are one.
 
-To perform the stress test, we must first rigorously define the correspondential value of the title. In the Swedenborgian lexicon, titles of the Divine are not poetic honorifics but precise designators of spiritual function.
+### **2.2 What the Son of Man Does**
 
-* **Son of God:** Corresponds to the Lord as to the **Divine Human** or the **Divine Good**. It refers to the essence of life and love originating from the Father (Jehovah). It is the Lord's "Soul" or "Internal" manifest.19  
-* **Son of Man:** Corresponds to the Lord as to the **Word** or **Divine Truth**. It refers to the form of truth accommodated to human reception. It is the aspect of the Divine that can be "tempted," that "suffers," and that "judges" (since all judgment is effected by truth).19
+The Parables describe this figure by his acts.
 
-Swedenborg explicitly addresses the apparent contradiction of prophets being called "son of man" (ben-adam) in the Old Testament. He states:
+* **He reveals.** He it is "who revealeth all the treasures of that which is hidden" (46:3). As the Elect One he sits on the throne, "and his mouth shall pour forth all the secrets of wisdom and counsel" (51:3).  
+* **He gives light and support.** "He shall be a staff to the righteous whereon to stay themselves and not fall, and he shall be the light of the Gentiles" (48:4). In him dwells "the spirit which gives insight" (49:3).  
+* **He judges by speaking.** "The word of his mouth slays all the sinners" (62:2). "None shall be able to utter a lying word before him" (49:4).  
+* **He is there before he is known.** His name was named "before the sun and the signs were created" (48:3). He was hidden from the beginning, and the Most High "revealed him to the elect" (62:7).
 
-"The Lord called himself the son of man because he was the Word or Divine truth... The same was signified by 'prophet,' because the prophets taught truths from the Word; and therefore the Lord, who was a prophet in a pre-eminent degree... called himself... the son of man. This is why... the prophets themselves were called sons of man, as Ezekiel... and also Daniel.".17
+These are the acts of truth. Truth brings what is hidden to light, gives a person something to lean on, and convicts a lie by being present. It does not begin when someone first sees it. The figure keeps this character in every chapter in which he appears.
 
-This passage provides the essential key for our stress test. A human prophet is called "son of man" not because he is the Messiah, but because he **represents the Word**. In the language of correspondence, the "Person" is obliterated, and only the "Function" remains. Ezekiel is addressed as "son of man" over 90 times to signify that he represented the "Doctrine of Truth" identifying the sins of Israel.21
+### **2.3 What Enoch Does**
 
-### **2.2 The Representative Hypothesis: Enoch as Doctrine**
+Enoch receives. "Till the present day such wisdom has never been given by the Lord of Spirits as I have received according to my insight" (37:4). He is led, he asks, he hears, and he writes down what he has heard (40:8). At the end he hands the whole on: he gave Noah "the teaching of all the secrets in the book in the Parables which had been given to him" (68:1). He is the one in whom the hidden things are gathered and made into a teaching.
 
-If *1 Enoch* is a valid correspondential text, the character "Enoch" must function not as a historical biography, but as a spiritual representation. Swedenborg identifies "Enoch" not merely as a man, but as a "community" or "church" that collected the perceptions of the Most Ancient Church and reduced them into doctrine.1
+Read by what they do, the two figures of 71:14 are the truth that reveals and the teaching in which it has been received. What the Son of Man opens is what Enoch's book contains. The greeting tells the teaching what it is: Divine truth, in the form in which people could take it up. As long as Enoch looks on, he sees this truth as something other than himself. When his spirit is raised to the place from which it comes, he is told its name.
 
-* **Enoch \= Collected Doctrine from Perception.**  
-* **Son of Man \= Divine Truth / The Word.**
+### **2.4 Beside Swedenborg**
 
-When we apply these values to the controversial verse 71:14 ("You are that Son of Man"), the proposition transforms from a heretical apotheosis into a profound theological tautology:  
-"This Doctrine (Enoch) is the Divine Truth (Son of Man)."  
-The text describes the **elevation of Doctrine**. Throughout the *Book of Parables*, Enoch (the Doctrine/Prophet) gazes at the Son of Man (the Divine Truth) from a distance. He sees Truth as an external object of vision—something "other." In the final chapter, the Prophet is translated into the "Heaven of Heavens" (the Celestial State). In this state, the distinction between the *Instrument* (Doctrine) and the *Source* (Truth) collapses. The Doctrine is seen to *be* the Truth itself in form.
+Swedenborg reads the two names in the same way, each from another book.
 
-This mirrors the Swedenborgian concept of **Glorification**. The Lord’s human (Son of Man) was initially distinct from the Father, but through the process of glorification, it became one with the Father. Similarly, the "Ancient Word" (represented by Enoch) is initially a collection of perceptions, but in its highest form, it is identified as the Divine Truth itself.
+* **Enoch** (from Genesis 5) is doctrine. Those who framed it were called by that name, "and so did they call that doctrine". The words "God took him" signify "the preservation of that doctrine for the use of posterity" (*AC* §§519–520). The collection became "the Word of the Ancient Church" (*AC* §1409).  
+* **The Son of Man** (from the Gospels) is the Lord as to Divine truth: "Truth Divine in the Lord is what is called the 'Son of man,' but Good Divine is what is called the 'Son of God'" (*AC* §2813).  
+* **The prophets** are called "son of man" because "they represented the Lord in respect to the Word, and consequently signified the doctrine of the church from the Word" (*Doctrine of the Lord* §28). Ezekiel is addressed so more than ninety times. "With representatives the character of the person is not considered at all, but the thing which he represents" (*AC* §1409:4).
 
-### **2.3 The "Righteousness" Confirmation**
+An angel in the Parables uses the same address: "Thou son of man, herein thou dost seek to know what is hidden" (60:10). The greeting of 71:14 goes further. It says *that* Son of Man, and points back to the figure of chapter 46. A prophet is called son of man because he carries the teaching. Here the teaching is called by the name of its source.
 
-The text of 71:14 further supports this reading through the attribute of "Righteousness" (*Sedeq*):
+Two more words of the verse fit. Righteousness, in Swedenborg's reading of the prophets, "denotes that which is from good" (*AC* §2235), and to dwell is to live (*AC* §1293). A Son of Man born for righteousness, with whom righteousness dwells (46:3), is truth with good living in it.
 
-"You are that Son of Man who was born for righteousness, and righteousness dwells on you..."
+In Swedenborg's reading of the Gospels the title belongs to the Lord. The greeting leaves it there. By representation, what is said to Enoch is said of the teaching he carries, and the man is not enthroned. *The Enochic Thread* (§3.3) follows the verse into the Gospel of John.
 
-In Swedenborgian correspondences:
+### **2.5 The Series**
 
-* **Righteousness (*Sedeq*):** Corresponds to **Divine Good** or the **Merit of the Lord**.14 It is the quality of the Divine Will/Love.  
-* **Dwelling:** Signifies **Conjunction** or the marriage of two principles.
+The Parables lead to the greeting step by step. Enoch sees the figure and asks who he is (46:1–2). He is told what he does (46:3). He learns that he was named before the world (48:3), that he judges by his word (62:2), and that he has been hidden and is revealed to the elect (62:7). He writes all this and gives it on (68:1). His name is raised (70:1), his spirit is transfigured (71:11), and he is told who he is. At the beginning the seer has a question about another. At the end he has the answer about himself. The greeting could not stand at the beginning, for nothing would yet have been received that could be so named.
 
-The statement that "Righteousness dwells on you" describes the **Heavenly Marriage** of Good and Truth. The "Son of Man" (Truth) serves as the vessel for "Righteousness" (Good). Enoch is told that he is the Son of Man because, in his representative capacity as the scribe of the Ancient Word, he is the vessel in which Divine Good (Righteousness) dwells via Divine Truth (Doctrine).
+The manner of the greeting belongs to the sense. Enoch has fallen on his face and blesses the Head of Days (71:11–12). He claims nothing, and the words are spoken to him. The counterpart has just been shown, in the chapters that Noah tells. There Michael says of the fallen angels that the Lord of Spirits is angry with them "because they do as if they were the Lord" (68:4). They take the name of the source. Enoch is given it.
 
-### **2.4 Resolution of the "You are" vs. "This is" Debate**
+**Finding.** The passage meets the three criteria. The figures are what they do, they do it throughout, and the greeting is the end of a sequence.
 
-This analysis resolves the scholarly tension over the translation.
+## **3\. Part II: The Two Luminaries (1 Enoch 72–82)**
 
-* **R.H. Charles ("This is"):** Attempted to preserve the distinction between the human Enoch and the divine Messiah, assuming a literal/historical reading.  
-* **Ethiopic Text ("You are"):** Preserves the **Representative** reading.
+### **3.1 Two Laws**
 
-In the Science of Correspondences, "You are" is the only valid reading. In the state of vision, the representative *is* the thing represented. When David spoke in the Psalms, he *was* the King (Divine Truth). When Enoch stands before the Head of Days, he *is* the Son of Man (The Word). The text describes the spiritual reality where the "Prophet" becomes transparent, and only the "Word" remains.
+The Astronomical Book sets out a year of 364 days, measured by the gates through which the sun rises and sets, and beside it a lunar year of 354 days. Both are laws, and the same angel shows them (74:2; 79:2–6). The book reports without blame that the moon "falls behind the sun" (79:5; 74:10–17). The people it corrects are those who leave four days out of the count (75:2; 82:5). *The Celestial Order According to Uriel* describes the system and its Babylonian descent.
 
-**Verdict of the Uniformity Test:** *1 Enoch* passes. The identification of Enoch as the Son of Man does not violate the uniqueness of the Lord; rather, it affirms the Swedenborgian doctrine that the Word (Son of Man) appears *as* the Prophet in the state of revelation. The text accurately depicts the **Glorification of the Word**—the realization that the Doctrine of the Ancient Church (Enoch) was, in its essence, the Divine Truth (Son of Man).
+The Enochic books say themselves that the lights of heaven signify something. When Enoch asks about the stars, the angel answers: "The Lord of Spirits hath showed thee their parabolic meaning (lit. 'their parable'): these are the names of the holy who dwell on the earth and believe in the name of the Lord of Spirits" (43:4). That verse stands in the Parables. The Astronomical Book gives no such key. It describes, and the relations it describes are precise.
 
-## ---
+### **3.2 What Sun and Moon Do**
 
-**3\. Part II: The Astronomical Correspondence Test — 1 Enoch 72-82**
+* **The sun gives light and heat.** It is "quite filled with illuminating and heating fire" (72:4), and from its doors "is warmth diffused over the earth" (75:4).  
+* **The moon has light, and only light.** "There is nothing else in her save her light" (78:17).  
+* **Her light is not her own.** Uriel shows "when light is transferred to the moon, and on which side it is transferred to her by the sun" (78:10). It comes to her "in definite measures", by sevenths (78:4). When it is spent, "her circumference is empty, void of light" (78:14).  
+* **She is full when she faces him.** She becomes full on the day when she rises in the east as the sun sets in the west, and stands "over against the sun" (78:13).  
+* **She is measured by him and falls short.** The sun and the stars complete the year; she comes to the end of hers ten days early (74:12–17).
 
-The *Astronomical Book* (1 Enoch 72–82) is the oldest section of the corpus. It sets out a year of **364 days**, measured by the sun's gates, and beside it a lunar year of 354 days. Scholarship has often read it as a "sectarian" document directed against the lunar calendar of the Jerusalem Temple.22 Its oldest copy (4Q208, end of the third or beginning of the second century BCE) is older than the settlement at Qumran, and the book gives both reckonings as laws shown by the same angel (74:2; 79:2–6). The "science" is often deemed primitive or erroneous because the solar year is actually \~365.25 days.
+Love gives light and warmth, and what lives by it grows. Faith is a light by which things are seen. It has nothing of its own to give, and shines as far as it is turned to the love from which it comes. That is what these two lights do, and in the relation in which the book puts them. The Parables say the same in fewer words. Sun and moon "keep faith with each other, in accordance with the oath by which they are bound together", one of them "superior to the other", and "the course of the path of the moon is light to the righteous and darkness to the sinners" (41:5, 8).
 
-However, Swedenborg asserts that in the Ancient Word, numbers and measurements were not quantitative data but **qualitative symbols** of spiritual states.24 "To number" means "to know the quality".24 We apply the "Astronomical Correspondence Test" to determine if the 364-day calendar represents a coherent "Theology of State."
+Swedenborg gives this reading from the prophets: "the 'sun' denotes love, and the 'moon' faith from love, which should be as love" (*AC* §395; *Heaven and Hell* [*HH*] §119). He makes the same distinction between the two gifts of the sun: "the truth that is called truth of faith is light, and the good that is called good of love is heat", and "by light separate from heat nothing is quickened or grows" (*HH* §136).
 
-### **3.1 The Semiotics of the Solar Calendar (364 Days)**
+Swedenborg and the Astronomical Book meet in one verse of Isaiah. "The light of the moon shall be as the light of the sun, and the light of the sun shall be sevenfold" (Isa 30:26) is an important scriptural basis for parts of the Astronomical Book, which has the sun seven times as bright as the moon (72:37; 73:3; VanderKam 2014, n. 22). It is also the verse from which Swedenborg takes his reading in *AC* §395. Isaiah speaks of a day when the light of the moon will be as that of the sun. The Astronomical Book gives the law that holds "till the new creation is accomplished" (72:1). Read together, they describe two states: faith that has its light from love and lags behind it, and faith that has become as love.
 
-The Enochian year is structured as follows:
+### **3.3 The Seven in the Year**
 
-* 12 Months of 30 days.  
-* 4 Intercalary Days (one for each season).  
-* **Total:** $12 \\times 30 \+ 4 \= 364$ days.11
+The number 364 is 52 × 7. The book hardly speaks of weeks (VanderKam 2014, §3.17). It has sevens everywhere else: seven portions of light, seven mountains, seven rivers, seven islands (77:4–8; 78:4). In the year the seven is present as a property of the whole. Every part of the count belongs to a week, and none is left over.
 
-Mathematical Structure:  
-$364 \= 52 \\times 7$.  
-The year is perfectly divisible by 7\. This means that every year begins on the same day of the week (Wednesday, the 4th day, corresponding to the creation of the luminaries).26  
-**Swedenborgian Key:**
+Seven is "accounted holy or inviolable" in the Word, from the day on which the celestial human being rests (*AC* §395), and a number made by multiplication keeps the sense of the numbers it is made from (*AC* §5291). By the seasons of the years "are signified the qualities of the states" (*AC* §487), since "in heaven instead of years and days there are changes of state" (*HH* §163). A year measured by seven describes a course of life in which every change belongs to the holy.
 
-* **The Sun:** Corresponds to the **Lord as Divine Love**.27  
-* **The Number 7:** Corresponds to the **Celestial State**, the **Holy**, and the **Sabbath** (Rest/Peace).28 It signifies the full state of regeneration where man is led by the Lord.28  
-* **The Number 52:** A derivative of 50 (Fullness) and remains.
+The visible year is longer by a day and a quarter, and the book holds to its number. *The Celestial Scribe* (§6.2) and *The Celestial Order* (§V.B) read this as faithfulness to the order of heaven where the natural appearance departs from it. In the days of the sinners, chapter 80 says, "the years shall be shortened" (80:2).
 
-**Analysis:** The 364-day calendar is a **Sabbatical Solar System**. It subordinates "astronomical reality" (365.25) to "spiritual reality" (7). In the Swedenborgian worldview, the **Most Ancient Church** (represented by Enoch/Adam) was a **Celestial Church**—it lived in a state of perpetual Sabbath, ruled directly by the Lord’s Love (Sun).29
+### **3.4 The Four Days**
 
-A calendar that drifts from the physical sun (by 1.25 days a year) but remains locked to the *Sabbath* (7) signifies a church that prioritizes **State** (Quality/Holiness) over **Time** (Quantity/Motion). Swedenborg explicitly states that "angels have no notion of time" but only of "state".30 The 364-day year ensures that the "holiness" of the number 7 touches every aspect of the cycle without remainder.
+Four days stand between the quarters of the year. The day grows or shrinks by one part a month, whether the month has thirty days or thirty-one (72:8–32), so the added day changes nothing. They fall at the turning points, where the day is longest or shortest or equal to the night (75:2; 82:6). Each has a leader. The leaders "divide the four portions of the year" (82:4), they enter first and the others follow (82:11), and with them "the exactness of the year is accomplished" (75:2). They "are not reckoned in the reckoning of the year" (75:1), and people go wrong because of them: "men shall be at fault and not reckon them" (82:5).
 
-* **The Remainder Problem:** A 365-day year introduces a remainder ($365 / 7 \= 52$ weeks \+ 1 day). In correspondence, a "remainder" or "residue" signifies something not included in the holy state—a profanation, or the presence of the human selfhood (self-hood) interfering with the Divine Order.  
-* **The Enochian Solution:** The refusal to acknowledge the 365th day is a semiotic refusal to acknowledge a state outside the Sabbath. It describes a "Celestial" perception where the entire cycle of life is perfectly ordered by the Holy (7) and Love (Sun).
+What these days do can be read from the scheme. Within a quarter there is growth or decline by measure. At the turn nothing is gained and nothing lost, and one who leads brings the count into its next part. Someone who counts only the days of growth has a year of 360, and the book rebukes those who stop there (VanderKam 2014, §3.8). Read in correspondence, the turn from one state to another is likewise not the last step of one's own progress. It is given, and it is easily left out of the reckoning. The righteous are those who count it in (82:4).
 
-### **3.2 The Four Intercalary Days (The Leaders)**
+Swedenborg's value for the number agrees in part. Four signifies conjunction, because it is made up of pairs (*AC* §§1686, 9674). The four days join the quarters into a whole. The text puts equal weight on the other side: they "sunder" the parts of the year (82:11).
 
-Enoch 82:4-6 describes 4 intercalary days that are "not reckoned" in the numbering of the months but are "leaders" that separate the four seasons.31
+### **3.5 Where the Reading Stops**
 
-* "On account of them men go wrong... for they belong to the reckoning of the year."
+The ten days by which the moon falls behind have no clear sense of their own. Ten signifies remains, the good and truth that the Lord stores up in a person (*AC* §§576, 2284). In the Astronomical Book ten is what is wanting, and nothing in the text turns the lack into a store. The meaning lies in the relation of the two years and cannot be carried further into the figure.
 
-**Swedenborgian Key:**
+The third criterion is met only in part. The order of the laws has a reason: the sun comes first because the moon is lit and counted by him, and the moon's shortfall can be stated only when both are known. But a law is not a story. The winds (76), the quarters of the earth (77) and the names of the luminaries (78:1–2) could stand elsewhere without loss. The quarrel about the calendar, which would have given the book a story, came later. In *Jubilees* (6:32–38) the same ten days become a warning to those who fix the festivals by the moon.
 
-* **Four Quarters:** In the spiritual world, the four quarters (East, West, South, North) are not fixed compass points but determinations of **State**. East \= Love (Lord); South \= Wisdom; West \= Declining Love; North \= Obscurity/Cold.27  
-* **Intercalation:** Something "inserted" or "between" to maintain order.  
-* **Number 4:** Signifies **Conjunction** or union (derived from pairs, 2+2).28
+**Finding.** Function and consistency hold for sun and moon, and firmly. The series is that of an exposition. The Astronomical Book describes a relation in correspondence, and does not narrate one.
 
-**Analysis:** The four intercalary days represent the **Transitions of State** in the regeneration process. The "Year" (the regenerate life) is divided into states of Heat (Love) and Light (Wisdom).
+## **4\. Part III: The Animals (1 Enoch 85–90)**
 
-* The "4 Days" are the **Spiritual Nodes** or **Hinges** that connect these states.  
-* They are called "Leaders" because every change of state in regeneration is led by the Lord.  
-* They are "not reckoned" in the months because they act as the invisible adjusters of the soul’s "year." They represent the **Divine Influx** that bridges the gap between states.  
-* **Going Wrong:** The text warns that men "go wrong" if they ignore these days. Spiritually, this means if man ignores the Divine "Leaders" (the influx of the Lord at transition points), the cycle of regeneration (the Year) falls into disorder. The "exactness" of the year depends on acknowledging the Lord's role in the transitions.
+### **4.1 The Sequence**
 
-### **3.3 The Solar and the Lunar Reckoning: Love and Faith**
+The Animal Apocalypse tells the history of the world as Enoch saw it in a dream, with people as animals. *The Animal Apocalypse of 1 Enoch* identifies the figures and discusses the date. The sequence in outline:
 
-*1 Enoch* 74 sets the Lunar year (354) beside the year of 364 days.11 The Moon "falls behind" the Sun by 10 days annually.
-
-* "The moon falls behind the sun and stars to the number of 30 days \[in 3 years\]...".11
-
-**Swedenborgian Key:**
-
-* **Sun:** Divine Love / Will / Celestial Principle.34  
-* **Moon:** Divine Truth / Faith / Spiritual Principle.34  
-* **Lag/Discrepancy:** The disagreement or separation between the Will and the Understanding.
-
-**Analysis:** This astronomical "error" describes the **Fall of Man** or the distinction between the **Celestial** and **Spiritual** churches.
-
-1. **Solar Calendar (364):** Represents the **Celestial Man** (Most Ancient Church). His Will (Sun) and Understanding act as one. He lives a "364-day" life—full, complete, holy. There is no lag.  
-2. **Lunar Calendar (354):** Represents the **Spiritual Man** (Ancient/Jewish Church). His Understanding (Moon/Faith) is separated from his Will. His Faith (Moon) is not fully equal to the Love (Sun). He "lags behind" the full state of regeneration.  
-3. **The 10 Days:** The difference is 10 days. In Swedenborg, **10** signifies **Remains**—truths and goods stored up by the Lord in the internal man to prevent spiritual death.28 The Spiritual Church (Moon) relies on "Remains" (10) to bridge the gap to the Celestial (Sun).
-
-**Insight:** The *Astronomical Book* says itself what joins the two reckonings. The moon has no light of her own: Uriel shows "when light is transferred to the moon, and on which side it is transferred to her by the sun" (78:10), and when that light is spent "her circumference is empty, void of light" (78:14). Read in correspondence, **Faith (Moon)** has its light from **Love (Sun)** and is measured by it. Turned toward love it is full; by itself it is dark, and it falls behind the perfect order of the Celestial state. The conflict over the calendar came later. In *Jubilees* (6:32–38) the same ten days become a warning to those who fix the festivals by the moon.
-
-**Verdict of the Astronomical Test:** *1 Enoch* 72–82 passes. The text constructs a coherent **Theology of Time** that aligns perfectly with Swedenborg’s distinction between Celestial (Sun/364) and Spiritual (Moon/354) states. The "pseudoscientific" elements are revealed to be precise spiritual symbols.
-
-## ---
-
-**4\. Part III: The Compilation vs. Redaction Test — The Animal Apocalypse**
-
-The *Animal Apocalypse* (1 Enoch 85–90) recounts the history of the world from Adam to the Maccabees using a complex allegory of animals. Unlike the Pentateuch, which Swedenborg describes as having a seamless internal sense despite its redaction (J, E, P sources), *1 Enoch* is often viewed as a "patchwork" compilation. This test determines if the **Animal Sequence** in *1 Enoch* maintains the "Internal Sense" or if the compilation process fractured the correspondence.
-
-### **4.1 The Animal Sequence**
-
-The text categorizes humanity into three distinct animal types:
-
-1. **Bulls:** From Adam to Isaac.12  
-2. **Sheep:** From Jacob (Israel) to the end of the era.13  
-3. **Wild Beasts:** The Gentile nations (Wolves, Lions, Boars).13  
-4. **Transformation:** In the eschaton, the Messiah appears as a **White Bull**, and all Sheep/Beasts transform back into White Bulls.36
-
-### **4.2 Swedenborgian Correspondence Analysis**
-
-**A. The White Bull (Adam/Seth/Noah)**
-
-* **Text:** Adam is a White Bull. Seth is a White Bull.  
-* **Swedenborgian Key:** A "Bull" or "Ox" (*Shor*) signifies **Natural Good** or the **Good of Innocence in the external man**.37  
-* **Analysis:** Why would the "Most Ancient Church" (Adam), which Swedenborg calls "Celestial" (the highest state), be represented by a Bull (Natural Good)?  
-  * **The Celestial-Natural:** Swedenborg teaches that the Most Ancient people were in the "innocence of ignorance." Their good was powerful, instinctive, and grounded in the affection of life—a state perfectly captured by the **White Bull**. They were "Celestial-Natural"—living in the order of nature, with affections as strong and uncorrupted as a virile animal.  
-  * **Color Key:**  
-    * **White:** Truth/Purity (Adam/Seth).  
-    * **Red:** The Good of Love (Abel) or Violence (Blood).  
-    * **Black:** Evil/Falsity (Cain).13
-
-**B. The Transformation to Sheep (Jacob)**
-
-* **Text:** Isaac is a Bull, but Jacob is born a **White Sheep**. From this point, Israel is a flock.  
-* **Swedenborgian Key:** A "Sheep" signifies **Spiritual Good** (Charity) and **Patience**.37  
-* **Analysis:** This shift marks the precise transition from the **Celestial Church** to the **Spiritual Church**.  
-  * **Celestial (Bull):** Ruled by Will/Love. Instinctive. Powerful.  
-  * **Spiritual (Sheep):** Ruled by Intellect/Conscience. Defenseless. Needs a Shepherd.  
-  * Swedenborg teaches that after the "Flood" (the destruction of the Most Ancient Will), the Lord separated the Will and Understanding to save mankind. A new church (Ancient/Spiritual) was formed via **Conscience** in the understanding. A "Sheep" is the perfect symbol for this state: it is easily led astray (requires doctrine/shepherd), is non-violent (charity), and is characterized by "following" (obedience) rather than "power" (instinct). The text’s shift from Bull to Sheep perfectly mirrors the **Dispensational Shift** in Swedenborg’s history.
-
-**C. The Eschatological White Bull (1 Enoch 90:37)**
-
-* **Text:** In the end, a "White Bull" is born (Messiah). All the Sheep and Wild Beasts transform into White Bulls.  
-* **Analysis:** This is the most stunning confirmation of the Internal Sense.  
-  * **The Cycle:** If history is a decline from Celestial (Bull) to Spiritual (Sheep), the Restoration must be a return to the Celestial.  
-  * **The New Church:** Swedenborg teaches that the **New Jerusalem** is the "Crown of Churches," returning to the state of the Golden Age but with the fullness of acquired wisdom. The return to the **White Bull** signifies the restoration of the **Good of Innocence** and the **Celestial Will**.  
-  * **Internal Consistency:** If the text were merely a Maccabean nationalist tract, the Messiah should be a "Great Ram" (super-Israelite) or a "Lion" (Conqueror). By reverting to the "Bull" (Adam), the text reveals a theology of **Restoration** (Circular History) rather than **Evolution** (Linear History). It confirms that the goal of providence is the recovery of the "Celestial-Natural" innocence of the Most Ancient Church.
-
-### **4.3 The Compilation Result**
-
-Despite being a "compilation" of traditions, the *Animal Apocalypse* exhibits a **Unified Internal Sense**. The redactor who stitched these visions together did not break the semiotic chain. The symbols (Bull $\\to$ Sheep $\\to$ Bull) follow a rigid spiritual logic that the political occasion does not explain (the author likely supported Judas Maccabeus). An author who only wanted a victory had no reason to keep it. One who knew what the animals signify did.
-
-* **Comparison to Canon:** Just as the "Redactor" of Genesis preserved the distinct styles of J (Jehovah/Love) and P (Elohim/Truth) because they corresponded to Celestial and Spiritual states 39, the "Redactor" of *1 Enoch* preserved the animal sequence because it corresponded to the Dispensational History of the Church.
-
-**Verdict of the Compilation Test:** *1 Enoch* passes. The "Internal Sense" survives the editing process, suggesting that the visions were composed and compiled within a living tradition of correspondential knowledge (the Ancient Word), by people who understood its structure and kept it.
-
-## ---
-
-**5\. Synthesis: The Enochian 'Missing Link'**
-
-The stress tests reveal that *1 Enoch* exhibits a high degree of **Structural Isomorphism** with Swedenborg’s system, behaving more like "The Word" than "The Writings" in its semiotic density.
-
-### **5.1 The Theology of Structure**
-
-*1 Enoch* is obsessed with **Order** (Cosmic, Calendar, History). Swedenborg defines "Divine Truth" as "Order." The text’s rigid 364-day calendar is not failed science; it is a **Liturgical Geometrization** of the Divine Order, ensuring that Time (Natural) is fully subjugated to State (Spiritual). It is a "Theology of the Sabbath."
-
-### **5.2 The Representative Prophet**
-
-The identification of Enoch as the Son of Man in Chapter 71 resolves the tension between "Person" and "Office." It provides a bridge to understanding how the "Word" becomes "Flesh." Enoch represents the **Word in Heaven** (Ancient Word) before it became the **Word on Earth** (Jesus).
-
-### **5.3 The Recovery of the Celestial**
-
-The recurring theme of the "White Bull" and the "Solar Year" indicates that *1 Enoch* is a repository of **Celestial Theology** (Love/Will). The canonical Old Testament (Law/Prophets) is largely **Spiritual Theology** (Truth/Intellect/Obedience). *1 Enoch* preserves the "Love" dialect (Sun/Bull) that complements the "Law" dialect (Moon/Sheep) of the Mosaic canon.
-
-## ---
-
-**6\. Conclusion: A Validated Vessel**
-
-This rigorous stress test concludes that *1 Enoch*, specifically the portions analyzed, withstands the pressure of Swedenborgian hermeneutics without shattering.
-
-1. **Uniformity:** The "Son of Man" controversy is resolved by the law of **Representation**, affirming Enoch as a figure of the Word/Doctrine.  
-2. **Astronomy:** The 364-day calendar is validated as a **Symbol of the Celestial State**, prioritizing Sabbatical holiness (7) over natural precision.  
-3. **Redaction:** The *Animal Apocalypse* preserves the precise spiritual sequence of the Churches (Bull/Celestial $\\to$ Sheep/Spiritual $\\to$ Bull/New Church).
-
-**Final Verdict:** *1 Enoch* functions semiotically as a **Representative Text**. While it may not possess the unbroken, infinite internal series of the Hebrew Pentateuch (due to textual corruption and translation), it contains **islands of the Ancient Word**. It is a "Broken Tablet"—its jagged edges fit perfectly into the missing gaps of Swedenborg’s spiritual history. For the Swedenborgian scholar, *1 Enoch* is not merely Apocrypha; it is a **Testament of the Celestial Church**, a witness to the time when the Sun (Love) ruled the year, before the Moon (Faith) became the light of the dark night of history.
-
-## ---
-
-**7\. Data Tables**
-
-### **Table 1: The Astronomical Correspondence Test**
-
-| Element | 1 Enoch Data | Swedenborgian Correspondence | Spiritual Implication |
+| Stage | Figure | What it does | Its eyes |
 | :---- | :---- | :---- | :---- |
-| **Solar Year** | 364 Days | $52 \\times 7$ (Sabbath/Holy) | The Regenerate State ruled by Love (Sun). |
-| **Lunar Year** | 354 Days | Incomplete; "Lags behind" | The Spiritual Church (Faith) lagging behind Love. |
-| **Intercalary** | 4 Days | Conjunction (2+2); Leaders | The transitions of state led by the Lord. |
-| **Gates** | 6 East / 6 West | States of Labor/Combat | The progression of the soul through states of truth. |
-| **Full Moon** | 14th Day | State of Holines/Truth | Faith filled with Charity. |
+| **First age** (85:3–89:9) | White bulls; one black and one red | Each stands and leads by itself. The black gores the red | Not mentioned |
+| **Second age** (89:10–90:27) | Sheep, from Jacob on | They are led and pastured, stray, and are torn | Opened, blinded, opened again, blinded |
+| | Beasts and birds | They bite, devour, pick out eyes | Those of the wolves are blinded (89:21) |
+| **The turn** (90:28–36) | The flock in the new house | The sword is laid down and sealed | "The eyes of them all were opened" (90:35) |
+| **Third age** (90:37–38) | A white bull | "All their generations were transformed, and they all became white bulls" | All see |
 
-### **Table 2: The Animal Apocalypse Sequence**
+### **4.2 Bull and Sheep**
 
-| 1 Enoch Symbol | Biblical Figure | Swedenborgian Era | Spiritual State |
+The bulls have no shepherd and no house, and no one calls to them. The vision does not name God while it tells of them (Nickelsburg 2001, 356). A sheep is defined by all that it needs. It is pastured, it is shown a way, and it can lose it. The Lord of the sheep comes when the flock cries out (89:16), and the house is built when he has shown himself to them (89:30–36).
+
+These are two ways of standing before the source of life. In the first, what is needed is present and has not been put into words. In the second it comes from outside, by a voice and a way, and can be forgotten. Swedenborg describes the same two: those who perceive are granted "to know what is good and true by an inward way", and to those who learn from doctrine "knowledge is given by an external way" (*AC* §521). The first of these churches had the Word "written on their hearts" (*AC* §2896). The library reads the white bull in this sense, as the first or celestial state (*The Living Book* §2.3; *Reversing the Arrow* §3.2).
+
+The first age has a fall of its own. One bull gores another, stars come down among the cattle, and violence fills the earth. The change of the figure at Jacob marks what is left when the first strength is gone.
+
+### **4.3 The Eyes**
+
+The second age is told through the eyes of the sheep. They open in the wilderness, when the Lord pastures the flock (89:28). They are blinded while the leader is on the rock, and the sheep "wander from the way which he had showed them" (89:32). In the time of the judges they open and close (89:41). When the flock forsakes the house they are blinded altogether, and the flock is given to the beasts (89:54–55). After the exile they are still blind, and the bread on the table is not pure (89:73–74). Lambs are born that see and cry out to the sheep, who are deaf (90:6–7). In the new house there is not one "that did not see" (90:35).
+
+Sight here is understanding, and it goes with the way in which the flock walks. Nickelsburg finds the image consistent through the vision: opened eyes are revelation received, blindness is falling away, and "see" is used "in the sense of 'understand'" (2001, 380–81). Each change has a consequence. The flock loses its sight, then the way, then the house, and then its safety. At the end these are given back: some begin to see, the violence is judged, the new house is set up, and all see.
+
+### **4.4 The Bull That Comes After Sight**
+
+At the end the figure of the beginning returns. "The story of humanity reverts to its first beginnings, but with the promise that there will not be another disastrous end" (Nickelsburg 2001, 355). The order of the last scenes says why the end is safe where the beginning was not. The eyes of all are opened first (90:35). Then the white bull is born, and all become like him (90:37–38). Nothing was said of the eyes of the first bulls. The last ones have passed through blindness and have been given sight. The beasts are changed with them, so that no one is left who devours. (Whether the sheep are changed too, or the nations only, is disputed: *The Animal Apocalypse of 1 Enoch* §3.5.)
+
+Swedenborg describes this course in the life of a single human being. Children are in an external innocence and are led "to internal innocence, which is the innocence of wisdom"; when they have reached it, "the innocence of childhood, which in the meanwhile has served them as a plane, is joined to them" (*HH* §341). The first innocence "dwells in ignorance" and the last "dwells in wisdom" (*AC* §10021:2). The passage in *Arcana Coelestia* where he says this explains the bullock. Of the New Church he says that it is "the crown of all the churches that have hitherto existed on the earth" (*TCR* §787). The vision, too, ends with more than it began with.
+
+### **4.5 Where Swedenborg and the Vision Differ**
+
+* **Herd and flock.** In the sacrifices Swedenborg takes the animals of the herd as the goods of the external or natural man, and those of the flock as the goods of the internal (*AC* §§2180, 2566, 9391). By that scale the sheep stands higher than the ox. The vision ranks them by what each needs in order to live, and sets the bull at the beginning and the end. The two scales measure different things, goods within one person and the state of a whole people. What they share is the innocence of the bullock, "the external or natural man as he is in his infancy" (*AC* §10021).  
+* **The place of the change.** He puts the passage from perception to doctrine at the flood, with Noah (*AC* §§597, 640). The vision puts it at Jacob. The order of the states is the same.  
+* **The colors.** White is the color of truth in the light of heaven (*AC* §4007), red that of the good of love (*AC* §3300), and black that of what is one's own (*AC* §3994). He reads Abel as charity and Cain as faith separated from love (*AC* §325). In the first scene all this agrees: the black bull gores the red, and the red one is seen no more. After the flood the three colors return in the sons of Noah (89:9), and nothing is told of the red one. White is consistent through the vision. For red there is only one scene.
+
+### **4.6 One Series, More Than One Hand**
+
+The vision as we have it is probably the work of more than one writer. Nickelsburg holds that a finished vision was revised around 163 BCE to bring in Judas Maccabeus, the ram with the great horn (2001, 360–61, 396–98). Dugan sees two works: one that ends at 89:58 and is attested at Qumran, and a second, 89:59–90:42, that is not (Dugan 2021). The question for this report is whether the series survives the seams.
+
+It does. The eyes open and close on both sides of 89:58, and the last opening answers the first. The verses that Nickelsburg assigns to the revision speak of opened eyes as well (90:10; 2001, 381). The white bull of 90:37 answers the white bull of 85:3, and the two stand at opposite ends of the divided text. If the second part had its own author, that author continued the sequence of the first and brought it to its end.
+
+The verses about the war are the harder test. An author who wanted a victory had his hero at hand in the horned ram, whom the birds cannot overcome (90:12). The vision does not end with the ram. The sword that was given to the sheep is brought back into the house and sealed (90:34). The one who comes last is a bull, and beasts and birds of the kinds that had torn the flock are changed with the rest. The political occasion entered the vision and did not take it over. Whoever brought the war into it knew what the animals signify and kept to it.
+
+Genesis offers a comparison. Critical scholarship distinguishes its sources partly by the names of God. Swedenborg noticed the change of name between the first chapter and the second and read it as a change of state (*AC* §89): the Lord is called "Jehovah" where love is treated of, and "God" where faith or truth is (*AC* §2001). He drew no conclusion about sources. If the names do follow the state, those who joined the sources kept a distinction that carried meaning, as the revisers of the Animal Apocalypse did.
+
+The order cannot be changed. If the flock came before the bulls, nothing would have been lost and nothing could be restored. If the bull of the end came before the opening of the eyes, the first age would begin again with its first danger. If the house were given before the judgment, the blinded sheep and their shepherds would live in it.
+
+**Finding.** The passage meets the three criteria, with one image, the red, too thinly attested to judge. Its series runs through both seams.
+
+## **5\. Synthesis: What Stands in Order Receives**
+
+The three passages come from different times and have different subjects. They describe the same relation. In each of them the figure that stands in right order has what it has from another. In each there is also a counterpart: those who treat a charge as their own, or overlook the one who gave it.
+
+| | Receives | The counterpart |
+| :---- | :---- | :---- |
+| **Parables** | Enoch is given wisdom, and is told his name (37:4; 71:14) | The fallen angels, who "do as if they were the Lord" (68:4) |
+| **Astronomical Book** | The moon has her light from the sun, and the count has its leaders (78:10; 82:11) | Those who leave the leaders out of the count (82:5); sinners who take the stars "to be gods" (80:7) |
+| **Animal Apocalypse** | The sheep are pastured, and their eyes are opened (89:28; 90:35) | The shepherds who "took and killed more than I commanded them" (90:22, in Nickelsburg 2001, 402) |
+
+This is the strongest sign that the passages belong to one way of seeing. The shepherds are not evil because they are shepherds, nor the stars because they are stars. All have a charge. The fault begins where the charge is treated as one's own. Swedenborg says of those in innocence that they "attribute nothing of good to themselves, but regard all things as received" (*HH* §278).
+
+It also shows what the images are for. A sequence that runs through a whole vision, a pair of figures that keep their character through a whole book, a relation of two lights in which every detail has its place: such things are made by people who know what they are describing. The writers of these passages knew the language in which they wrote. Swedenborg's "Enoch" is the name for those who collect such knowledge and hand it on in a form that can be taught. The Enoch of these books does the same (37:4; 68:1; 82:1).
+
+## **6\. Conclusion**
+
+| Passage | Function | Consistency | Series |
 | :---- | :---- | :---- | :---- |
-| **White Bull** | Adam / Seth | Most Ancient Church | **Celestial**: Good of Love / Innocence / Instinct. |
-| **Black Bull** | Cain | Fallen Most Ancient | **Evil**: Faith separate from Charity. |
-| **White Sheep** | Jacob / Israel | Ancient / Jewish Church | **Spiritual**: Good of Charity / Conscience / Obedience. |
-| **Wild Beasts** | Gentiles | Vastated Church | **Natural-Sensual**: Ruled by passions/falsities. |
-| **New White Bull** | Messiah / Eschaton | New Church (New Jerusalem) | **Celestial-Restored**: Return to Love and Innocence. |
+| **The greeting of the Son of Man** (37–71) | Yes: truth that reveals, teaching that receives | Yes | Yes: from the question to the answer |
+| **Sun and moon** (72–82) | Yes: light and heat, light alone | Yes; the ten days stay unread | In part: an exposition |
+| **The animals** (85–90) | Yes: what a creature needs and does | Yes for bull, sheep, beasts, eyes and white; red uncertain | Yes: across the seams |
 
-### **Table 3: Son of Man Identity Analysis**
+1. **The Parables.** The words "You are that Son of Man" are intelligible as they stand in the manuscripts. A teaching that has been received is told the name of its source.  
+2. **The Astronomical Book.** Its two years describe how faith stands to love: lit by it, measured by it, and behind it until the new creation. The number of the greater year carries the seven through every part.  
+3. **The Animal Apocalypse.** Its animals tell a sequence of states, from a first strength without words, through sight lost and given again, to the first form restored with open eyes. Probably more than one hand worked on it, and the sequence is whole.
 
-| Text | Phrasing | Literal Problem | Swedenborgian Resolution |
-| :---- | :---- | :---- | :---- |
-| **Dan 7:13** | "Like a Son of Man" | Distinct from Ancient of Days | The Lord as the Word (Truth) distinct from Love (Good). |
-| **1 En 46:1** | "Son of Man... righteousness" | Pre-existent Judge | The Divine Truth in Heaven before Incarnation. |
-| **1 En 71:14** | "You are that Son of Man" | Enoch \= Messiah? | **Representation**: Enoch (Doctrine) *is* the Word. |
-| **Ezek 2:1** | "Son of Man, stand..." | Ezekiel \= Messiah? | **Representation**: Ezekiel represents the Word in the Church. |
+These results hold for three passages. The Parables also contain lists and pieces of a book of Noah, and the Astronomical Book has chapters that only describe. *1 Enoch* is a collection in which some parts are composed in correspondence. That the knowledge at work in them descends from the Ancient Word is an inference from their manner of composition, and no document traces the line. What the passages show is that in the centuries around the turn of the era there were Jewish scribes who could write in this language and say something in it.
 
-#### **Works cited**
+What they say concerns the present state as well as the beginning. The moon is behind the sun and still has all her light from him. The flock has been blind and can be given its eyes. The strength of the first age returns to those who have learned to see.
 
-1. Enoch—the First Librarians \- Swedenborg Foundation, accessed on December 27, 2025, [https://swedenborg.com/enoch-the-first-librarians/](https://swedenborg.com/enoch-the-first-librarians/)  
-2. [The Semiotic Architecture of Revelation: An Empirical Validation of the Swedenborgian Canon Through Comparative Hermeneutics and Structural Isomorphism](The%20Semiotic%20Architecture%20of%20Revelation_%20An%20Empirical%20Validation%20of%20the%20Swedenborgian%20Canon%20Through%20Comparative%20Hermeneutics%20and%20Structural.md)  
-3. The Creation Of Heaven and Earth. \- Swedenborg Study, accessed on December 27, 2025, [http://www.swedenborgstudy.com/books/T.Plantz\_Testimony-of-Genesis/heaven.html](http://www.swedenborgstudy.com/books/T.Plantz_Testimony-of-Genesis/heaven.html)  
-4. Correspondence (theology) \- Wikipedia, accessed on December 27, 2025, [https://en.wikipedia.org/wiki/Correspondence\_(theology)](https://en.wikipedia.org/wiki/Correspondence_\(theology\))  
-5. A Compendium of the Theological Writings of Emanuel Swedenborg/10 Signification of Various Terms and Subjects in the Word \- Wikisource, the free online library, accessed on December 27, 2025, [https://en.wikisource.org/wiki/A\_Compendium\_of\_the\_Theological\_Writings\_of\_Emanuel\_Swedenborg/10\_Signification\_of\_Various\_Terms\_and\_Subjects\_in\_the\_Word](https://en.wikisource.org/wiki/A_Compendium_of_the_Theological_Writings_of_Emanuel_Swedenborg/10_Signification_of_Various_Terms_and_Subjects_in_the_Word)  
-6. The Principle of Corrospondence  
-7. The Book of Enoch (Ethiopian) by Anonymous \- Goodreads, accessed on December 28, 2025, [https://www.goodreads.com/book/show/616330](https://www.goodreads.com/book/show/616330)  
-8. [The Semiotics of the Spirit: An Empirical and Hermeneutic Validation of Swedenborg’s Doctrine of Correspondences Against the Canon of the New Church](The%20Semiotics%20of%20the%20Spirit_%20An%20Empirical%20and%20Hermeneutic%20Validation%20of%20Swedenborg%E2%80%99s%20Doctrine%20of%20Correspondences%20Against%20the%20Canon%20of%20the%20New%20Church.md)  
-9. GrandMan Search Program \- Bible Meanings, accessed on December 27, 2025, [http://www.biblemeanings.info/books/tcr/book.html](http://www.biblemeanings.info/books/tcr/book.html)  
-10. A Compendium of Swedenborg's Theological Writings, Samuel Warren (Revised): Table of Contents, accessed on December 28, 2025, [https://swedenborgdigitallibrary.org/comp/compendtc.htm](https://swedenborgdigitallibrary.org/comp/compendtc.htm)  
-11. The Book of Enoch, Section III, accessed on December 27, 2025, [https://www.ccel.org/c/charles/otpseudepig/enoch/ENOCH\_3.HTM](https://www.ccel.org/c/charles/otpseudepig/enoch/ENOCH_3.HTM)  
-12. 1 Enoch 90.37-39: lamb or aurochs? \- Biblical Criticism & History Forum \- earlywritings.com, accessed on December 28, 2025, [https://earlywritings.com/forum/viewtopic.php?t=7284](https://earlywritings.com/forum/viewtopic.php?t=7284)  
-13. A Commentary on the Animal Apocalypse of 1 Enoch \- Marquette University, accessed on December 28, 2025, [https://www.marquette.edu/maqom/tiller.pdf](https://www.marquette.edu/maqom/tiller.pdf)  
-14. Righteous One, Messiah, CHOSEN ONE, AND SON OF MAN IN I ENOCH 37-71 \- Brill, accessed on December 28, 2025, [https://brill.com/display/book/9789004496927/B9789004496927\_s025.pdf](https://brill.com/display/book/9789004496927/B9789004496927_s025.pdf)  
-15. Gospel of John as the turning point in a New Religion and a New God \- Vridar, accessed on December 28, 2025, [https://vridar.org/2019/01/27/gospel-of-john-as-the-turning-point-in-a-new-religion-and-a-new-god/](https://vridar.org/2019/01/27/gospel-of-john-as-the-turning-point-in-a-new-religion-and-a-new-god/)  
-16. Who is the Son of Man in 1 Enoch 71:14? \- David Wilber, accessed on December 28, 2025, [https://davidwilber.com/articles/who-is-the-son-of-man-in-enoch](https://davidwilber.com/articles/who-is-the-son-of-man-in-enoch)  
-17. Nine Questions, Chiefly Relating to the Lord, the Trinity, and the Holy Spirit, with Answers \- Swedenborg Foundation, accessed on December 28, 2025, [https://swedenborg.com/wp-content/uploads/2013/03/swedenborg\_foundation\_nine\_questions.pdf](https://swedenborg.com/wp-content/uploads/2013/03/swedenborg_foundation_nine_questions.pdf)  
-18. Timothy Alberino is Wrong about the Son of Man in the Book of Enoch \- David Wilber, accessed on December 28, 2025, [https://davidwilber.com/videos/timothy-alberino-is-wrong-about-the-son-of-man-in-the-book-of-enoch](https://davidwilber.com/videos/timothy-alberino-is-wrong-about-the-son-of-man-in-the-book-of-enoch)  
-19. SON OF MAN AND THE SON OF GOD 1906 \- New Christian Bible Study, accessed on December 28, 2025, [https://newchristianbiblestudy.org/bundles/ncbsw/on-deck/english/new-church-life/1906\_HTML.htm](https://newchristianbiblestudy.org/bundles/ncbsw/on-deck/english/new-church-life/1906_HTML.htm)  
-20. A Compendium of the Theological Writings of Emanuel Swedenborg/22 The Second Coming of the Lord \- Wikisource, the free online library, accessed on December 28, 2025, [https://en.wikisource.org/wiki/A\_Compendium\_of\_the\_Theological\_Writings\_of\_Emanuel\_Swedenborg/22\_The\_Second\_Coming\_of\_the\_Lord](https://en.wikisource.org/wiki/A_Compendium_of_the_Theological_Writings_of_Emanuel_Swedenborg/22_The_Second_Coming_of_the_Lord)  
-21. Commentary On The Book of EZEKIEL From The Works of Emanuel Swedenborg Robert S Fischer Boston 1925 \- Scribd, accessed on December 28, 2025, [https://www.scribd.com/document/670550389/133498648-Commentary-on-the-Book-of-EZEKIEL-From-the-Works-of-Emanuel-Swedenborg-Robert-S-Fischer-Boston-1925](https://www.scribd.com/document/670550389/133498648-Commentary-on-the-Book-of-EZEKIEL-From-the-Works-of-Emanuel-Swedenborg-Robert-S-Fischer-Boston-1925)  
-22. THE SOLAR CALENDARS OF DANIEL AND ENOCH Daniel 7:25 blames the iniquitous king, Antiochus Epiphanes, for "changing times\&qu \- Brill, accessed on December 28, 2025, [https://brill.com/downloadpdf/book/edcoll/9789004276093/B9789004276093-s003.pdf](https://brill.com/downloadpdf/book/edcoll/9789004276093/B9789004276093-s003.pdf)  
-23. 364-Day Old Testament calendar dates Creation to Crucifixion in 30 AD. \- Bible Timeline, accessed on December 28, 2025, [https://www.thesacredcalendar.com/364-days-in-a-year-hebrew-gregorian-calendar/](https://www.thesacredcalendar.com/364-days-in-a-year-hebrew-gregorian-calendar/)  
-24. Apocalypse Revealed (Rogers translation) 364 \- Author \- New Christian Bible Study, accessed on December 28, 2025, [https://newchristianbiblestudy.org/exposition/translation/apocalypse-revealed-rogers/contents/3640](https://newchristianbiblestudy.org/exposition/translation/apocalypse-revealed-rogers/contents/3640)  
-25. Hybrids of enoch : r/AcademicBiblical \- Reddit, accessed on December 28, 2025, [https://www.reddit.com/r/AcademicBiblical/comments/1pcmyur/hybrids\_of\_enoch/](https://www.reddit.com/r/AcademicBiblical/comments/1pcmyur/hybrids_of_enoch/)  
-26. The Hebrew Calendar in Jubilees and Enoch \- The Gospel Worth Dying For, accessed on December 28, 2025, [https://gospelworthdyingfor.com/the-hebrew-calendar-in-jubilees-and-enoch/](https://gospelworthdyingfor.com/the-hebrew-calendar-in-jubilees-and-enoch/)  
-27. Divine-Love-and-Wisdom.pdf \- Maximus Veritas, accessed on December 28, 2025, [https://www.maximusveritas.com/wp-content/uploads/2016/04/Divine-Love-and-Wisdom.pdf](https://www.maximusveritas.com/wp-content/uploads/2016/04/Divine-Love-and-Wisdom.pdf)  
-28. Number Symbols \- Spiritual Wisdom, accessed on December 27, 2025, [https://spiritualwisdom.org.uk/about/symbols/number-symbols/](https://spiritualwisdom.org.uk/about/symbols/number-symbols/)  
-29. The Incredible Journey of Goin' Home to the Most Ancient Church, accessed on December 28, 2025, [https://swedenborg.org/messenger-articles/the-incredible-journey-of-goin-home-to-the-most-ancient-church/](https://swedenborg.org/messenger-articles/the-incredible-journey-of-goin-home-to-the-most-ancient-church/)  
-30. Time \- Science of Correspondences, accessed on December 28, 2025, [http://www.scienceofcorrespondences.com/time.htm](http://www.scienceofcorrespondences.com/time.htm)  
-31. To the Watchmen \- Part 1: Father's 364 Day Calendar, accessed on December 28, 2025, [https://www.fathersalphabet.com/calendar/](https://www.fathersalphabet.com/calendar/)  
-32. Enoch calendar \- Wikipedia, accessed on December 28, 2025, [https://en.wikipedia.org/wiki/Enoch\_calendar](https://en.wikipedia.org/wiki/Enoch_calendar)  
-33. Heaven and Its Wonders and Hell | Swedenborg Foundation, accessed on December 28, 2025, [https://swedenborg.com/wp-content/uploads/2013/03/swedenborg\_foundation\_heaven\_and\_hell.pdf](https://swedenborg.com/wp-content/uploads/2013/03/swedenborg_foundation_heaven_and_hell.pdf)  
-34. Words of Wisdom \- Spiritual Wisdom, accessed on December 28, 2025, [https://spiritualwisdom.org.uk/about/spiritual-living/words-of-wisdom/](https://spiritualwisdom.org.uk/about/spiritual-living/words-of-wisdom/)  
-35. open and closed eyes in the animal apocalypse (1 enoch 85–90) \- Brill, accessed on December 28, 2025, [https://brill.com/display/book/edcoll/9789047402855/B9789047402855\_s015.pdf](https://brill.com/display/book/edcoll/9789047402855/B9789047402855_s015.pdf)  
-36. The Ram and Qumran: The Eschatological Character of the Ram in the Animal Apocalypse (1 En. 90:10–13) in \- Brill, accessed on December 28, 2025, [https://brill.com/display/book/edcoll/9789004358386/BP000015.xml](https://brill.com/display/book/edcoll/9789004358386/BP000015.xml)  
-37. 116875836-Zodiac-and-the-Salts-of-Salvation-George-W-Carey.pdf, accessed on December 28, 2025, [https://archive.org/download/ZodiacAndTheSaltsOfSalvationGeorgeWCarey/116875836-Zodiac-and-the-Salts-of-Salvation-George-W-Carey.pdf](https://archive.org/download/ZodiacAndTheSaltsOfSalvationGeorgeWCarey/116875836-Zodiac-and-the-Salts-of-Salvation-George-W-Carey.pdf)  
-38. Allreligionsareone | PDF | Sun | Stars \- Scribd, accessed on December 28, 2025, [https://www.scribd.com/document/376199784/allreligionsareone](https://www.scribd.com/document/376199784/allreligionsareone)  
-39. [The Hermeneutics of the Mundus Imaginalis: An Independent Methodological Validation of Swedenborgian Correspondences](The%20Hermeneutics%20of%20the%20Mundus%20Imaginalis_%20An%20Independent%20Methodological%20Validation%20of%20Swedenborgian%20Correspondences.md)
+## **7\. Works Cited**
+
+**Primary Sources:**
+
+1. Charles, R. H., trans. *The Book of Enoch, or 1 Enoch. Translated from the Editor's Ethiopic Text.* Oxford: Clarendon Press, 1912. Used for its introduction, textual notes and commentary.
+2. Charles, R. H., ed. *The Apocrypha and Pseudepigrapha of the Old Testament in English.* 2 vols. Oxford: Clarendon Press, 1913. Vol. 2 has the translation of *1 Enoch* quoted here, cited by chapter and verse, except for 71:14 (Nickelsburg and VanderKam 2012), and the translation of *Jubilees*.
+3. *Epistle of Barnabas.* Cited as *Barn.* for 16.5, as given in Nickelsburg 2001.
+4. Milik, J. T., ed. *The Books of Enoch: Aramaic Fragments of Qumrân Cave 4.* With the collaboration of Matthew Black. Oxford: Clarendon Press, 1976.
+5. Swedenborg, Emanuel. *Arcana Coelestia*. Translated by John Clowes, revised and edited by John Faulkner Potts. Standard Edition. 12 vols. West Chester, PA: Swedenborg Foundation, 2009. Cited by section number (§). Isa 30:26 is quoted as given in §395.
+6. Swedenborg, Emanuel. *Doctrine of the Lord* and *Doctrine of the Sacred Scripture*. In *Four Doctrines*, translated by John Faulkner Potts. Standard Edition. West Chester, PA: Swedenborg Foundation, 2009. Cited by section number (§).
+7. Swedenborg, Emanuel. *Heaven and Its Wonders and Hell*. Translated by John C. Ager. Standard Edition. West Chester, PA: Swedenborg Foundation, 2009. Cited by section number (§).
+8. Swedenborg, Emanuel. *True Christian Religion*. Translated by John C. Ager. Standard Edition. 2 vols. West Chester, PA: Swedenborg Foundation, 2009. Cited by section number (§).
+
+**Scholarly Works:**
+
+9. Dugan, Elena. "The Nature of the Beast: The Animal Apocalypse(s) of Enoch." PhD diss., Princeton University, 2021. http://arks.princeton.edu/ark:/88435/dsp01sx61dq363.
+10. Nickelsburg, George W. E. *1 Enoch 1: A Commentary on the Book of 1 Enoch, Chapters 1–36; 81–108.* Hermeneia. Minneapolis: Fortress Press, 2001.
+11. Nickelsburg, George W. E., and James C. VanderKam. *1 Enoch 2: A Commentary on the Book of 1 Enoch, Chapters 37–82.* Hermeneia. Minneapolis: Fortress Press, 2012.
+12. VanderKam, James C. "Enoch's Science." In *Ancient Jewish Sciences and the History of Knowledge in Second Temple Literature*, edited by Jonathan Ben-Dov and Seth L. Sanders. New York: New York University Press, 2014. Cited by the paragraph and note numbers of the open edition, https://dlib.nyu.edu/awdl/isaw/ancient-jewish-sciences/.
+
+**Internal Library Documents:**
+
+13. [The Living Book: The Ancient Word as Correspondential Knowledge Preserved in Form](../00_Framework/The%20Living%20Book_%20The%20Ancient%20Word%20as%20Correspondential%20Knowledge%20Preserved%20in%20Form.md). The Animal Apocalypse as composition in correspondence (§2.3).
+14. [A Garden Enclosed: The Song of Solomon Read in Correspondence](../03_Biblical_Scholarship/A%20Garden%20Enclosed_%20The%20Song%20of%20Solomon%20Read%20in%20Correspondence.md). The three criteria of a correspondential reading, and the test of rearrangement (§2.1).
+15. [The Enochic Thread in the Johannine Corpus: Testing the Jamesian Origin Hypothesis](../03_Biblical_Scholarship/The%20Enochic%20Thread%20in%20the%20Johannine%20Corpus_%20Testing%20the%20Jamesian%20Origin%20Hypothesis.md). The "Son of Man" of *1 Enoch* 71 and the Gospel of John (§3.3).
+16. [The Celestial Scribe: The Doctrine of Correspondences, Magian Science, and the Cognitive Architecture of the Biblical Canon](../04_Early_Christian_History/The%20Celestial%20Scribe_%20The%20Doctrine%20of%20Correspondences,%20Magian%20Science,%20and%20the%20Cognitive%20Architecture%20of%20the%20Biblical%20Canon.md). The 364-day year read as the order of heaven (§6.2).
+17. [The Animal Apocalypse of 1 Enoch (Chapters 85-90): An Analysis of Symbolism and Historical Correlation](../06_Mythological_Studies/The%20Animal%20Apocalypse%20of%201%20Enoch%20%28Chapters%2085-90%29_%20An%20Analysis%20of%20Symbolism%20and%20Historical%20Correlation.md). The figures of the vision, its date, and the readings of its end.
+18. [The Architecture of the Ancient Word: A Comparative Analysis of Enochic Literature, Zoroastrian Science, and Swedenborgian Hermeneutics](../06_Mythological_Studies/The%20Architecture%20of%20the%20Ancient%20Word_%20A%20Comparative%20Analysis%20of%20Enochic%20Literature,%20Zoroastrian%20Science,%20and%20Swedenborgian%20Hermeneutics.md). The history of the book and the purpose of its scribes.
+19. [The Celestial Order According to Uriel: An Analysis of the Astronomical Book of Enoch (1 Enoch 72-82)](../06_Mythological_Studies/The%20Celestial%20Order%20According%20to%20Uriel_%20An%20Analysis%20of%20the%20Astronomical%20Book%20of%20Enoch%20%281%20Enoch%2072-82%29.md). The two reckonings, the gates and the four days.
+20. [Reversing the Arrow: "Gnosticism" as the Downstream Literalization of Correspondential Composition](../08_Correspondential_Texts/Reversing%20the%20Arrow_%20%27Gnosticism%27%20as%20the%20Downstream%20Literalization%20of%20Correspondential%20Composition.md). The white bull as the celestial state, lost and restored (§3.2).

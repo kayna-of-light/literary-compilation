@@ -229,7 +229,7 @@ The compilation process itself was multi-stage: individual night watches were fi
 
 The system corrected itself. It was not static. It maintained the history of its own intellectual development while continuously refining its models against accumulating data.
 
-The correction operated through supplementation rather than replacement. Older records were placed *beside* newer observations — comparative method. Standard texts were "living documents" — constantly undergoing "alteration and growth." Early theoretical schemes contained recognized errors: MUL.APIN's original scheme assumed a 2:1 ratio for longest to shortest day, too crude for Babylon's latitude. Later astronomers developed zigzag functions — linear interpolation schemes of remarkable mathematical sophistication — that modeled periodic phenomena with far greater precision.
+The correction operated through supplementation rather than replacement. Older records were placed *beside* newer observations — comparative method. Standard texts were "living documents" — constantly undergoing "alteration and growth." Early theoretical schemes contained recognized errors: MUL.APIN's original scheme assumed a 2:1 ratio for longest to shortest day, too crude for Babylon's latitude, though already expressed as a linear zigzag function. Later astronomers built such functions into a mathematical astronomy of remarkable sophistication that modeled periodic phenomena with far greater precision.
 
 But they did not destroy the older scheme. They maintained both, side by side — preserving the history of their own development. The "days in excess" system demonstrates this: early texts used an idealized 360-day schematic calendar; as observations accumulated and precision improved, astronomers calculated the systematic discrepancy and applied mathematical corrections. This is hypothesis-testing: a model makes predictions; observations reveal deviations; the model is corrected while the deviation is documented.
 
@@ -620,7 +620,7 @@ This is what was already there. This is what a world looks like when knowledge i
 | ~652 | Astronomical Diaries begin: continuous daily multivariate records |
 | ~600 | Sushruta Samhita (trad.): simulation-based surgical training |
 | ~550 | Achaemenid Empire: 21-Nask system operational, Royal Road, angareion relay |
-| ~500 | Babylonian zigzag functions: mathematical prediction models from accumulated data |
+| ~500 | Babylonian mathematical astronomy: zigzag functions refined into prediction models from accumulated data |
 | ~300 | Charaka Samhita compiled: four-fold method, ten-fold examination, upasaya protocol |
 | ~270 | Seleucids restore temples of Nabu and Marduk; Babylonian astronomy continues |
 | ~1st c. CE | Last cuneiform astronomical texts; Babylonian tradition fades as city empties |

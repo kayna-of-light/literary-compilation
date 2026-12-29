@@ -117,10 +117,10 @@ Aramaic was the "nervous system" of the Persian Empire.12 It functioned as the i
 
 ### **3.2 The Smoking Gun: The Aramaic Enoch Fragments (4Q208–211)**
 
-The hypothesis that *1 Enoch* draws from this Aramaic/Persian stream is empirically verified by the Dead Sea Scrolls. The Aramaic fragments of the *Astronomical Book* contain undeniable fingerprints of Mesopotamian science:
+The hypothesis that *1 Enoch* draws from this Aramaic/Persian stream is empirically verified by the Dead Sea Scrolls. The *Astronomical Book*, whose Aramaic original is attested there, bears the fingerprints of Mesopotamian science:
 
-* **The Linear Zigzag Function:** The texts calculate the length of daylight using a specific ratio (2:1 longest to shortest day).3 This ratio is geographically accurate for **Babylon (32°N)** but inaccurate for **Jerusalem (31°N)**. The retention of this "Babylonian math" proves that the scribes were copying data directly from the Aramaic archives of the East.12  
-* **The "Gates" Terminology:** The description of the sun rising through distinct "Gates" (*bāb*) is a direct calque of the Akkadian terminology found in the *MUL.APIN* series.12
+* **The Linear Zigzag Function:** Chapter 72 calculates the length of daylight by a fixed ratio (2:1 longest to shortest day).3 This is the schematic ratio of the older Babylonian tradition, already in *MUL.APIN*. It fits neither **Babylon (32.5°N)** nor **Jerusalem (31.8°N)**, where the longest day is only about one and a half times the shortest. That the scribes kept it shows that they worked from an inherited Eastern scheme.12  
+* **The "Gates" Terminology:** The sun rises and sets through six "Gates" on each horizon. The Babylonian creation epic already has gates on both sides of the heaven (*Enūma eliš* V 9), and the six gates correspond to the three celestial ways of Enlil, Anu, and Ea, each divided into two. J. M. Silverman derives the gates from Iran; there the *Bundahišn* (5B.3) has 180 openings in the east and 180 in the west, one for each day of the sun's course.16
 
 However, the Jewish scribes did not merely copy; they "corrected."
 
@@ -132,8 +132,8 @@ The composition of *1 Enoch* represents a deliberate, spiritually guided program
 
 The *Astronomical Book* (1 En 72–82) is often dismissed as "pseudoscientific" because of its 364-day calendar. However, under Swedenborgian hermeneutics, this is a "Theology of State".3
 
-* **Solar (364) vs. Lunar (354):** The text champions a solar calendar where the year is perfectly divisible by 7 (364 \= 52 x 7). In correspondences, the **Sun** signifies **Divine Love** (Celestial) and the **Number 7** signifies the **Holy State/Sabbath**.3  
-* **The "Lagging" Moon:** The text critiques the lunar calendar for "falling behind" the sun by 10 days. Spiritually, the **Moon** corresponds to **Faith/Truth** (Spiritual). The polemic asserts that a church ruled only by Faith (Lunar/Jewish) "lags behind" the perfect order of a church ruled by Love (Solar/Enochian).3  
+* **Solar (364) vs. Lunar (354):** The text sets forth a year, measured by the sun's gates, that is perfectly divisible by 7 (364 \= 52 x 7). In correspondences, the **Sun** signifies **Divine Love** (Celestial) and the **Number 7** signifies the **Holy State/Sabbath**.3  
+* **The "Lagging" Moon:** Beside it stands a lunar year of 354 days, in which the moon "falls behind the sun" by 10 days (1 En 74; 79:5). She has no light but what the sun transfers to her (78:10, 14). Spiritually, the **Moon** corresponds to **Faith/Truth** (Spiritual): faith has its light from love and is measured by it, and a church ruled only by Faith "lags behind" the perfect order of a church ruled by Love.3  
 * **The "Correction" of Agency:** Unlike the *Enuma Anu Enlil*, where stars control fate, *1 Enoch* presents the stars as "obedient servants." They follow the "command of the Lord." The scribes stripped the astrological determinism of the omen series and restored the "Science of Correspondences" (the order of nature reflects the Will of God).12
 
 ### **4.2 The "Son of Man" Controversy: Resolving the Identity**
@@ -210,7 +210,7 @@ This synthesis was **"Deep"** because it permanently embedded the "Science of Co
 13. The Cycle of Celestial Knowledge: A Re-examination of the Magi, [The Cycle of Celestial Knowledge_ A Re-examination of the Magi](../04_Early_Christian_History/The%20Cycle%20of%20Celestial%20Knowledge_%20A%20Re-examination%20of%20the%20Magi.md)  
 14. The Ancient Word \- Science of Correspondences, accessed on January 9, 2026, [http://www.scienceofcorrespondences.com/ch32.htm](http://www.scienceofcorrespondences.com/ch32.htm)  
 15. Four Doctrines | Swedenborg Foundation, accessed on January 9, 2026, [https://swedenborg.com/wp-content/uploads/2013/03/swedenborg\_foundation\_four\_doctrines.pdf](https://swedenborg.com/wp-content/uploads/2013/03/swedenborg_foundation_four_doctrines.pdf)  
-16. Iranian Details in the Book of Heavenly Luminaries (1 Enoch 72–82), accessed on January 9, 2026, [https://www.journals.uchicago.edu/doi/10.1086/671461](https://www.journals.uchicago.edu/doi/10.1086/671461)  
+16. Silverman, Jason M. "Iranian Details in the *Book of Heavenly Luminaries* (1 Enoch 72–82)." *Journal of Near Eastern Studies* 72.2 (2013): 195–208. https://doi.org/10.1086/671461.  
 17. The Story of the Watchers as a Counter Narrative: Enochic Responses to the Authority of Mesopotamian Sages \- MDPI, accessed on January 9, 2026, [https://www.mdpi.com/2077-1444/15/9/1024](https://www.mdpi.com/2077-1444/15/9/1024)  
 18. A Coherent Framework for Spiritual History: Weaving the Divine Bricolage, [A Coherent Framework for Spiritual History_ Weaving the Divine Bricolage](../00_Framework/A%20Coherent%20Framework%20for%20Spiritual%20History_%20Weaving%20the%20Divine%20Bricolage.md)
 19. [The Bifurcated Gnosis: The Bene Qedem, the Magian Institution, and the Isaac-Ishmael Dialectic in the Transmission of the Ancient Word](../04_Early_Christian_History/The%20Bifurcated%20Gnosis_%20The%20Bene%20Qedem,%20the%20Magian%20Institution,%20and%20the%20Isaac-Ishmael%20Dialectic%20in%20the%20Transmission%20of%20the%20Ancient%20Word.md). The Iranian tradition and the *Bene Qedem*, and the classification of animals in the two.

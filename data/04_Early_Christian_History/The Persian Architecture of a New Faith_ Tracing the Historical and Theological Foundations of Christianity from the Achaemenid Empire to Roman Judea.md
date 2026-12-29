@@ -43,7 +43,7 @@ The Babylonian Exile and the subsequent two centuries of Persian rule did more t
 As Jewish theology evolved during the post-exilic period, the concept of God grew increasingly universal, majestic, and transcendent. The old anthropomorphic depictions of God walking and talking with humanity became theologically problematic. This created a conceptual challenge: how does an infinite and remote God interact with the finite, material world without diminishing His absolute sovereignty? Zoroastrianism, the dominant religion of the Persian court, offered a well-developed and compelling solution.  
 The bedrock of Zoroastrian thought is a cosmic dualism that frames all of history as a grand struggle between two opposing principles: the supreme God of goodness and order, Ahura Mazda, and a hostile spirit of evil and chaos, Angra Mainyu. This cosmic battle between forces of light and darkness is a theme that resonates powerfully in post-exilic Jewish literature, most notably in apocalyptic texts like the Book of Daniel and the writings of the Qumran community, whose dualism stands especially close to the Iranian one (Shaked 2001).  
 Furthermore, Zoroastrianism featured a highly structured celestial hierarchy to mediate between the divine and human realms. At the top were the *Amesha Spentas* ("Beneficial Immortals"), a group of high-ranking divine beings who were personifications of God's attributes and presided over aspects of creation. Assisting them was a broader class of angelic beings known as *Yazatas*. This organized heavenly court bears a striking resemblance to the structured angelology that emerges in Jewish thought during this same period, where for the first time angels are regularly given personal names (Michael, Gabriel, Raphael) and assigned specific functions as celestial princes, messengers, and healers (Boyce 1979; Dan 8:16; 10:13; Tob 12:15).  
-This was not a simple case of religious borrowing. Rather, Jewish thinkers appear to have adapted the Persian model as a "theological scaffolding" to build out their own evolving monotheism. The structure of the *Amesha Spentas* provided a conceptual model for personifying God's own attributes and actions—His power as the warrior-prince Michael, His communication as the messenger Gabriel—without fracturing the absolute unity and sovereignty of God Himself. The appropriation was highly selective and carefully filtered through a monotheistic lens. Jewish thought firmly rejected the Zoroastrian practice of worshiping these intermediaries and, in a potential rebuke to absolute dualism, maintained that the one God, Yahweh, was the ultimate source of both good and evil, as articulated in texts like Isaiah 45:7: "I form light and create darkness; I make well-being and create calamity". The result was a new cosmic drama—a universe at war, with God's heavenly host arrayed against the forces of darkness. This transformed worldview, shaped by the encounter with Persian thought, became the essential stage upon which the story of Jesus and the origins of Christianity would later be told.
+This was not a simple case of religious borrowing. Rather, Jewish thinkers appear to have adapted the Persian model as a "theological scaffolding" to build out their own evolving monotheism. The structure of the *Amesha Spentas* provided a conceptual model for personifying God's own attributes and actions—His power as the warrior-prince Michael, His communication as the messenger Gabriel—without fracturing the absolute unity and sovereignty of God Himself. The appropriation was highly selective and carefully filtered through a monotheistic lens. Jewish thought firmly rejected the Zoroastrian practice of worshiping these intermediaries and maintained that the one God, Yahweh, was the ultimate source of both good and evil, as articulated in Isaiah 45:7: "I form light and create darkness; I make well-being and create calamity". The Gathas had put the same thing as a question to Ahura Mazda, "What artist made light and darkness?" (*Yasna* 44.5; Moulton 1913), and the prophet answers it with the name of Israel's God (Smith 1989). The result was a new cosmic drama—a universe at war, with God's heavenly host arrayed against the forces of darkness. This transformed worldview, shaped by the encounter with Persian thought, became the essential stage upon which the story of Jesus and the origins of Christianity would later be told.
 
 ### **Eschatological Horizons: The Saoshyant and the Messiah**
 
@@ -126,36 +126,38 @@ In synthesizing these findings, it becomes clear that the Persian period was not
 1. *The Holy Bible, English Standard Version*. Wheaton, IL: Crossway, 2001. Cited for all scripture quotations.
 2. Herodotus. *Herodotus*. Translated by A. D. Godley. 4 vols. Loeb Classical Library. Cambridge, MA: Harvard University Press, 1920–1925. Cited for *Histories* 1.101 and 1.132.
 3. Irenaeus. *Against Heresies*. In *The Ante-Nicene Fathers*, vol. 1, edited by Alexander Roberts and James Donaldson. Buffalo, NY: Christian Literature Publishing, 1885. Cited for 3.9.2.
-4. Strabo. *The Geography of Strabo*. Translated by Horace Leonard Jones. Vol. 5. Loeb Classical Library. Cambridge, MA: Harvard University Press, 1928. Cited for 11.9.3.
-5. Swedenborg, Emanuel. *Arcana Coelestia*. Translated by John Clowes, revised and edited by John Faulkner Potts. Standard Edition. 12 vols. West Chester, PA: Swedenborg Foundation, 2009. Cited by section number (§).
-6. Tacitus. *The Histories*. Cited for 5.4.
-7. West, E. W., trans. *Pahlavi Texts, Part I: The Bundahis, Bahman Yast, and Shayast La-Shayast*. Sacred Books of the East 5. Oxford: Clarendon Press, 1880. Cited for *Bundahišn* (Bd) 30.7 and 32.8.
-8. West, E. W., trans. *Pahlavi Texts, Part V: Marvels of Zoroastrianism*. Sacred Books of the East 47. Oxford: Clarendon Press, 1897. Cited for *Dēnkard* (Dk) 7.10–11.
+4. Moulton, James Hope. *Early Zoroastrianism*. London: Williams and Norgate, 1913. Cited for *Yasna* 44.5.
+5. Strabo. *The Geography of Strabo*. Translated by Horace Leonard Jones. Vol. 5. Loeb Classical Library. Cambridge, MA: Harvard University Press, 1928. Cited for 11.9.3.
+6. Swedenborg, Emanuel. *Arcana Coelestia*. Translated by John Clowes, revised and edited by John Faulkner Potts. Standard Edition. 12 vols. West Chester, PA: Swedenborg Foundation, 2009. Cited by section number (§).
+7. Tacitus. *The Histories*. Cited for 5.4.
+8. West, E. W., trans. *Pahlavi Texts, Part I: The Bundahis, Bahman Yast, and Shayast La-Shayast*. Sacred Books of the East 5. Oxford: Clarendon Press, 1880. Cited for *Bundahišn* (Bd) 30.7 and 32.8.
+9. West, E. W., trans. *Pahlavi Texts, Part V: Marvels of Zoroastrianism*. Sacred Books of the East 47. Oxford: Clarendon Press, 1897. Cited for *Dēnkard* (Dk) 7.10–11.
 
 **Scholarly Works:**
 
-9. Boyce, Mary. *Zoroastrians: Their Religious Beliefs and Practices.* London: Routledge & Kegan Paul, 1979.
-10. Drews, Carl, and Weiqing Han. "Dynamics of Wind Setdown at Suez and the Eastern Nile Delta." *PLOS ONE* 5, no. 8 (2010): e12481. https://doi.org/10.1371/journal.pone.0012481.
-11. Finkelstein, Israel. *Hasmonean Realities behind Ezra, Nehemiah, and Chronicles: Archaeological and Historical Perspectives*. Ancient Israel and Its Literature 34. Atlanta: SBL Press, 2018.
-12. Frei, Peter. "Persian Imperial Authorization: A Summary." In *Persia and Torah: The Theory of Imperial Authorization of the Pentateuch*, edited by James W. Watts. SBL Symposium Series 17. Atlanta: Society of Biblical Literature, 2001.
-13. Horsley, Richard A. *Galilee: History, Politics, People*. Valley Forge, PA: Trinity Press International, 1995.
-14. Janzen, David. "Politics, Settlement, and Temple Community in Persian-Period Yehud." *Catholic Biblical Quarterly* 64, no. 3 (2002): 490–510.
-15. Levine, Lee I. *Jerusalem: Portrait of the City in the Second Temple Period (538 B.C.E.–70 C.E.)*. Philadelphia: Jewish Publication Society, 2002.
-16. Lévi-Strauss, Claude. *The Savage Mind*. Chicago: University of Chicago Press, 1966.
-17. Lipschits, Oded. "Persian Period Finds from Jerusalem: Facts and Interpretations." *Journal of Hebrew Scriptures* 9, article 20 (2009).
-18. Malandra, William W. "Saošyant." *Encyclopaedia Iranica*, 2000. https://www.iranicaonline.org/articles/saosyant/.
-19. Netzer, Ehud. *Hasmonean and Herodian Palaces at Jericho: Final Reports of the 1973–1987 Excavations*. Vol. 1, *Stratigraphy and Architecture*. Jerusalem: Israel Exploration Society, 2001.
-20. Niehr, Herbert. "Religio-Historical Aspects of the 'Early Post-Exilic' Period." In *The Crisis of Israelite Religion: Transformation of Religious Tradition in Exilic and Post-Exilic Times*, edited by Bob Becking and Marjo C. A. Korpel, 228–244. Oudtestamentische Studiën 42. Leiden: Brill, 1999.
-21. Shaked, Shaul. "Gētīg and Mēnōg." *Encyclopaedia Iranica* X/6, 574–576, 2001. https://www.iranicaonline.org/articles/getig-and-menog/.
-22. Stern, Ephraim. "The Province of Yehud: The Vision and the Reality." *The Jerusalem Cathedra* 1 (1981): 9–21.
-23. Velázquez, Efraín, II. "The Persian Period and the Origins of Israel: Beyond the 'Myths.'" In *Critical Issues in Early Israelite History*, edited by Richard S. Hess, Gerald A. Klingbeil, and Paul J. Ray Jr. Bulletin for Biblical Research Supplements 3. Winona Lake, IN: Eisenbrauns, 2008.
-24. Weinberg, Joel. *The Citizen-Temple Community*. Translated by Daniel L. Smith-Christopher. Journal for the Study of the Old Testament Supplement Series 151. Sheffield: JSOT Press, 1992.
+10. Boyce, Mary. *Zoroastrians: Their Religious Beliefs and Practices.* London: Routledge & Kegan Paul, 1979.
+11. Drews, Carl, and Weiqing Han. "Dynamics of Wind Setdown at Suez and the Eastern Nile Delta." *PLOS ONE* 5, no. 8 (2010): e12481. https://doi.org/10.1371/journal.pone.0012481.
+12. Finkelstein, Israel. *Hasmonean Realities behind Ezra, Nehemiah, and Chronicles: Archaeological and Historical Perspectives*. Ancient Israel and Its Literature 34. Atlanta: SBL Press, 2018.
+13. Frei, Peter. "Persian Imperial Authorization: A Summary." In *Persia and Torah: The Theory of Imperial Authorization of the Pentateuch*, edited by James W. Watts. SBL Symposium Series 17. Atlanta: Society of Biblical Literature, 2001.
+14. Horsley, Richard A. *Galilee: History, Politics, People*. Valley Forge, PA: Trinity Press International, 1995.
+15. Janzen, David. "Politics, Settlement, and Temple Community in Persian-Period Yehud." *Catholic Biblical Quarterly* 64, no. 3 (2002): 490–510.
+16. Levine, Lee I. *Jerusalem: Portrait of the City in the Second Temple Period (538 B.C.E.–70 C.E.)*. Philadelphia: Jewish Publication Society, 2002.
+17. Lévi-Strauss, Claude. *The Savage Mind*. Chicago: University of Chicago Press, 1966.
+18. Lipschits, Oded. "Persian Period Finds from Jerusalem: Facts and Interpretations." *Journal of Hebrew Scriptures* 9, article 20 (2009).
+19. Malandra, William W. "Saošyant." *Encyclopaedia Iranica*, 2000. https://www.iranicaonline.org/articles/saosyant/.
+20. Netzer, Ehud. *Hasmonean and Herodian Palaces at Jericho: Final Reports of the 1973–1987 Excavations*. Vol. 1, *Stratigraphy and Architecture*. Jerusalem: Israel Exploration Society, 2001.
+21. Niehr, Herbert. "Religio-Historical Aspects of the 'Early Post-Exilic' Period." In *The Crisis of Israelite Religion: Transformation of Religious Tradition in Exilic and Post-Exilic Times*, edited by Bob Becking and Marjo C. A. Korpel, 228–244. Oudtestamentische Studiën 42. Leiden: Brill, 1999.
+22. Shaked, Shaul. "Gētīg and Mēnōg." *Encyclopaedia Iranica* X/6, 574–576, 2001. https://www.iranicaonline.org/articles/getig-and-menog/.
+23. Smith, Morton. "Bible ii. Persian Elements in the Bible." *Encyclopaedia Iranica* IV/2, 200–203, 1989. https://www.iranicaonline.org/articles/bible-ii/.
+24. Stern, Ephraim. "The Province of Yehud: The Vision and the Reality." *The Jerusalem Cathedra* 1 (1981): 9–21.
+25. Velázquez, Efraín, II. "The Persian Period and the Origins of Israel: Beyond the 'Myths.'" In *Critical Issues in Early Israelite History*, edited by Richard S. Hess, Gerald A. Klingbeil, and Paul J. Ray Jr. Bulletin for Biblical Research Supplements 3. Winona Lake, IN: Eisenbrauns, 2008.
+26. Weinberg, Joel. *The Citizen-Temple Community*. Translated by Daniel L. Smith-Christopher. Journal for the Study of the Old Testament Supplement Series 151. Sheffield: JSOT Press, 1992.
 
 **Internal Library Documents:**
 
-25. [Forging a Foundation: An Anthropological Analysis of the Exodus Narrative as Mythic Bricolage](../06_Mythological_Studies/Forging%20a%20Foundation_%20An%20Anthropological%20Analysis%20of%20the%20Exodus%20Narrative%20as%20Mythic%20Bricolage.md). The three memory fragments (Thera, wind setdown, Late Bronze Age collapse) and the bricolage model that Part I applies to the Persian-period redaction.
+27. [Forging a Foundation: An Anthropological Analysis of the Exodus Narrative as Mythic Bricolage](../06_Mythological_Studies/Forging%20a%20Foundation_%20An%20Anthropological%20Analysis%20of%20the%20Exodus%20Narrative%20as%20Mythic%20Bricolage.md). The three memory fragments (Thera, wind setdown, Late Bronze Age collapse) and the bricolage model that Part I applies to the Persian-period redaction.
 
 **Web Sources:**
 
-26. Betz, Eric. "The Star of Bethlehem: Can Science Explain What It Really Was?" *Astronomy*, December 24, 2023. https://www.astronomy.com/science/the-star-of-bethlehem-can-science-explain-what-it-was/.
-27. Brown, Jeremy. "The Conjunction of Saturn and Jupiter in Medieval Jewish Thought." *Tradition Online*, December 15, 2020. https://traditiononline.org/the-conjunction-of-saturn-and-jupiter-in-medieval-jewish-thought/.
+28. Betz, Eric. "The Star of Bethlehem: Can Science Explain What It Really Was?" *Astronomy*, December 24, 2023. https://www.astronomy.com/science/the-star-of-bethlehem-can-science-explain-what-it-was/.
+29. Brown, Jeremy. "The Conjunction of Saturn and Jupiter in Medieval Jewish Thought." *Tradition Online*, December 15, 2020. https://traditiononline.org/the-conjunction-of-saturn-and-jupiter-in-medieval-jewish-thought/.

@@ -177,9 +177,9 @@ Of the white bull it is then said that many cattle came from it, "and they were 
 
 A star has its light in order to give it. This one has come down to take, and it is the same star. Nobody has thrown it down, and those who come after it "cast themselves down" (86:3). At once the cattle exchange "their pens and their pastures and their calves", and they begin to moan (86:2). They live by likeness, and when the light itself turns to taking they do the same. No one is content any longer with what he was given.
 
-The stars mount the cows, and these bear "elephants and camels and asses" (86:4). Commentators explain the three by wordplay, since their Aramaic names sound like those of the three classes of giants (Nickelsburg 2001, 373). They also share something that suits children of light. They are the great bearers, the animals that carry what human beings lay on them. These bear nothing. The strength that was fit to carry devours the bulls (86:5–6), and then "they began to gore one another and devour one another" (87:1). The order is necessary. What only claims life has none in itself. It must take it from others, and when there are no others left, from its own kind.
+The stars mount the cows, and these bear "elephants and camels and asses" (86:4). Commentators explain the three by wordplay, since their Aramaic names sound like those of the three classes of giants (Nickelsburg 2001, 373). That explains the names. What they are is shown by what they do. They are born of the stars, and they devour the bulls (86:5–6), and then "they began to gore one another and devour one another" (87:1). The order is necessary. What only claims life has none in itself. It must take it from others, and when there are no others left, from its own kind.
 
-In the older Enochic book the first of the angels sins by teaching the secrets of heaven (1 En 9:6; 10:8), and commentators have found that teaching absent here (Nickelsburg 2001, 373). In correspondence it is present in full. Light given to living beings is instruction. The vision shows an instruction that comes down in order to have, and it shows what is born of it: knowledge that serves desire, very strong, fit to bear everything and devouring what it was made to serve.
+In the older Enochic book the first of the angels sins by teaching the secrets of heaven (1 En 9:6; 10:8), and commentators have found that teaching absent here (Nickelsburg 2001, 373). In correspondence it is present in full. Light given to living beings is instruction. The vision shows an instruction that comes down in order to have, and it shows what is born of it: knowledge that serves desire and devours. (That Swedenborg reads both the stars and two of these three animals as knowledge is taken up in §12.4.)
 
 Seven then come from heaven "with the appearance of white men" (87:2). One of them binds the star and throws it into an abyss "narrow and deep and desolate and dark" (88:1). A light that keeps itself is dark. Another gives the giants a sword, and they strike one another (88:2). They had been doing so before they had it. Nothing is brought upon them that was not already theirs. Three of the seven take the seer by the hand and raise him "from the generations of the earth", so that he may see everything that is to happen (87:3–4). The contrast is complete. The star went down by itself to take. The seer is led by the hand, and seeing is given to him.
 
@@ -200,7 +200,7 @@ Then the water comes, from above through seven sluices and from below through th
 | Red calf | Goes out of sight and is not recovered | Love of the other, which cannot be seen where life is claimed |
 | The mother's cry | Is answered by a new birth | Life is not returned, it is given again |
 | Star that comes down and eats | Takes instead of shining | Truth used in order to have |
-| Elephants, camels, asses | Are fit to bear, and devour | Knowledge that serves desire |
+| Elephants, camels, asses | Are born of the stars, and devour the bulls | Knowledge that serves desire |
 | Binding and darkness | Give the star what it has become | Light that keeps itself |
 | The mystery | Is received with trembling | Truth received as given |
 | The vessel | Holds life | A mind formed by what it was taught |
@@ -216,7 +216,7 @@ Three bulls come out of the vessel, one white, one "red like blood" and one blac
 
 > "And they began to beget wild beasts and birds, so that there arose from them every kind of species: lions, leopards, wolves, dogs, hyenas, wild boars, foxes, conies, pigs, falcons, vultures, kites, eagles, and ravens. But among them a white bull was born." (89:10)
 
-This is the most far-reaching statement in the vision, and it is made without a word of comment. There is no second maker and no second stock. Everything that will tear and blind and devour goes back to the white bull that came forth from the earth. Commentators have noted the irregular births as an oddity of the allegory. They are its foundation. If the affection for good is what everything else comes forth from, then every other affection is that one, received in some manner or turned. The strength of the lion is strength, and the sight of the raven is sight. None of the beasts has brought anything into the world that was not in the first bull.
+This is the most far-reaching statement in the vision, and it is made without a word of comment. There is no second maker and no second stock. Everything that will tear and blind and devour goes back to the white bull that came forth from the earth. Commentators have noted the irregular births as an oddity of the allegory. They are its foundation. If the affection for good is what everything else comes forth from, then every other affection is that one, received in some manner or turned. None of the beasts has brought anything into the world that was not in the first bull.
 
 The next two births repeat the first one. A white bull begets a wild ass and a white bull (89:11). That one begets a black boar and a white sheep (89:12). As with the black calf and the red, two come forth together. Wherever life is given it can go two ways, and the two are always brothers.
 
@@ -284,7 +284,7 @@ Another sheep is chosen, and to him it is said "secretly, alone" that he is to b
 
 This is the fullest state of the flock before the end. The house is wide enough for everyone, the Lord is present, and what has been given is set before the one who gave it. The Ethiopic verb for setting the table is *ʾaqraba*, "to bring near", the common word for an offering. The picture deserves to be kept exactly in mind, because the vision will repeat it, piece by piece, after everything has been lost (§6.2).
 
-It is also a picture with a limit in it. The house is low and the tower is high. The Lord stands above, and the flock is below. The distance that began at the rock, when they could not look at him, has been built in stone. Truth is honored here and it is still outside.
+It is also a picture with a limit in it. The house is low and the tower is high. The Lord stands above, and the flock is below. The distance that began at the rock, when they could not look at him, has been built. Truth is honored here and it is still outside.
 
 ### 5.4 The House Forsaken
 
@@ -344,13 +344,13 @@ No one notices. The sheep are blind, "and their shepherds likewise" (89:74). A b
 
 ### 6.3 Down to the Bone
 
-The birds come, led by the eagles, and "peck out their eyes and devour their flesh" (90:2). Beasts attack the body with their teeth. Birds see from far and go for the sight. The Ethiopic has a small and terrible detail. The eagles "were leading" all the birds, and the verb is *marḥa*, the word for the way in which the Lord had led his sheep out of Egypt (89:22). There is a leading in this too.
+The birds come, led by the eagles, and "peck out their eyes and devour their flesh" (90:2). Of the beasts it is said that they devour. Only of the birds is it said that they pick out the eyes. The Ethiopic has a small and terrible detail. The eagles "were leading" all the birds, and the verb is *marḥa*, the word for the way in which the Lord had led his sheep out of Egypt (89:22). There is a leading in this too.
 
 The sheep cry out "because their flesh was being devoured" (90:3). It is a cry of pain, and it is addressed to no one.
 
 > "And they left them neither flesh nor skin nor sinew, until only their bones remained; and their bones fell on the earth, and the sheep became few." (90:4)
 
-From the earth the first bull had come forth. Everything that has been added since is gone. In the desert there had been no water and no grass, and there the eyes of the flock had opened for the first time. Here there is less than that. What was put up without sight has been taken down, and with it every strength that the flock could have called its own. The library's reading of the *Kephalaia* describes the fall in the same order: "skin hardens first, bone corrupted last" (*The Resolution of the Finite Mind* §12 B). The bones are what the birds cannot use.
+From the earth the first bull had come forth. Everything that has been added since is gone. In the desert there had been no water and no grass, and there the eyes of the flock had opened for the first time. Here there is less than that. What was put up without sight has been taken down, and with it every strength that the flock could have called its own. The library's reading of the *Kephalaia* describes the fall in the same order: "skin hardens first, bone corrupted last" (*The Resolution of the Finite Mind* §12 B). Only the bones remain, and they too fall to the earth.
 
 > "And I saw until those sheep were devoured by the dogs and by the eagles and by the kites" (90:4, in this thesis's translation)
 
@@ -393,8 +393,6 @@ A throne is set up "in the pleasant land", which means on the earth, and the sea
 
 No lion is among them, no wolf and no raven. The most violent creatures of the vision have sunk into the earth in the last battle (90:18) or remain alive, and none of them is put on trial. The three who are judged have one thing in common. The stars had light. The shepherds had been entrusted with the flock and given a command. The sheep had been given eyes. The charge against the shepherds is stated: they "took and killed more than I commanded them" (90:22). What is judged is the claiming of what had been given, and it can only be found where something had been given. Only what is holy can be profaned, and only by one who has received it.
 
-The abyss is full of fire (90:24). A star is a fire. What was given to shine and would not is left with what it is.
-
 ### 7.3 The House That Was Brought
 
 Before a new house can come, the old one is taken away.
@@ -406,6 +404,8 @@ The next verse says who "he" is. It speaks of the old house "that he had removed
 The place where it is laid belongs to the meaning. Translations have "the south", and the Ethiopic has *ba-yamāna mədr*, "at the right of the land". The word means both. It can do so because the language thinks of someone who stands with his face to the rising sun. Then the south, where the light is at its fullest, is at his right hand. Right and left are not in the land. They come into being when someone faces the light. In correspondence what a person faces is what he loves, and at the right of his love stands the understanding, which sees by that light in full day.
 
 As long as the flock had its house, the house stood in the middle: "that house was in their midst" (89:40). For sheep, truth comes first. Now it is moved from the middle to the right. None of its pillars is missing, and it is not revoked. It is given the place that truth has when love is in front: beside it, in the light, where it is understood.
+
+The house is therefore a former state of the same life. In it truth ruled, and the flock did what was right because it was made to stand there. The self had its part in this state. It was the house of the tower that was called high and of the bread that was not pure. It was needed all the same, since nothing else had brought them so far. Now it gives up the middle and is kept, and the new house stands on the very site where it had stood. The beasts are treated in the same way. What has been lived is not torn out of a life. It leaves the center when good comes to stand there.
 
 The same word has been used once before, two verses earlier. The abyss into which the blinded sheep are thrown lies "at the right of that house" (*ba-yamānu la-zəku bet*, 90:26). The house that had claimed nothing and the sheep that had been given sight and stayed blind come to the same side. It is the side of the light, and to the one it is a place of rest and to the others a fire. These are the only two places where the vision speaks of the right, and it never speaks of the left. Both stand after the throne has been set up. Until then hardly anyone had faced the Lord. The flock could not look at him (89:31). The wolves "turned to flee from his presence", in the Ethiopic "from before his face" (89:26), and of those who attack the ram it is said that when they saw him they fled and fell "into the shadow, from before his face" (90:15). Whoever turns from the light has shadow in front of him.
 
@@ -470,7 +470,7 @@ The seer, who had been taken away "from the generations of the earth" to see all
 | Lambs | See without being led | New life, in which sight comes from within |
 | The horned one who looks | Opens the eyes of others | Light that gives itself |
 | Fire | Receives the stars, the shepherds and the blinded | What was given and claimed, left to itself |
-| The old house, rolled up | Is laid whole at the right | Truth as law, given its place in the understanding |
+| The old house, rolled up | Leaves the middle, and is laid whole at the right | The former state, in which truth ruled: kept, and given its place in the understanding |
 | The abyss at the right of the house | Receives those who were given sight and stayed blind | The same light, to those who have turned from it |
 | The new house | Is brought, has no tower, is itself high | Truth no longer above or outside; the giver in the midst |
 | Beasts in the house | Are good, and have returned | Affections turned back toward their source |
@@ -743,9 +743,11 @@ Swedenborg observed in his own field most of the relations that the vision shows
 
 He describes the two ends of the vision as well. The first people had no written Word, for "they had the Word written on their hearts" (*AC* §2896), and the angels nearest to the Lord are like them: they "perceive them, and as it were see them, in themselves" (*HH* §25). What lies between is age. "The innocence of children is not genuine innocence, because as yet it is without wisdom" (*HH* §341).
 
-Of the wild beasts he says that they are the falsities and evils "which are of the loves of self and of the world" (*AC* §9335). In a lion he sees "the evil of the love of self in its power" (*AC* §6367), and in dogs that "know not satiety" those "who care for nothing but worldly and earthly things" (*AE* §376). The same animal can stand for the opposite. In the men who lapped water like a dog, the dog is the appetite for truth (*AE* §455). He also describes why the beasts of the vision return. Evils are not driven out of anyone at a stroke. They are removed "only in proportion as goods and truths are implanted", for "heaven in a man removes hell from him" (*AC* §9334). If it were done in haste, the wild beasts would multiply (§9335).
+Stars, in his reading, "signify the knowledges of good and truth", also where a star falls from heaven (*AC* §4697), and camels and asses are the knowledges that belong to the natural person (*AC* §§3048, 5492). The vision has the one beget the others. Of the wild beasts he says that they are the falsities and evils "which are of the loves of self and of the world" (*AC* §9335). In a lion he sees "the evil of the love of self in its power" (*AC* §6367), and in dogs that "know not satiety" those "who care for nothing but worldly and earthly things" (*AE* §376). The same animal can stand for the opposite. In the men who lapped water like a dog, the dog is the appetite for truth (*AE* §455). He also describes why the beasts of the vision return. Evils are not driven out of anyone at a stroke. They are removed "only in proportion as goods and truths are implanted", for "heaven in a man removes hell from him" (*AC* §9334). If it were done in haste, the wild beasts would multiply (§9335).
 
 He knows the cry that no one seems to answer as well, and he finds it in the story of Hagar in the desert. Those who are being formed anew are brought to despair, so that what they are persuaded of from their own "may be broken", since the light cannot flow into it, and "they then for the first time receive comfort and help from the Lord" (*AC* §§2682, 2694). Hagar weeps, and it is "the voice of the child, and not Hagar's", that is heard (§2691).
+
+The two houses are two states that he describes in everyone who is being formed anew. "Before regeneration man acts from obedience; but after regeneration from affection", and "in the former state truth rules, but in the latter good rules" (*AC* §8505). The first affection for truth is never pure, because the self has its ends in it. Such an affection "necessarily precedes", and what is afterwards removed from the middle had "been of service as means" (*AC* §3089). Nothing that has been lived can be exterminated. It can only be removed from its place (*AC* §9333). And no one is to go back from the second state into the first, which he finds in the words that whoever is on the house should "not go down to take anything out of his house" (*AC* §8505; Matt 24:17).
 
 The right hand of the vision he describes from his own observation. The angels turn as they will, and yet "their ruling love is always before their face" (*HH* §143). Where the Lord is seen is the east, and "at the right is the south", "in whatever direction the face and the body are turned" (§141). The south is "wisdom and intelligence in clear light", and the north, at the left, is "the same in obscure light" (§150). Those who have turned have the same order about them. They "look backward away from the Lord", and still "the south is to their right" (§151). The right is one thing, and what it is to someone depends on what he faces.
 
@@ -834,7 +836,7 @@ The table sets the written history beside the state that the vision traces throu
 | 85:3 | Adam (Gen 2) | A white bull comes forth from the earth | The affection for good, received without knowing it |
 | 85:3–5 | Cain and Abel (Gen 4) | The black calf strikes the red and follows him | Life held as one's own against another |
 | 85:6–10 | Eve, Seth (Gen 4–5) | The mother cries and bears again; two lines live by likeness and following | Life given again; one manner of life, in two directions |
-| 86:1–6 | The sons of God (Gen 6; 1 En 6–7) | A star comes down to eat; bearers that devour | Truth used in order to have |
+| 86:1–6 | The sons of God (Gen 6; 1 En 6–7) | A star comes down to eat; its offspring devour the bulls | Truth used in order to have |
 | 87–88 | The archangels (1 En 9–10) | The star is bound in the dark; the seer is led up | Light that keeps itself; sight that is given |
 | 89:1–9 | Noah and the flood (Gen 6–9) | One is taught and builds a vessel; one water carries and drowns | Truth received as given; a mind formed to hold it |
 | 89:9–12 | Noah's sons to Jacob (Gen 9–25) | Bulls beget every kind; two and two are born | All affections from one good, received or turned |

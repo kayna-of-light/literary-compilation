@@ -36,13 +36,10 @@ meta:
   - source_language
   - manuscript
   - parallel
-  - reading
   - open
-  reading_status:
-  - owner
-  - owner_accepted
-  - proposed
-  - withdrawn
+  notes: 'Notes record facts only: what the text says, the source language, the manuscripts, parallels
+    quoted from their sources, and open questions. They contain no reading; a reading is written only
+    in the reading field of a part.'
   last_updated: '2026-12-29'
 sources:
 - id: charles1917
@@ -100,9 +97,6 @@ sources:
     section.'
 - id: DP
   citation: 'Emanuel Swedenborg. Divine Providence. Translated by William F. Wunsch. Standard Edition.
-    West Chester, PA: Swedenborg Foundation, 2009 (PDF from swedenborg.com). Cited by section.'
-- id: DLW
-  citation: 'Emanuel Swedenborg. Divine Love and Wisdom. Translated by John C. Ager. Standard Edition.
     West Chester, PA: Swedenborg Foundation, 2009 (PDF from swedenborg.com). Cited by section.'
 - id: WH
   citation: 'Emanuel Swedenborg. The White Horse. In Miscellaneous Theological Works, translated by John
@@ -163,28 +157,11 @@ sources:
 - id: darmesteter
   citation: 'James Darmesteter, trans. The Zend-Avesta, Part II: The Sîrôzahs, Yasts and Nyâyis. Sacred
     Books of the East 23. Oxford: Clarendon Press, 1883.'
-- id: resolution
-  citation: 'The Resolution of the Finite Mind: Celestial Perception, Numerical Architecture, and the
-    Limit of Spiritual Analysis. data/02_Swedenborgian_Theology/. Number as quality.'
-- id: bridge
-  citation: 'The Bridge That Became the Path: The Lord''s Operation Through the Vessel, and the Error
-    of Making One Soul the Exception. data/02_Swedenborgian_Theology/.'
-- id: parables
-  citation: 'Those Who Spoke in Parables: The Books of Kings, the Circle That Wrote Them, and the State
-    They Saw. data/03_Biblical_Scholarship/.'
-- id: unfinished
-  citation: 'The Book That Swedenborg Could Not Finish: The Correspondential Architecture of Revelation
-    and the Ancient Word. data/03_Biblical_Scholarship/.'
-- id: future
-  citation: 'The Future That Cannot Be Remembered Until It Arrives: Temporal Preview in Near-Death Experience
-    as State-Perception. data/01_Consciousness_Studies/.'
 - id: aa_report
   citation: 'The Animal Apocalypse of 1 Enoch (Chapters 85-90): An Analysis of Symbolism and Historical
     Correlation. data/06_Mythological_Studies/. Course, date and history of interpretation.'
 - id: protoluke
   citation: The Gospel (Proto-Luke). Reconstruction with a verse-by-verse apparatus. https://github.com/kayna-of-light/proto-luke-reconstruction.
-- id: owner
-  citation: The owner of this library, in the session of 2026-12-28/29.
 - id: check
   citation: Independent check of the withdrawn thesis against the vision, 2026-12-29 (138 findings). Its
     points of fact are carried into the notes below.
@@ -195,25 +172,6 @@ whole_text_notes:
     the throne; the last bull comes at about 98 percent; no bull appears between 89:12 and 90:37, almost
     three quarters of the text.
   source: charles1917; check
-- kind: reading
-  ref: whole vision
-  note: There is one life; it can be received or claimed; to receive there must be a self; claiming adds
-    nothing and turns what is given toward the self, so the opposite is the same thing turned and keeps
-    the same image.
-  source: owner
-  status: owner
-- kind: reading
-  ref: whole vision
-  note: A quality has no state of its own; it depends on what shines through it. Numbers are undivided
-    qualities, read from their subject (see the skill).
-  source: owner; resolution
-  status: owner
-- kind: reading
-  ref: whole vision
-  note: Jesus fulfils the state described at the end, as the first and not the exception; he is not God
-    as the orthodox teach.
-  source: owner; bridge
-  status: owner
 - kind: open
   ref: whole vision
   note: 'Words that occur on one side only: devour, swallow, snatch, trample, tear (e.g. 86:5–6; 89:55–58,
@@ -431,23 +389,11 @@ parts:
     note: No animal is led in the first age. The verb for leading (marḥa) is first used in 89:22 and never
       of cattle. No eyes are said to be opened or blinded before the sheep.
     source: bm ed. 2; check
-  - kind: reading
-    ref: '85:3'
-    note: Number two is the quality of love and wisdom, good and truth. Here two come forth together,
-      and one strikes the other.
-    source: owner; resolution
-    status: owner
-  - kind: reading
-    ref: '85:3'
-    note: The bull is celestial good, the affection for that good, and from it all else comes forth.
-    source: owner
-    status: owner
   - kind: parallel
     ref: 85:3–4
     note: Black is what is man's own; the black lamb is "an own that is innocent" (Jacob takes the black
       lambs, Gen 30:32).
     source: AC 3993–3994
-    status: owner_accepted
   - kind: parallel
     ref: Gen 4
     note: 'Historical correlate: Adam, Eve, Cain, Abel, Seth.'
@@ -879,7 +825,6 @@ parts:
     ref: 86:1, 3
     note: Stars "signify the knowledges of good and truth", also where a star falls from heaven (Rev 8:10).
     source: AC 4697
-    status: owner_accepted
   - kind: parallel
     ref: '86:4'
     note: Camels are the general memory-knowledges of the natural person; asses are memory-knowledge.
@@ -1311,7 +1256,7 @@ parts:
     source: check
   - kind: open
     ref: '87:2'
-    note: Four, three and seven are qualities (see the skill); not yet read here.
+    note: 'Four, three and seven: not yet read here.'
   images:
   - term: ይወግኦ; ይውኅጦ
     gloss: gore; swallow
@@ -1864,18 +1809,6 @@ parts:
       that became a man comes out with the three bulls, one white like it, one red as blood, one black;
       and the white bull departs from them.
     source: charles1917
-  - kind: reading
-    ref: '89:1'
-    note: Noah, Moses and David represent the word among men, in the different states in which it comes
-      to men. Here it comes as a mystery that is taught.
-    source: owner
-    status: owner
-  - kind: reading
-    ref: '89:2'
-    note: Seven is the quality of fulfilment and holiness; its opposite is the profane. The same water
-      carries the vessel and drowns the cattle.
-    source: owner; AC 5268
-    status: proposed
   - kind: parallel
     ref: Gen 6–9
     note: 'Historical correlate: Noah and the flood; Shem, Ham, Japheth.'
@@ -2343,16 +2276,10 @@ parts:
     ref: 89:12–90:37
     note: After 89:12 no bull appears until 90:37, and black is not named again until 90:38.
     source: check
-  - kind: reading
-    ref: '89:10'
-    note: The beasts are various states of the ego (selfhood) that devour.
-    source: owner
-    status: owner
   - kind: parallel
     ref: '89:10'
     note: Wild beasts are "the falsities and evils which are of the loves of self and of the world".
     source: AC 9335
-    status: owner_accepted
   - kind: parallel
     ref: '89:10'
     note: 'Lion: "the evil of the love of self in its power" (and in the good sense the good of celestial
@@ -2384,11 +2311,6 @@ parts:
   - kind: open
     ref: '89:10'
     note: 'Fox and hyena: no explanation found in Swedenborg so far.'
-  - kind: reading
-    ref: '89:12'
-    note: The sheep have affection for truth, and from it good.
-    source: owner
-    status: owner
   - kind: parallel
     ref: Gen 10–35
     note: 'Historical correlate: Abraham, Ishmael, Isaac, Esau, Jacob and his twelve sons.'
@@ -3085,13 +3007,6 @@ parts:
     ref: '89:20'
     note: The Lord's striking of the wolves is zabaṭa, not gʷadʾa.
     source: bm ed. 2; check
-  - kind: reading
-    ref: 89:15–20
-    note: 'Proposed: when the sufferer cries, the Lord comes. Counter-evidence: in 90:17 the scribe shows
-      his book and in 90:18 the Lord comes; several cries were left out of the earlier list (89:31, 89:53,
-      90:3b).'
-    source: check
-    status: proposed
   - kind: parallel
     ref: Exod 1–12
     note: 'Historical correlate: Joseph, Egypt, Moses and Aaron, Pharaoh.'
@@ -3889,11 +3804,6 @@ parts:
     note: They fear it and want to return to their folds. It takes other sheep, comes to those who had
       fallen away, kills them, and brings the others back to their folds.
     source: charles1917
-  - kind: reading
-    ref: 89:29–36
-    note: 'Moses: the word coming to men in another state.'
-    source: owner
-    status: owner
   - kind: parallel
     ref: 89:30–32
     note: 'Apocalypse of Adam: "And the Lord, the God who had created us, stood before us … then darkness
@@ -4280,7 +4190,6 @@ parts:
       after regeneration from affection", and "in the former state truth rules, but in the latter good
       rules".'
     source: AC 8505
-    status: owner_accepted
   - kind: parallel
     ref: Deut 34; Josh
     note: 'Historical correlate: the death of Moses and Aaron, Joshua and Caleb, the land.'
@@ -4683,16 +4592,6 @@ parts:
       it. The excerpt ends there: it has nothing of the second ram begetting sheep, the little sheep made
       ram, the killing of the beasts, or "nothing at all".'
     source: flemming 114; swete
-  - kind: reading
-    ref: 89:42–49
-    note: Horns are power.
-    source: owner; AC 2832
-    status: owner
-  - kind: reading
-    ref: 89:45–48
-    note: 'David: the word coming to men in another state.'
-    source: owner
-    status: owner
   - kind: parallel
     ref: Judg; 1–2 Sam; 1 Kgs 6–8
     note: 'Historical correlate: the judges, Samuel, Saul, David, Solomon and the temple.'
@@ -5259,12 +5158,6 @@ parts:
     ref: '89:58'
     note: '"Jehovah, or the Lord, appears to everyone according to his quality."'
     source: AC 1861; AC 8819
-  - kind: reading
-    ref: '89:58'
-    note: 'An earlier proposal read the joy as the giving seen by those who have turned away, because
-      the history is told from where they stand. The frame contradicts the second half: Enoch tells it.'
-    source: check
-    status: withdrawn
   - kind: open
     ref: '89:58'
     note: The Lord's silence and joy are not yet read.
@@ -5658,11 +5551,6 @@ parts:
     note: Destruction itself is commanded. The line runs between destroying as commanded and destroying
       more than commanded.
     source: check
-  - kind: reading
-    ref: '89:59'
-    note: The shepherds are truth brought, or truth perverted.
-    source: owner
-    status: owner
   - kind: parallel
     ref: '89:59'
     note: A shepherd who "does not lead to the good of charity and teach it, is not a true shepherd".
@@ -5677,12 +5565,6 @@ parts:
     ref: Jer 25:11–12; 29:10
     note: 'The seventy years: of punishment for Babylon (25:12) and of return (29:10). Source of the number.'
     source: KJV; nickelsburg 391
-  - kind: reading
-    ref: '89:59'
-    note: 'Seventy holds the qualities of two, five and seven. Proposed: holy and profane at once, as
-      received and as claimed.'
-    source: owner; resolution; AC 5268
-    status: proposed
   images:
   - term: ሰብዐ ኖላውያን
     gloss: seventy shepherds
@@ -6231,11 +6113,6 @@ parts:
     note: '"Ye offer polluted bread upon mine altar … ye have profaned it, in that ye say, The table of
       the LORD is polluted."'
     source: KJV; nickelsburg 395
-  - kind: reading
-    ref: 89:73
-    note: The opposite of the holy is the profane.
-    source: owner; AC 5268
-    status: owner
   - kind: parallel
     ref: 89:73
     note: '"No one can profane that of which he does not know the nature or the existence."'
@@ -6555,20 +6432,13 @@ parts:
       verse can also be read as twenty-three shepherds completing fifty-eight "times". Both numbers stand
       in all manuscripts. Neither is to be corrected.
     source: dugan 138–139
-  - kind: reading
-    ref: 90:1; 90:5
-    note: Thirty-seven and twenty-three are undivided qualities not yet understood. They are read from
-      the states they count; the gap is left open.
-    source: owner; resolution
-    status: owner
   - kind: parallel
     ref: Jer 25:3; 52:30–34; 2 Chr 7:10
     note: Twenty-three years of speaking, "but ye have not hearkened" (Jer 25:3). In the twenty-third
       year the last captives are carried away (Jer 52:30). In the thirty-seventh year the captive king
       is brought out of prison and eats before the king of Babylon until he dies (52:31–34). On the twenty-third
-      day Solomon sends the people home glad (2 Chr 7:10). Leads only.
+      day Solomon sends the people home glad (2 Chr 7:10).
     source: KJV
-    status: proposed
   - kind: parallel
     ref: 90:3–4
     note: Flesh is what is one's own in the will; bone what is one's own in the understanding.
@@ -6589,7 +6459,6 @@ parts:
       of from their own "may be broken", and "then for the first time receive comfort and help from the
       Lord". In Hagar's story "the voice of the child, and not Hagar's" is heard.
     source: AC 2682; AC 2694; AC 2691
-    status: proposed
   - kind: text
     ref: '90:3'
     note: No one is said to come at the cry of the sheep.
@@ -7838,18 +7707,10 @@ parts:
     note: yamān ("right", also "south") occurs only here ("to the right of that house") and in 90:28 ("at
       the right of the land"). "Left" never occurs.
     source: bm ed. 2; check
-  - kind: reading
-    ref: 90:26; 90:28
-    note: 'Right and left come from facing: whoever faces the light has the ruling love before him, and
-      at the right the south, the understanding in full light. In the hells, too, the south is to their
-      right.'
-    source: owner; HH 141–151
-    status: owner
   - kind: parallel
     ref: '90:26'
     note: '"If ye were blind, ye should have no sin: but now ye say, We see; therefore your sin remaineth."'
     source: KJV John 9:41
-    status: proposed
   images:
   - term: መንበር … ተሐንጸ በምድር ሐዋዝ
     gloss: a throne … was built in the pleasant land
@@ -8217,12 +8078,6 @@ parts:
     ref: 90:33; 90:37
     note: The beasts are called good in the house (90:33) before the white bull is born (90:37).
     source: check
-  - kind: reading
-    ref: 90:28–29
-    note: The old house is a former state of the same life, in which truth ruled and the flock acted from
-      obedience. It is not destroyed but removed from the middle; the new house stands on its site.
-    source: AC 8505; AC 3089; AC 9333
-    status: owner_accepted
   - kind: parallel
     ref: '90:28'
     note: The first affection for truth is not pure; it "necessarily precedes", and what is later removed
@@ -8233,13 +8088,6 @@ parts:
     note: 'Whoever is on the roof should "not go down to take anything out of his house" (Matt 24:17):
       no return from the second state to the first.'
     source: AC 8505
-  - kind: reading
-    ref: '90:28'
-    note: 'Earlier additions shown wrong: "laid whole", "none of its pillars is missing", "a place of
-      rest", and "the beasts are treated the same way" (the beasts are gathered into the house, not set
-      aside).'
-    source: check
-    status: withdrawn
   - kind: parallel
     ref: Rev 21:22
     note: The new city without a temple.
@@ -8780,17 +8628,9 @@ parts:
     source: bm ed. 2; check
   - kind: text
     ref: '90:38'
-    note: The colour of the great beast is not given. It was the first among the white bulls before it
-      became the word.
+    note: The colour of the great beast is not given. The text says that the first among them became a
+      word (ነገረ), and that word became a great beast.
     source: check
-  - kind: reading
-    ref: '90:38'
-    note: 'Noah, Moses and David were the word coming to men in different states. At the end it no longer
-      comes as something external: it is celestial perception, the law written in the heart. It is the
-      state of men before the fall, with the difference that then they were children and now they are
-      adults in the same sense.'
-    source: owner
-    status: owner
   - kind: parallel
     ref: Jer 31:32–34
     note: The old covenant was made when the Lord "took them by the hand"; in the new one "I will put
@@ -8803,24 +8643,12 @@ parts:
       as it were see them, in themselves". The most ancient people "had the Word written on their hearts".
       "The innocence of children is not genuine innocence, because as yet it is without wisdom."
     source: HH 25; AC 2896; HH 341
-  - kind: reading
-    ref: '90:38'
-    note: The black horns are the power of the self, not the self. The Lord does not take away the self;
-      he sets its power to good use, wielded by the good of the Lord through its affection for it (the
-      bull).
-    source: owner
-    status: owner
   - kind: parallel
     ref: '90:38'
     note: 'A horn is power. Black is man''s own; the black lamb is "an own that is innocent": "to know,
       acknowledge, and believe, not with the mouth but with the heart, that nothing but evil is from one''s
       self, and that all good is from the Lord".'
     source: AC 2832; AC 3993–3994
-  - kind: reading
-    ref: 90:37–38
-    note: 'The one born first is the first and not the exception: after it, all become white bulls.'
-    source: owner; bridge §8.4
-    status: owner
   - kind: parallel
     ref: Luke 6:40
     note: '"Everyone who has been fully trained will be like his teacher." Attested for Proto-Luke.'
@@ -9132,15 +8960,6 @@ parts:
     note: He blesses the Lord, then weeps greatly; everything will come and be fulfilled, and all the
       deeds of men in their order were shown to him. He remembers the first dream and is troubled.
     source: charles1917
-  - kind: reading
-    ref: whole vision
-    note: The writer understood the state through and through, traced it through the written history of
-      Israel, saw what was missing in his own time, and described its conclusion. He is exact about the
-      state and never about its expression in ultimates; the date does not matter for this; Revelation
-      is the same. That the state then developed so is the curious fact, not magic. Where the spiritual
-      flows into such seeing is a further claim, not made here.
-    source: owner; parables §8; unfinished §2.3; future §2.1
-    status: owner
   images:
   - term: ሰከብኩ ማእከሎሙ
     gloss: I lay down in their midst

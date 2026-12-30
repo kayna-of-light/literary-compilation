@@ -34,10 +34,7 @@ Nothing else is built around this. The reading rests on the text, the parallels 
    - in the library and its corpora (Nag Hammadi, Kephalaia, and others).
 
    A parallel supports a reading. It does not replace the analysis of the text.
-7. **Reading.** Write the reading of the part from the functions, the parallels and the principles. Keep three things apart:
-   - what the text states;
-   - what the reading is;
-   - who holds the reading (§7).
+7. **Reading.** Write the reading of the part from the functions, the parallels and the principles, in the part's `reading` field and nowhere else. Keep what the text states apart from what the reading is.
 8. **Open points.** Where an element does not yet open, record it as open. Do not force it; later parts often show what it is.
 
 ## 3. Principles of correspondence
@@ -126,12 +123,9 @@ One YAML file per text, at `research/<project>/reading.yaml`.
   - `reading` (empty until written).
 
 Each note has:
-- `kind`: `text` (what the text says), `source_language` (word evidence in the source text), `manuscript` (variants, editors' changes), `parallel` (Swedenborg, the Word, the library), `reading` (a correspondential reading) or `open` (unanswered question);
-- `ref`, `note`, `source` (source id with locator);
-- for readings, a `status`:
-  - `owner`: given by the owner of the library;
-  - `owner_accepted`: proposed and accepted, with its support;
-  - `proposed`: not yet accepted;
-  - `withdrawn`: shown wrong. It is kept, with the reason, so it is not proposed again.
+- `kind`: `text` (what the text says), `source_language` (word evidence in the source text), `manuscript` (variants, editors' changes), `parallel` (a passage of Swedenborg, the Word or the library, quoted or reported as it stands) or `open` (unanswered question);
+- `ref`, `note`, `source` (source id with locator).
 
-Extend the file as the reading proceeds. Notes shown wrong are marked `withdrawn`, never deleted.
+Notes record facts only. They contain no reading, no interpretation and no judgment about what an image means; a reading is written only in the part's `reading` field. A note shown wrong is corrected against its source.
+
+Extend the file as the work proceeds.

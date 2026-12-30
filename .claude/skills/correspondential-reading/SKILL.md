@@ -123,9 +123,9 @@ One YAML file per text, at `research/<project>/reading.yaml`.
   - `reading` (empty until written).
 
 Each note has:
-- `kind`: `text` (what the text says), `source_language` (word evidence in the source text), `manuscript` (variants, editors' changes), `parallel` (a passage of Swedenborg, the Word or the library, quoted or reported as it stands) or `open` (unanswered question);
+- `kind`: `text`, `manuscript` or `parallel`;
 - `ref`, `note`, `source` (source id with locator).
 
-Notes record facts only. They contain no reading, no interpretation and no judgment about what an image means; a reading is written only in the part's `reading` field. A note shown wrong is corrected against its source.
+Notes give only what researchers have written on the text, where it is relevant: editors, translators and commentators, in their own words or close to them, with the source. No notes of your own, no reading and no interpretation; a reading is written only in the part's `reading` field.
 
 Extend the file as the work proceeds.

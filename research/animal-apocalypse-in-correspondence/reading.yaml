@@ -31,9 +31,9 @@ meta:
     what he writes; they do not interpret the vision, and which rules are listed for an image was decided
     by the kind of image (an animal, a colour, a number, and so on). Where nothing is given, nothing was
     found by keyword search, which does not mean he says nothing about it.'
-  notes: 'Notes give only what researchers have written on the text (editors, translators, commentators),
-    each with its source: kind text, manuscript or parallel. They contain no reading and no notes of the
-    compiler.'
+  notes: Notes give what researchers have written on the text (editors, translators, commentators), each
+    with its source, and the compiler's comparisons of the texts of the witnesses with each other (kind
+    manuscript). They contain no reading and no interpretation.
   last_updated: '2026-12-29'
 sources:
 - id: charles1917
@@ -285,14 +285,19 @@ parts:
     cows. And I saw in my sleep that white bull likewise grow and become a great white bull, and from
     Him proceeded many white bulls, and they resembled him. And they began to beget many white bulls,
     which resembled them, one following the other, (even) many.
-  departures:
-  - '85:3 Charles "two bulls": the Ethiopic has calves (ṭaʿwā).'
-  - '85:4 Charles "gored": the Ethiopic has "struck" (gʷadʾa); no horn is named.'
   notes:
   - kind: manuscript
     ref: '85:4'
     note: Nickelsburg marks the clause "pursued it over the earth" as doubtful; Tiller proposed a passive.
     source: nickelsburg 371
+  - kind: manuscript
+    ref: '85:3'
+    note: 'Charles "two bulls": the Ethiopic has calves (ṭaʿwā).'
+    source: bm ed. 2; dillmann; charles1917
+  - kind: manuscript
+    ref: '85:4'
+    note: 'Charles "gored": the Ethiopic has "struck" (gʷadʾa); no horn is named.'
+    source: bm ed. 2; dillmann; charles1917
   images:
   - term: ራእይ; ምስካብ
     gloss: vision; bed
@@ -659,9 +664,6 @@ parts:
     affrighted at them, and began to bite with their teeth and to devour, and to gore with their horns.
     And they began, moreover, to devour those oxen; and behold all the children of the earth began to
     tremble and quake before them and to flee from them.
-  departures:
-  - '86:2 Charles "began to live with each other": Ethiopic "began to lament with one another".'
-  - '86:3 Charles "they became bulls": not in Beta maṣāḥǝft ed. 2 (see notes).'
   notes:
   - kind: manuscript
     ref: '86:3'
@@ -676,6 +678,14 @@ parts:
     note: 'Nickelsburg: the names of the three animals sound in Aramaic like those of the three classes
       of giants.'
     source: nickelsburg 373
+  - kind: manuscript
+    ref: '86:2'
+    note: 'Charles "began to live with each other": Ethiopic "began to lament with one another".'
+    source: bm ed. 2; dillmann; charles1917
+  - kind: manuscript
+    ref: '86:3'
+    note: 'Charles "they became bulls": not in Beta maṣāḥǝft ed. 2 (see notes).'
+    source: bm ed. 2; dillmann; charles1917
   images:
   - term: ሰማይ
     gloss: heaven
@@ -1056,14 +1066,16 @@ parts:
     the earth, and all the hills were lower. And one said unto me: ' Remain here till thou seest
     everything that befalls those elephants, camels, and asses, and the stars and the oxen, and all of
     them.'
-  departures:
-  - '87:2 Charles "four went forth … with them": the manuscripts divide between "four" and "one", and
-    between "with them" and "with him"; both editions given here read "one" (see the manuscript note).'
   notes:
   - kind: manuscript
     ref: '87:2'
     note: 'Charles: "Four (a), β ''one''"; "With them (m). a–m, β ''with him''".'
     source: charles1912 188
+  - kind: manuscript
+    ref: '87:2'
+    note: 'Charles "four went forth … with them": the manuscripts divide between "four" and "one", and
+      between "with them" and "with him"; both editions given here read "one" (see the manuscript note).'
+    source: charles1917; charles1912 188; bm ed. 2; dillmann
   images:
   - term: ይወግኦ; ይውኅጦ
     gloss: gore; swallow
@@ -1545,8 +1557,6 @@ parts:
     light appeared. But that white bull which had become a man came out of that vessel, and the three
     bulls with him, and one of those three was white like that bull, and one of them was red as blood,
     and one black: and that white bull departed from them.
-  departures:
-  - '89:1 Charles "without his being terrified": both Ethiopic editions "while it trembled".'
   notes:
   - kind: manuscript
     ref: '89:1'
@@ -1564,6 +1574,10 @@ parts:
     note: 'Milik''s translation: "And the ship floated above the waters, and all the oxen [and wild asses
       and camels] and elephants sank in the waters".'
     source: milik
+  - kind: manuscript
+    ref: '89:1'
+    note: 'Charles "without his being terrified": both Ethiopic editions "while it trembled".'
+    source: bm ed. 2; dillmann; charles1917
   images:
   - term: ምሥጢረ
     gloss: mystery, secret
@@ -1995,14 +2009,16 @@ parts:
     that white bull which was born amongst them begat a wild ass and a white bull with it, and the wild
     asses multiplied. But that bull which was born from him begat a black wild boar and a white sheep;
     and the former begat many boars, but that sheep begat twelve sheep.
-  departures:
-  - '89:10 Charles "tigers", "squirrels": Nickelsburg "leopards", "conies".'
   notes:
   - kind: manuscript
     ref: '89:12'
     note: 'Milik''s translation: "a black wild boar and a [white] ram of the flock". His note: "Not ''and
       a white sheep'', wabagéʿa ṣaʿadé, E, but ''and a white ram of the flock''".'
     source: milik
+  - kind: manuscript
+    ref: '89:10'
+    note: 'Charles "tigers", "squirrels": Nickelsburg "leopards", "conies".'
+    source: charles1917; nickelsburg
   images:
   - term: አራዊተ ገዳም
     gloss: beasts of the field (wild beasts)
@@ -3980,10 +3996,6 @@ parts:
     and it was built for those sheep: (and) a tower lofty and great was built on the house for the Lord
     of the sheep, and that house was low, but the tower was elevated and lofty, and the Lord of the
     sheep stood on that tower and they offered a full table before Him.
-  departures:
-  - Charles's square brackets ("[another sheep]", "[little]") are his.
-  - '89:45 Charles "the lamb to another lamb": Ethiopic "sheep".'
-  - 89:48–49 restored to the Ethiopic order (Charles moves part of 89:48 after 89:49).
   notes:
   - kind: manuscript
     ref: '89:43'
@@ -3999,6 +4011,18 @@ parts:
     ref: '89:44'
     note: Nickelsburg translates "forsook its path", following the Greek.
     source: nickelsburg note 44a
+  - kind: manuscript
+    ref: 89:41–50
+    note: Charles's square brackets ("[another sheep]", "[little]") are his.
+    source: charles1917
+  - kind: manuscript
+    ref: '89:45'
+    note: 'Charles "the lamb to another lamb": Ethiopic "sheep".'
+    source: bm ed. 2; dillmann; charles1917
+  - kind: manuscript
+    ref: 89:48–49
+    note: Restored to the Ethiopic order (Charles moves part of 89:48 after 89:49).
+    source: bm ed. 2; dillmann; charles1917
   images:
   - term: ይትከሠታ አዕይንቲሆሙ; ይጼለሉ
     gloss: their eyes are opened; are blinded
@@ -5647,8 +5671,6 @@ parts:
     remaining on them till only their bones stood there: and their bones too fell to the earth and the
     sheep became few. And I saw until that twenty-three had undertaken the pasturing and completed in
     their several periods fifty-eight times.
-  departures:
-  - '90:1 Charles "thirty-five": all Ethiopic manuscripts read thirty-seven.'
   notes:
   - kind: manuscript
     ref: '90:1'
@@ -5659,6 +5681,10 @@ parts:
     note: 'Dugan: read as running totals (12 + 23 + 23), fifty-eight fits thirty-five; the verse can also
       be read as twenty-three shepherds completing fifty-eight "times".'
     source: dugan 138–139
+  - kind: manuscript
+    ref: '90:1'
+    note: 'Charles "thirty-five": all Ethiopic manuscripts read thirty-seven.'
+    source: charles1917; dugan 138 n. 269
   images:
   - term: ዘመን; በበ ጊዜሆሙ
     gloss: time; each in their time
@@ -6398,11 +6424,6 @@ parts:
     heaven fell from among those sheep, and were swallowed up in the earth and it covered them. And I
     saw till a great sword was given to the sheep, and the sheep proceeded against all the beasts of the
     field to slay them, and all the beasts and the birds of the heaven fled before their face.
-  departures:
-  - Manuscript order restored (Charles reorders 90:13–19).
-  - 90:13–15 from Charles 1912, pp. 210–212; the scan is damaged and the wording is reconstructed where
-    it is broken; Charles's marks of doubt are left out (see notes).
-  - Square brackets in 90:14 are Charles's.
   notes:
   - kind: manuscript
     ref: '90:15'
@@ -6417,6 +6438,19 @@ parts:
     note: Charles treats 90:13–15 and 16–18 as doublets, moves 90:19 after 90:13, and brackets or doubts
       "the shepherds and", "they cried to the ravens", "came and helped it …" and "into His shadow".
     source: charles1912 209–212
+  - kind: manuscript
+    ref: 90:13–19
+    note: Manuscript order restored (Charles reorders 90:13–19).
+    source: charles1917; bm ed. 2
+  - kind: manuscript
+    ref: 90:13–15
+    note: From Charles 1912, pp. 210–212; the scan is damaged and the wording is reconstructed where it
+      is broken; Charles's marks of doubt are left out (see notes).
+    source: charles1912 210–212
+  - kind: manuscript
+    ref: 90:13–19
+    note: Square brackets in 90:14 are Charles's.
+    source: charles1917; bm ed. 2
   images:
   - term: ኖላውያን; አንስርት; ሆባይ; ቋዓት
     gloss: shepherds; eagles; a bird of uncertain gloss; ravens
@@ -7095,9 +7129,6 @@ parts:
     was sealed before the presence of the Lord, and all the sheep were invited into that house, but it
     held them not. And the eyes of them all were opened, and they saw the good, and there was not one
     among them that did not see. And I saw that that house was large and broad and very full.
-  departures:
-  - '90:28 Charles "they folded up": the manuscripts have the singular "he" (rolled up / immersed).'
-  - 90:29 "beer folded" in the scan corrected to "been folded".
   notes:
   - kind: manuscript
     ref: '90:28'
@@ -7121,6 +7152,14 @@ parts:
     ref: Rev 21:22
     note: Dugan compares Revelation 21, the new city imagined without a temple.
     source: dugan 350–351
+  - kind: manuscript
+    ref: '90:28'
+    note: 'Charles "they folded up": the manuscripts have the singular "he" (rolled up / immersed).'
+    source: charles1917; dugan 161 n. 322
+  - kind: manuscript
+    ref: '90:29'
+    note: '"beer folded" in the scan corrected to "been folded".'
+    source: charles1917
   images:
   - term: ጠወሞ; ተጠውመ; ተጠብለለት
     gloss: folded (rolled) it up; was folded with it; was rolled up
@@ -7629,9 +7668,6 @@ parts:
     generations were transformed, and they all became white bulls; and the first among them became a
     lamb, and that lamb became a great animal and had great black horns on its head; and the Lord of the
     sheep rejoiced over it and over all the oxen.
-  departures:
-  - '90:38 Charles "became a lamb, and that lamb became": all manuscripts "became a word, and that word
-    became".'
   notes:
   - kind: manuscript
     ref: '90:38'
@@ -7639,6 +7675,11 @@ parts:
       are conjectures. Dugan keeps "word" and compares John 1:14: "the Word became Flesh", here "the Word
       became Animal".'
     source: dugan 183–184
+  - kind: manuscript
+    ref: '90:38'
+    note: 'Charles "became a lamb, and that lamb became": all manuscripts "became a word, and that word
+      became".'
+    source: charles1917; dugan 183–184
   images:
   - term: ተወልደ … ላሕም ጸዐዳ
     gloss: a white ox was born

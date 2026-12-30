@@ -117,7 +117,6 @@ One YAML file per text, at `research/<project>/reading.yaml`.
   - `source_text`: per verse, every available witness under its own key (original language, ancient versions, editions);
   - witnesses whose text cannot be given (for example for copyright) listed with their siglum, extent and edition;
   - `translation`: the aid, in full;
-  - `departures`: where the translation departs from the source text or the manuscripts;
   - `notes`;
   - `images`: every image and element of the part, as the source text names it. Each has `term` (the source-language form as it stands in the text), `gloss`, `verses`, the form in other witnesses where it is preserved (`aramaic`, `greek`), `swedenborg`: his closest statements on the image itself, and `rules`: his statements of a rule that applies to the image directly (the opposite sense, numbers as qualities, animals, colours, right and left, the Lord appearing according to the receiver, selfhood, removal of evils and the like), each labelled with the rule. Both are quoted word for word with `ref` (work and section) and, where the statement belongs to his exposition of a passage the text retells, `passage`. Search all his theological works, not a selection, and record in the sources which works were searched. This list reports what the sources say; it does not interpret. When nothing is given, a `note` says whether nothing was found or nothing has been searched yet;
   - `reading` (empty until written).
@@ -126,6 +125,6 @@ Each note has:
 - `kind`: `text`, `manuscript` or `parallel`;
 - `ref`, `note`, `source` (source id with locator).
 
-Notes give only what researchers have written on the text, where it is relevant: editors, translators and commentators, in their own words or close to them, with the source. No notes of your own, no reading and no interpretation; a reading is written only in the part's `reading` field.
+Notes give what researchers have written on the text, where it is relevant: editors, translators and commentators, in their own words or close to them, with the source. Your own notes are allowed only to compare the texts of the witnesses with each other (kind `manuscript`): what one text, edition or translation has where another has something else. No reading and no interpretation in any note; a reading is written only in the part's `reading` field.
 
 Extend the file as the work proceeds.

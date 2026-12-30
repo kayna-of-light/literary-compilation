@@ -34,6 +34,12 @@ meta:
   notes: Notes give what researchers have written on the text (editors, translators, commentators), each
     with its source, and the compiler's comparisons of the texts of the witnesses with each other (kind
     manuscript). They contain no reading and no interpretation.
+  reading: Per part, the final reading, written by the compiler from everything in this file (source text,
+    witnesses, notes, image lists, the pre-reading and its notes) and from a full critical reading of
+    the whole vision by one agent that had this file and the skill only; with the correspondence skill
+    and the library as witnesses. Each verse group gives the text (from the Ethiopic, with the witnesses
+    where they differ) and then the reading; what stays open is listed at the end. Swedenborg is quoted
+    word for word, checked against his text.
   pre_reading: Per part, text is a reading written by a separate agent that was given only the skill,
     that part of this file, and the source text and translation of the whole vision, and was told not
     to use any other source; it is given unedited. notes are the compiler's critical notes on that reading.
@@ -239,7 +245,28 @@ parts:
       ref: AC 6674
       text: for all names in the Word signify things, and comprise in sum total all things that belong
         to the subject that is being treated of, thus its quality and state
-  reading: null
+  reading: |-
+    Only the Ethiopic is given for these two verses (Beta maṣāḥǝft ed. 2 and Dillmann).
+
+    **85:1. Seeing, and showing.** *Text.* "And after this I saw another dream (ካልአ ሕልመ ርኢኩ), and I will show you all of it, my son (ወኵሎ አርእየከ ወልድየ)."
+
+    *Reading.* The first verse turns on one root. "I saw" (ርኢኩ) and "I will show you" (አርእየከ, its causative) stand side by side: what came to Enoch as sight is to become sight in another. The vision keeps this act in view to the end. The three from heaven "showed" Enoch the tower (87:3); the leader "showed" the sheep the way (89:32); Enoch "shows" the Lord what is done to the sheep (89:57); the writer is told not to "show" the shepherds their record (89:64) but "shows" the book to the Lord (89:70, 89:76), "shows" the ram all (90:14) and "shows" before the Lord what the last shepherds did (90:17); and at the close all the deeds of men "were shown" to Enoch (90:41). Sight in this vision is something given, and the one who has it either passes it on or withholds it. The telling begins with sight passed on whole.
+
+    "All" is said of what will be shown, and the word comes back at the end: Enoch "saw everything" (90:39), and all comes and is fulfilled (90:41).
+
+    "Another dream" is answered at the very end by "my first dream" (90:42). The book itself tells that first dream before this one: two visions seen before Enoch took a wife, the first of heaven collapsing and the earth swallowed in a great abyss (1 Enoch 83:2–9, in Charles 1917). That lies outside 85–90 and outside the source text of this file; it gives the frame in which the vision is "another", and nothing in the reading below rests on it.
+
+    The vision is called both "dream" (ሕልም, 85:1; 90:42) and "vision" (ራእይ, 85:3; 90:40, 90:42), and 85:2 joins the two. Swedenborg says the dreams of the prophets were "as fully representative and significative as the visions, being almost of the same class" (*Arcana Coelestia* §1975). That supports reading what follows by what each thing does in it. It opens no image by itself.
+
+    **85:2. The word, and the ear.** *Text.* Enoch "raised" (ወአንሥአ; no object is written, and "his voice" is the translation's) and said (ed. 2 "said to him"; Dillmann "said") to his son Methuselah: "To you I speak, my son: hear my word (ስማዕ ነገርየ) and incline your ear (ወአጽንን እዝነከ) to the seeing of the dream of your father."
+
+    *Reading.* What was seen becomes a word, and the word is given to the ear. The order is seeing, showing, word, hearing. The son is asked for more than hearing a sound: he is to incline his ear, to turn himself toward what is said. Swedenborg's ear as obedience (*Arcana Coelestia* §2942) agrees with what the gesture does, and nothing more is drawn from it.
+
+    The noun ነገር, "word", stands in the whole vision only here and at 90:38, where "the first in their midst became a word". At 90:7 the same root is a verb: the lambs speak to the sheep, and the sheep "did not listen to what they told them" and became deaf. So the telling opens with a word given to be heard, and the vision closes with a word that no longer has to be spoken to anyone, because it stands in the midst of those who have been changed. Between the two, hearing and not hearing, like seeing and not seeing, decide the state of everyone in it. This is a reading of the frame; 85:2 itself says only that a father asks his son to hear.
+
+    The speakers are named by their relation, "my son" and "your father". The frame names Enoch, Methuselah and (in 85:3) Edna; the vision itself names no one. Swedenborg reads the name Enoch, on Gen 5:22, as those who framed doctrine from what earlier churches had perceived, as a rule for knowing good and truth (*Arcana Coelestia* §519). That agrees with what Enoch does here: he puts into a word for another what he perceived. For Methuselah (§523) nothing in the part shows a quality, and it stays open. Swedenborg's readings of father as good and son as truth are not needed by these two verses and are not laid on them.
+
+    **Open.** What ወአንሥአ takes as its object. The quality of the name Methuselah.
   pre_reading:
     text: |-
       This part is preserved here only in Ethiopic (ed. 2 and Dillmann). No Greek or Aramaic is given for it.
@@ -653,7 +680,50 @@ parts:
     - ref: AC 4070
       text: That the nativities or births are those of faith may be seen above, n. 1145, 1255; and that
         “to bring forth” denotes to acknowledge in faith and act, n. 3905, 3915.
-  reading: null
+  reading: |-
+    Only the Ethiopic is given for 85:3–10 (ed. 2 and Dillmann).
+
+    **85:3a. The bed.** *Text.* "Before I took your mother Edna, I saw in a vision on my bed (በምስካብየ)."
+
+    *Reading.* The vision is received lying down. The noun for the bed is formed on the verb "to lie down" (ሰከበ), and that verb closes the vision: Enoch "lay down in their midst" and woke (90:39), and he calls it the vision he saw "while I lay" (90:40). Between the two it is used of the leaders who lie down when their work is done (89:37–38, 89:48). The whole seeing is framed by rest. Why it is dated before Edna is not stated; the book dates its first vision in the same way (1 Enoch 83:2).
+
+    **85:3b. The first ox.** *Text.* "And behold, an ox (ላሕም) came out of the earth, and that ox was white (ጸዐዳ)." ላሕም is a word for cattle of either sex.
+
+    *Reading.* The ox has to be read from its place in the whole, not from a single statement about cattle. It is the first form in the vision and the last: at the end "all their kinds were changed and they all became white oxen" (90:38). In between, new kinds come forth from cattle: the kinds born of the cows (86:4), beasts, birds and a white ox among those who came out of the vessel (89:10), the wild ass, the black boar and the first sheep from white oxen (89:11–12). The sheep, once they appear, beget only sheep and lambs (89:12, 89:48, 90:6). By function, then, the ox is the affection for good, the good of love from which everything else in the vision comes forth and into which it returns. Swedenborg gives the ox as the good of the natural (*Arcana Coelestia* §5198) and cattle as the affections of the natural mind (*Heaven and Hell* §110). Read with its place here, the first ox is good living in the outermost, in ultimates, and white: "'White' … signifies truth" (*Arcana Coelestia* §3993), the colour that comes from light (§9467). It is good standing in the light of truth.
+
+    It "came out of the earth". This is said of no one else in the vision. Its counterpart is the white ones who "came out of heaven" (87:2).
+
+    **85:3c. The female calf, and the two colours.** *Text.* "And after it came out one female calf (ጣዕዋ አንስቲያዊት), and with her came out another calf (ካልእ ጣዕዋ), and one of them became black and one red." No parent is named and no relation among them is stated. Charles has "two bulls"; the Ethiopic has one other calf.
+
+    *Reading.* One other calf is named, and then two colours. "One of them" cannot be the female, because in 85:5–6 she goes with the black one and seeks the red one. So the text names one calf and gives two colours, and that tension stays.
+
+    The colours are the vision's first qualities. Swedenborg names red and white as the two fundamental colours, red from fire and the good of love, white from light and the truth of faith (*Arcana Coelestia* §9467). Black is not a third colour beside them: it is from darkness, "thus from the absence of light" (*Apocalypse Revealed* §312), and "what is man's own" (*Arcana Coelestia* §3993). By the rule that a quality has no state of its own, the black calf is a calf like the red one. What makes it black is that no light is in it: the self, without the light it was given to receive. Red has an opposite sense too, but what is done to the red one here decides it: it is struck, sought and mourned. It is the good of love.
+
+    **85:4. The striking.** *Text.* "And that black calf struck (ጐድኦ) the red, and followed him (ተለዎ) over the earth, and from then I could not see that red calf." No horn is named (Charles's "gored" adds one), and no death is stated. Nickelsburg marks the clause of following as doubtful.
+
+    *Reading.* The self without light strikes the good of love and drives it out of sight. The text says only that the seer could not see it any longer. The same words, "I could not see", are said of those who sink in the flood (89:6) and, in ed. 2, of whether the sheep still enter the house (89:67), and they never say what became of the one unseen. Swedenborg's reading of Cain and Abel, faith separated from love extinguishing charity (*Arcana Coelestia* §366), shows the same movement. It is a parallel; the vision names no one.
+
+    The verb of striking (ጐድአ) returns for the ram who turns on the flock (89:44) and for the ram who strikes the beasts and kills them (89:49). The first act of the vision is the act a leader repeats when he turns, and the act another repeats when the power is used for the flock.
+
+    **85:5. The black calf's line.** *Text.* The black calf grew (ልህቀ), "and that female calf came with him", and from him came out many oxen "resembling him and following behind him". Their colour is not stated.
+
+    *Reading.* What struck the good is not stopped. It grows, the female goes with it, and it has a following in its likeness. The verb of following (ተለወ) is the verb of the pursuit in 85:4 and of the white line in 85:10, and "grew" and "resembled" are said of the white line too (85:9–10). The turned state has the same growth, begetting, likeness and following as the other. It is the same life, turned. "To follow" is "a disposition to adjoin" (*Arcana Coelestia* §5744); in 85:4 the adjoining hunts, in 85:10 it joins.
+
+    **85:6–7. The seeking, and the quieting.** *Text.* "And that heifer (ዕጐልት), the female, the first (ቀዳሚት), went out from before the face of that first ox (ቀዳማዊ), and sought (ኀሠሠቶ) that red calf, and did not find him, and cried great cries" (ed. 2 "toward him"; Dillmann "at that time) "and sought him. And I saw until that first ox went out (ed. 2) / came (Dillmann) to her and quieted her (አርመማ), and from that time she did not cry (ኢጸርሐት)."
+
+    *Reading.* She is now "the first", like the ox: she stands with him as his counterpart. Where the male is good the female is truth, and the reverse (*Arcana Coelestia* §5198). She had gone with the black one (85:5); now she goes "out from before the face" of the first to seek what was lost. Going out from before a face is, elsewhere in the vision, a parting (89:47; 90:15). Her search goes away from the face, and it does not find. Her cry is grief. What stills it is not finding anything: it is the first one coming to her. The text does not say how he quiets her, nor that the red one is found.
+
+    "Seek" stands in the vision only here and at 89:38, where the sheep seek the leader who has lain down, cry over him and fall silent; there no one comes. "Quiet" (ረመመ) runs through the vision in many states: the sheep fall silent when their Lord strikes the wolves (89:20) and when they stop crying for their leader (89:39); the Lord is silent while the sheep are devoured (89:58) and scattered (89:75); the sheep are silent while the birds eat them (90:11). Silence has no state of its own. Here it is grief stilled by a presence: to be silent is "to acquiesce" (*Arcana Coelestia* §8176).
+
+    **85:8. Another white ox.** *Text.* "And after this she bore another white ox, and after him she bore many oxen and black heifers." No father is named. Whether "black" covers the oxen as well is not certain.
+
+    *Reading.* After the quieting, what is born is white, not red. The red is not said to return, and red appears only once more (89:9). The way on runs through what stands in light. This is a reading; the text gives no reason. Swedenborg reads Seth as "a new faith, by which charity may be attained" (*Arcana Coelestia* §436); it points the same way. The same mother also bears black ones: the self without light remains among what is born.
+
+    **85:9–10. The great white bull and his line.** *Text.* "In my sleep" (በንዋምየ) Enoch saw that white bull (ሦር, a word used only here), and he grew and became a great white bull, and from him came out many white oxen resembling him. "And they began to beget many white oxen, and those resembling them, and one followed the other (ወተለዎ አሐዱ ለካልኡ)."
+
+    *Reading.* The white that was given again grows and passes on in likeness. The two lines are told in the same words, growing, resembling, following, with one difference: the black line has many who "follow behind him" (85:5), the white line ends with "one following the other" (85:10), each joined to the next. The same phrase, "one … the other", returns at 87:1 for those who gore and swallow one another. The bond of one to the next is one thing; what passes along it decides its state.
+
+    **Open.** The singular "another calf" with two colours. How the first quiets her. What becomes of the red. Whether the oxen of 85:8 are black. Why the vision is dated before Edna. Whether the clause of following in 85:4 is sound.
   pre_reading:
     text: |-
       The part runs from the white ox that comes out of the earth to the many white oxen that descend from a second white ox. The Ethiopic is the only witness given for it. The cattle are affections of the natural mind: "cattle and their young correspond to the affections of the natural mind, sheep and lambs to the affections of the spiritual mind" (*HH* 110). The whole part therefore moves in the natural mind. Sheep first appear much later (89:12).
@@ -1163,7 +1233,42 @@ parts:
     swedenborg:
     - ref: AC 4136
       text: “to flee” denotes to be separated
-  reading: null
+  reading: |-
+    The Ethiopic is complete for 86:1–6; 4QEn^f 1 keeps a few words of 86:1–3. Up to here everything has come out of the earth and out of cattle. Now something comes down from above, and what it begets is of another kind.
+
+    **86:1. One star.** *Text.* "And again I saw with my eyes as I slept, and I saw heaven above, and behold, one star fell (ወድቀ) from heaven, and it rose (ወይትሌዐል), and ate (ወይበልዕ), and was seen (ed. 2 ወይትረአይ) / pastured (Dillmann ወይትረዐይ) among those oxen." The Aramaic keeps "star" and "among them". No one throws the star, and no object of its eating is named.
+
+    *Reading.* A star is a knowledge of good and truth: "'stars' signify the knowledges of good and truth" (*Apocalypse Explained* §72). Two things come from heaven in this vision, and the verbs keep them apart. The star "fell". The white ones of 87:2 "came out" (ወፅኡ), the verb of the first ox coming out of the earth. What belongs to heaven can come down sent, or come down falling. The difference shows in what follows: the white ones lift, bind and teach (87:3; 88:1–3; 89:1); the star rises, eats and begets.
+
+    The star "rose" after it fell. The verb is used of the flood rising over the enclosure (89:4), of the sea rising over the wolves (89:26) and of the tower raised for the Lord (89:50). It does not by itself say pride. What it shows is that what fell takes height again where it fell, among the oxen. Then it eats, and eating is to be "conjoined" and to appropriate (*Arcana Coelestia* §3813). The star is not a foreign life. It is knowledge from heaven, out of its place, taking to itself below. That is the turn from receiving to holding as one's own. The text names no claim and no motive; the reading rests on the verbs and on where they lead, for the same verb "eat" closes the part with the oxen devoured (86:6).
+
+    **86:2. The oxen change.** *Text.* "And after this I saw great and black oxen, and behold, all of them changed (ወለጡ) their stalls and their pastures and their calves" (Dillmann; ed. 2 "from their calves"), "and began to lament one with another (አሐዱ ምስለ ካልኡ)." The Aramaic keeps "their dwellings". Charles's "began to live with each other" is not the Ethiopic.
+
+    *Reading.* No cause is given; the change is set after the star is among the oxen. What changes is where they live, what they feed on and, in Dillmann, what they rear. Pasture is "the good and truth which restore and sustain" (*Arcana Coelestia* §6078). The verb "change" stands in the vision only here and at 90:38, where "all their kinds were changed" and all became white oxen. One change begins the confusion and one ends it, in the same word.
+
+    "One with another" stands between "one following the other" (85:10) and "goring one another" (87:1). The bond between one and the next carries succession first, then shared lament, then mutual destruction.
+
+    **86:3. Many stars.** *Text.* Enoch looked to heaven and saw many stars; "they came down and were cast (or cast themselves) down from heaven to that first star (ኀበ ዝኩ ኮከብ ቀዳማዊ), and in the midst of those calves and oxen they were (ኮኑ) with them, being seen (ed. 2) / pasturing (Dillmann) among them." The Aramaic keeps "and behold, many stars". The verb ኮኑ has no predicate. Charles's "became bulls" supplies one; it is not in the Ethiopic as given and is not read.
+
+    *Reading.* The one is followed by many, and they go "to that first star". What fell first becomes the centre the others gather to. Of their form nothing is said but that they were among the cattle.
+
+    **86:4. The begetting.** *Text.* "And I looked at them, and behold, all of them let out their shame (ኀፍረታቲሆሙ) like horses, and began to mount the heifers of the oxen, and all of them (feminine) conceived and bore elephants, camels and asses."
+
+    *Reading.* "All of them" are the stars; 88:3 and 90:21 know these stars by this very mark, so the mark stays with them to the judgment. Whether the first star is among them is not said.
+
+    The horse is the understanding (*Arcana Coelestia* §2762), and in the opposite sense "the understanding of truth when falsified by reasonings" (*Appendix to The White Horse* §3). The stars beget "like horses". What is born is not of the mother's kind: every birth before this was of cattle. Swedenborg puts horses, camels and asses together among the beasts that signify intellectual things (*Arcana Coelestia* §2781); camels are general memory-knowledges (§3048), the ass memory-knowledge (§5492). Knowledge from heaven, begetting as understanding apart from its place, joined to the cows, brings forth not the good the ox is but things known and held: offspring of the understanding's own kind. Swedenborg reads the union of Gen 6:4 as the doctrinals of faith immersed in yearnings, and the birth from it as one that "must needs make light of and profane the holy things of faith" (*Arcana Coelestia* §§580, 582). The vision names no one, but it ends the same way: these stars are the first to be judged, in fire (90:24), and fire takes only those who had received something from above and turned it. That is the profane: the holy mixed with what is not holy.
+
+    For the elephant nothing of Swedenborg's was found, and its particular quality stays open. The asses here are not "of the field" like the wild asses of 89:11, and they are not joined.
+
+    **86:5. Fear, and the teeth.** *Text.* "And all the oxen feared them and were terrified of them, and they began to bite with their teeth and to swallow and to gore with their horns." Who bites is not named.
+
+    *Reading.* The oxen fear the newborn kinds, or the stars, or both. The next verse goes on with the same "began" and has "those oxen" as the ones devoured, so the nearer reading is that the newborn kinds bite, swallow and gore. Charles makes the oxen bite; that is not excluded, and both are kept. Teeth are the lowest, sensual things, which apart from what is within do violence to truths (*Apocalypse Revealed* §435). Horns are power, "the power of truth from good" (*Arcana Coelestia* §2832), here in their opposite state: power turned to harm.
+
+    **86:6. Devouring, and the children of the earth.** *Text.* "And they began, then, to devour (ይበልዕዎሙ) those oxen; and behold, all the children of the earth (ውሉደ ምድር) began to tremble and quake before them and to flee."
+
+    *Reading.* The part opens with the star eating (86:1) and closes with the oxen eaten, with one verb. What came down and took to itself ends, through what it begot, in consuming the good that was there. The children of the earth tremble and flee. In the next part Enoch is lifted "from the generations of the earth" (87:3). The part ends with no help in it.
+
+    **Open.** "Seen" or "pastured" (86:1, 86:3). Ed. 2's "from their calves". Whether the first star begets. The elephant. Who bites in 86:5. Who the children of the earth are. Whether "great and black" is one company or two.
   pre_reading:
     text: |-
       Up to here the vision has moved along the ground. The first bull came out of the earth (85:3), cattle proceeded from cattle, and the young are said to resemble them (85:5, 85:9–10). In 86:1–6 something comes from above, the oxen change, young of other kinds are born, and the part ends in devouring and flight.
@@ -1449,7 +1554,36 @@ parts:
       ref: HH 110
       text: In particular, cattle and their young correspond to the affections of the natural mind, sheep
         and lambs to the affections of the spiritual mind
-  reading: null
+  reading: |-
+    Only the Ethiopic is given for 87:1–4. The part turns twice: the violence below reaches the point where the earth itself cries, and then Enoch looks up and is lifted to see.
+
+    **87:1. One another, and the cry of the earth.** *Text.* "And again I saw them, and they began (ed. 2 singular, Dillmann plural) to gore one another (ይወግኦ አሐዱ ለካልኡ) and to swallow one another, and the earth began to cry out (ትጽራሕ)." Who "they" are is not named.
+
+    *Reading.* In 86:5–6 the goring went against the oxen. Now it goes from each to the other. "One … the other" is the phrase of 85:10, where the white oxen followed one another in likeness. The bond of one to the next is still there; what passes along it now consumes. Claiming adds nothing: it turns what was given toward the self, until each takes the other into itself.
+
+    The earth now has a voice. The verb is the one used of the first heifer who "cried no more" once the first ox came to her (85:7). Where her crying was stilled, the ground itself now cries. The earth is "the region where the church is, and therefore those who live there" (*Arcana Coelestia* §662). The whole place of reception cries, with those in it. Swedenborg reads the cry of Sodom (Gen 18:20) as falsity (§2240); this cry is raised under destruction and that sense is not carried over. What fits is desolation before help: "they who are being reformed are reduced into ignorance of truth, or desolation, even to grief and despair, and that they then for the first time have comfort and help from the Lord" (§2694). The text does not say the cry brings what follows. It sets one after the other.
+
+    **87:2. Those who come out of heaven.** *Text.* "And I raised my eyes again to heaven and saw in the vision, and behold, there came out (ወፅኡ) of heaven as the likeness of white men (ከመ አምሳለ ሰብእ ጸዐዳ), and one came out from that place, and three with them" (ed. 2; Dillmann "with him"). Charles reports manuscripts that read "four" for "one" (Charles 1912, p. 188); both editions read "one".
+
+    *Reading.* What Enoch sees now "comes out", the verb of the first ox coming out of the earth, not the verb of the falling star. Nothing is said of these that they mix with the cattle. They come "as the likeness of men". Until now everything on the earth has been cattle and the kinds born of cattle. The human form appears first in those who come from heaven, and later it is what an ox (89:1, 89:9) and a sheep (89:36, 89:38) "become" after they have received. "'Man' denotes good … because the Lord is the only man" (*Arcana Coelestia* §4287); white is truth in light. What comes from above is the human form in the light, and it is the form the creatures below can come to.
+
+    The count stays as the witnesses give it: "one … and three with them/him"; then "those three who came out after" (87:3), "one of those four who came out first" (88:1, 88:3; 89:1), and "the seven first white ones" (90:21). The numbers are not added together to explain one another.
+
+    **87:3. Taken up.** *Text.* "And those three who came out after took me by my hand, and raised me (ወአንሥኡኒ) from the generations of the earth (እምትውልደ ምድር), and lifted me onto a high place (መካን ነዋኅ), and showed me a tower high above the earth (ማኅፈደ ነዋኀ እምድር), and all the hills were lower."
+
+    *Reading.* Enoch does not climb. He is taken by the hand and lifted, and his sight from above is received. The hand is power (*Arcana Coelestia* §878), and "all power is of truth from good" (§10062).
+
+    The number can be read from what the three do. Their only acts in the vision are these: they carry the seer from among the generations of the earth to a high place so that he can see all (87:3–4), and at the end the same three take him up again and set him "in the midst of those sheep" (90:31). One and the same seer is carried from the ground to the height, and from the height into the midst. That is three as one and the same thing through the degrees. The four, by contrast, act on what happens below: they bind, give the sword and teach the ox (88:1–89:1). The text keeps the two companies apart by what they do.
+
+    He is lifted "from the generations of the earth". The vision so far has been a course of births in which the life handed on came to devour itself, and the children of the earth fled (86:6). To see that course whole he is taken out of it and above it. "'High' signifies in the Word what is internal" (*Divine Wisdom* §80): the high place is an inward standing, from which outward events can be read.
+
+    The tower is shown to him. "'Towers' signify interior things" (*Arcana Coelestia* §4599); a tower can also be falsity raised from self-love, but this one is shown by those from heaven. The same word (ማኅፈድ) returns for the tower built on the Lord's house (89:50, 89:54, 89:66–67, 89:73). The text does not say this is that tower, or that Enoch stands in it. The hills being lower gives the height.
+
+    **87:4. "Stay here."** *Text.* "And they said to me (plural in both editions; Charles has "one said"): Stay here (ንበር ዝየ) until you see all that comes upon these elephants and camels and asses, and upon the stars, and upon the oxen, all of them."
+
+    *Reading.* The place is given for seeing, and for seeing all, the word of 85:1. Every party is named: the kinds born of the stars, the stars themselves, and the oxen. Enoch is to remain (ነበረ). The same verb is used when the Lord brings the one sheep saved from the sheep up to the seer "and made it dwell" there (89:52): the high place of the seer is where what is saved from the flock is kept. The seer remains above until the end, and then he is set within (90:31).
+
+    **Open.** Who gores in 87:1. "One" or "four", "with them" or "with him". Whether the tower is the later tower. The elephant.
   pre_reading:
     text: |-
       The part turns in two places. The violence on the earth reaches a point where the earth itself cries. Then Enoch looks up, sees beings come out of heaven, and is taken up to a high place, from which he is told to watch what follows.
@@ -1720,7 +1854,38 @@ parts:
     - rule: no one is cast into hell
       ref: HH 548
       text: the Lord casts no one into hell, but everyone casts himself into hell
-  reading: null
+  reading: |-
+    The Ethiopic is complete for 88:1–3; 4QEn^e 4 i keeps a few words of 88:3. This is the first thing Enoch sees from the high place where he was told to stay (87:4).
+
+    **Who acts (88:1–3).** *Text.* In 88:1 and 88:3 "one of those four who came out first" (እምቀዳሚ); in 88:2 "one of these". Whether it is one figure or several is not said.
+
+    *Reading.* The three who lifted Enoch serve his sight; the four act on what is below. Four is two within two: good and truth, and good and truth again. Swedenborg gives four as "the conjunction of good and truth" (*Apocalypse Explained* §384). What restrains the fallen comes from heaven where good and truth are joined, and it works by acts, not by showing. The number gives the actors their quality; it is not a count.
+
+    **88:1. The first star.** *Text.* "And I saw one of those four who came out first, and he seized that first star which fell from heaven, and bound it hands and feet (ed. 2 "by its feet"), and put it (ወደዮ) into an abyss (ማዕምቅ); and that abyss was narrow (ጸቢብ) and deep (ዕሙቅ) and hard (ed. 2 ዕጹብ; Dillmann ዕፅብ; the sense is not certain) and darkness (ጽልመት)."
+
+    *Reading.* This is the star of 86:1, which fell, rose, ate and was among the oxen, and to which the many stars came down. It came down by falling; it is now taken by one who "came out". The hand is power and the feet are the natural; binding them is taking away the power to act and to go about below. The fallen knowledge is held apart, not destroyed: it is fetched first to the judgment (90:21).
+
+    The place shows the state. It is narrow, where the house of the sheep is later "great and broad" (89:50; 90:36). It is darkness, the word of the darkness that comes with the flood (89:4) and withdraws when the vessel settles and "there was light" (89:8). The abyss is the hells, "thus also falsities from cupidities" (*Arcana Coelestia* §8278). The adjective "deep" (ዕሙቅ) returns once, for the deep into which the stars are cast at the judgment, "full of fire" (90:24). The deep of the first star is darkness here and fire there. By the rule that a quality has no state of its own, the place may be one, hidden while the books are sealed and opened when they are opened (90:20). That is a reading of two verses the text does not join.
+
+    The text says one of the four "put" it there. Swedenborg's rule is that "the Lord casts no one into hell, but everyone casts himself into hell" (*Heaven and Hell* §548). At the judgment the text itself says both, that the stars "went" to the place of judgment and that "they cast them" (90:24). Here only the putting is stated, and the rule does not replace what the verse says.
+
+    **88:2. The sword.** *Text.* "And one of these drew his sword (ሰይፎ) and gave it to those elephants, camels and asses, and they began to gore (ed. 2 ይወግኦ) / strike (Dillmann ይጐድኦ) one another, and the whole earth quaked over them."
+
+    *Reading.* The sword is "his", the heavenly one's. He does not strike with it. He gives it to the kinds born of the fallen stars, and in their hands it strikes "one another". A sword is truth fighting against evil and falsity, and in the opposite sense falsity fighting and the punishment of falsity (*Arcana Coelestia* §2799). One sword, given, works according to the hand that receives it. In the hands of what was born of turned knowledge it turns on itself, and that is the punishment of falsity: no blow from heaven, only its own act. Dillmann's verb is the verb of the black calf striking the red (85:4).
+
+    A sword is given again at 90:19, "a great sword", to the sheep, and it goes against the beasts; at 90:34 it is laid down and sealed before the Lord. The text does not say the swords are the same. In both places a sword is given, and it does what its receivers are.
+
+    The earth that cried (87:1) now quakes. The kinds are not ended here; they sink in the flood (89:6).
+
+    **88:3. The great stars.** *Text.* "And when I saw in the vision, behold, then one of those four who came out threw (ወገረ) from heaven" (no object; "stoned" is uncertain), "and gathered (ወአስተጋብአ) and took all the great stars whose shame was like the shame of horses, and bound them all by their hands and their feet, and put them into a cleft of the earth (ንቅዓተ ምድር)." The Aramaic keeps "stars many/great", "all of them, hands and feet" and "threw".
+
+    *Reading.* The stars are known by the mark of 86:4. The Aramaic adjective here (שגיאיא) is the one of 86:3, where the Ethiopic has "many"; here it has "great". They are the same company. Binding them hand and foot takes away the power by which they begot. "Gathered" is a verb that runs through the vision in both states: the oxen are gathered in the enclosure and drown (89:5), the sea gathers itself over the wolves (89:26), the birds gather to break the horn (90:16), and all are gathered into the house and are good (90:33). Here it is a gathering for binding.
+
+    Two words name two places: ማዕምቅ for the first star, ንቅዓት for the others; only the first is described. Both words return at 89:7, where "the cleft of the earth was levelled and other abysses were opened" for the flood to run into. The text does not say these are the same places.
+
+    The verb "put" (ወደየ) of 88:1 and 88:3 is used again when all the sheep are put into the hand of the lions (89:56), when the stars and shepherds are cast into the fire (90:24–25), and when the old house is put in a place at the right of the land (90:28). The vision uses one verb for putting out of the way what has turned or what has served its time: into darkness, into fire, or into a place of its own.
+
+    **Open.** What is thrown at 88:3, and whether ወገረ means "stoned". One figure or several. The two places and their relation to 89:7. Whether "great stars" leaves any star unbound. The sense of ዕጹብ. Whether the swords of 88:2 and 90:19 are one.
   pre_reading:
     text: |-
       **Place in the vision.** At 87:4 Enoch is told to stay in the high place until he sees what befalls the elephants, camels and asses, the stars and the oxen. This part is the first thing he then sees. It deals with the first star (88:1), with the elephants, camels and asses (88:2), and with the other stars (88:3).
@@ -2282,7 +2447,46 @@ parts:
       text: “blood” signifies the Divine truth of the Lord or of the Word
     - ref: TCR 179
       text: “blood” signifying truth falsified.
-  reading: null
+  reading: |-
+    The Ethiopic is complete for 89:1–9; 4QEn^e 4 i–ii keeps parts of 89:1–8. The Aramaic lacked the words from "a mystery" to "became a man", so these rest on the Ethiopic alone. The part has three movements: a teaching and a vessel, water that comes and goes, and a coming out.
+
+    **89:1. The mystery, the man, the vessel.** *Text.* "And one of those four went to that white ox (ed. 2; Dillmann "those white oxen", then singular) and taught him a mystery (ምሥጢረ), while he trembled (እንዘ ይርዕድ); that ox was born and became a man (ተወልደ ወኮነ ሰብአ), and hewed for himself (ሎቱ) a great vessel (መስቀረ ዐባየ) and dwelt upon it; and three oxen dwelt with him in that vessel, and it was covered over them." The Aramaic has "to one of the oxen", a vessel "and dwelt inside it", and the vessel "covered and hidden". Charles's "without his being terrified" goes against both editions, which read "while he trembled".
+
+    *Reading.* One of the four, who act on what is below, goes to one ox and gives him what is hidden. He receives it trembling: receiving moves the one who receives.
+
+    "That ox was born and became a man" can be read as a birth after the teaching, or (with Charles) as "born an ox, he became a man". The verb ተወልደ elsewhere marks a birth into the story (89:10–12; 90:37). Both construals are kept. On either, the ox "became a man". The human form came out of heaven in the white ones (87:2); here an ox taught by one of them comes to it. "'Man' denotes good … because the Lord is the only man" (*Arcana Coelestia* §4287). What he becomes is what he received.
+
+    The vision names no one. In the history it traces, this is the place of Noah. Read as a state, it is the first of the ways the Word comes to people in this vision: as something taught, a mystery given from heaven to one who can receive it. It is given to one, from outside.
+
+    He hews a great vessel "for himself" and dwells on it, and it carries him and three others through what drowns everything else. Selfhood is the vessel that must form before anything can be received. The text gives the image directly: one who has received makes a vessel for himself, and the vessel lets the received thing live through the water. It is not blamed. Swedenborg reads the ark as "the man of that church, or the church called 'Noah'" (*Arcana Coelestia* §639). The vision later moves on from this: the sheep who becomes a man builds a house "for the Lord of the sheep", in which all stand (89:36). From a vessel for oneself, in which one is carried, to a house for the Lord, in which all stand.
+
+    "It was covered over them" names no one who covers. The same verb covers the land with water (89:3) and the beasts and birds in the earth (90:18). Here the covering keeps those inside; elsewhere it closes over the lost.
+
+    **89:2–4. The water.** *Text.* Enoch raised his eyes toward heaven and saw "a high roof (ናሕሰ ልዑለ) and seven channels (አስራብ) on it, and those channels poured much water into an enclosure (ዐጸድ)". Then "springs were opened on the earth in that great enclosure, and the water began to boil and rise on the earth, and it did not let that enclosure be seen (ወኢያርአዮ), until all its ground was covered with water". "Water, darkness and mist increased on it", and the water rose above the height of the enclosure and stood on the earth. The Aramaic has "seven channels pouring" and "chambers opened within the earth". Charles's "I saw that enclosure" is not the Ethiopic "it did not let that enclosure be seen".
+
+    *Reading.* The water comes from the highest and from below. The channels are seven, and seven is holiness: "'seven' signifies what is holy, or holy things" (*Arcana Coelestia* §716). Swedenborg reads the opened cataracts and the broken-up fountains of the flood as the extreme of temptation in the understanding and in the will (§754): the whole is assailed from above and from below. Water is truth, and in the opposite sense falsity. The water that comes down through seven from a holy height comes onto the enclosure with darkness and mist. The water is not of two kinds. What it is to each depends on what it meets, as the next verses show: one water drowns and carries. This is seven received and seven turned, the holy and the profane, one quality in two states.
+
+    The enclosure's word (ዐጸድ) is later the word for the folds of the sheep (89:34–35). The water does not stop at its edge: it rises over it and stands on the earth.
+
+    **89:5–6. Gathered and sinking; the vessel floats.** *Text.* "And all the oxen that were in that enclosure were gathered (ተጋብኡ), until I saw them sinking and being swallowed and perishing in that water." "And that vessel floated on the water, and all the oxen and elephants and camels and asses sank into the earth, and every animal (ኵሉ እንስሳ), and I could not see them, and they were not able to come out, and they perished and sank into the deep." The Aramaic keeps the oxen "sinking and drowning" and the vessel borne above the water.
+
+    *Reading.* Oxen sink and oxen float. Being of the same kind does not decide the outcome; being within the vessel made after the teaching does. "Swallowed" is what the cattle and the new kinds did to one another (86:5; 87:1): those who swallowed are swallowed. Swedenborg reads the flood both as the temptations of those being regenerated and as the desolation of those who could not be (*Arcana Coelestia* §705); the two stand here as floating and sinking. No judge and no sentence appear.
+
+    Three words reach to the end of the vision. The oxen are "gathered" before they sink; at the end all are "gathered" into the house and are good (90:33). "Every animal" (እንስሳ) sinks here; "all the animals on the earth" (እንስሳ) fall down and do homage at 90:30. "They perished" here; "all who had perished" are gathered into the house at 90:33. So the vision does not give "perish" the finality of "no escape" (*Arcana Coelestia* §7655). Whether the drowned are among those gathered the text does not say.
+
+    **89:7–8. The water goes down.** *Text.* The channels were removed from the high roof, "the cleft of the earth was levelled, and other abysses were opened"; the water went down into them "until the earth was uncovered (ተከሥተ)", "and that vessel settled (ነበረ) in (ed. 2) / on (Dillmann) the earth, and the darkness withdrew, and there was light (ብርሃን)." The Aramaic has "the chambers were stopped".
+
+    *Reading.* The temptation ceases. The water is not destroyed; it runs down into other abysses, and the darkness withdraws. "The cleft of the earth" is the phrase of 88:3; the text does not say it is the same cleft. The earth is "uncovered" with the verb the vision uses for eyes that are opened (89:41; 90:9; 90:35): after the water, the ground is seen as eyes are opened. The vessel "settled", the verb of dwelling. Then "there was light", the only place in the vision that names light. The order is: water down, ground uncovered, vessel at rest, darkness gone, light.
+
+    **89:9. Coming out.** *Text.* "And that white ox who had become a man came out of that vessel, and three oxen with him, and one of those three oxen was white, resembling that ox, and one of them red as blood (ከመ ደም), and one black; and that white ox passed (ኀለፈ) from them."
+
+    *Reading.* Those who sank "were not able to come out" (89:6); these come out. The man is still called an ox: what he became did not put away what he was.
+
+    The three are of one kind in three colours, the three colours of the beginning (85:3). There the black drove the red out of sight. Here all three were in one vessel and all three come out. That is three as one thing in three qualities: the whole of the life carried through, including what has no light of its own. The black is not left to drown. Red is now "as blood", which can be charity or truth falsified; its place in the vision does not decide it here, and red is not named again. The text does not say these are the animals of 85:3.
+
+    "Passed from them" does not say whether it is death or going elsewhere, and it does not say that the three received the mystery. In the next verse, "they", the nearest plural being these three, begin to bear beasts and birds (89:10).
+
+    **Open.** What the mystery contains. "That ox" or "those oxen" (89:1). Who covers. The clefts and abysses of 89:7 and 88:3. The sense of red as blood. What "passed from them" is. Whether the three received the mystery.
   pre_reading:
     text: |-
       This part has three movements: a teaching and a vessel (89:1), water that comes and goes (89:2–8), and a coming out and a departure (89:9). Before it stand the goring and devouring, the crying earth (87:1) and the binding of the stars (88). The part states no cause for the water and does not join it to any of these.
@@ -2980,7 +3184,34 @@ parts:
       ref: HH 110
       text: In particular, cattle and their young correspond to the affections of the natural mind, sheep
         and lambs to the affections of the spiritual mind
-  reading: null
+  reading: |-
+    The Ethiopic is complete for 89:10–12; 4QEn^e 4 ii and 4QEn^d 2 i keep words of 89:11–12. The part is a run of births. It opens into many kinds and narrows three times to the next one in the white line.
+
+    **89:10. The kinds.** *Text.* "And they began to bear beasts of the field (አራዊተ ገዳም) and birds, and there came from them, out of all of them, a variety (ኅብረ) of nations": lions, leopards, wolves, dogs (Dillmann has dogs before wolves), hyenas, wild boars, foxes, ግሔያት (a small animal; uncertain), swine (ሐንዘር); and birds: ሲሲት, eagles (ed. 2 only), አውስት, ሆባይ, ፎቃንስ, ravens. "And a white ox was born in their midst (ማእከሎሙ)." No parent is named for the white ox.
+
+    *Reading.* No new subject is named for "they began to bear". The nearest plural is the three oxen who came out of the vessel (89:9), white, red and black. On that construal every kind that later devours the sheep is born of those who were carried through the water. The fierce affections do not come from outside. They come out of the one life that was saved. The opposite is not a second thing.
+
+    Beasts are affections: "the gentle and useful beasts signify good affections and inclinations, but the fierce and useless ones signify evil affections and inclinations" (*Arcana Coelestia* §9231). Birds are thoughts and reasonings, in either sense. These fierce kinds are states of the self that devour: in Swedenborg's words on the wild beast of the field, "the affections of falsity that arise from the delights of the loves of self and of the world" (*Arcana Coelestia* §9335). This verse says nothing of what they do. What each is shows where it acts: the wolves (89:13–27), dogs, foxes and boars (89:42–49), lions, leopards and hyenas (89:55–66), the birds (90:2–16). And they return at the end, gathered into the house and good (90:33), fearing and petitioning the white ox (90:37), and changed into white oxen (90:38). What devours here is not destroyed there. It is turned.
+
+    ኅብር is a word for colour as well as kind, and the phrase "variety of nations" is uncertain. The many kinds and colours opened here stand against the end, where all become one kind and one colour (90:38).
+
+    In the midst of all of them a white ox is born. "The 'midst' signifies the inmost" (*Arcana Coelestia* §1074). In the middle of all the kinds there is one that stands in the light. The same phrase closes the vision: "the first in their midst became a word" (90:38). The text does not join the two.
+
+    **89:11. Biting; the wild ass and the white ox.** *Text.* "And they began to bite one another (ይትናሰኩ), one with another. And that white ox who was born in their midst begot a wild ass (አድገ ገዳም) and a white ox with it, and the wild asses multiplied" (ed. 2 plural; Dillmann singular; the Aramaic plural ערדין).
+
+    *Reading.* The kinds turn on one another before any sheep exist. From the one white ox come two: a wild ass and a white ox. Swedenborg gives the wild ass as rational truth (*Arcana Coelestia* §1948) and as truth separate from good (§2781). The white line goes on beside it; the ass goes out and multiplies. What the asses are shows later: a sheep is handed to them and they hand it on to the wolves (89:13), and a sheep escaping the wolves passes over to them (89:16). They neither devour nor keep. That double office is the office of truth standing apart from good. This verse says only that they were born and multiplied.
+
+    **89:12. The black boar, the white sheep, the twelve.** *Text.* "And that ox who was born from him begot a black wild boar and a white sheep (በግዐ ጸዐዳ); and that wild boar begot many boars, and that sheep begot twelve sheep." The Aramaic keeps "black boar" and "ram of the flock"; "white" there is Milik's restoration.
+
+    *Reading.* Again one father yields two, and colour sets them apart. The boar is a kind already born among the many (89:10); here it is born inside the white line and is black: without light, what is one's own (*Arcana Coelestia* §3993; *Apocalypse Revealed* §312). The white ox does not beget it from a second source. The turned state comes out of the same begetting. The boars return as devourers (89:42–43, 89:66) and as those who hinder the rebuilding of the house (89:72). Swedenborg's statements on swine belong to the other word, ሐንዘር, and are not carried over.
+
+    The white sheep is the first sheep in the vision. Where the ox is the affection for good, from which everything comes forth, the sheep is the affection for truth, and from it good. Sheep and lambs, in Swedenborg's distinction, are the affections of the spiritual mind (*Heaven and Hell* §110), and before regeneration a person "acts from truth, but through it good is acquired" (*Arcana Coelestia* §8505). A sheep needs to see and to be led; so from here on the vision is full of eyes opened and darkened, ways shown and lost, a house, leaders and shepherds. The ox needs none of these; it does what it loves. The white line changes kind: out of the ox in the light comes the sheep in the light. From here the story is told of sheep until 90:37, and the sheep beget only sheep and lambs (89:48; 90:6).
+
+    The boars are "many", without a number. The sheep are "twelve". Twelve is two, two and three: love and wisdom, within love and wisdom, through all the degrees. It gives its subject the quality of a whole. What comes from the white sheep is whole. That whole is broken at once in the next verse, when one of the twelve is handed over (89:13).
+
+    **The part as a whole.** At each step what is white is one and goes on, and what comes out beside it multiplies after its own kind: the many kinds, the wild asses, the boars. The white line narrows from an ox among all the kinds, to an ox beside a wild ass, to a sheep beside a black boar, and then opens into a whole of its own. The text states births and colours. It gives no cause or motive.
+
+    **Open.** The sense of ኅብረ አሕዛብ. The unglossed animals and birds. Whether the white ox of 89:10 bites with the rest. "Sheep" (Ethiopic) or "ram of the flock" (Aramaic).
   pre_reading:
     text: |-
       **The part.** In 89:9 the white bull that became a man left the vessel with three bulls, one white, one red, one black, and departed from them. 89:10–12 is a run of births. It opens into many kinds and narrows three times to the next one in a line: a white bull (89:10), a white bull beside a wild ass (89:11), a white sheep beside a black wild boar (89:12). It ends with twelve sheep.
@@ -3474,7 +3705,54 @@ parts:
       ref: HH 110
       text: In particular, cattle and their young correspond to the affections of the natural mind, sheep
         and lambs to the affections of the spiritual mind
-  reading: null
+  reading: |-
+    The Ethiopic is complete for 89:13–20. 4QEn^e 4 ii and 4QEn^d 2 i keep words of 89:13–16, and in 89:14 they differ from the Ethiopic on who acts.
+
+    **89:13. One handed over.** *Text.* "And when those twelve sheep had grown, they handed (መጠውዎ) one of them to the wild asses, and those wild asses in turn handed that sheep to the wolves, and that sheep grew up in the midst of the wolves." No motive is stated for either handing.
+
+    *Reading.* The whole parts with one of its own, and the first handing over of a sheep in the vision is done by the sheep. The verb becomes the vision's verb for the fate of the flock: the Lord will "deliver" the sheep to the shepherds (89:60), the shepherds "deliver" them to destruction and to the beasts (89:63, 89:68, 89:74), and later shepherds "receive" them into their hands (90:1). What begins as sheep giving up one of themselves becomes the shape of the whole history.
+
+    The sheep does not pass straight to the wolves. It goes through the wild asses, truth standing apart from good. They neither keep it nor eat it; they hand it on. That is how an affection for truth comes into the grip of seizing: through truth that has no good in it to hold on to. The wolf is the eagerness to seize (*Arcana Coelestia* §6441). The sheep "grew" there, the verb used of the twelve. What is against it does not stop its growth.
+
+    **89:14. The eleven brought.** *Text (Ethiopic).* "And the Lord (እግዚእ) brought the eleven sheep to dwell with him and to pasture with him among the wolves, and they multiplied and became many flocks of sheep." *Aramaic:* "and the ram led …", "… eleven sheep, all of them", "… beside the wolves".
+
+    *Reading.* The witnesses name different subjects: the Lord in the Ethiopic, "the ram", the father of the twelve, in the Aramaic. Both are kept. In the Ethiopic this is the first time the Lord is named, and he is named bringing the eleven to the one, before any cry. On either witness the eleven are brought to where the one is, and the increase happens "among the wolves", not away from them. Read by the one life, the act of the Lord and the act of the one through whom it is done are one act seen from two sides; the witnesses differ in which side they name. The vision divides in the same way at 89:42.
+
+    Eleven is the twelve without its one. Swedenborg gives eleven as a state not yet full, yet receptive (*Apocalypse Explained* §194). The scene shows just that: the whole, lacking one, brought to the one, and then multiplying into many flocks.
+
+    **89:15. The young in the water.** *Text.* "And the wolves began to fear them, and they oppressed them until their little ones perished" (ed. 2; Dillmann "until they destroyed"), "and they cast (ገደፉ) their young into a stream of much water (ውሒዘ ማይ ብዙኅ); and those sheep began to cry because of their young and to petition their Lord." The Aramaic keeps "began to oppress" and "a sinking of water".
+
+    *Reading.* What seizes fears the increase and strikes at the newborn, what would carry the flock on. Fear has no state of its own in this vision: the sheep fear their Lord and cannot stand before him (89:30–31), the beasts fear the ram and flee (89:49), and at the end the beasts fear the white ox and petition him (90:37). Here fear turns into oppression. Swedenborg reads the casting of children into the river as the immersing in falsities of all truths that appear (*Arcana Coelestia* §6693). The same stream is crossed by the sheep at 89:39.
+
+    The loss turns the sheep to their Lord. They cry and they petition.
+
+    **89:16. The escape, the cry, the descent.** *Text.* "And a sheep that had been saved from the wolves fled and passed over to the wild asses. And I saw the sheep lamenting and crying and asking their Lord with all their strength (በኵሉ ኀይሎሙ), until that Lord of the sheep came down at the voice of the sheep (ኀበ ቃሎሙ ለአባግዕ) from a high chamber, and came to them and saw them (ወርእዮሙ)." Both editions read "saw them"; Charles's "pastured them" is not the Ethiopic. The text does not say this sheep is the one handed over in 89:13.
+
+    *Reading.* A sheep gets out of the wolves' power and goes first to the asses, the same truth apart from good through which a sheep went down. That truth serves in both directions.
+
+    The cry reaches its full strength, and the Lord "came down at the voice of the sheep". He comes down to where they are: "the Lord appears according to the state of each person" (*Arcana Coelestia* §1838). He "came to them and saw them": he is present to them as they are. The voice of the sheep brings the Lord down (89:16); the word of the Lord sends a sheep out (89:18). The same noun (ቃል) runs both ways.
+
+    **89:17–18. One sent, another meeting him.** *Text.* "And he called (ጸውዖ) that sheep which had escaped from the wolves and spoke with it about the wolves, that it should testify (ያስምዕ) against them that they should not touch the sheep. And that sheep went to the wolves at the word of the Lord (በቃለ እግዚእ), and another sheep met it (ተራከቦ) and went with it, and the two of them went in together into the assembly of those wolves and spoke with them and testified against them that from now on they should not touch the sheep."
+
+    *Reading.* The one saved from seizing is the one through whom the Lord's word goes back to it, and it goes "at the word of the Lord", not from itself. "Testify" is the causative of "hear": to testify is to make hear. The vision opened with "hear my word" (85:2); the testimony is the word brought to the ear of those who seize.
+
+    Another sheep meets the first and goes with it, and "the two of them" speak together. Two is love and wisdom, good and truth, and testimony is "the good from which is truth, and the truth which is from good" (*Arcana Coelestia* §4197). The number and the act agree. Its content is a limit: not to touch the sheep.
+
+    In the history the vision traces, this is the place of Moses sent to Pharaoh with Aaron. The vision names no one.
+
+    **89:19. The wolves grow strong.** *Text.* "And after that I saw the wolves, how they grew exceedingly strong over the sheep with all their strength; and the sheep cried out."
+
+    *Reading.* The testimony is not heard. "With all their strength" was said of the sheep asking their Lord (89:16); here it is said of the wolves overpowering the sheep. One full strength, turned in one place toward the Lord and in the other against what is his.
+
+    **89:20. The wolves struck, the sheep silent.** *Text.* "And their Lord came to the sheep, and began (singular) to strike (ይዝብጦሙ) those wolves; and the wolves began to lament (የዐውይዉ), and the sheep fell silent (አርመሙ), and from then on they did not cry out." Charles's "they began to smite" is not the Ethiopic; both editions have the Lord striking.
+
+    *Reading.* The wolves lament with the sheep's verb of 89:16. The grief passes from the oppressed to the oppressors. The striking is told as the Lord's act, and it is reported as written. Read with the witness, "the anger is attributed to Jehovah, that is, to the Lord, but it is in man" (*Arcana Coelestia* §9143): the striking is what the Lord's presence with the sheep is to those whose whole strength is to seize them.
+
+    The silence repeats 85:7: a cry, a coming, and no more crying. What ends is the crying. The wolves are still there in the next verse.
+
+    **The part as a whole.** A whole gives up one of its own, which goes down through truth apart from good into the grip of seizing and grows there. The rest are brought to it and multiply. What seizes fears the increase and drowns the young. The cry brings the Lord down. His answer is first a testimony, the word made to be heard, carried by two together. When it is not heard and the seizing grows, he comes himself. Then the crying ends.
+
+    **Open.** Whether the sheep of 89:16 is the one of 89:13. Who the other sheep is. Why the twelve hand one over. The Lord or the ram in 89:14. Whether the stream of 89:15 is the stream crossed at 89:39.
   pre_reading:
     text: |-
       The reading rests on the Ethiopic (ed. 2, compared with Dillmann). The Aramaic fragments reach only into vv. 13–16 and are cited where they bear on a word.
@@ -3792,7 +4070,46 @@ parts:
     - ref: AC 7655
       text: from the signification of “to perish” as being to be cast down into hell, whence there is
         no escape
-  reading: null
+  reading: |-
+    The Ethiopic is complete for 89:21–27; 4QEn^e 4 iii keeps a few words of 89:26–27. The sheep go out, the wolves come after them, and water lies on the way.
+
+    **89:21. Going out, and darkened eyes.** *Text.* "And I saw the sheep until they went out (ወፅኡ) from among the wolves; and the eyes of the wolves were darkened (ተጸለሉ), and those wolves went out following (ይተልውዎሙ) the sheep with all their strength."
+
+    *Reading.* The sheep's leaving does not end the wolves' pull toward them; it sets it moving. The eyes are the understanding (*Apocalypse Revealed* §48), and the blind are those who are without truths (§210). Their whole strength remains, and nothing in it sees.
+
+    This is the first darkening of eyes in the vision. Every later use of the verb is said of the sheep, and once of their shepherds with them (89:32–33, 89:41, 89:54, 89:74; 90:7, 90:26). Blindness does not belong to wolves as wolves. It is a state the sheep can come into, and the vision ends by judging "the blinded sheep" (90:26).
+
+    **89:22. The Lord goes with them.** *Text.* "And the Lord of the sheep went with them, leading them (ይመርሖሙ), and all his sheep followed him (ተለውዎ); and his face was glorious (ስቡሕ) and honoured (ed. 2), and his appearance terrible (ግሩም) and honoured."
+
+    *Reading.* One verb now carries two followings: the sheep follow their Lord, and the wolves follow the sheep (89:21, 89:23, 89:25, 89:27). "To follow" is "a disposition to adjoin" (*Arcana Coelestia* §5744). The act is one; its direction decides it. The sheep join themselves to the one who leads; the wolves join themselves to those who are led, against them. The translation's change from "followed" to "pursued" shows the difference of state and hides the sameness of the word. In the Aramaic of 89:27 the wolves' word is a word of pursuit (רדפין), so the sameness belongs to the Ethiopic.
+
+    This is the first time the vision describes the Lord's face, and the first word of glory in it. The root of "glorious" returns for the "glorious land" (89:40), for the "glory" the ram forsakes (89:44–45), and for the glory Enoch gives the Lord on waking (90:40). Glory belongs first to the Lord's face; it is given to the land and to a leader; a leader can forsake it; the seer gives it back.
+
+    The terribleness stands in the same face as the glory. The verse states no anger and does not say to whom the face is terrible: "the Lord appears according to the state of each person" (*Arcana Coelestia* §1838). The next verses show what the same face is to those who will not have it.
+
+    **89:23–24. The water divided.** *Text.* "And the wolves began to follow those sheep until they met them (ተራከብዎሙ) at a body of water (አይገ ማይ). And that water was split (ተሠጠ), and the water stood on this side and on that before their face; and the Lord of the sheep led them, and stood between them and the wolves."
+
+    *Reading.* "Met" is the verb of the second sheep who met the first and went with it to testify (89:18). The wolves "meet" the sheep: the verb of joining, turned to seizing. Charles's "reached a sea" loses this.
+
+    The water ahead opens. What comes behind is held off by the Lord himself, who both leads and stands between: one presence does both. Swedenborg reads the opening of the sea as those of the spiritual church passing "safely and without the influx of falsity" (*Arcana Coelestia* §8185). What stands between is not a second force matched against the wolves. It is the Lord. "Split" is the verb of the earth split at 90:18, when the beasts and birds fall into it.
+
+    **89:25. Into the water without seeing.** *Text.* "And those wolves did not yet see the sheep, and they went into the midst of that water, and the wolves followed the sheep and ran (ሮጹ) after them into that water."
+
+    *Reading.* The darkening of 89:21 is acted out. They run after what they do not see, into a way that was opened for others. The way lies open before them too, but it was not opened for what they are. "Ran" returns once, when the rams see the one with the great horn and "all ran to him" (90:10): running after the led without seeing, and running to the one who sees.
+
+    **89:26. The sight of the Lord; the water returns.** *Text.* "And when they saw the Lord of the sheep, they turned to flee from before his face; and that water gathered itself (ተጋብአ) and became as it was created (ከመ ፍጥረቱ), quickly (ፍጡነ), and the water filled and rose until it covered those wolves." Charles omits "quickly".
+
+    *Reading.* The first thing the wolves are said to see is not the sheep but the Lord, and they turn from him, not to him. The face the sheep follow is a face the wolves cannot stand before. What changes is the receiver, not the face.
+
+    The water does not become something new. It "became as it was created": it returns to what it is. It stood apart for those who were led; it closes over those who followed against them. The water has no state of its own, so whether it is truth or falsity cannot be asked of the water alone: it is a way to the one and a covering to the other. Swedenborg reads the return as "the return of the falsities into them" (*Arcana Coelestia* §8229) and the covering as "their own falsities hid them" (§8230). That is the turned side, and it fits the darkened eyes: what they could not see through now hides them. "Gathered itself" is the verb of the oxen gathered before they drowned (89:5) and of all gathered into the house at the end (90:33).
+
+    **89:27. The end of those who followed.** *Text.* "And I saw until all the wolves who followed those sheep perished and sank (ተሰጥሙ)." The Aramaic keeps the wolves "pursuing the sheep" and "covered them".
+
+    *Reading.* "All" is all who followed, not all wolves: wolves are among the beasts again at 89:55. What sinks is the pursuit that went into the water. The wolves cast the sheep's young into much water (89:15); now they sink in water. The text sets the two side by side and does not call one the payment of the other. "Perished" is not given the finality of "no escape" here, since the vision gathers "all who had perished" into the house at 90:33.
+
+    **The part as a whole.** Affections for truth come out from among the devouring ones by being led. The devouring follow with all their strength and without sight. One presence leads the first and stands between; the sight of it puts the second to flight. One water opens for the first and closes on the second. In the next verse the sheep come into a place with no water, begin to open their eyes, and are given water (89:28): sight, which the wolves lacked, and water, which closed over them.
+
+    **Open.** "This side and that". Whose face in 89:24. Why the wolves do not yet see the sheep.
   pre_reading:
     text: |-
       The part turns on a new place and act. In 89:20 the Lord of the sheep has come, the wolves lament and the sheep have ceased to cry out. Now the sheep leave the wolves, the wolves come after them, and a body of water lies on the way. It ends when those who followed have drowned (89:27), and 89:28 opens on the sheep beyond the water, in a wilderness.
@@ -4271,7 +4588,48 @@ parts:
     swedenborg:
     - ref: AC 6518
       text: from the signification of “returning,” as being presence
-  reading: null
+  reading: |-
+    The Ethiopic is complete for 89:28–35. Aramaic fragments (4QEn^e 4 iii, 4QEn^d 2 ii, 4QEn^c 4) keep words of every verse.
+
+    **89:28. Out of the water into the wilderness.** *Text.* "And the sheep passed out of that water and went out into a wilderness (በድው) where there was no water and grass; and they began to open (ይክሥቱ) their eyes and to see; and I saw the Lord of the sheep pasturing them (ed. 2 ይርዕዮሙ; Dillmann ይርእዮሙ, "seeing them") and giving them water and grass, and that sheep going and leading them." The Aramaic keeps "the wilderness, a place where", "and their eyes were opened" and "and gave … water".
+
+    *Reading.* Deliverance does not set the sheep in plenty but where there is nothing to drink or eat. This is desolation before help: those who are being reformed are brought into desolation, "and that they then for the first time have comfort and help from the Lord" (*Arcana Coelestia* §2694). What the sheep then have is not found in the place. It is given.
+
+    Water stands here in a function unlike the verse before. It closed over the wolves (89:26–27); now it is what the sheep lack and are given. One image, two places, two states.
+
+    "They began to open their eyes and to see." It is the first time the vision says this of anyone, and it is a beginning, not a finished sight. The same words return once more, of the lambs born after the sheep have been stripped to the bone (90:6). Both times eyes begin to open after an emptying.
+
+    "That sheep" leads them. The nearest sheep so called is the one the Lord sent to the wolves with the testimony (89:17–18). At the sea the Lord led (89:22, 89:24); now the Lord pastures and gives, and a sheep goes ahead.
+
+    **89:29–31. The rock, and the Lord who cannot be borne.** *Text.* "And (Dillmann: that sheep) went up to the summit of that high rock (ኰኵሕ), and the Lord of the sheep sent him to them. And after that I saw the Lord of the sheep who stood (ቆመ) before them, and his appearance was great (ed. 2), terrible and mighty, and all those sheep saw him and feared before his face. And all of them feared and trembled because of him, and cried after that sheep who was with him, to the other sheep who was in their midst: We cannot stand (ቀዊመ, ed. 2 only) before our Lord nor look on him." The Aramaic keeps "one high", "mighty and great", "which was among them" and "(we) are not able".
+
+    *Reading.* The rock is truth from the Lord, the Lord as to truth. The leader goes up to its summit and comes back to them as one sent. The text does not say that anything is said or given to him there.
+
+    The Lord who has just given water and grass now stands before the same sheep, and his appearance is terrible to them. "When the Lord appears, he appears according to the quality of the man, because a man receives the Divine no otherwise than according to his own quality" (*Arcana Coelestia* §6832). Their eyes have only begun to open, and they cannot bear the sight. They say so themselves, and they still say "our Lord".
+
+    Their cry goes to a sheep: "after that sheep who was with him", by way of "the other sheep who was in their midst". The vision already has two such sheep, the one sent and the other who met him (89:18; 89:37). What comes from the Lord has to reach them through one of their own, in a form they can receive. This is the Word coming to the affection for truth from outside: given through a leader, as a way shown. In the history the vision traces, this is the place of Moses at the mountain and the people who ask that God not speak with them. Swedenborg reads that request as the reception of truth in an accommodated form (*Arcana Coelestia* §8920).
+
+    From here on the sheep never again cry to their Lord or petition him. In 89:32–90:42 the verbs of crying and petitioning have other subjects (a saved sheep 89:52, Enoch 89:57, the writer 89:76, the rams and the horned one 90:10–13), other addressees (a sheep, 89:31 and 89:38; the sheep, 90:6), or none (90:3). This bears on the Lord's silence later (89:58, 89:75).
+
+    "Stand" holds the scene together. The Lord "stood" before them; they "cannot stand" before him. In the next part a man "made them stand" in the house he built for the Lord (89:36). What they cannot do before the face, they are given to do in the house.
+
+    **89:32–33. The second ascent, and the blinding.** *Text.* "And that sheep who led them returned (ገብአ) and went up to the summit of that rock; and the sheep began to be blinded (ይጸለሉ) and to stray from the way which he had shown them (አርአዮሙ), and that sheep did not know. And the Lord of the sheep was angry with great wrath against them, and that sheep knew, and came down from the summit of the rock, and came to the sheep, and found the greater part of them blinded and strayed from his way." The Aramaic keeps the ascent "to the top of this rock", "he did not know of them" and "was angry".
+
+    *Reading.* The blinding "begins" as the opening began (89:28), with the verb of the wolves' darkened eyes (89:21). The sight that was opening closes. The way had been "shown" them, the verb of 85:1, but it was not yet theirs: while the one who showed it was above, they strayed. An affection for truth that sees only through another does not yet see. The text joins the ascent and the straying by "and" and does not say one caused the other. "The greater part", not all.
+
+    The wrath stands in the Ethiopic and the Aramaic alike, and it is reported as written. "'Anger' and 'wrath' denote a turning away and opposition on man's part, and the attendant punishing and not hearing appear like anger" (*Arcana Coelestia* §5798). The leader knows only after the wrath is told.
+
+    **89:34–35. Fear, slaying, return.** *Text.* "And when they saw him, they feared and trembled before his face, and wanted to return (ይግብኡ) to their fold (ዐጸደ ዚኣሆሙ)." "And that sheep took sheep with him (Dillmann: other sheep), and they came (Dillmann: he came) to those sheep who had strayed, and then while he was slaying them (Dillmann: he began to slay them) the sheep feared before his face, and that sheep brought back (አግብኦሙ) those sheep who had strayed, and they returned (ገብኡ) to their folds." The Aramaic keeps "to their folds", "brought back" and "all the strayed flock".
+
+    *Reading.* The words used for the sheep before the Lord (89:30–31) are now used of them before the one who came down from the rock. What they could not bear directly meets them in him. This time the fear does not stop at inability; it turns them to want to return.
+
+    The text says plainly that he slays, and that the strayed are brought back. It does not say how many are slain. Swedenborg reads the slaying in Exod 32:27 as a closing to the influx of good and truth (*Arcana Coelestia* §10490). Read so, what is slain among the affections is what has closed itself, and what can turn is brought back. This is the least secure step of the reading and stays open.
+
+    The strayed return to "their folds", the word of the enclosure of the flood (89:2–5). The enclosure drowned the oxen; the fold receives the sheep back. The text draws no link.
+
+    **The part as a whole.** Eyes begin to open in a place where nothing grows, and the Lord gives. The same Lord stands before them and cannot be borne. What cannot be received from his face is received through one of their own; while that one is above, sight closes and they stray; through fear before the one who comes down, and a slaying not explained, they are brought back. Their eyes are not said to open again.
+
+    **Open.** "Pasturing" or "seeing" (89:28). Whose "way" in 89:33. Who are the sheep taken along in 89:35. What the slaying is. Whether sight is restored to those brought back.
   pre_reading:
     text: |-
       ## Out of the water into the wilderness (89:28)
@@ -4557,7 +4915,50 @@ parts:
       text: for most of the expressions in the Word have an opposite sense, which is known from the genuine
         sense, and therefore as in the genuine sense “kine” are truths of the natural, in the opposite
         sense they are falsities of the same kind
-  reading: null
+  reading: |-
+    The Ethiopic is the only continuous witness for 89:36–40; 4QEn^c 4 10–11 keeps a few words of 89:36–37. A house is built, those who led lie down, and the sheep come through water into a land.
+
+    **89:36. The sheep becomes a man and builds.** *Text.* "And I saw there a vision, until that sheep became a man (ብእሴ), and built (ሐነጸ) a house for the Lord of the sheep, and made all the sheep stand (አቀሞሙ) in that house." The Aramaic has "was changed (אתהפך) and became a man, and made …"; what was made is lost.
+
+    *Reading.* "That sheep" is the one who led them (89:28–35); 89:38 calls him both "the sheep who led them" and the one "who had become a man". What was an affection for truth that follows and leads now has the human form. "'Man' denotes good … because the Lord is the only man" (*Arcana Coelestia* §4287): the form he comes to is what he received, not something the sheep has of itself.
+
+    The vision has told this once before. The ox taught a mystery became a man and hewed a vessel "for himself", in which he and three others were carried through the water (89:1). The sheep who becomes a man builds a house "for the Lord of the sheep", and in it all the sheep are made to stand. From a vessel for oneself, in which one is carried, to a house for the Lord, in which all stand. The selfhood that had to form first is now the builder of a dwelling that is not his own.
+
+    This is the second way the Word comes to people in this vision. To the ox it came as a mystery taught (89:1). Here it comes as a house: an outward order of truth, a law, in which those who cannot yet stand before the Lord's face are made to stand. In the history the vision traces, this is the place of Moses and the tabernacle. The vision names no one.
+
+    "In the Word a 'house' signifies good" (*Arcana Coelestia* §3720). It is the first house in the vision; until now the sheep had folds (89:34–35). "Made them stand" answers the cry of 89:31, "we cannot stand before our Lord". What they could not do before his face, they are given to do in his house. The text later calls the house "their house" too (89:51, 89:56): given to be his, it is given to them as theirs, and as theirs it can be forsaken.
+
+    **89:37. One lies down; the great perish; the small rise.** *Text.* "And I saw until that sheep who had met (ዘተራከቦ) that sheep who led the sheep lay down (ሰከበ); and I saw until all the great sheep perished, and small ones (ንኡሳን) rose in their place, and they came into a pasture and drew near to a stream of water (ፈለገ ማይ)."
+
+    *Reading.* The companion who met the leader (89:18) lies down, the verb of the bed of the vision (85:3) and of Enoch's lying down at the end (90:39). "To lie down" signifies "a state of tranquillity" (*Arcana Coelestia* §3696). His work is done; the text does not call it death.
+
+    "All the great sheep perished, and small ones rose in their place." No fault is named. In this vision what is "great" tends to fall: the great and black oxen who changed their pastures and lamented (86:2), the great stars who were bound (88:3), now the great sheep. What goes on is small. The small carry the next beginnings: the second ram leads "the small sheep", and a small sheep becomes ram (89:48); the sheep "become few", the same root (90:4); "small lambs" are born who begin to see (90:6). The state that had grown great does not go on into the pasture. What goes on is a state at its beginning, which has yet to grow. "Perished" is the verb of 90:33, where all who perished are gathered.
+
+    They come to a pasture, the answer to the wilderness of 89:28, and to the edge of the water, and do not yet cross.
+
+    **89:38. The leader separated.** *Text.* "And that sheep who led them and who had become a man was separated (ተሌለየ) from them and lay down; and all the sheep sought him (ኀሠሥዎ) and cried over him a great cry."
+
+    *Reading.* The one through whom they were led, brought back and housed is taken out of their midst. The leader was the means, not the source: the Lord of the sheep is another, and the house is the Lord's. But to the sheep the leading and the leader have been one, and they seek him.
+
+    "Seek" stands in the vision only here and at 85:6, where the first heifer sought the red calf, did not find him, and cried until the first ox came to her and quieted her. Here the sheep seek and cry, and no one comes.
+
+    **89:39. Silence, the crossing, the leaders.** *Text.* "And I saw until they were silent (አርመሙ) from their crying for that sheep, and they crossed that stream of water (ውሒዘ ማይ); and there stood sheep, all who lead them (ኵሎሙ እለ ይመርሕዎሙ), in place of those who had lain down, and they led them." Both editions read "all"; Charles's "two sheep" is in neither.
+
+    *Reading.* At 85:7 the grief was stilled by a presence. Here it is stilled without one: they fall silent, and only then cross. While they still sought the one who was taken from them, they stayed on this side.
+
+    "That stream" uses the word of 89:15 (ውሒዘ ማይ), the stream into which the wolves cast the sheep's young. There the water drowned the small; here the small ones who rose cross it. The text does not say it is the same stream.
+
+    After one leader come leaders: "all who lead them" stand up from among the sheep. The leading does not end with the one who lay down, because it was never his own. "Stood" is what the sheep could not do before the Lord (89:31) and were made to do in the house (89:36).
+
+    **89:40. The land.** *Text.* "And I saw the sheep until they entered a good place (መካን ሠናይ) and a pleasant and glorious land (ምድር ሐዋዝ ወስብሕት), and I saw those sheep until they were satisfied (ጸግቡ); and that house was in their midst in the pleasant land."
+
+    *Reading.* The land is the church. It is "glorious", with the root of the glory of the Lord's face (89:22): glory given to the land. It is "good" (ሠናይ), the word of the end, where all the sheep "see the good" (90:35). They are satisfied: what was given in the wilderness as water and grass is now a fulness they live in.
+
+    In 89:36 the sheep were in the house; here the house is "in their midst", and the midst is the inmost (*Arcana Coelestia* §1074). What contains them is also what is inmost among them. How the house built before the crossing comes to stand in the land is not told.
+
+    Two words of this verse return in another state. The pleasant land is where the throne is built for the judgment (90:20): the place of fulness is the place where what was done with it is opened. The root of "were satisfied" returns as the shepherds' "excess" (ጽጋበ, 89:62): fulness received, and the same fulness taken beyond what was given.
+
+    **Open.** How the house comes to be in the land. Why the great perish. ፈለገ and ውሒዘ in 89:37 and 89:39. What the Aramaic says was made in 89:36.
   pre_reading:
     text: |-
       This part follows the return of the strayed sheep to their folds (89:35). It turns on three things: a house is built, those who led lie down, and the sheep come through water into a land. The Ethiopic is the only continuous witness. For 89:36–37 a few Aramaic letters survive (4QEn^c 4 10–11), and no Greek is given.
@@ -5194,7 +5595,62 @@ parts:
       text: from the signification of the “table” as being heaven, in respect to the reception of such
         things as are from the Lord there, which are the good of love and the good of faith, and the consequent
         blessedness and happiness
-  reading: null
+  reading: |-
+    The Ethiopic is complete for 89:41–50. For 89:42–49 the Greek excerpt of Codex Vaticanus gr. 1809 survives, and 4QEn^d 2 iii keeps a few words of 89:43–44. Where Greek and Ethiopic differ, both are given.
+
+    **89:41. Sight that comes and goes.** *Text.* "And there were times when (ed. 2; Dillmann "places where") their eyes were opened, and where they were darkened, until another sheep arose (ተንሥአ) and led them and brought them all back (አግብኦሙ), and their eyes were opened."
+
+    *Reading.* Sight is not settled: seen, lost, seen again. Then one of them arises, leads and brings all back, and with the return the eyes open. Being brought back and seeing belong to one state here.
+
+    **89:42. A ram from among the sheep.** *Text (ed. 2).* "And dogs and foxes and wild boars began to devour those sheep, until another sheep arose, one of them, a ram (ሐርጌ) who led them." Dillmann prints "the Lord of the sheep" in square brackets within the verse. *Greek:* "until the Lord of the sheep raised up one ram from among the sheep."
+
+    *Reading.* The three beasts were born among the kinds of 89:10, and a black boar was born of the same ox as the first sheep (89:12): the devourers come out of the same line of births. The defence comes from within as well: a sheep, "one of them", with the further quality of a ram, what is spiritual (*Arcana Coelestia* §2830).
+
+    The Ethiopic says the ram "arose"; the Greek says the Lord "raised" him. The vision uses the same Ethiopic root in both forms: "arose" (89:37, 89:41–42, 89:47–48) and "raised" (87:3; 89:45–46). By the one life, rising and being raised are one act seen from two sides: the ram rises as his own, and what rises in him is given. Both witnesses are kept.
+
+    **89:43. The horns.** *Text (Ethiopic).* "And that ram began to butt on this side and on that those dogs and foxes and wild boars, until he destroyed them all." *Greek:* he butted and pursued with the horns and "destroyed many swine". *Aramaic:* "with his horns", "many boars".
+
+    *Reading.* The power is turned outward, for the sheep, on every side. A horn is "the power of truth from good" (*Arcana Coelestia* §2832). The Ethiopic says "all", the Greek and Aramaic "many"; and in the Ethiopic too the dogs are still at work at 89:46–47 and all three kinds are there to flee at 89:49. "All" cannot mean the end of the beasts.
+
+    **89:44. The same power turned.** *Text (ed. 2).* "And that sheep, his eyes were opened (ተፈትሐ), and he saw that ram who was among the sheep, until he forsook his glory (ኀደገ ስብሐቶ) and began to strike (ይጕድኦሙ) those sheep, and trampled them, and went without seemliness (ዘእንበለ ተድላ; uncertain)." *Greek:* "And the sheep whose eyes were opened beheld the ram among the sheep, until he left his way and began to go where there is no way."
+
+    *Reading.* No new creature or weapon appears. The ram who defended the flock now strikes it. The verb of striking (ጐድአ) is the verb of the black calf striking the red at the very beginning (85:4), and of the next ram striking the beasts (89:49). One act, one word, turned outward or inward. This is claiming: the power given for the sheep is turned toward the one who holds it. The text states only the forsaking and the acts and gives no motive.
+
+    What he forsakes is "his glory" in the Ethiopic, "his way" in the Greek. Glory belongs first to the Lord's face (89:22) and is given to the land (89:40); at the end Enoch gives it back to the Lord (90:40). The ram's glory was given to him, and he lets it go. That link holds in the Ethiopic only. On either witness he leaves the truth by which he stood.
+
+    "Forsook" (ኀደገ) begins a chain in the Ethiopic. The ram forsakes his glory (89:44–45); the sheep forsake their house (89:51) and the Lord's house and tower (89:54); the Lord leaves them in the hand of the beasts (89:55, 89:58); the shepherds leave them to the lions (89:65); the birds leave them nothing (90:4). The text never says one forsaking causes the next. It uses one verb for each. What is forsaken is left in turn.
+
+    The one who sees the turning is the one whose eyes are opened. The turning of a leader is visible to opened sight.
+
+    **89:45–46. Another is raised.** *Text.* "And the Lord of the sheep sent the sheep to another sheep, and raised him (አንሥኦ) to be a ram and to lead the sheep in place of that sheep who forsook his glory. And he went to him and spoke to him alone (ለባሕቲቱ), and raised that ram, and made him ruler (መኰንነ) and leader of the sheep; and during all this those dogs oppressed the sheep." *Greek:* the Lord sent "this lamb to another lamb"; "and he spoke to him in silence, alone". "In silence" is only in the Greek.
+
+    *Reading.* The sheep sent is, in context, the one whose eyes were opened (89:44). The one who sees the turning is sent to raise another. 89:45 says the Lord raised him; 89:46 shows the sent sheep doing it. One act through two, as in 89:42.
+
+    The office is not abolished because it was turned. It is given to another. The power of the self is not removed; it is put to use where good wields it. Here the leader's power passes to one who receives it by a word spoken "to him alone". This is the third way the Word comes to people in this vision: as rule, given by a word to one who will lead. In the history the vision traces, this is the place of David. The vision names no one. The word still comes from outside, to one, and is carried by him to the rest.
+
+    The oppression goes on alongside the raising and is not ended by it.
+
+    **89:47. Ram against ram.** *Text.* "And the first ram drove that latter ram, and that latter ram arose and fled from before his face; and I saw until those dogs brought down (አውደቅዎ) the first ram." *Greek:* the first ram "fell before the dogs".
+
+    *Reading.* The one who forsook drives at the one given in his place, as he drove at the sheep. Both are "ram": the quality is one, the states opposite. Then the first ram is brought down by the dogs, the kind his horns had been turned against. "Brought down" is the causative of "fall", the verb of the star that fell from heaven (86:1). The text gives the sequence and calls it neither punishment nor cause.
+
+    **89:48. Succession.** *Text.* "And that latter ram arose and led the small sheep (ንኡሳን), and that latter ram begot many sheep and lay down (ሰከበ); and a small sheep became ram in his place, and became ruler and leader of those sheep." The Greek has only "and the second ram, springing up, led the sheep".
+
+    *Reading.* This leader gives way in another manner: he leads, begets and lies down, and a small one takes his place with both titles. The leading is formed out of the flock's own affection, from what is small in it.
+
+    **89:49. The beasts can take nothing.** *Text.* "And those sheep grew and multiplied; and all those dogs and foxes and wild boars feared and fled from him; and that ram struck (ጐድአ) and killed all the beasts, and those beasts could no more [do anything] among the sheep, and snatched nothing at all from them." *Greek:* the growth, the flight and the fear, without the killing.
+
+    *Reading.* Where the horn is turned outward again, the flock grows. In the Ethiopic order "that ram" is the third; in the Greek, which has no third, "him" looks back to the second. "To kill" is "to take away spiritual life" (*Arcana Coelestia* §6767), here the life by which the devouring affections acted. This is a state, not the end of the beasts: foxes snatch the sheep again at 89:55, and dogs devour again at 90:4.
+
+    **89:50. House, tower, table.** *Text.* "And that house became great and broad (ዐቢየ ወርኂበ), and there was built for those sheep a high tower on that house for the Lord of the sheep; and that house was low (ተትሕተ), and the tower was raised (ተለዐለ) and became high; and the Lord of the sheep stood (ቆመ) on that tower, and they offered a full table (ማእደ ምልእተ) before him." The builders are not named.
+
+    *Reading.* A house is good, and breadth is truth: the dwelling of the sheep widens in both. The tower is "interior things" (*Arcana Coelestia* §4599), and what is high is what is internal. The house stays low and the tower rises from it: the inward raised above the outward and resting on it. The Lord stands on it, before a full table, which is what comes from him received and set before him (§9527). "Raised" is the verb of the fallen star that "rose" among the oxen (86:1): one verb, and here what rises is the place where the Lord stands.
+
+    "Great and broad" returns for the house at the end (90:36). The tower and table return otherwise: the tower forsaken and burned (89:54, 89:66), and after the rebuilding the bread on the table "not pure" (89:73).
+
+    **The part as a whole.** Sight opens and closes. A leader rises from the flock and defends it; the same leader turns the same strength on the flock, forsaking what was given; the one whose eyes are opened sees it and is sent to raise another by a word spoken alone; the turned leader falls to the beasts he drove off; and when the power serves the sheep, they multiply, the house widens, the tower rises and the Lord stands on it before a full table.
+
+    **Open.** Who raises the first ram (89:42). The sense of ዘእንበለ ተድላ. "All" the beasts (89:43) and the dogs still active. Which ram is "that ram" in 89:49. What distinguishes dogs, foxes and boars.
   pre_reading:
     text: |-
       **89:41. Sight that comes and goes**
@@ -5646,7 +6102,52 @@ parts:
     swedenborg:
     - ref: AC 5293
       text: In the internal sense “food” properly signifies the things that nourish the soul of man
-  reading: null
+  reading: |-
+    Only the Ethiopic is given for 89:51–58. The part follows directly on the fullest state the sheep have reached: the beasts can snatch nothing (89:49), the house is great and broad, and the Lord stands on the tower before a full table (89:50).
+
+    **89:51. Straying, forsaking, sending, killing.** *Text.* "And I saw those sheep again, that again they strayed (ስሕቱ) and went in many ways (በብዙኅ ፍናዋት), and forsook (ኀደጉ) that house of theirs; and the Lord of the sheep called (ጸውዐ) from among them, sheep, and sent them to the sheep, and the sheep began to kill them."
+
+    *Reading.* "Again" looks back to 89:32–33, when the sheep strayed from "the way" their leader had shown them. Now the ways are many. What was one way shown has become many ways taken.
+
+    They forsake "their house". The verb is the ram's, who "forsook his glory" (89:44). The house was built for the Lord, and they were made to stand in it (89:36); here it is "theirs", at 89:54 "his". Given to be his, it was given to them as theirs, and as theirs it is left.
+
+    Those sent are sheep, called from among the sheep. What can still receive among them is called and turned toward the rest, and the rest kill it. "To kill" is "to take away spiritual life" (*Arcana Coelestia* §6767). The affection that turned from the way turns against what would lead it back. In the history the vision traces, this is the place of the prophets.
+
+    **89:52. The one saved.** *Text.* "And one of them was saved (ድኅነ) and was not killed, and leapt away and cried out over the sheep; and they wanted to kill him, and the Lord of the sheep saved him (አድኀኖ) from the hands of the sheep, and brought him up (አዕረጎ) to me, and made him dwell (አንበሮ) [there]."
+
+    *Reading.* "Was saved" is the word of the sheep saved from the wolves (89:16). That one was saved from the wolves; this one is saved from the sheep. The sheep now stand where the wolves stood.
+
+    He is brought up "to me", to the seer, who was told to stay in the high place until he saw all (87:4), and is made to dwell there, the verb of that "stay". "Brought up" is the verb by which the record is carried up to the Lord (89:64, 89:70, 89:76; 90:14) and by which Enoch is taken up at the end (90:31). What the sheep will not have among them is not destroyed. It is lifted out of their reach and kept above, with the one who sees. The text says nothing of what he does there.
+
+    **89:53. Many others.** *Text.* "And many other sheep he sent to those sheep to testify (ያስምዑ) and to lament (የዐውይዉ) over them."
+
+    *Reading.* The sending does not stop when it is resisted. To testify is to make hear; the word was carried so to the wolves (89:17–18), and now it is carried to the sheep. Lament goes with it: the testimony is grief over their state. What becomes of these many is not said.
+
+    **89:54. Darkened eyes; the slaughter called.** *Text.* "And after that I saw, when they forsook the house of the Lord of the sheep and his tower, they strayed from everything, and their eyes were darkened (ተጸለለ); and I saw the Lord of the sheep, how he worked much slaughter among them in their flocks, until those sheep called (ይጼውዕዎ) that slaughter and gave up (አግብኡ) his place."
+
+    *Reading.* The tower was where the Lord stood (89:50). With the house the good is left, and with the tower what was inward in it, where he was present. Then the straying is from "everything", and the eyes are darkened with the verb of the wolves' eyes when the sheep left them (89:21). The sheep are now in the state of those who pursued them. It is the same life turned, not another kind of creature.
+
+    "Call" returns turned. The Lord called sheep from among them and sent them (89:51); the sheep "call" the slaughter. They kill those he sent, and they call what kills them. The text puts the Lord's slaughter and the sheep's calling of it in one sentence, joined by "until"; both are stated, and neither may be dropped. Read with the witness, the slaughter is the Lord's as it appears and theirs as it is: "the anger is attributed to Jehovah, that is, to the Lord, but it is in man" (*Arcana Coelestia* §9143). The verse shows both at once.
+
+    "Gave up his place" is the causative of "return" (ገብአ), the verb of "brought them back" (89:35, 89:41) and of the sword "brought back" into the house at the end (90:34). The gloss is uncertain. The root says that they handed back the place that was his and had been given to them.
+
+    **89:55–56. Into the hand of the beasts.** *Text.* "And he left them (ኀደጎሙ) in the hand of lions and leopards and wolves and hyenas, and in the hand of foxes, and to all the beasts, and those wild beasts began to snatch (ይምሥጥዎሙ) those sheep." "And I saw that they forsook (ed. 2 ኀደጉ; Dillmann ኀደጎ, "he forsook") that house of theirs and their tower, and he put them all (ወደዮሙ) into the hand of the lions to snatch them and to devour them, into the hands of all the beasts."
+
+    *Reading.* What the sheep did to the house, "forsake", is now what the Lord does to the sheep: he "left them" in the hand of the beasts. In 89:56 the editions divide: in ed. 2 the sheep forsake their house and tower and he gives them over; in Dillmann he forsakes and he gives over. Neither is chosen. On either, the forsaking is said on both sides within two verses. What is left is left in turn.
+
+    In 89:49 the beasts could snatch nothing; now they snatch. Every beast named was among the kinds of 89:10. They are the states of the self that devour: self-love in its power, in reasoning that seems true, in seizing. The affection for truth that left its good is in the power of the devouring ones, and that it had already begun to kill (89:51–52) shows that what devours was not only outside it.
+
+    **89:57. Enoch cries.** *Text.* "And I began to cry out with all my strength and to call (እጸውዖ) the Lord of the sheep and to show him (ኣርእዮ) concerning the sheep, that they were devoured and swallowed (ed. 2 only) by all the wild beasts."
+
+    *Reading.* This is the third calling of the part: the Lord calls sheep (89:51), the sheep call the slaughter (89:54), the seer calls the Lord. The sheep have not called their Lord since the rock (89:31); the seer does it for them, "with all my strength", the phrase of the sheep's own petition (89:16). He "shows" the Lord, the verb of 85:1.
+
+    **89:58. Silent and rejoicing.** *Text.* "And he was silent (አርመመ) while he saw, and rejoiced (ተፈሥሐ) because they were devoured and swallowed and plundered, and he left them in the hand of all the beasts for food (ለመብልዕ)."
+
+    *Reading.* He is not absent and not unaware: he "sees". The silence is the verb of the first ox quieting the cow (85:7) and of the sheep falling silent when their cry was answered (89:20). The sheep called the slaughter and gave up his place, and they are left to what they called.
+
+    The reason of the rejoicing is given plainly, "because they were devoured", and it may not be softened. The same verb is said of the Lord twice more: when all who had perished and been scattered are gathered into his house and are good (90:33), and over the great beast and all the oxen (90:38). One proposal can be made, and it is only a proposal. If the joy is one, then what the Lord rejoices in at the end, all gathered and good and changed, is what he rejoices in here. To those who forsook his house and called the slaughter it can appear only as joy at their devouring, as anger said of the Lord appears in those who have turned away. What is devoured here is what the sheep held as their own; at the end the same beasts that devoured are gathered as good (90:33). The text does not make this connection, and it stays open.
+
+    **Open.** Why the Lord rejoices at the devouring. Who forsakes in 89:56. What the saved sheep does above. What becomes of the many sent. The sense of "gave up his place". Whether "for food" bears on 90:33.
   pre_reading:
     text: |-
       This part is preserved here only in Ethiopic (ed. 2 and Dillmann); the part file gives no Greek or Aramaic for it. It follows directly on the fullest state the sheep have reached: the beasts have fled and can snatch nothing from them (89:49), the house is great and broad, a tower stands on it, the Lord stands on the tower, and a full table is offered before him (89:50).
@@ -5953,7 +6454,46 @@ parts:
     - 89:64
     swedenborg: []
     note: No direct statement found by keyword search in his theological works.
-  reading: null
+  reading: |-
+    Only the Ethiopic is given for 89:59–64. The part is almost all speech: one calling and handing over, then a charge to the shepherds and a charge to another who is to watch and write. Nothing the shepherds do is shown yet.
+
+    **89:59. The calling.** *Text.* "And he called (ጸውዐ) seventy shepherds (ሰብዐ ኖላውያነ), and cast (ገደፎሙ) those sheep to them, that they might pasture them; and he said (ed. 2 "to them") to the shepherds and to their companions (ፀማዶሙ; the gloss is uncertain): Each one of you, one by one (አሐዱ አሐዱ), from now on pasture the sheep, and all that I command you, do."
+
+    *Reading.* This is the first place "shepherd" stands in the vision; the leaders before were sheep and rams, of the flock. A shepherd is truth brought to the sheep, or truth perverted. The work given is "to pasture", the verb of the Lord himself pasturing the sheep in the wilderness and giving them water and grass (89:28, ed. 2). What he was seen doing is now given to others to do. A shepherd is one who leads "to the good of charity by means of the truth of faith" (*Arcana Coelestia* §6426), and the same name serves for those who teach but, being in evils, do not lead there (§6779). The commission calls them neither. It gives a work that can be done either way.
+
+    The sheep are "cast" to them, the verb of the stars cast down from heaven (86:3) and of the young cast into the water (89:15). The commission comes after the Lord has left the sheep in the hand of the beasts (89:55–58), and the text gives no reason for it.
+
+    Seventy is a quality of this shepherding, not a tally. It is two, five and seven: love and wisdom, in a whole with all its layers, brought through every step to fulfilment. Swedenborg: seventy "denotes an entire period, thus a full state", and it has the like signification with seven (*Arcana Coelestia* §6508). Seven is holiness, and its opposite is the profane. The vision has its own seven: seven channels pour from the high roof (89:2), and "the seven first white ones" bring the accused to judgment, one of whom is the writer (90:21–22). The seventy shepherds end in fire (90:25), and burning is the profane. One quality, held by the seven in its holy state, comes in the seventy to its opposite. At the commission the number does not yet show which; that depends on what works in those who hold it.
+
+    The charge falls on each singly, and the record will follow each singly (89:62, 89:64). Each is to act, and to act as himself. What he is to do is what he is commanded.
+
+    **89:60. Delivered by number.** *Text.* "And I will deliver (እሜጥወክሙ) [them] to you by number (በኍልቍ), and I will tell you which of them is to perish, and those destroy; and he delivered those sheep to them."
+
+    *Reading.* "By number" gives each its quality: the sheep are handed over not as a mass but each as what it is. Destroying is part of the command, and the text does not soften this. What is to perish is told by the Lord; the shepherds are not to decide it. What "to perish" is, the verse does not say. The handing-over verb is the verb the sheep first used when they gave up one of their own (89:13).
+
+    **89:61–62. The other, and the two sources.** *Text.* "And he called another (ካልእ) and said to him: Observe and see all that the shepherds do to these sheep, for they will destroy from among them more (ፈድፋደ) than I have commanded them. And all the excess (ጽጋበ) and destruction that is done by the shepherds, write: how much they destroy by my command (በትእዛዝየ), and how much they destroy of themselves (በርእሶሙ, literally "by their head"); and (ed. 2) all of them / (Dillmann) all their destruction, each one, each shepherd, write against them."
+
+    *Reading.* This is the centre of the part. The same verb, "destroy", stands on both sides of the account. Done by the command, it is received; done "by their head", it is their own. Outwardly the writer's two entries hold the same act. The difference is where it comes from.
+
+    The shepherds are not at fault for acting as themselves. They are told to act, each singly, and "if man does not fight as of himself, the good and truth which flow in through heaven from the Lord are not appropriated to him" (*Arcana Coelestia* §8179). Selfhood is the vessel, and its power is meant to be used. The turn is where the head becomes the origin of what is done, in place of the command. That adds nothing to the work. It turns the work given toward the one who holds it. Truth brought becomes truth perverted.
+
+    "Head" (ርእስ) returns once: the great beast at the end has "great and black horns on its head" (90:38), and the Lord rejoices over it. The shepherds act from their head and are judged; the beast bears the power of the self on its head, wielded by the good, and the Lord rejoices. The text does not join the two places.
+
+    "Excess" (ጽጋበ) is formed on the root of "were satisfied" (89:40), said of the sheep filled in the good land. Fulness received is one state; the same fulness taken beyond what was given is the other.
+
+    The excess is foretold before any shepherd has acted. The text states the foreknowledge and the handing over, and does not say why the one is not withheld because of the other.
+
+    "Another" is only "another" here. He is to observe, as Enoch sees, and to write. Writing is to impress on the life (*Arcana Coelestia* §9386). Later the vision calls him "that man" (90:14, 90:17) and "one of the seven white ones" (90:22).
+
+    **89:63. The account read.** *Text.* "And by number read before me how much they destroy (Dillmann adds "of themselves"), and how much they deliver over to destruction, that this may be a testimony (ስምዐ) for me against them, that I may know every deed of the shepherds, and I may ወእመጥዎሙ (uncertain) and see what they do, whether they abide (ይነብሩ) in my command which I commanded them or not."
+
+    *Reading.* The handing over runs down a chain: the Lord delivers the sheep to the shepherds (89:60), the shepherds deliver sheep to destruction (89:63). What was entrusted can be handed on into ruin. The question put is whether they "abide" in the command, the verb of dwelling: the ox dwelt on the vessel (89:1), Enoch is told to stay (87:4), the Lord sits on the throne (90:20). It is a question of where they stay. The Lord says beforehand that they will exceed (89:61) and has the record made "that I may know". Both are stated; the tension stays.
+
+    **89:64. What is withheld.** *Text.* "And they shall not know, and you shall not show them (ኢታርእዮሙ), nor rebuke them; but write all the destruction of the shepherds, one by one (Dillmann adds "each in his time"), and bring it all up (አዕርግ) to me."
+
+    *Reading.* Testimony was spoken to those it concerned: by two sheep to the wolves (89:18), by many sheep to the sheep (89:53). This testimony is written and carried up, not spoken to the shepherds. "You shall not show them" is the negative of the verb the vision began with, "I will show you all" (85:1). Sight is withheld from those it concerns, and no rebuke interrupts them. They are left free. Without that freedom nothing they did would be their own, received or claimed. What each does is left to stand as what it is, and it is kept whole. The record goes up to the one from whom the command came down.
+
+    **Open.** Who the companions (ፀማድ) are. The sense of ጽጋበ beyond its root. The verb ወእመጥዎሙ. The tension between foreknowledge and "that I may know".
   pre_reading:
     text: |-
       This part is almost wholly speech. The one act before the speech is a calling and a handing over, and everything after it concerns what the shepherds will do and how it is to be recorded. Nothing they do is shown yet.
@@ -6275,7 +6815,50 @@ parts:
     - rule: all power is of truth from good
       ref: AC 10062
       text: That the “hands” signify power, and that all power is of truth from good
-  reading: null
+  reading: |-
+    Only the Ethiopic is given for 89:65–71. The part carries out what 89:59–64 set up, and it undoes what was built in 89:36 and 89:50.
+
+    **89:65. The pasturing becomes killing.** *Text.* "And I saw until those shepherds pastured, each in his time (ed. 2 በበ ጊዜሁ; Dillmann "in his time"), and they began to kill and to destroy many beyond their command (እምትእዛዞሙ), and they left (ኀደጉ) those sheep in the hand of the lions."
+
+    *Reading.* What they do in their time is still "pasture", and the killing begins within it. The office of 89:59 is not replaced by a second thing; it is the same office turned. The command itself included destroying (89:60). The fault the text states is "beyond the command", what the record calls destroying "by their head" (89:62). Truth brought becomes truth perverted.
+
+    "Each in his time": "all times signify states" (*Arcana Coelestia* §10605). Each shepherd has a state with its measure, and in it the measure is passed.
+
+    They "left" the sheep in the hand of the lions, the words used of the Lord at 89:55. The chain of the verb goes on: the ram forsook his glory, the sheep forsook the house, the Lord left them to the beasts, and now the shepherds leave them.
+
+    **89:66. The devouring; the tower and the house.** *Text.* "And the lions and leopards ate and swallowed the greater part (መብዝኅቶሙ) of those sheep, and the wild boars ate with them; and they burned (አውዐይዎ) that tower and dug down (ከረይዎ) that house" (ed. 2 adds "of the sheep"). No new subject is named for the burning and the digging.
+
+    *Reading.* The lion in its opposite sense is self-love in its power, and devouring the flock decides that sense here. The leopard is reasoning that seems true and is not. "The greater part", not all: the words of 89:33, where the leader found "the greater part" of the sheep blinded.
+
+    The house is the good in which the flock lived with the Lord, and the tower is where the Lord stood. They are burned and dug down. Burning signifies "what is profane" (*Apocalypse Revealed* §767): the place where the Lord stood is given to fire. The verb of burning has one other place in the vision: the blinded sheep cast into the abyss "burned", with their bones (90:26–27). The holy place given to fire, and those who had been given sight burning. The text does not join the two.
+
+    "Dug down" is the verb of the birds who "dig out" the eyes of the sheep (90:2). What is done to the house is done later to the sight of those whose house it was.
+
+    The order of the telling matters. The sheep first forsake the house and tower and are blinded (89:54), then are left to the beasts (89:55–56), and only then are the tower burned and the house dug down. The inward leaving comes before the outward ruin, as the inside comes before the outside.
+
+    **89:67. The seer's grief.** *Text.* "And I grieved very much over the tower, because that house of the sheep was dug down; and after that I could not (ed. 2) / I could (Dillmann) see those sheep, whether they entered that house, or did not enter (ed. 2 only)."
+
+    *Reading.* The grief is for the tower, and its reason is the house: with the house down, what was highest has nothing under it. On ed. 2, what is lost to the seer's sight is whether the flock still comes into that good; "I could not see" is the phrase of 85:4 and 89:6, which never says what became of those unseen. On Dillmann he could see. Neither is chosen. The text does not say how a house dug down can be entered. The next part answers with the same verb: three sheep "came and entered" and began to build (89:72).
+
+    **89:68–69. All the beasts; the book.** *Text.* "And the shepherds and their companions delivered those sheep to all the wild beasts to devour them; and each one of them in his time received by number (በኍልቍ); and of each one of them the other writes in a book how many he destroys of them." "And beyond their ordinance each one kills and destroys; and I began to weep and lament very much over those sheep."
+
+    *Reading.* The beasts widen from lions, leopards and boars to all of them. Each shepherd receives "by number", as the sheep were delivered "by number" (89:60): each receives them as what they are, and what each does is written singly. The excess does not escape by passing the measure; it is written as excess.
+
+    The book is all the states of a life (*Apocalypse Explained* §306), and to write is to impress on the life. The shepherds' states are kept as they are, though they are not told (89:64).
+
+    Enoch grieved over the tower; now he weeps over the sheep. He weeps again when he wakes (90:41–42).
+
+    **89:70. The record carried up.** *Text.* "And thus in the vision I saw that one who writes, how he writes each one that is destroyed by those shepherds, every day, and goes up (ed. 2) / carries up (Dillmann), and rests / sets down, and shows (ያርኢ) the whole book itself to the Lord of the sheep: all that they did, and all that each one of them removed (ዘአእተቱ), and all that they delivered to destruction."
+
+    *Reading.* Nothing done to any single one is lost in the general ruin. It is taken down singly and brought whole before the Lord. Below, the seer can no longer see whether the sheep enter the house; above, each one destroyed is seen. The writer "shows", the verb of 85:1: what is withheld from the shepherds (89:64) is shown to the Lord. "Removed" is the verb of the ravens who want to "remove" the great horn (90:12): the shepherds take sheep away, and later the birds try to take away the power that sees.
+
+    **89:71. Read, sealed, laid down.** *Text.* "And the book was read before the Lord of the sheep, and he took it in his hand (በእዱ) and read it and sealed it (ኀተማ) and laid it down (አንበራ)." Charles's "from his hand" is not the Ethiopic.
+
+    *Reading.* The sheep were left in the hand of the lions; the record of it is taken into the Lord's hand. The book is read twice, before him and by him: what was done is fully known. To seal is to shut and to keep apart. The account is closed as it stands, not yet acted on. "Laid it down" is the causative of the verb of dwelling: the record is set to remain. Sealed books are opened when the throne is set (90:20), and the sword is sealed before him at the end (90:34). No word, wrath or joy of the Lord is told here.
+
+    **The part as a whole.** What was given to be pastured is destroyed by those who received it, beyond what was given them. The devouring states of the self consume most of the flock and bring down the place where the Lord and the flock were together. All of it is written, shown, read and sealed in the Lord's hand. The state is not yet judged.
+
+    **Open.** Who burns and digs down (89:66). Whether the seer could see (89:67). The companions. Whether 89:68–69 follows the burning or goes over the whole time. Whether this devouring is the desolation before help; the later return allows it, but this part does not say it.
   pre_reading:
     text: |-
       This part runs from the shepherds' first excess to the sealing of the record. It carries out what was set up in 89:59–64: the shepherds, the number, the excess and the writer. It also undoes what was built in 89:36 and 89:50.
@@ -6636,7 +7219,48 @@ parts:
         life in respect to love and faith
     - ref: AR 256
       text: That by “the book” is meant the Word
-  reading: null
+  reading: |-
+    Only the Ethiopic is given for 89:72–77. The house is raised again with its tower and table, and in the same stretch the bread is unclean, sheep and shepherds do not see, the flock is scattered, and the whole account is carried up with a plea.
+
+    **89:72. Twelve hours; three return.** *Text.* "And after that I saw, while the shepherds pastured twelve hours (ዐሠርተ ወክልኤተ ሰዓተ), and behold, three of those sheep returned (ገብኡ) and came and entered (ወቦኡ), and began to build up all that had fallen (ዘወድቀ) of that house; and the wild boars hindered them, and they were not able (ወኢክህሉ)."
+
+    *Reading.* "Hour" stands in the vision only here; elsewhere the shepherds' turns are "times". Times are states, and twelve is the whole, love and wisdom through the degrees. The shepherds' pasturing has here the quality of a state run through in all of it. Whether the twelve hours close what went before or open what follows the sentence allows both.
+
+    "Entered" answers a question. At 89:67 the seer could not see "whether they entered that house"; here three sheep "came and entered", with the same verb, and begin to build what had fallen of that house.
+
+    Three return. In this vision three always carries a whole through or raises it again: three oxen in the vessel are carried through the water and come out in the three colours (89:1, 89:9); three white ones lift the seer from the earth to the height and at the end set him in the midst (87:3; 90:31); three sheep return and raise what had fallen. That is three as one and the same thing through the degrees. The text names none of the three and sets none above another. "Return" is the verb of the strayed brought back to their folds (89:35) and of all who "returned to his house" at the end (90:33). "Fallen" is the verb of the star (86:1).
+
+    In the history the vision traces, this is the return from exile and the rebuilding. The vision names no one.
+
+    The boars hindered them and "were not able". The resistance of the devouring states does not stop the raising.
+
+    **89:73. The tower named high; the bread.** *Text.* "And they began again to build as before (ከመ ቀዳሚ), and they raised that tower, and it is named (ይሰመይ) the high tower; and I saw again (ed. 2) / they began again (Dillmann) while they set a table before the tower, and all the bread (ኅብስት) on it was polluted (ርኩስ) and not pure (ንጹሐ)."
+
+    *Reading.* "Again" and "as before" point back to 89:50. There the tower "became high", the Lord of the sheep stood on it, and a full table was offered "before him". Here the tower is "named" high, the table is set "before the tower", and the bread is unclean. The verse does not say the Lord stands on the tower, and it does not say he does not. "Named" stands only here in the vision. Where the vision told a becoming, it now tells a name. The same building, the same table, a changed quality in what is offered.
+
+    The table is the place of reception, where what comes from the Lord is received and set before him. Bread is the good of love. The place of reception is set out again, and what is laid on it is unclean: the holy mixed with what is not holy. That is the profane, seven turned. The image and its word stay; the state in them is turned. The text does not say who polluted the bread or how. It says the boars could not hinder the building, and then that the bread was not pure: the house can be raised against outward resistance and still carry this from within. "Pure" (ንጹሕ) is the word of the wool of the white sheep at the end (90:32). Nickelsburg compares Malachi 1:7, 12, where the priests are told that they offer polluted bread and call the table of the Lord contemptible.
+
+    **89:74. Darkened eyes; trampling.** *Text.* "And besides all this, the sheep: their eyes were darkened (ጽሉላን) and they do not see (ኢይሬእዩ), and their shepherds likewise; and they deliver them also to their shepherds for destruction, exceedingly, and with their feet they trample the sheep and devour them." The clause does not name who delivers, nor expressly who tramples.
+
+    *Reading.* The darkening is said over the whole restored state, after house, tower and table, and it reaches those who are led and those who lead. Truth that leads no longer sees the good it was meant to lead to. "They do not see" is the phrase that is denied at the end: "there was none among them who does not see" (90:35). The nearer reading is that the shepherds trample and devour; the grammar leaves it to inference. On that reading, those to whom the sheep were cast to be pastured take the flock into themselves. The ram who forsook his glory "trampled" the sheep (89:44).
+
+    **89:75. The silence, the field.** *Text.* "And the Lord of the sheep was silent (አርመመ) until all the sheep were scattered (ተዘርዘሩ) into the field (ገዳመ) and mingled (ተደመሩ) with them, and they did not save them (ኢያድኀንዎሙ) from the hand of the beasts."
+
+    *Reading.* He was silent before while he saw them devoured, and there he also rejoiced (89:58). Here only the silence is said. It has a term: "until".
+
+    "Field" (ገዳም) is the vision's word for what is wild: the beasts "of the field", the wild ass and the wild boar. The sheep are scattered into the field and mingle "with them", most naturally the beasts named at the end of the sentence. At 90:16 "sheep of the field" come with the birds to break the horn; these are the nearest antecedent of those sheep.
+
+    "They did not save them": the word of the Lord who saved the one sheep from the hands of the sheep (89:52). Those who were to pasture do not save. "Scattered" returns when all who were scattered are gathered into the house (90:33). This is not the last state.
+
+    **89:76. The writer pleads.** *Text.* "And that one who writes the book carried it up (አዕረጎ) and showed it and read it at the houses (ኀበ አብያተ) of the Lord of the sheep, and entreated him (ያስተበቍዖ) on their behalf and asked him (ይስእሎ), showing him all the deed of their shepherds, and testified before him against all the shepherds." Both editions have the plural "houses", which stands nowhere else.
+
+    *Reading.* His charge was to watch, write and read, and not to rebuke the shepherds (89:61–64). Here he also entreats, the only place this is said of him. The plea is for the sheep, though they have just been called blind; the testimony is against the shepherds. "Asked" is the verb of the sheep asking their Lord with all their strength (89:16). Since the rock the sheep have not asked him; the writer asks for them, as Enoch did (89:57). "Entreat" returns at the end for the animals and birds who entreat the sheep (90:30) and the white ox (90:37): the petition that rises here to the Lord on behalf of the sheep is made at the end to them. What the plural "houses" means here stays open.
+
+    **89:77. The book laid by.** *Text.* "And having taken it, he set down (አንበረ) beside him the book itself, and went out (ወወፅአ)." Who takes and sets it down, and whose side, is not named.
+
+    *Reading.* The book is set down to remain, the causative of the verb of dwelling, as at 89:71. Neither reading by the Lord nor sealing is told. The account stays by until the books are opened (90:17, 90:20). The part ends without an answer to the plea.
+
+    **Open.** Whether the twelve hours close or open. Who delivers and who tramples (89:74). With whom the sheep mingle and who does not save them (89:75). The plural "houses". Who sets the book down and goes out, and whether it is among the sealed books of 90:20.
   pre_reading:
     text: |-
       The part shows the house raised again with its tower and table, and in the same stretch the bread unclean, the sheep and their shepherds unseeing, the flock scattered, and the whole account carried up. The Ethiopic is the only witness here.
@@ -7123,7 +7747,52 @@ parts:
       ref: AC 10605
       text: all times signify states, for the reason that in heaven time is not thought of, but only changes
         of state in respect to the affections and derivative thoughts
-  reading: null
+  reading: |-
+    Only the Ethiopic is given for 90:1–5. At each end shepherds pasture in their times and a number is given (90:1, 90:5); between them the birds come, and the sheep are eaten to the bone and become few (90:2–4).
+
+    **90:1. Thirty-seven shepherds.** *Text.* "And I saw until a time (እስከ ዘመን), that thus thirty-seven shepherds (ሠላሳ ወሰብዐቱ ኖላውያን) pastured, and all of them completed (ፈጸሙ) in their times like the first ones, and others received them (ተመጠውዎሙ) into their hands to pasture them in their times, each shepherd in his time." Every Ethiopic manuscript reads thirty-seven. Charles and other editors print thirty-five so that the numbers of the shepherds add up to seventy. That correction has no manuscript behind it, and it is not followed.
+
+    *Reading.* A shepherd's time is a state that runs to its end and gives way to another, and the sheep pass from one to the next by being "received into the hands". The verb "completed" (ፈጸመ) is the verb of the last words of the vision: "all comes and is fulfilled" (90:41). Each state of shepherding comes to its end, and so does the whole.
+
+    They pasture "thus", "like the first ones". The earlier verses say what that is: they destroy beyond the command, from their own head (89:62, 89:65, 89:69).
+
+    Thirty-seven is a prime other than two, three, five and seven. It is not a sum, and it is not made to add up to anything. It is read from the states before and after it. Before it: the house rebuilt, the tower named high, the bread polluted, sheep and shepherds blind, the flock scattered into the field, the plea carried up and laid by (89:72–77). After it: the birds come for the eyes and the flesh (90:2). In this vision it is the measure of a state in which the outward form of the holy is kept and rebuilt, while nothing in it sees. What thirty-seven is as a quality in itself does not open here, and it is left open.
+
+    One lead, and only a lead. The vision draws its seventy from the history it traces; in that history the seventy years are Jeremiah's (Jer 25:11). In the thirty-seventh year of the exile the captive king is brought out of prison and eats bread before the king of Babylon all his days (Jer 52:31–34): relief, inside captivity. The vision does not cite it.
+
+    **90:2. The birds, the eyes, the flesh.** *Text.* "And after this I saw in the vision all the birds of heaven, and there came eagles (አንስርት), አውስት, ሆባይ and ravens, and the eagles led (ይመርሕዎሙ) all the birds; and they began to devour those sheep and to dig out (ይክርዩ) their eyes and to devour their flesh (ሥጋ)."
+
+    *Reading.* These kinds were born in 89:10, and this is the first time birds act against the sheep. Birds are thoughts and reasonings; here they devour, so they are reasonings turned. To the violence of the devouring affections is added an attack by way of thought.
+
+    The eagles "led" all the birds, the verb of the Lord leading the sheep through the sea (89:22) and of the sheep who led the flock. The keenest sight goes first and leads, and it leads to prey.
+
+    The birds "dig out" the eyes. The sheep's eyes have been darkened and opened again before (89:41); here they are not clouded but dug out, with the verb used when the house was "dug down" (89:66–67). What was done to the house is done to the sight of those whose house it was. At the end the eyes of all are opened (90:35).
+
+    Then the flesh. Swedenborg reads it as what is one's own (*Arcana Coelestia* §8409). The birds consume what the sheep held as their own.
+
+    **90:3. Two cries.** *Text.* "And the sheep cried because their flesh was devoured by the birds; and I cried and lamented in my sleep over (ዲበ) that shepherd who pastures the sheep."
+
+    *Reading.* The sheep cry "because their flesh was devoured", over their own, and to no one. They have not called their Lord since the rock (89:31). The seer cries "in my sleep", the frame of the seeing (85:9; 86:1), and his lament is "over" or "against" "that shepherd", singular and unnamed. It turns from the pain to the one in whose time it happens.
+
+    **90:4. Flesh, skin, sinew, bones.** *Text.* "And I saw until those sheep were devoured by the dogs and by the eagles and by ሆባይ, and they left them (ኢኀደጉ ሎሙ) no flesh at all, nor skin (ማእሰ), nor sinew (ሥርወ), until their bones alone (ባሕቲቶሙ) stood (ቆሙ); and their bones also fell (ወድቁ) to the earth; and the sheep became few (ወንእሱ)."
+
+    *Reading.* Beast and bird work together: the dog, appetite, with the eagles and ሆባይ. Desire and reasoning consume one thing.
+
+    Three are named and taken: flesh, skin, sinew. Swedenborg, on Ezekiel 37, reads being clothed with sinews, flesh and skin as regeneration (*Apocalypse Explained* §666). The vision names the same three and takes them all. What remains "stood alone": the bones, the ultimate on which what is inward rests. A bare framework stands with nothing living on it, and then it too falls. The text does not call the bones dry. Bones appear once more, burning with the blinded sheep (90:27).
+
+    This is the desolation in its last degree. What is one's own is stripped away, layer by layer, down to the last ground, and the cry was over the flesh. Those who are being reformed are brought into desolation, "even to grief and despair, and that they then for the first time have comfort and help from the Lord" (*Arcana Coelestia* §2694). The vision does move from here to sight and help (90:6, 90:9, 90:14). This part does not state the help, and it does not say the desolation causes it; it sets them in order.
+
+    "Did not leave them" is the verb of forsaking: the forsaking that began with the ram (89:44) ends in nothing being left. "Fell" is the verb of the star (86:1); it returns for the beasts who fall from among the sheep (90:18) and for those who fall down in homage (90:30).
+
+    Yet not all is gone: the sheep "became few". The verb is of the root of the "small" ones who rose in place of the great (89:37), of the small sheep who became ram (89:48), and of the "small lambs" born in the next verse (90:6). What is left is small, and from the small the next beginning comes.
+
+    **90:5. Twenty-three; fifty-eight times.** *Text.* "And I saw until a time, while twenty-three shepherds (ዕሥራ ወሠለስቱ ኖላውያን) pastured, and they completed in their times fifty-eight times (ኀምሳ ወሰመንተ ጊዜያተ)."
+
+    *Reading.* The shepherding goes on after the bones have fallen. The sentence counts shepherds and times separately and does not say how the times are shared. Twenty-three is a prime, read from what is around it: before it the sheep are stripped of their own to the bone and become few; after it lambs are born and begin to see. In this vision it is the measure of the state in which what is one's own is taken away, the state from which new sight is born. Its quality in itself stays open. A lead from the same history: in Jeremiah, twenty-three years of speaking that was not heard (Jer 25:3), and in the twenty-third year the last captives carried away (Jer 52:30). Fifty-eight is two with twenty-nine, a prime that does not open here, and so it stays open as a whole.
+
+    None of these numbers is added to any other.
+
+    **Open.** The qualities of thirty-seven, twenty-three and fifty-eight in themselves. Which shepherd is "that shepherd", and whether the lament is over or against him. The kinds of አውስት and ሆባይ. Why ravens are named in 90:2 and not in 90:4.
   pre_reading:
     text: |-
       The part has a frame and a centre. At each end shepherds pasture, each in their time, and a number is given (90:1, 90:5). Between them the birds come, the sheep are eaten down to the bones, and the sheep become few (90:2–4). The Ethiopic is the only witness to these verses in the file.
@@ -7504,7 +8173,46 @@ parts:
       text: for most of the expressions in the Word have an opposite sense, which is known from the genuine
         sense, and therefore as in the genuine sense “kine” are truths of the natural, in the opposite
         sense they are falsities of the same kind
-  reading: null
+  reading: |-
+    Only the Ethiopic is given for 90:6–12. The part begins at the lowest point of the last: the sheep stripped to the bone and become few (90:4). Here something is born, sees and speaks; it is not heard and is attacked; a power grows, is cast down, grows again as one great horn, and holds. Nickelsburg notes that the verses on the horned ram are widely held to be a later addition. The reading takes the text as the manuscripts give it and does not decide that question.
+
+    **90:6. Lambs born of the white sheep.** *Text.* "And small lambs (ንኡሳን መሓስዕት) were born of those white sheep (እምእልኩ አባግዕ ጸዐድው), and they began to open their eyes and to see, and to cry to the sheep (ይጽርሑ ኀበ አባግዕ)."
+
+    *Reading.* The new thing is born within the flock, from what is white in it. "White" is said of sheep only three times: of the first sheep (89:12), here, and when "all became white" at the end (90:32). Out of what stayed true in a state stripped of its own comes a young affection, innocent. The lambs are "small", the root of the few of 90:4.
+
+    The first thing they do is see. The words are those of 89:28, where the sheep came out of the water into a place without water or grass and "began to open their eyes and to see". A beginning made once is made again after another emptying, now in lambs born of the sheep. What was stripped down to the bone is where sight begins again.
+
+    Then they "cry to the sheep": what sees turns at once to the others.
+
+    **90:7. The sheep do not hear.** *Text.* "And the sheep did not cry to them (ኢጸርሕዎሙ), and did not listen (ኢያጽምኡ) to what they told them (ዘነገርዎሙ), but they became exceedingly deaf (ተጸመሙ), and their eyes were darkened exceedingly and strongly." Both editions read so. Charles's "Yea, they cried to them" is not the Ethiopic.
+
+    *Reading.* The deaf are those who do not perceive what truth is and so do not obey; the blind are those without truths. Both ways in are closed. This is the only place in the vision where anyone is called deaf. "Told" is of the root of ነገር, "word": the vision opened with "hear my word" (85:2) and closes with "the first became a word" (90:38). Here the word of the lambs is spoken and not heard. The text sets the deepening blindness beside the lambs' seeing and does not say the one caused the other. The word for darkened eyes returns for "the blinded sheep" who are judged (90:26).
+
+    **90:8. The ravens.** *Text.* "And I saw in the vision ravens, how they flew upon those lambs, and seized one of those lambs, and dashed the sheep in pieces (ቀጥቀጥዎሙ) and devoured them." What becomes of the one lamb is not said.
+
+    *Reading.* What comes down on the new innocence is falsity, by way of thought, on the side where the lambs have just begun to see. The attack reaches both: one of the seeing young is seized, and the unhearing sheep are broken and eaten. Deafness to the lambs does not shelter the sheep.
+
+    **90:9. Horns, and one great horn.** *Text.* "And I saw until horns came out (ወፅአ) on those lambs, and the ravens cast down (ያውድቅዎሙ) their horns; and I saw until one great horn sprouted (በቈለ), one of those sheep, and their eyes were opened (ተከሥታ)."
+
+    *Reading.* A horn is "the power of truth from good" (*Arcana Coelestia* §2832). Innocence that sees comes to have power. The horns "came out", the verb of the first ox coming out of the earth (85:3) and of the white ones coming out of heaven (87:2). Falsity can at first cast that power down; "cast down" is the verb of the first ram brought down by the dogs (89:47).
+
+    Then "one great horn sprouted", on "one of those sheep". The verb is a verb of growing, as a plant grows. The text does not say who gives it, and does not say that anyone raises this one, as the Lord raised the earlier ram (89:45–46). With it the eyes are opened. In the Ethiopic this is the first horn on the sheep's side; the Greek and Aramaic of 89:43 already give the first ram horns.
+
+    **90:10. It looks, cries; the rams run.** *Text.* "And it looked upon them, and their eyes were opened (ed. 2 ወተፈትሑ; Dillmann ወተፈትሐ), and it cried to the sheep, and the rams (ዳቤላት) saw it and all ran (ሮጹ) to it."
+
+    *Reading.* Seeing opens seeing. The horned one does what the lambs did, it cries to the sheep, and now there is an answer: the rams see it and "all ran to it". "Ran" is the verb of the wolves who ran after the sheep into the sea without seeing (89:25); here those who see run to the one who sees. "All" is said of the rams, not of the sheep. The word for ram here (ዳቤላ) differs from the one of 89:42–49 (ሐርጌ), and the text does not say these rams are the lambs grown.
+
+    **90:11. Silent sheep, crying rams.** *Text.* "And with all this, those eagles and kites and ravens and ሆባይ (Dillmann adds "until now") snatch the sheep and fly upon them and devour them; and the sheep are silent (ያረምሙ), and the rams lament and cry."
+
+    *Reading.* The horn does not end the devouring; all the kinds of 90:2 are still at work. The difference is in the flock. At 90:3 the sheep cried because they were eaten; now they are silent. It is the verb of the Lord's silence while the sheep were devoured (89:58, 89:75); now the sheep are silent while they are devoured. The grief that would protest is no longer in the sheep. It is alive in the rams.
+
+    **90:12. The horn holds.** *Text.* "And those ravens fight and struggle with it, and wanted to remove (ያእትቱ) its horn, and they could not (ወኢክህልዎ)."
+
+    *Reading.* Falsity fights the power of truth from good and aims at the power itself. It cast down the lambs' horns (90:9); it cannot remove this one. "Remove" is the verb of what the shepherds "removed" from the flock (89:70); "could not" is the boars who could not stop the rebuilding (89:72). In the next verses the horned one cries for its help to come (90:13–14). Its holding is not a power of its own.
+
+    **The part as a whole.** A new beginning inside a consumed one: innocence born of what remained true, seeing and speaking. The body it was born from cannot hear it. Falsity falls on both. Power from truth grows, is cast down, then stands in one, and those who can see run to it, while the rest fall silent. The opening of eyes is partial here; it is not yet that of 90:35.
+
+    **Open.** Whose eyes are opened in 90:9–10. What becomes of the one lamb. Whether the rams are the lambs grown. Why the ravens alone act on the lambs and the horn while four kinds act on the sheep. The question of addition raised by Nickelsburg.
   pre_reading:
     text: |-
       The part follows the lowest point of the previous one. There the sheep were devoured until only bones stood, the bones fell, and the sheep became few (90:4). Here something is born, sees and speaks; it is not heard and it is attacked; a power grows in it, is thrown down, grows again as one great horn, and holds.
@@ -7969,7 +8677,56 @@ parts:
     swedenborg:
     - ref: AC 4136
       text: “to flee” denotes to be separated
-  reading: null
+  reading: |-
+    Only the Ethiopic is given for 90:13–19, and the manuscript order is kept (Charles reorders these verses and treats some as doublets).
+
+    **90:13. The assault on the horn.** *Text.* "And I saw them until there came shepherds and eagles and those eagles (ed. 2; Dillmann "those kites") and ሆባይ, and the ravens cried out (ed. 2) / they cried to the ravens (Dillmann) that they should dash in pieces (ይቀጥቅጥዎ) the horn of that ram (ዳቤላ); and they struggled with him and fought, and he struggles with them, and he cried that his help (ረድኤቱ) might come."
+
+    *Reading.* The horn is the one that sprouted at 90:9, after which eyes were opened. What is attacked is the power by which these sheep see. "Dash in pieces" is the verb of the ravens who dashed the sheep in pieces (90:8). Shepherds now come with the birds: truth perverted stands with the reasonings that devour, against the power that sees.
+
+    The ram does not hold his strength as his own. He cries for "his help" to come. The cry of the sheep once brought the Lord down (89:16).
+
+    **90:14. The help comes down.** *Text.* "And I saw until that man came who wrote the names (አስማቲሆሙ) of the shepherds, and goes up (ed. 2) / carries up (Dillmann) before the Lord of the sheep, and he helped him (ረድኦ) and showed him (አርአዮ) all, and (ed. 2) his help came down (ወረደ ረድኤቱ) to that ram." No object of "carries up" is stated.
+
+    *Reading.* The help the ram cried for "came down", the verb of the Lord who came down at the voice of the sheep (89:16).
+
+    The help is a showing: "he showed him all". No weapon is named. What the ram receives is sight of everything, which answers the horn and the opened eyes. "Show" and "all" are the words of 85:1, "I will show you all", and of 90:41, "all … was shown to me": the ram is given what the seer is given. The writer shows with one verb in both directions, to the Lord (89:70, 89:76; 90:17) and to the ram. What is seen above is given to be seen below.
+
+    This is the only verse that speaks of the shepherds' "names". The one who helps is the one by whom the quality of those who shepherd is known and kept.
+
+    **90:15. The Lord comes in wrath.** *Text.* "And I saw until that Lord of the sheep came to them in wrath (በመዓት), and all who saw him fled, and all fell into shadow (ጽላሎት; Dillmann and several manuscripts "his shadow", ጽላሎቱ) from before his face." Who "them" are is not said.
+
+    *Reading.* The Lord's wrath is told three times: against the strayed sheep at the rock (89:33), here, and with the staff at 90:18. It is reported as written, and it is what the turning away of the receiver looks like from the side of the one who turned (*Arcana Coelestia* §5798). The face is the face the sheep followed at the sea and the wolves fled (89:22, 89:26).
+
+    "Shadow" is formed on the root of the darkened eyes (ጸለለ), used of the wolves (89:21), of the sheep (89:32–33, 89:41, 89:54, 89:74; 90:7) and of "the blinded sheep" who are judged (90:26). Those who see the Lord and flee from his face fall into shadow, the condition of eyes that do not see. In Dillmann it is "his shadow": the shadow cast by his face, into which those who will not stand before it fall. Both are kept; on either, those who flee pass from the face to where its light is not direct.
+
+    **90:16. All gathered to help one another.** *Text.* "All the eagles and kites and ravens and ሆባይ gathered (ተጋብኡ), and brought with them all the sheep of the field (አባግዐ ገዳም), and they all came together and helped one another (ተራድኡ) to dash in pieces that horn of the ram." The manuscripts read "sheep of the field"; Nickelsburg's "wild beasts" is an emendation and is not followed.
+
+    *Reading.* Sheep are on the side that attacks the horn. They do not lead; the birds bring them. They are the sheep "scattered into the field and mingled" with the beasts (89:75): affections for truth, carried along by devouring reasonings and turned against the truth that would open their eyes.
+
+    "Helped one another" is the root of "help" in 90:13–14. One help comes down to the ram and shows him all; the other is a league to break what sees. One word, received and turned. "Gathered" is the verb of the gathering into the house at the end (90:33).
+
+    **90:17. The book opened.** *Text.* "And I saw that man who writes the book at the word of the Lord (በቃለ እግዚእ), until he opened (ፈትሖ) that book of the destruction which those twelve last shepherds (ዐሠርቱ ወክልኤቱ ኖሎት ደኃርያን) destroyed, and showed that they destroyed more than those before them, before the Lord of the sheep."
+
+    *Reading.* He writes "at the word of the Lord", the phrase of the sheep who went to the wolves to testify (89:18): the record is not his own judgment. To open a book is to know the states in it.
+
+    Twelve is the whole. The vision's first twelve were the twelve sheep, the whole flock (89:12). The last twelve shepherds destroy more than all before them. Said of them, twelve stands in its opposite state: the whole, turned. The numbers of the shepherds are not added together; the text does not ask for a sum.
+
+    **90:18. The staff, the earth.** *Text.* "And I saw until the Lord of the sheep came to them and took in his hand the staff of his wrath (በትረ መዓቱ) and struck (ዘበጣ) the earth, and the earth was split (ተሠጠት), and all the beasts and the birds of heaven fell (ወድቁ) from among those sheep, and sank (ተሰጥሙ) in the earth, and it covered (ተከድነት) over them."
+
+    *Reading.* "Struck" is the verb of the Lord striking the wolves (89:20). The blow falls on the earth, and what falls is what was among the sheep: the devourers are taken from their midst. The wrath is reported as written; "the anger is attributed to Jehovah, that is, to the Lord, but it is in man" (*Arcana Coelestia* §9143). The earth "split" as the sea split (89:24); the beasts "sank", the verb of the flood and the sea (89:6, 89:27); the earth "covered" them, the verb of the vessel covered over those it kept (89:1). One covering keeps; this one closes over. They "fell", the verb of the star (86:1), and the verb of those who fall down in homage at 90:30.
+
+    This is how evils are separated: "cast out from the center where they were before, to the circumferences, … and yet are retained, for they cannot be entirely destroyed" (*Arcana Coelestia* §5134). The beasts are removed from among the sheep. They are not ended: they flee in the next verse, and they are gathered as good at 90:33.
+
+    Whether the comings of 90:15 and 90:18 are one or two is not settled by the text.
+
+    **90:19. The great sword.** *Text.* "And I saw until a great sword was given (ተውህበ) to the sheep, and the sheep went out (ወወፅኡ) against those beasts of the field to kill them, and all the beasts and the birds of heaven fled from before their face." The giver is not named.
+
+    *Reading.* At 88:2 a sword was given to the kinds born of the stars, and they struck one another. Here a sword is given to the sheep, and it goes against what devoured them. It is given, not taken; and it is laid down and sealed at 90:34. At 90:15 they fled "from before his face"; here the beasts flee "from before their face", in the same words. The sheep who were silent while they were devoured (90:11) now bear what drives the devourers off. Their face has this from what was given them.
+
+    All the beasts and birds were swallowed in 90:18, and here beasts and birds flee, and they are present again at 90:30 and 90:33. The tension stays.
+
+    **Open.** Who "them" are in 90:15 and 90:18. What the man "carries up" in 90:14. One coming or two. The beasts swallowed and yet fleeing and present. What becomes of the sheep of the field. ሆባይ.
   pre_reading:
     text: |-
       Quotations of the text are from the Ethiopic of ed. 2 unless Dillmann is named. No Greek or Aramaic is given for these verses. The manuscript order is kept.
@@ -8353,7 +9110,52 @@ parts:
       ref: AC 2694
       text: That they who are being reformed are reduced into ignorance of truth, or desolation, even
         to grief and despair, and that they then for the first time have comfort and help from the Lord
-  reading: null
+  reading: |-
+    Only the Ethiopic is given for 90:20–27.
+
+    **90:20. The throne and the books.** *Text.* "And I saw until a throne (መንበር) was built (ተሐንጸ) in the pleasant land (ምድር ሐዋዝ), and the Lord of the sheep sat (ነበረ) on it, and [he] took all the sealed books (መጻሕፍተ ኅቱማተ) and opened them, those books, before the Lord of the sheep." The one who takes and opens is not named; Charles's "the other" is in neither edition.
+
+    *Reading.* The throne is "built", the verb of the house (89:36), the tower (89:50) and the rebuilding (89:72–73). It stands in "the pleasant land", where the house stood in the midst of the satisfied sheep (89:40). The judgment is set where the fulness was given.
+
+    The noun for throne is formed on the verb "sit, dwell, abide", and the Lord "sat" on it. The vision has used that verb throughout: the ox dwelt on the vessel (89:1), Enoch was told to stay (87:4), the saved sheep was made to dwell above (89:52), the shepherds were to "abide" in the command (89:63), the book was set down to remain (89:71, 89:77). What abides, and where, comes before the one who sits.
+
+    The books are plural: one was opened at 90:17, one sealed at 89:71. What was done in blindness and written without the doers knowing (89:64) now stands open.
+
+    **90:21–22. The seven; the stars; the shepherds.** *Text.* "And the Lord called those seven first white ones (ሰብዓቱ ጸዐድው ቀዳማውያን), and commanded that they bring before him, beginning with the first star that goes before those stars whose shame was like the shame of horses, and the first star that fell first; and they brought them all before him. And he said to that man who writes before him, who is one of the seven white ones, and he said to him: Take (ንሥኦሙ) those seventy shepherds to whom I delivered the sheep, and who, having taken them (ነሢኦሙ), killed more than I commanded them." The Ethiopic says "white ones", without "men"; Charles supplies "men", and his "on their own authority" is not in 90:22.
+
+    *Reading.* The seven are "first", the word of the four "who came out first" (88:1); the text does not say they are that company. Seven is the holy. What brings the accused forward is holy truth, and one of the seven, the writer, takes the shepherds. The seventy, who received the seven's quality as a commission, are judged by the seven: the holy judges what in them came to its opposite.
+
+    The first star is named twice, "that goes before" and "that fell first". Whether one star or two is not plain from the syntax.
+
+    "Take those seventy … who, having taken them, killed more": the verb is one. The shepherds took the sheep that were given them; now they are taken. The charge is the one the record was made to show: the sheep and a measure were given; the excess was theirs (89:62).
+
+    **90:23. Bound and standing.** *Text.* "And behold, all of them bound I saw, and all of them stood (ቆሙ) before him."
+
+    *Reading.* The stars were bound at 88:1 and 88:3. They "stood before him", the verb of the sheep's cry at the rock, "we cannot stand before our Lord" (89:31). Those who would not stand before him in what they were given stand before him bound. Whether "all" takes in the stars with the shepherds is not said.
+
+    **90:24–25. The stars and the shepherds.** *Text.* "And judgment (ኵነኔ) was first on the stars, and they were judged and became sinners (ወኮኑ ኃጥኣነ), and went (ወሖሩ) to the place of judgment, and they cast them (ወወደይዎሙ) into a deep (ዕሙቅ) full of fire that flames and full of pillars of fire. And those seventy shepherds were judged and became sinners, and were cast into this (ed. 2) / that (Dillmann) abyss of fire."
+
+    *Reading.* Judgment begins with what fell from above and passes to those who were set over the sheep.
+
+    The verse holds both sides of the act: they "went" to the place of judgment, and others "cast them". The text does not say the Lord cast them. "The Lord casts no one into hell, but everyone casts himself into hell" (*Heaven and Hell* §548) agrees with the going; the casting by others stands beside it in the text.
+
+    "They became sinners" uses the vision's verb of becoming (ኮነ). The same verb says at the end that "all became white" (90:32), "all … good" (90:33) and "all became white oxen" (90:38). Judgment and restoration are told in one grammar: each becomes what it is.
+
+    The "deep" is the word of the first star's abyss (88:1), which was narrow and dark. Now it is "full of fire". Fire is love, and in the opposite sense the love of self (*Heaven and Hell* §570). The darkness there and the fire here may be the hidden and the opened state of one place, now that the books are opened; the text does not say so. "Full" is the word of the full table before the Lord (89:50) and of the house "very full" at the end (90:36). The pillars of fire use the word of the pillars of the old and new house (90:28–29). What upholds them now is fire: their own love, turned.
+
+    **90:26–27. The blinded sheep.** *Text.* "And I saw at that time how one abyss like it was opened in the midst of the earth, full of fire, and they brought those blinded sheep (አባግዕ ጽሉላን), and all were judged and became sinners, and were cast into this deep of fire, and they burned (ወውዕዩ); and this abyss was at the right (በየማኑ) of that house. And I saw those sheep burning, and their bones burning."
+
+    *Reading.* The sheep have their own abyss, like the first. They are "the blinded sheep", with the verb of the darkened eyes that runs from the wolves (89:21) through the sheep (89:32–33, 89:41, 89:54, 89:74; 90:7). These had been shown a way and strayed (89:32), forsook the house and were blinded (89:54), and would not hear the lambs (90:7). Not every blinding in the vision is final: eyes close and open again (89:41; 90:9–10). Those judged are those who are blinded when the judgment comes.
+
+    The fire takes only those who had received something from above: the stars came from heaven, the shepherds received a commission, the sheep received sight (89:28, 89:41). The beasts are not judged in fire. They sank in water (89:6, 89:27) or were swallowed by the earth (90:18), and the beasts of the field are gathered into the house as good (90:33). Burning signifies "what is profane" (*Apocalypse Revealed* §767), and the profane is the opposite of the holy. Only what has received the holy can turn it. A wolf never had light to turn. The verb "burn" has one other place in the vision: the tower where the Lord stood was "burned" (89:66). The text does not join the two.
+
+    The abyss is "at the right of that house". Facing the Lord in the east, the right is the south, where the light is full: understanding in clear light (*Heaven and Hell* §§141, 150). In the hells too "the south is to their right" (§151). Those who were given sight and blinded burn on the side of sight, where the light is full and they will not see. The old house is laid "at the right of the land" with the same word (90:28). The word is the same; the text does not say the place is.
+
+    Bones appear only here and at 90:4, where they stood alone and then fell. Here the burning reaches the bones too, the last ground of these affections. No help is told for these sheep.
+
+    **The part as a whole.** The Lord sits where the house stood. What was sealed is opened. What fell from above, what was set to lead, and what was given sight and would not see are each brought, bound, judged, and become what they are; each goes into the fire of its own love turned. The order of the telling sets this judgment before the old house is rolled up (90:28).
+
+    **Open.** Who takes and opens the books. One star or two in 90:21. Whether "all" in 90:23 includes the stars. Whether the darkness of 88:1 and the fire of 90:24 are one place. How the burning of the blinded sheep stands to the gathering of "all who had perished" (90:33).
   pre_reading:
     text: |-
       This part rests on the Ethiopic alone. The part file gives no Greek or Aramaic for 90:20–27.
@@ -9007,7 +9809,72 @@ parts:
       text: for most of the expressions in the Word have an opposite sense, which is known from the genuine
         sense, and therefore as in the genuine sense “kine” are truths of the natural, in the opposite
         sense they are falsities of the same kind
-  reading: null
+  reading: |-
+    Only the Ethiopic is given for 90:28–36.
+
+    **90:28. The old house taken away.** *Text.* "And I stood (ቆምኩ) to see until he rolled up (ed. 2 ጠወሞ) / immersed (Dillmann ጠምዖ) that old house (ቤት ብሉይ), and they brought out all the pillars, and all its planks (ተክሉ; uncertain) and its ornament were rolled up with it, and they brought it out and put it (ወደይዎ) in one place at the right of the land (በየማነ ምድር)." Dugan reports that the manuscripts have the singular for the first verb, the majority "immersed", one "rolled up". Charles's "they folded up" and "south" are not the Ethiopic.
+
+    *Reading.* Enoch "stood" to see, what the sheep could not do before their Lord (89:31) and were given to do in the house (89:36).
+
+    The house taken away is the house built by a sheep who became a man (89:36), widened with its tower (89:50), forsaken (89:51, 89:54), dug down (89:66), and raised again by three sheep with a tower "named" high and bread that was not pure (89:72–73). It is the house of the sheep: the outward order of truth in which those who could not stand before the Lord's face were made to stand. It is a former state. Before regeneration a person "acts from obedience; but after regeneration from affection. These two states are inverse to each other; for in the former state truth rules, but in the latter good rules" (*Arcana Coelestia* §8505). The old house is the state in which truth rules from outside, the law that held them while they could not yet hold it themselves.
+
+    It is not burned and not broken. The whole of it, pillars, planks and ornament, is taken out together and put in one place. On one witness it is rolled up, on the majority immersed; neither is chosen; on both it is brought out and "put in one place". A state that has been lived is not erased. Evils "are cast out from the center where they were before, to the circumferences … and yet are retained, for they cannot be entirely destroyed" (*Arcana Coelestia* §5134). The old house was the Lord's house and its bread was polluted, both: what was holy and what had mingled with it. Even so, what served is not condemned for having served: the first affection for truth "necessarily precedes; nevertheless it is successively purified by the Lord, till at last falsities and evils are removed and are cast as it were into the circumference; and yet they had been of service as means" (*Arcana Coelestia* §3089).
+
+    "Put" (ወደየ) is the verb of the stars put into the abyss and the cleft (88:1, 88:3) and of the stars, shepherds and blinded sheep cast into the fire (90:24–26). The old house is "put" with that verb, but into "a place", and no fire is told of it. It is put "at the right of the land". Facing the Lord in the east, the right is the south, the understanding in full light (*Heaven and Hell* §§141, 150). The former state is not destroyed. It is moved out of the centre and laid where it is seen clearly, understood for what it was. The abyss of the blinded sheep is "at the right of that house" with the same word (90:26): the same side, the side of full light; there those who had sight and would not see burn, here what served is kept. The text says the word is the same; it does not say the place is.
+
+    **90:29. The new house.** *Text.* "And I saw the Lord of the sheep until he brought (አምጽአ) a new house (ቤተ ሐዲሰ), greater and higher (ልዑለ) than that first, and set it up (አቀሞ) in the place of the first, which had been rolled up; and all its pillars new, and its ornament new and greater than the first, the old one, which he had brought out; and all the sheep in its midst." Most manuscripts read "all the sheep in its midst"; some read "the Lord of the sheep in its midst".
+
+    *Reading.* The first house was built by a sheep and rebuilt by sheep. This house the sheep do not build: "the Lord brought" it. "He who acts from truth leads himself, whereas he who acts from good is led by the Lord" (*Arcana Coelestia* §8505). The good in which they now live is given whole, not repaired.
+
+    It is "higher": the adjective of the "high roof" from which the seven channels poured (89:2) and of the "high chamber" from which the Lord came down at the voice of the sheep (89:16). The house has the height that until now belonged to the place the Lord came from. The Lord "set it up", the verb of the sheep made to "stand" in the first house (89:36). The place stays the same; what stands in it is new.
+
+    "All the sheep in its midst", and the midst is the inmost. The other manuscripts put the Lord there; both are kept. No tower is named anywhere in this part, though both earlier houses had one (89:50, 89:73). The tower was the place above the house where the Lord stood. Silence is not a statement, and the text does not say there is no tower. What it says is that the house itself is higher, and that those it holds are in its midst. Tiller notes that the house without the tower becomes home to all the animals; Dugan compares the city without a temple (Rev 21:22).
+
+    **90:30. All fall down.** *Text.* "And I saw all the sheep that were left (እለ ተርፉ), and all the animals (እንስሳ) on the earth, and all the birds of heaven, falling down (ይወድቁ) and worshipping those sheep, and entreating them (ያስተበቍዕዎሙ) and obeying them (ይሰምዕዎሙ) in every word (በኵሉ ቃል)."
+
+    *Reading.* Three words come back here from far in the vision, each in the other state. "Animals" (እንስሳ) is the word for "every animal" that sank in the flood and could not come out (89:6); here all the animals of the earth are alive before the sheep. "Fall" is the verb of the star that fell (86:1), of the bones that fell (90:4), and of the beasts and birds that fell from among the sheep into the earth (90:18); here it is the falling down of homage, "humiliation, reception, and acknowledgment" (*Apocalypse Explained* §290). "Obey" is the verb "hear": "hear my word" (85:2), the testimony to the wolves that was not heard (89:17–19), the lambs' word that the deaf sheep did not hear (90:7). Now all the animals and birds hear the sheep "in every word".
+
+    "Entreat" is the verb of the writer who entreated the Lord for the sheep (89:76). Now it is made to the sheep, and next to the white ox (90:37).
+
+    "The sheep that were left" also fall down "to those sheep". The text distinguishes them, though 90:29 has "all the sheep" in the house. Swedenborg's remains, goods and truths stored up within, may be read with "were left"; the verse says only that they were left.
+
+    **90:31. Enoch set among them.** *Text.* "And after that those three who were clothed in white, who had taken me up before, took me by his hand (ed. 2) / by my hand (Dillmann), and the hand of that ram (ዳቤላ) also holding me, they took me up (አዕረጉኒ) and set me (አንበሩኒ) in the midst of those sheep, before (or: without; እንበለ) the judgment took place."
+
+    *Reading.* The three are those who took Enoch by the hand and lifted him from the generations of the earth to see (87:3). They carry the same seer again, now from the height into the midst. That is three as one thing through the degrees: lifted to see from apart, and set at last within what he saw. With them is "the hand of that ram", the horned one who cried for help and was shown all (90:13–14). The one who received sight from above now holds the seer. "Set me" is the verb of "made him dwell" (89:52) and of the throne (90:20): the seer is made to abide in the midst.
+
+    The last clause is a tension. The judgment has already been told (90:20–27). The word እንበለ is used in the vision for "before" (85:3) and for "without" (89:44). Both senses are kept.
+
+    **90:32. All white.** *Text.* "And those sheep all became white (ኮኑ ኵሎሙ ጸዐዳ), and their wool great and clean (ንጹሕ)."
+
+    *Reading.* "White" was said of sheep only of the first sheep (89:12) and of those from whom the lambs were born (90:6). Now all are white. Wool is good in ultimates: truth and good through to the outermost. "Became" is the verb of "they became sinners" (90:24–26). "Clean" is the word denied of the bread before the rebuilt tower (89:73).
+
+    **90:33. The gathering.** *Text.* "And all who had perished (ተሀጕሉ) and been scattered (ተዘርዘሩ), and all the beasts of the field (አራዊተ ገዳም), and all the birds of heaven, were gathered (ተጋብኡ) in that house; and the Lord of the sheep rejoiced (ተፈሥሐ) with great joy, because they all became good (ኮኑ ኵሎሙ ኄራነ) and returned (ገብኡ) to his house." All the manuscripts have the beasts in the house; Nickelsburg emends.
+
+    *Reading.* This is the centre of the part. "Perished" is the verb of the oxen of the flood (89:6), of the wolves in the sea (89:27), of the great sheep (89:37) and of the sheep the shepherds destroyed. "Scattered" is the sheep scattered into the field (89:75). "Gathered" is the verb of the oxen gathered before they drowned (89:5) and of the birds gathered to break the horn (90:16). Every one of these verbs is turned here.
+
+    The beasts are named with the very name of those that tore the sheep (89:55) and against whom the sword was given (90:19): "beasts of the field". The image and the word are kept, and they "became good". They are not other creatures. They are the same affections and thoughts, the same states of the self that devoured, turned. "Heaven in a man removes hell from him" (*Arcana Coelestia* §9334): driven out by force they came back, again and again; given something better to love, they change. A quality that devoured when it was turned to itself is good in the Lord's house. The text does not say how beasts and birds are present after they were swallowed (90:18) and fled (90:19).
+
+    "Rejoiced" is the verb of 89:58, where the Lord rejoiced "because they were devoured". Here he rejoices "because they all became good". One verb, and the reasons stated are opposite.
+
+    **90:34. The sword laid down; the house does not hold them.** *Text.* "And I saw until they laid down (አስከብዎ) that sword which had been given to the sheep, and they brought it back (አግብእዎ) into his house, and it was sealed (ኀተማ) before the face of the Lord; and all the sheep were shut in (ተዐጽው) in that house, and it did not hold them (ወኢያግመሮሙ)." Charles's "invited" is not the Ethiopic.
+
+    *Reading.* The sword "was given" (90:19); it is not kept by those who used it. "Laid down" is the causative of "lie down", the verb of the bed of the vision (85:3), of the leaders who lay down when their work was done (89:37–39, 89:48), and of Enoch lying down in the midst at the end (90:39). The fighting is laid to rest. "Brought it back" is the causative of "return". The sword is not broken and not thrown away: it is brought into the house, into the good, and sealed before the Lord, as the record was sealed (89:71). Truth that had to fight now rests within good.
+
+    All the sheep are shut in the house, and "it did not hold them". What is received is more than the form that receives it.
+
+    **90:35. All see.** *Text.* "And the eyes of them all were opened (ተከሥታ), and they look on the good (ወይኔጽሩ ሠናየ; or "they see well"), and there is not one among them who does not see."
+
+    *Reading.* Through the whole vision sight has been opened and lost again: the wolves' eyes darkened (89:21), the sheep's opening begun (89:28) and closed (89:32), sight that came and went (89:41), eyes dug out (90:2), the lambs' sight and the sheep's deafness (90:6–7), eyes opened by the one who looked at them (90:9–10). "They do not see" was said of the sheep and their shepherds over the rebuilt house (89:74); here it is denied of every one. "Opened" is the verb of the earth uncovered after the flood (89:8). "Good" is the word of the good place of 89:40.
+
+    No one shows anyone the way any more, and no one has to be led. They see. In the history the vision traces, the Word came to people from outside: as something taught, as law, as rule. Here it is no longer outside. This is the law written on the heart (Jer 31:33), of which Swedenborg says the most ancient people "had the Word written on their hearts" (*Arcana Coelestia* §2896). It is the state of the beginning, with the difference that those who are in it now have come to it through everything the vision has told.
+
+    **90:36. The house very full.** *Text.* "And I saw that that house became great and broad and very full (ምሉአ ፈድፋደ)."
+
+    *Reading.* "Great and broad" repeats what was said of the first house at its fullest (89:50), and "full" is the word of the full table. "Very" (ፈድፋደ) is the vision's word of excess: the wolves prevailed "exceedingly" (89:19), the shepherds destroyed "more" than they were commanded (89:61, 89:69; 90:17), the sheep became "exceedingly" deaf (90:7). Here the house is "exceedingly" full. What went beyond its measure in the shepherds goes beyond it here in the fulness of the good. The same word, the other state.
+
+    **The part as a whole.** A former state, the house of truth that ruled from outside, is set aside on the side of light, not destroyed. The Lord brings in its place a new and higher one, and all are in its midst. The affections and thoughts that fell on the sheep fall down before them, hear them and become good, and are gathered with all that perished and was scattered. The seer is set in the midst. The truth that fought is laid to rest in the good. All see, and the house is more than full. It is a state, and the text gives it no name, place or date.
+
+    **Open.** Rolled up or immersed (90:28). Who acts in 90:28, "he" and "they". The planks. The sheep or the Lord in the midst (90:29). The sheep "that were left" beside "all the sheep". "Before" or "without" judgment (90:31). How the beasts and birds are present after 90:18–19. The house that does not hold them beside the house very full.
   pre_reading:
     text: |-
       **90:28. The old house is rolled up and carried out**
@@ -9383,7 +10250,48 @@ parts:
       text: for most of the expressions in the Word have an opposite sense, which is known from the genuine
         sense, and therefore as in the genuine sense “kine” are truths of the natural, in the opposite
         sense they are falsities of the same kind
-  reading: null
+  reading: |-
+    Only the Ethiopic is given for 90:37–38. This is the last thing Enoch sees before he lies down and wakes (90:39): a white ox born, and a change that runs on from it.
+
+    **90:37. The white ox.** *Text.* "And I saw that one white ox (አሐዱ ላሕም ጸዐዳ) was born (ተወልደ), and his horns great; and all the beasts of the field and (Dillmann: all) the birds of heaven fear him (ይፈርህዎ) and entreat him (ያስተበቍዕዎ) at all times (በኵሉ ጊዜ)." The text does not say of whom he is born or where, and gives no colour for his horns.
+
+    *Reading.* The vision began with one white ox coming out of the earth (85:3). White oxen followed (85:8–10); one was taught a mystery and became a man (89:1, 89:9); another was born "in their midst" among the beasts and birds (89:10), and from his line came the wild ass, the black boar and the first sheep (89:11–12). From there the story is told of sheep, and no white ox appears until here. The form in which the vision began is born again, after everything that branched from it.
+
+    The ox is the affection for good, the good of love from which everything else in the vision came forth. White is that good in the light of truth; great horns are its power. For the whole of the sheep's history the vision has had no bull. The sheep, the affection for truth, needed eyes, a way, a house, leaders and shepherds; through all of it what was missing was the affection for good that does what it loves. Here it is born. The text names no parents, and a sheep is not said to bear him.
+
+    The beasts and birds are the kinds born in 89:10, the devouring states of the self, "beasts of the field" by name (89:55; 90:19). They fled before the sheep's sword (90:19), fell down before the sheep and heard them (90:30), and were gathered as good (90:33). Now they "fear" the white ox and "entreat" him, and no flight is told. Fear runs through the vision in many states: the oxen's dread (86:5), the wolves' fear that turned into oppression (89:15), the sheep who feared their Lord and could not stand before him (89:30–31), the beasts who feared the ram and fled (89:49). Here fear stands with petition. Swedenborg writes that "to fear God is to love him, by fearing to do evil because it is against him" (*Apocalypse Revealed* §628). The text names fear and entreaty, not love; the fear that asks is fear received.
+
+    "At all times": the shepherds had their times, "each in his time", and the times were completed (90:1, 90:5). Now all times are times of petition before the white ox.
+
+    **90:38. All become white oxen.** *Text.* "And I saw until all their kinds (አዝማዲሆሙ) were changed (ተወለጠ), and they all became white oxen (አልሕምት ጸዐድወ)." The nearest plural before "their" is the beasts and birds. The sheep are not named in these two verses. The verse does not say by whom or by what the change is made.
+
+    *Reading.* "Change" stands in the vision only here and at 86:2, where after the first star came down the great and black oxen changed their stalls, their pastures and their calves. A change at the beginning of the confusion, and a change at its end.
+
+    The vision opened the many kinds out of cattle; here every kind is changed back into the form they all came out of, and into one colour. The kinds are not removed. They are "changed", and the text keeps them as "all". When all become white oxen, nothing in them any longer turns the life they receive into devouring. All have the good of the beginning, in the light. That the end is told in oxen and not in sheep follows from the place the ox has had from the first: the affection for good is the form every kind came out of and the form into which it returns. The affection for truth has done its work: it has come to good. The Lord is still "the Lord of the sheep", and the text does not say the sheep cease to be.
+
+    **90:38. The first becomes a word, and the word a great beast.** *Text.* "And the first (ቀዳማዊ) in their midst became a word (ነገረ), and that word became a great beast (አርዌ ዐቢየ), and on its head (ርእሱ) were great and black horns (አቅርንት ዐቢያት ወጸሊማት)." All the manuscripts read "word". Charles's "lamb", and the animals other editors put in its place, are conjectures with no manuscript behind them, and are not followed. Dugan keeps "word" and compares John 1:14.
+
+    *Reading.* "The first" is not identified. The white ox of 90:37 is the nearest antecedent, and ቀዳማዊ was the name of the first ox at the beginning (85:6–7). It was also the name of the first star (86:3; 88:1) and of the first ram (89:47). The nearest reading is the white ox; the text does not say.
+
+    What is first and "in their midst", inmost, "became a word". The noun ነገር stands in the vision only here and in "hear my word" (85:2); at 90:7 its verb is the lambs' speaking that the deaf sheep did not hear. The telling opened with a word given to be heard. At the end a word stands inmost among all who have been changed.
+
+    Through the vision the Word came to people from outside, each time in the form their state could take. It came as a mystery taught to one (89:1). It came as a house, an order of truth, in which those who could not stand before the Lord's face were made to stand (89:36). It came as rule, given by a word spoken to one who would lead (89:45–46). Each time it came to one and was carried to the rest. Here it comes to no one. It is "in their midst", among all, and inmost. This is the Word within: celestial sight, the law written on the heart (Jer 31:33), which Swedenborg says the most ancient people had, "the Word written on their hearts" (*Arcana Coelestia* §2896). It is the state of the beginning, of the first white ox, with this difference: then it was as children have it; now it is had by those who came to it through everything the vision told.
+
+    The word does not stay a word. It "became a great beast". አርዌ is the singular of the vision's word for the beasts that tore the sheep (አራዊት). The same name now stands for something great over which the Lord rejoices: one word, turned in the devourers and here received. Truth does not remain only known. It lives as affection, and a great one.
+
+    On its head are great and black horns. Black is the absence of light, what is one's own; horns are power. Black in this vision stood on the side of what struck and devoured (85:4–5; 89:12). The black calf at the beginning was black all through: the self and its power were one, and the power struck the good. Here only the horns are black. They are the power of the self, not the self. That power has not been taken away, and it is great. It is wielded now by the good, the Lord's good, through the affection for that good that the ox is. When the Lord instils good into what is one's own, "it still retains its identity, but becomes heavenly and most happy" (*Arcana Coelestia* §252). The text states no act of these horns: no goring, no battle. The sword has already been laid down (90:34). The power that once killed is here, whole, and it serves.
+
+    The horns are "on its head". The shepherds destroyed "by their head" (89:62), the head become the source in place of the command. Here the head is the seat of what came from the word, and it bears the power of the self. One head in two states; the text does not join the two verses.
+
+    Red, the colour of the good the black calf struck out of sight (85:4), is last named at 89:9 and not at the end. The vision ends in white and black. What became of red the text does not say.
+
+    **The rejoicing.** *Text.* "And the Lord of the sheep rejoiced over them (ዲቤሆሙ) and over all the oxen." Charles's "over it" is not the Ethiopic.
+
+    *Reading.* The joy is over "them" and over "all the oxen": over the whole. The verb was said of the Lord when the sheep were devoured (89:58) and when all were good and returned to his house (90:33). The vision ends on it.
+
+    **The state and its history.** The vision names no one, and it is exact about a state and not about its form in history. What it describes is this: after the whole history of the affection for truth, the affection for good is born again, all who devoured come to petition it, all kinds are changed into it, and the Word stands within, not outside. The library reads that state as fulfilled in Jesus, who lived it and gave it to all (*The Bridge That Became the Path*). That is a reading on the plane of history, and it rests on its own evidence, not on this text. The text gives the state.
+
+    **Open.** Whose kinds are changed: the beasts and birds, or all. Who "them" are in "rejoiced over them". Whether "the first" is the white ox of 90:37. Whether the black horns are the great horns of the ox. Where red is at the end.
   pre_reading:
     text: |-
       This part is the last thing Enoch sees before he wakes (90:39). It has two sights: a white ox that is born, and a change that runs on from it. The Ethiopic is the only witness available for it.
@@ -9599,7 +10507,44 @@ parts:
     swedenborg:
     - ref: AE 406b
       text: “to be astonished,” “affrighted,” and “troubled,” signify to be entirely changed as to state
-  reading: null
+  reading: |-
+    Only the Ethiopic is given for 90:39–42. The telling closes. Enoch no longer watches the animals: he lies down, wakes, blesses, weeps and remembers.
+
+    **90:39. Lying down and waking.** *Text.* "And I lay down (ሰከብኩ) in their midst, and I awoke (ወነቃሕኩ), and I saw everything (ወርኢኩ ኵሎ)." Both editions agree. At 90:31 Enoch was set "in the midst of those sheep".
+
+    *Reading.* The seer, first lifted out of the generations of the earth to see from a high place (87:3–4), then set within those he saw (90:31), ends at rest among them, not above or apart. The verb "lie down" frames the whole: the vision was seen "on my bed", the noun of this verb (85:3); the leaders lay down when their work was done (89:37–39, 89:48); the sword was laid down at the end of the fighting (90:34). Now the one who watched lies down too. "To lie down" signifies "a state of tranquillity" (*Arcana Coelestia* §3696). Waking follows at once; the text gives no ground for reading a death.
+
+    What waking gives is "everything", the word of 85:1, "I will show you all of it", and of the charge to stay "until you see all" (87:4). Whether this lying down is inside the vision or already the waking on the bed of 85:3 the text does not say. The two lyings meet here.
+
+    **90:40. Blessing and glory.** *Text.* "And this (Dillmann: this is) the vision which I saw while I lay; and I awoke, and I blessed (ወባረክዎ) the Lord of righteousness (እግዚአ ጽድቅ), and to him I gave glory (ስብሐተ)." The waking is told a second time.
+
+    *Reading.* The first thing Enoch does with what he has seen is to turn it back to the one it came from. He does not hold the vision as his own knowledge.
+
+    He "gave glory". Glory belonged first to the Lord's face (89:22) and was given to the land (89:40); a ram had glory as his and "forsook" it (89:44, in the Ethiopic). Here the seer gives glory back to its source. The ram let it go; the seer returns it. The text does not join the two. Read together they are the two movements this whole vision has shown: what is given, turned toward the self, and what is given, known as given.
+
+    Inside the vision the Lord is "the Lord of the sheep". On waking Enoch names him "the Lord of righteousness", and the name stands only here in 85–90. "'White' … signifies truth, properly the Lord's righteousness and merit, and derivatively the Lord's righteousness and merit in man" (*Arcana Coelestia* §3993). The vision ended with all the sheep white (90:32) and all kinds white oxen (90:38). Read with that statement, the seer names the Lord on waking by the quality that the whiteness of all showed: his righteousness, in them. This is a reading resting on a witness; the text does not make it. In the book's account of the first vision, too, Enoch wakes and blesses, there "the Lord of judgement" (1 Enoch 83:11, Charles 1917); that lies outside the source text of this file.
+
+    **90:41. The weeping.** *Text.* "And after this I wept a great weeping, and my tears did not stop (ኢቆመ) until I could not endure it; when I see (ed. 2 እምዘይወርዱ, hard to construe; Dillmann "when I see, they come down", ይወርዱ) because of what I saw; for all comes out (ed. 2 ይወፅእ; Dillmann "comes", ይመጽእ) and is fulfilled (ይትፈጸም), and all the deeds of men (ምግባረ ሰብእ), each in its portion (በበ ክፍሉ), were shown to me (ተርእየ ሊተ)."
+
+    *Reading.* Here the text names what was shown: "all the deeds of men, each in its portion". What appeared as oxen and stars, sheep and beasts, shepherds and birds is gathered under what people do. The vision gives its own key at its end: the images are states, as they show in deeds. The word for "men" (ሰብእ) is the word of 87:2, where those from heaven came "as the likeness of white men", and of 89:1, where the ox "became a man"; it stands nowhere else in the vision. The form in which help came down, and which the ox came to, is the name of those whose deeds were seen.
+
+    "Each in its portion" answers the shepherds' record, kept "one by one" (89:62, 89:64). What the writer showed the Lord (89:70; 90:17) is now shown to the seer, as the ram was shown "all" (90:14), with the verb the telling began with (85:1).
+
+    "All comes out and is fulfilled." "Fulfilled" is the root of the shepherds who "completed" their times (90:1, 90:5). This is prophecy as the reading of a state. Most of the vision has traced a state through the history its writer could read, from the first ox through the flood, Egypt, the wilderness, the house, the kings, the prophets, the fall and the return, and it gives no name, date or outward form for any of it. It then tells how the state concludes, and there it gives no names either. What it is exact about is the state: what follows what. It says that all will come and be fulfilled. It does not say when.
+
+    The words of the weeping take up words of the vision. The tears "did not stop", literally did not stand, the verb that ran through it (89:31, 89:36; 90:23). He "could not" endure, the seer's "I could not" of 85:4, 89:6 and 89:67. In Dillmann the tears "come down", the verb of all that came down in the vision (86:3; 89:16; 90:14). The weeping comes after the blessing and does not cancel it. The vision ends in joy (90:33, 90:38), and the good end does not take away grief over what must come to pass on the way. The text does not say which scene brings the tears; it gives the whole as the reason. Enoch wept inside the vision over the sheep (89:69); now, awake, he weeps again, knowing that what he saw will be.
+
+    **90:42. The night and the first dream.** *Text.* "(Dillmann: And) on that night I remembered my first dream (ሕልምየ ቀዳማዊ), and because of it I wept and was troubled (ተሀወኩ), because I had seen that vision."
+
+    *Reading.* The telling began with "another dream" (85:1) and ends with "my first dream" remembered. The two are held in one night. The book tells the first dream before this one (1 Enoch 83:3–9, Charles 1917): heaven collapsing and the earth swallowed in a great abyss; Enoch is told to pray that a remnant may remain on the earth, and he prays. That is outside the source text of this file and nothing in this reading rests on it. Within 85–90, what was seen last brings back what was seen first, and the grief takes in both. Whether "it" and "that vision" point to the first dream or to the vision just told is not settled.
+
+    To be troubled is to be changed in state: Enoch does not come out of the seeing as he went in.
+
+    The last word of substance in the telling is "first" (ቀዳማዊ), the word of the first ox (85:6–7), the first star (86:3), the first ram (89:47), the first house (90:29) and "the first in their midst" who became a word (90:38).
+
+    **The part as a whole.** The seer rests in the midst of what he saw, wakes and sees all. He gives the seeing back as blessing and glory, names the Lord by his righteousness, and weeps because all that was shown, the deeds of men, each in its portion, will come and be fulfilled. The first dream returns, and he is changed.
+
+    **Open.** Whether the lying down "in their midst" is inside the vision or the waking. Whether the two wakings are one. The sense of ed. 2's እምዘይወርዱ. "Comes out" or "comes". Whether "it" and "that vision" in 90:42 are the first dream or the vision just told.
   pre_reading:
     text: |-
       This part closes the telling. Enoch is no longer watching the animals. He lies down, wakes, blesses, weeps, and remembers.

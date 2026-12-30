@@ -12,11 +12,13 @@ This report takes three passages of *1 Enoch* and asks of each whether it is com
 
 The Letter of Jude quotes *1 Enoch* as prophecy (Jude 14–15), and the *Epistle of Barnabas* cites it as Scripture (*Barn.* 16.5; Nickelsburg 2001, 87). The Ethiopian church kept it in its Bible, and the other churches let it go. The date of a book and the name of its author settle its place in the history of literature. Whether it has an inner sense is another question, and it has to be answered from the text. Swedenborg uses the same measure: "The books of the Word are all those which have an internal sense" (*AC* §10325). He denies it to the Song of Songs because that book "does not contain within it heavenly and Divine things in a series, as do the holy books" (*AC* §9942:5).
 
-*A Garden Enclosed* (§2.1) makes three criteria of this, and they are used here.
+The measure, then, is whether the details of a passage, its creatures and numbers, its times and places, are governed by the fixed relation of natural things to spiritual ones, and whether together they carry one sense. Three questions make this possible to check (compare *A Garden Enclosed* §2.1).
 
 1. **Function.** The meaning of an image must lie in what the thing does, in nature and in the passage. The reading fails where the meaning has to be brought in from outside.  
 2. **Consistency.** The image must mean the same wherever the text uses it. The reading fails where one verse needs a different meaning from the next.  
-3. **Series.** The images must form a sequence in which one state leads to the next. The reading fails where the parts could change places without loss. Such a passage displays its images and tells nothing with them.
+3. **Series.** The images must form one course, in which each state leads to the next. The reading fails where the course breaks, or where its parts contradict one another.
+
+A detail whose meaning is not known does not count against a passage, as long as it follows the same rules as what stands around it. A passage in which almost nothing resolves is not composed in correspondence.
 
 ### **1.2 The Procedure**
 
@@ -82,7 +84,7 @@ The Enochic books say themselves that the lights of heaven signify something. Wh
 ### **3.2 What Sun and Moon Do**
 
 * **The sun gives light and heat.** It is "quite filled with illuminating and heating fire" (72:4), and from its doors "is warmth diffused over the earth" (75:4).  
-* **The moon has light, and only light.** "There is nothing else in her save her light" (78:17).  
+* **The moon has nothing but the light she is given.** By day she cannot be seen, "because without its light there is nothing else in it" (78:17, in Neugebauer 1981, 28).  
 * **Her light is not her own.** Uriel shows "when light is transferred to the moon, and on which side it is transferred to her by the sun" (78:10). It comes to her "in definite measures", by sevenths (78:4). When it is spent, "her circumference is empty, void of light" (78:14).  
 * **She is full when she faces him.** She becomes full on the day when she rises in the east as the sun sets in the west, and stands "over against the sun" (78:13).  
 * **She is measured by him and falls short.** The sun and the stars complete the year; she comes to the end of hers ten days early (74:12–17).
@@ -209,25 +211,26 @@ What they say concerns the present state as well as the beginning. The moon is b
 2. Charles, R. H., ed. *The Apocrypha and Pseudepigrapha of the Old Testament in English.* 2 vols. Oxford: Clarendon Press, 1913. Vol. 2 has the translation of *1 Enoch* quoted here, cited by chapter and verse, except for 71:14 (Nickelsburg and VanderKam 2012), and the translation of *Jubilees*.
 3. *Epistle of Barnabas.* Cited as *Barn.* for 16.5, as given in Nickelsburg 2001.
 4. Milik, J. T., ed. *The Books of Enoch: Aramaic Fragments of Qumrân Cave 4.* With the collaboration of Matthew Black. Oxford: Clarendon Press, 1976.
-5. Swedenborg, Emanuel. *Arcana Coelestia*. Translated by John Clowes, revised and edited by John Faulkner Potts. Standard Edition. 12 vols. West Chester, PA: Swedenborg Foundation, 2009. Cited by section number (§). Isa 30:26 is quoted as given in §395.
-6. Swedenborg, Emanuel. *Doctrine of the Lord* and *Doctrine of the Sacred Scripture*. In *Four Doctrines*, translated by John Faulkner Potts. Standard Edition. West Chester, PA: Swedenborg Foundation, 2009. Cited by section number (§).
-7. Swedenborg, Emanuel. *Heaven and Its Wonders and Hell*. Translated by John C. Ager. Standard Edition. West Chester, PA: Swedenborg Foundation, 2009. Cited by section number (§).
-8. Swedenborg, Emanuel. *True Christian Religion*. Translated by John C. Ager. Standard Edition. 2 vols. West Chester, PA: Swedenborg Foundation, 2009. Cited by section number (§).
+5. Neugebauer, Otto. *The 'Astronomical' Chapters of the Ethiopic Book of Enoch (72 to 82): Translation and Commentary.* With additional notes on the Aramaic fragments by Matthew Black. Det Kongelige Danske Videnskabernes Selskab, Matematisk-fysiske Meddelelser 40:10. Copenhagen: Munksgaard, 1981. Quoted for 78:17.
+6. Swedenborg, Emanuel. *Arcana Coelestia*. Translated by John Clowes, revised and edited by John Faulkner Potts. Standard Edition. 12 vols. West Chester, PA: Swedenborg Foundation, 2009. Cited by section number (§). Isa 30:26 is quoted as given in §395.
+7. Swedenborg, Emanuel. *Doctrine of the Lord* and *Doctrine of the Sacred Scripture*. In *Four Doctrines*, translated by John Faulkner Potts. Standard Edition. West Chester, PA: Swedenborg Foundation, 2009. Cited by section number (§).
+8. Swedenborg, Emanuel. *Heaven and Its Wonders and Hell*. Translated by John C. Ager. Standard Edition. West Chester, PA: Swedenborg Foundation, 2009. Cited by section number (§).
+9. Swedenborg, Emanuel. *True Christian Religion*. Translated by John C. Ager. Standard Edition. 2 vols. West Chester, PA: Swedenborg Foundation, 2009. Cited by section number (§).
 
 **Scholarly Works:**
 
-9. Dugan, Elena. "The Nature of the Beast: The Animal Apocalypse(s) of Enoch." PhD diss., Princeton University, 2021. http://arks.princeton.edu/ark:/88435/dsp01sx61dq363.
-10. Nickelsburg, George W. E. *1 Enoch 1: A Commentary on the Book of 1 Enoch, Chapters 1–36; 81–108.* Hermeneia. Minneapolis: Fortress Press, 2001.
-11. Nickelsburg, George W. E., and James C. VanderKam. *1 Enoch 2: A Commentary on the Book of 1 Enoch, Chapters 37–82.* Hermeneia. Minneapolis: Fortress Press, 2012.
-12. VanderKam, James C. "Enoch's Science." In *Ancient Jewish Sciences and the History of Knowledge in Second Temple Literature*, edited by Jonathan Ben-Dov and Seth L. Sanders. New York: New York University Press, 2014. Cited by the paragraph and note numbers of the open edition, https://dlib.nyu.edu/awdl/isaw/ancient-jewish-sciences/.
+10. Dugan, Elena. "The Nature of the Beast: The Animal Apocalypse(s) of Enoch." PhD diss., Princeton University, 2021. http://arks.princeton.edu/ark:/88435/dsp01sx61dq363.
+11. Nickelsburg, George W. E. *1 Enoch 1: A Commentary on the Book of 1 Enoch, Chapters 1–36; 81–108.* Hermeneia. Minneapolis: Fortress Press, 2001.
+12. Nickelsburg, George W. E., and James C. VanderKam. *1 Enoch 2: A Commentary on the Book of 1 Enoch, Chapters 37–82.* Hermeneia. Minneapolis: Fortress Press, 2012.
+13. VanderKam, James C. "Enoch's Science." In *Ancient Jewish Sciences and the History of Knowledge in Second Temple Literature*, edited by Jonathan Ben-Dov and Seth L. Sanders. New York: New York University Press, 2014. Cited by the paragraph and note numbers of the open edition, https://dlib.nyu.edu/awdl/isaw/ancient-jewish-sciences/.
 
 **Internal Library Documents:**
 
-13. [The Living Book: The Ancient Word as Correspondential Knowledge Preserved in Form](../00_Framework/The%20Living%20Book_%20The%20Ancient%20Word%20as%20Correspondential%20Knowledge%20Preserved%20in%20Form.md). The Animal Apocalypse as composition in correspondence (§2.3).
-14. [A Garden Enclosed: The Song of Solomon Read in Correspondence](../03_Biblical_Scholarship/A%20Garden%20Enclosed_%20The%20Song%20of%20Solomon%20Read%20in%20Correspondence.md). The three criteria of a correspondential reading, and the test of rearrangement (§2.1).
-15. [The Enochic Thread in the Johannine Corpus: Testing the Jamesian Origin Hypothesis](../03_Biblical_Scholarship/The%20Enochic%20Thread%20in%20the%20Johannine%20Corpus_%20Testing%20the%20Jamesian%20Origin%20Hypothesis.md). The "Son of Man" of *1 Enoch* 71 and the Gospel of John (§3.3).
-16. [The Celestial Scribe: The Doctrine of Correspondences, Magian Science, and the Cognitive Architecture of the Biblical Canon](../04_Early_Christian_History/The%20Celestial%20Scribe_%20The%20Doctrine%20of%20Correspondences,%20Magian%20Science,%20and%20the%20Cognitive%20Architecture%20of%20the%20Biblical%20Canon.md). The 364-day year read as the order of heaven (§6.2).
-17. [The Animal Apocalypse of 1 Enoch (Chapters 85-90): An Analysis of Symbolism and Historical Correlation](../06_Mythological_Studies/The%20Animal%20Apocalypse%20of%201%20Enoch%20%28Chapters%2085-90%29_%20An%20Analysis%20of%20Symbolism%20and%20Historical%20Correlation.md). The figures of the vision, its date, and the readings of its end.
-18. [The Architecture of the Ancient Word: A Comparative Analysis of Enochic Literature, Zoroastrian Science, and Swedenborgian Hermeneutics](../06_Mythological_Studies/The%20Architecture%20of%20the%20Ancient%20Word_%20A%20Comparative%20Analysis%20of%20Enochic%20Literature,%20Zoroastrian%20Science,%20and%20Swedenborgian%20Hermeneutics.md). The history of the book and the purpose of its scribes.
-19. [The Celestial Order According to Uriel: An Analysis of the Astronomical Book of Enoch (1 Enoch 72-82)](../06_Mythological_Studies/The%20Celestial%20Order%20According%20to%20Uriel_%20An%20Analysis%20of%20the%20Astronomical%20Book%20of%20Enoch%20%281%20Enoch%2072-82%29.md). The two reckonings, the gates and the four days.
-20. [Reversing the Arrow: "Gnosticism" as the Downstream Literalization of Correspondential Composition](../08_Correspondential_Texts/Reversing%20the%20Arrow_%20%27Gnosticism%27%20as%20the%20Downstream%20Literalization%20of%20Correspondential%20Composition.md). The white bull as the celestial state, lost and restored (§3.2).
+14. [The Living Book: The Ancient Word as Correspondential Knowledge Preserved in Form](../00_Framework/The%20Living%20Book_%20The%20Ancient%20Word%20as%20Correspondential%20Knowledge%20Preserved%20in%20Form.md). The Animal Apocalypse as composition in correspondence (§2.3).
+15. [A Garden Enclosed: The Song of Solomon Read in Correspondence](../03_Biblical_Scholarship/A%20Garden%20Enclosed_%20The%20Song%20of%20Solomon%20Read%20in%20Correspondence.md). The three criteria of a correspondential reading, and the test of rearrangement (§2.1).
+16. [The Enochic Thread in the Johannine Corpus: Testing the Jamesian Origin Hypothesis](../03_Biblical_Scholarship/The%20Enochic%20Thread%20in%20the%20Johannine%20Corpus_%20Testing%20the%20Jamesian%20Origin%20Hypothesis.md). The "Son of Man" of *1 Enoch* 71 and the Gospel of John (§3.3).
+17. [The Celestial Scribe: The Doctrine of Correspondences, Magian Science, and the Cognitive Architecture of the Biblical Canon](../04_Early_Christian_History/The%20Celestial%20Scribe_%20The%20Doctrine%20of%20Correspondences,%20Magian%20Science,%20and%20the%20Cognitive%20Architecture%20of%20the%20Biblical%20Canon.md). The 364-day year read as the order of heaven (§6.2).
+18. [The Animal Apocalypse of 1 Enoch (Chapters 85-90): An Analysis of Symbolism and Historical Correlation](../06_Mythological_Studies/The%20Animal%20Apocalypse%20of%201%20Enoch%20%28Chapters%2085-90%29_%20An%20Analysis%20of%20Symbolism%20and%20Historical%20Correlation.md). The figures of the vision, its date, and the readings of its end.
+19. [The Architecture of the Ancient Word: A Comparative Analysis of Enochic Literature, Zoroastrian Science, and Swedenborgian Hermeneutics](../06_Mythological_Studies/The%20Architecture%20of%20the%20Ancient%20Word_%20A%20Comparative%20Analysis%20of%20Enochic%20Literature,%20Zoroastrian%20Science,%20and%20Swedenborgian%20Hermeneutics.md). The history of the book and the purpose of its scribes.
+20. [The Celestial Order According to Uriel: An Analysis of the Astronomical Book of Enoch (1 Enoch 72-82)](../06_Mythological_Studies/The%20Celestial%20Order%20According%20to%20Uriel_%20An%20Analysis%20of%20the%20Astronomical%20Book%20of%20Enoch%20%281%20Enoch%2072-82%29.md). The two reckonings, the gates and the four days.
+21. [Reversing the Arrow: "Gnosticism" as the Downstream Literalization of Correspondential Composition](../08_Correspondential_Texts/Reversing%20the%20Arrow_%20%27Gnosticism%27%20as%20the%20Downstream%20Literalization%20of%20Correspondential%20Composition.md). The white bull as the celestial state, lost and restored (§3.2).

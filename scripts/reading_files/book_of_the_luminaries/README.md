@@ -16,9 +16,16 @@ The reading file is generated. Do not edit it by hand: change the data or the sc
 | `build/aram.py` | the letters preserved on the Qumran fragments (4QEnastr^b, 4QEnastr^c by verse; 4QEnastr^d after 82:20), read from the page images of Milik 1976, and the list of fragments per part |
 | `build/greek.py` | the letters preserved on P.Oxy. XVII 2069 fr. 3, read from the page image of Hunt 1927, and the list of Greek witnesses per part |
 | `build/notes.py` | the notes per part and on the whole text (stage 3): what researchers wrote, with source and page, and the comparisons of the witnesses; a note listing Charles's square brackets is made from `build/parts.json` |
+| `images/parts.py` | the images and elements of each part (stage 4): the Ethiopic term, its gloss, the keys of Swedenborg's statements and of the rules that apply, and Aramaic or Greek forms; verses are found by `images/imglist.py` unless given |
+| `images/statements.py` | Swedenborg's statements (`STAT`) and rule statements (`RULES`), each cut word for word from its section by `images/sw.py` |
+| `images/sw.py` | looks up a work and section in the Swedenborg corpus index built by the Animal Apocalypse scripts (`scripts/reading_files/animal_apocalypse/swedenborg/allidx.py`) |
+| `images/imglist.py` | assembles the image lists and checks terms, verses and keys |
+| `images/check.py`, `images/verify.py` | check the built file: every term in its verses; every quotation verbatim in its section, with no later section heading before it |
 | `build/build_yaml.py` | builds the file into `WORK/reading.yaml` and checks it |
 
 ## Not committed
+
+The Swedenborg corpus (Standard Edition PDFs converted to text, and the index files `swed.pkl` and `sw/corpus_sf.pkl`) is not committed. It is the one built by the Animal Apocalypse scripts; see `scripts/reading_files/animal_apocalypse/README.md`. `paths.py` points to its folder (`SW_WORK`; set `SWEDENBORG_WORK` to use another).
 
 Milik's edition of the Aramaic fragments (1976) is under copyright and is not needed to build: `build/aram.py` holds only the letters preserved on the fragments. The page images were read from the Internet Archive PDF `MILIKEnochInAramaicQumranCave4`. Hunt 1927 (Internet Archive `oxyrhynchuspapyrunse_81`) and Dillmann 1851 (Internet Archive `bub_gb_DigVAAAAQAAJ`) were read from their scans.
 
@@ -29,6 +36,8 @@ cd scripts/reading_files/book_of_the_luminaries
 python build/dill.py          # Dillmann by verse -> build/dill.json
 python build/charles.py       # Charles by part -> build/parts.json (prints every number removed)
 python build/build_yaml.py    # -> work/reading.yaml, with checks
+python images/check.py        # image terms occur in their verses
+python images/verify.py       # Swedenborg quotations verbatim, labels checked
 cp work/reading.yaml ../../../research/book-of-the-luminaries-in-correspondence/reading.yaml
 ```
 
@@ -36,4 +45,4 @@ cp work/reading.yaml ../../../research/book-of-the-luminaries-in-correspondence/
 
 ## Checks
 
-`build/dill.py`: every chapter of Dillmann rejoins exactly from its verses; it lists the verses that do not end in a full stop (none). `build/build_yaml.py`: 20 parts, 154 verses, every verse of edition 2 present once and unchanged, every Aramaic line placed. It also checks that every source id named in a note is in the source list. The notes were further checked by script: every Ge'ez word quoted in a note occurs in the verse in one of the two editions (or, where the note names a page of Dillmann's print, was read there), and every quotation of a researcher was compared with the text of the source; the differences found were OCR noise in the scans, which were then read by eye.
+`build/dill.py`: every chapter of Dillmann rejoins exactly from its verses; it lists the verses that do not end in a full stop (none). `build/build_yaml.py`: 20 parts, 154 verses, every verse of edition 2 present once and unchanged, every Aramaic line placed. It also checks that every source id named in a note is in the source list. The notes were further checked by script: every Ge'ez word quoted in a note occurs in the verse in one of the two editions (or, where the note names a page of Dillmann's print, was read there), and every quotation of a researcher was compared with the text of the source; the differences found were OCR noise in the scans, which were then read by eye. `images/check.py`: 714 images, no problems. `images/verify.py`: 189 distinct quotations, all verbatim, no heading flags.

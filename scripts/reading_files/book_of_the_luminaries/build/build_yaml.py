@@ -1,7 +1,7 @@
 """Build research/book-of-the-luminaries-in-correspondence/reading.yaml (into WORK) from the
 committed data: build/parts.json (Charles by part), build/dill.json (Dillmann by verse),
 build/aram.py, build/greek.py, and edition 2 read from the Beta masahaeft TEI file.
-Stages 2 (source text) and 3 (notes, from build/notes.py). Later stages add images and readings."""
+Stages 2 (source text), 3 (notes, from build/notes.py) and 4 (images, from images/). Later stages add readings."""
 import sys as _sys, os as _os
 _sys.path.insert(0, _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), '..'))
 from paths import ROOT, WORK
@@ -9,6 +9,8 @@ _sys.path.insert(0, ROOT + 'ethiopic')
 _sys.path.insert(0, ROOT + 'build')
 from ext import VV
 import aram, greek, notes
+_sys.path.insert(0, ROOT + 'images')
+import imglist
 import json, textwrap, yaml, re
 
 P = json.load(open(ROOT + 'build/parts.json', encoding='utf-8'))
@@ -23,6 +25,13 @@ SOURCES = [
     ('black', 'Matthew Black. "Additional Notes on the Aramaic Fragments." In Neugebauer 1981 (see neugebauer), pp. 34-40. Cited by page.'),
     ('charles1912', 'R. H. Charles, trans. The Book of Enoch, or 1 Enoch. Translated from the Editor\'s Ethiopic Text. 2nd ed. Oxford: Clarendon Press, 1912. Public domain. Cited by page for Charles\'s notes and apparatus.'),
     ('nickelsburg', 'George W. E. Nickelsburg. 1 Enoch 1: A Commentary on the Book of 1 Enoch, Chapters 1-36; 81-108. Hermeneia. Minneapolis: Fortress Press, 2001. Cited by page; the textual apparatus by verse.'),
+    ('AC', 'Emanuel Swedenborg. Arcana Coelestia. Translated by John Clowes, revised and edited by John Faulkner Potts. 12 vols. Standard Edition. West Chester, PA: Swedenborg Foundation, 2009. Cited by section.'),
+    ('AE', 'Emanuel Swedenborg. Apocalypse Explained. Translated by John C. Ager, revised by John Whitehead. 6 vols. Standard Edition. West Chester, PA: Swedenborg Foundation, 2009. Cited by section.'),
+    ('AR', 'Emanuel Swedenborg. Apocalypse Revealed. Translated by John Whitehead. 2 vols. Standard Edition. West Chester, PA: Swedenborg Foundation, 2009 (PDF from swedenborg.com). Cited by section.'),
+    ('HH', 'Emanuel Swedenborg. Heaven and Hell. Translated by John C. Ager. Standard Edition. West Chester, PA: Swedenborg Foundation, 2009. Cited by section.'),
+    ('TCR', 'Emanuel Swedenborg. True Christian Religion. Translated by John C. Ager. 2 vols. Standard Edition. West Chester, PA: Swedenborg Foundation, 2009 (PDF from swedenborg.com). Cited by section.'),
+    ('Divine Wisdom', 'Emanuel Swedenborg. Divine Wisdom (posthumous). Printed with Apocalypse Explained, vol. 6, translated by John C. Ager, revised by John Whitehead. Standard Edition. West Chester, PA: Swedenborg Foundation, 2009 (PDF from swedenborg.com). Cited by section.'),
+    ('swedenborg_search', 'The corpus searched for the images, with the index built for the Animal Apocalypse (scripts/reading_files/animal_apocalypse/swedenborg): Arcana Coelestia, Apocalypse Explained, Heaven and Hell, Apocalypse Revealed, True Christian Religion, Divine Love and Wisdom, Divine Providence, Conjugial Love, New Jerusalem and Its Heavenly Doctrine, Brief Exposition, Interaction of Soul and Body, The White Horse with its Appendix, Earths in the Universe, Last Judgment, Continuation on the Last Judgment, the Four Doctrines (Lord, Sacred Scripture, Life, Faith) with Nine Questions, Coronis, Invitation to the New Church, Additions to True Christian Religion, Canons of the New Church, The Doctrine of Charity, De Verbo, Consummation of the Age, Last Judgment (posthumous), The Athanasian Creed, Divine Love, Divine Wisdom, Concerning the Lord and the Holy Spirit (all Standard Edition PDFs, translators as in the entries above and in the Animal Apocalypse file). The Spiritual Diary (Bush, Smithson and Buss, 5 vols., London: James Speirs, 1883-1902; Internet Archive OCR text) is in the index, but its matches were left out, because its OCR text is too corrupt to quote word for word. Not searched: A Summary Exposition of the Prophets and Psalms (1896), and The Word Explained (only volume 1 is available online).'),
     ('charles_apot', "R. H. Charles, ed. The Apocrypha and Pseudepigrapha of the Old Testament in English. Vol. 2, Pseudepigrapha. Oxford: Clarendon Press, 1913. The Book of Enoch, section III (chapters 72-82), in the electronic text scanned and edited by Joshua Williams, Northwest Nazarene College, 1995, https://www.ccel.org/c/charles/otpseudepig/enoch/ENOCH_3.HTM. Public domain. The translation of the parts."),
 ]
 
@@ -77,6 +86,7 @@ for p in P:
     if i == '20':
         d['aramaic_after_82_20'] = aram.AFTER_82_20
     d['translation'] = textwrap.fill(p['text'], 100) + '\n'
+    d['images'] = []
     d['notes'] = sorted(notes.NOTES[i] + ([BRACKETS[i]] if i in BRACKETS else []), key=lambda x: refkey(x['ref']))
     parts.append(d)
 
@@ -102,6 +112,11 @@ META = {
                     'and greek_witnesses. Part 20 also gives, under aramaic_after_82_20, the Aramaic that continues after 82:20 in 4QEnastr^d (4Q211) and has no counterpart in the Ethiopic; there ⸌ ⸍ encloses a letter the scribe wrote above the line. The analysis rests on the source text.'),
     'translation': 'charles_apot, as an aid only: the margin verse numbers of the printed page are removed from the electronic text, and scan errors are corrected (listed in scripts/reading_files/book_of_the_luminaries/build/charles.py). Verse numbers follow the Ethiopic as divided in Beta maṣāḥǝft ed. 2.',
     'notes': 'Notes give what researchers have written on the text (editors, translators, commentators), each with its source, and the compiler\'s comparisons of the texts of the witnesses with each other (kind manuscript). They contain no reading and no interpretation. In a source, "bm ed. 2" is the modern printed text and "bm ed. 1" Dillmann as transcribed in Beta maṣāḥǝft; "dillmann" with a number is the page of Dillmann\'s printed edition, checked on the scan; other numbers are pages.',
+    'images': ('Per part, images lists every image and element of the part as the source text names it: term is the Ethiopic word or phrase as it stands (forms joined by "; ", without the proclitics), verses where it stands in the part, gloss its lexical meaning (marked where uncertain), and aramaic or greek the form preserved in a fragment, where there is one. '
+               'swedenborg gives his closest statements on the image itself; rules gives his statements of a rule that applies to it directly (the opposite sense, numbers as qualities, times as states, names as things, east, right and south, the Lord appearing according to the receiver, anger in man, no one cast into hell, selfhood, one life and man a recipient, power, cattle and sheep). '
+               'Both are quoted word for word with work and section, from the works listed under swedenborg_search; a quotation may begin or end inside his sentence, and page numbers left inside a sentence by the PDF text are removed. passage names the passage of the Word the statement belongs to, where it belongs to his exposition of a passage. '
+               'These lists only report what he writes; they do not interpret the text, and which rules are listed for an image was decided by the kind of image (a number, a time, a name, a direction, and so on), so an image may carry a rule it does not need or lack one it does. '
+               'For a number he does not treat, the statements on its parts are given, and the note says so. Where nothing is given, nothing was found by keyword search, which does not mean he says nothing about it. The Aramaic that continues after 82:20 (part 20) has no Ethiopic and no image list.'),
     'last_updated': '2026-12-31',
 }
 
@@ -113,7 +128,18 @@ def lit(dumper, data):
 
 
 yaml.add_representer(str, lit)
+IMG = imglist.images(parts)
+for q in parts:
+    q['images'] = IMG.get(q['id'], [])
+    q['notes'] = q.pop('notes')  # keep notes before images
+    q['images'] = q.pop('images')
+if imglist.PROBLEMS:
+    raise SystemExit('image problems: ' + '; '.join(imglist.PROBLEMS))
 ids = {a for a, b in SOURCES}
+for q in parts:
+    for im in q['images']:
+        for s in im['swedenborg'] + im.get('rules', []):
+            assert s['ref'].rsplit(' ', 1)[0] in ids, s['ref']
 for x in notes.WHOLE + [y for q in parts for y in q['notes']]:
     for s in x['source'].split(';'):
         sid = s.strip().split(' ')[0]

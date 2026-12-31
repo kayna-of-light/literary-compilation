@@ -13,7 +13,7 @@ The reading file is generated. Do not edit it by hand: change the data or the sc
 | `ethiopic/ext.py` | reads edition 2 by verse and Dillmann 1851 (edition 1) by chapter from the TEI file |
 | `build/dill.py` | divides Dillmann into the verses of edition 2 by word alignment, checks that the verses rejoin to his chapter text exactly, and writes `build/dill.json` |
 | `build/charles.py` | removes the margin verse numbers and scan errors from Charles and cuts him into the 20 parts (`build/parts.json`) |
-| `build/aram.py` | the letters preserved on the Qumran fragments (4QEnastr^b, 4QEnastr^c), read from the page images of Milik 1976, by verse, and the list of fragments per part |
+| `build/aram.py` | the letters preserved on the Qumran fragments (4QEnastr^b, 4QEnastr^c by verse; 4QEnastr^d after 82:20), read from the page images of Milik 1976, and the list of fragments per part |
 | `build/greek.py` | the letters preserved on P.Oxy. XVII 2069 fr. 3, read from the page image of Hunt 1927, and the list of Greek witnesses per part |
 | `build/build_yaml.py` | builds the file into `WORK/reading.yaml` and checks it |
 

@@ -7,7 +7,7 @@ Only the letters preserved on the fragments, read by eye from the page images of
      standing alone: the trace of a letter that cannot be identified.
 …    letters too damaged to read (Milik prints dots).
 vacat  a blank space in the manuscript.
-Milik's sigla: 4QEnastr^b = 4Q209, 4QEnastr^c = 4Q210. Where a line runs over two verses it is
+Milik's sigla: 4QEnastr^b = 4Q209, 4QEnastr^c = 4Q210, 4QEnastr^d = 4Q211. Where a line runs over two verses it is
 given under each verse with the same line number.
 Not given: Milik's supplement of a letter the scribe left out (4QEnastr^c 1 ii 17, ומתכ<נ>סין),
 which is not on the fragment; the line is given as the scribe wrote it, and the notes say so.
@@ -80,6 +80,28 @@ A = [
     ('82:13', '4QEnastr^b 28 5', '[…]לן° שמהת°[…]'),
 ]
 
+# 4QEnastr^d (4Q211) 1 i-iii (Milik 1976, pp. 296-297, Pl. XXIX): after En. 82:20, a passage the
+# Ethiopic does not have (winter, then a reckoning of the stars). ⸌ ⸍ encloses a letter the scribe
+# wrote above the line (ii 5: Milik 1976, p. 297).
+AFTER_82_20 = [
+    '4QEnastr^d 1 i 1: […]א° °מ° …',
+    '4QEnastr^d 1 i 2: […]ו°מטר מחתין […]ל ארעא וזרע',
+    '4QEnastr^d 1 i 3: […]עשב ארעא ועא ונפ°ק ועל',
+    '4QEnastr^d 1 i 4: […]ת° ושתוא הוה ועלי כל אילניא',
+    '4QEnastr^d 1 i 5: […]ע°שר אילנין די לא חזה להון',
+    '4QEnastr^d 1 i 6: […]ל° °[…]ל[…]ן° מתקימין',
+    '4QEnastr^d 1 ii 2: דן מן משחתה °[…]',
+    '4QEnastr^d 1 ii 3: מעשר תשיע ח°[…]',
+    '4QEnastr^d 1 ii 4: תשיע חד וכוכ[…] נזחו ב°[…] שמיא° קד[…] נ°פ°קו',
+    '4QEnastr^d 1 ii 5: ביומא קדמיא […] מעשר°[…]ת חד ותנינ⸌י⸍א חד מן חמשת',
+    '4QEnastr^d 1 ii 6: עשר בשתית ח°[…]ת°לתיא ח[…]ן תלתין בשתית חד vacat',
+    '4QEnastr^d 1 ii 7: […]ל[…]ל°[…]',
+    '4QEnastr^d 1 iii 4: ב°[…]ש°ת ע°[…]°[…] ובאותה בימ°[…]',
+    '4QEnastr^d 1 iii 5: אף°[…]ל°י°ל°יא דן מן ל°[…]לת תשיע ו°ח°מש°[…]',
+    '4QEnastr^d 1 iii 6: ומעשר תשיע vacat […]',
+    '4QEnastr^d 1 iii 7: […]ל°[…]',
+]
+
 # Per part: which fragments cover it (or why none does).
 WITNESSES = {
     '02': ['No fragment of the Qumran manuscripts corresponds to En. 72-75 (Milik 1976, p. 274).'],
@@ -95,5 +117,5 @@ WITNESSES = {
     '12': ['4QEnastr^b (4Q209) 25 3-4: 78:10-12 (Milik 1976, p. 293, Pl. XXVII); 4QEnastr^b 26 5-6: 78:17 (Milik 1976, pp. 294-295, Pl. XXVII).'],
     '13': ['4QEnastr^b (4Q209) 26: 79:3-5 and 78:17-79:2, in that order on the fragment (Milik 1976, pp. 294-295, Pl. XXVII). Milik places line 4 at 79:5, though its wording is close to 79:6 (Milik 1976, p. 295).'],
     '19': ['4QEnastr^b (4Q209) 28: 82:9-13 (Milik 1976, pp. 295-296, Pl. XXX).'],
-    '20': ['4QEnastr^d (4Q211) 1 i-iii continues after 82:20 with a description of winter and further lunar reckonings, which the Ethiopic does not have (Milik 1976, pp. 296-297, Pl. XXIX). Not given here: it corresponds to no verse of the Ethiopic.'],
+    '20': ['4QEnastr^d (4Q211) 1 i-iii continues after 82:20 with a description of winter and a reckoning of the movements of the stars, which the Ethiopic does not have (Milik 1976, pp. 274, 296-297, Pl. XXIX). It corresponds to no verse of the Ethiopic and is given under aramaic_after_82_20.'],
 }

@@ -62,6 +62,8 @@ for p in P:
         d['greek_witnesses'] = greek.WITNESSES[i]
     if i in aram.WITNESSES:
         d['aramaic_witnesses'] = aram.WITNESSES[i]
+    if i == '20':
+        d['aramaic_after_82_20'] = aram.AFTER_82_20
     d['translation'] = textwrap.fill(p['text'], 100) + '\n'
     d['notes'] = []
     parts.append(d)
@@ -85,7 +87,7 @@ META = {
                     'the trace of a letter that cannot be identified, … letters too damaged to read; vacat is a blank space in the '
                     'manuscript. Milik describes these fragments as corresponding to the Ethiopic "in an approximate fashion" '
                     '(Milik 1976, p. 284). The fragments covering each part, or the absence of any, are listed under aramaic_witnesses '
-                    'and greek_witnesses. The analysis rests on the source text.'),
+                    'and greek_witnesses. Part 20 also gives, under aramaic_after_82_20, the Aramaic that continues after 82:20 in 4QEnastr^d (4Q211) and has no counterpart in the Ethiopic; there ⸌ ⸍ encloses a letter the scribe wrote above the line. The analysis rests on the source text.'),
     'translation': 'charles_apot, as an aid only: the margin verse numbers of the printed page are removed from the electronic text, and scan errors are corrected (listed in scripts/reading_files/book_of_the_luminaries/build/charles.py). Verse numbers follow the Ethiopic as divided in Beta maṣāḥǝft ed. 2.',
     'notes': 'Notes give what researchers have written on the text (editors, translators, commentators), each with its source, and the compiler\'s comparisons of the texts of the witnesses with each other (kind manuscript). They contain no reading and no interpretation.',
     'last_updated': '2026-12-31',

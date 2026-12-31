@@ -23,7 +23,9 @@ meta:
     be identified, … letters too damaged to read; vacat is a blank space in the manuscript. Milik describes
     these fragments as corresponding to the Ethiopic "in an approximate fashion" (Milik 1976, p. 284).
     The fragments covering each part, or the absence of any, are listed under aramaic_witnesses and greek_witnesses.
-    The analysis rests on the source text.'
+    Part 20 also gives, under aramaic_after_82_20, the Aramaic that continues after 82:20 in 4QEnastr^d
+    (4Q211) and has no counterpart in the Ethiopic; there ⸌ ⸍ encloses a letter the scribe wrote above
+    the line. The analysis rests on the source text.'
   translation: 'charles_apot, as an aid only: the margin verse numbers of the printed page are removed
     from the electronic text, and scan errors are corrected (listed in scripts/reading_files/book_of_the_luminaries/build/charles.py).
     Verse numbers follow the Ethiopic as divided in Beta maṣāḥǝft ed. 2.'
@@ -1232,9 +1234,26 @@ parts:
       ethiopic_dillmann: ወእሉ እሙንቱ ስሞሙ ወሥርዐቶሙ ወመራኅያኒሆሙ እለ መትሕቴሆሙ ለእሉ አርእስተ ፲፻ጌዳኤል ወኬኤል ወሄኤል ወስሙ ለዘይትዌሰክ
         ምስሌሆሙ ርእሰ ፲፻አስፋኤል ወተፈጸመ መዋዕለ ሥልጣነ ዚአሁ ።
   aramaic_witnesses:
-  - '4QEnastr^d (4Q211) 1 i-iii continues after 82:20 with a description of winter and further lunar reckonings,
-    which the Ethiopic does not have (Milik 1976, pp. 296-297, Pl. XXIX). Not given here: it corresponds
-    to no verse of the Ethiopic.'
+  - 4QEnastr^d (4Q211) 1 i-iii continues after 82:20 with a description of winter and a reckoning of the
+    movements of the stars, which the Ethiopic does not have (Milik 1976, pp. 274, 296-297, Pl. XXIX).
+    It corresponds to no verse of the Ethiopic and is given under aramaic_after_82_20.
+  aramaic_after_82_20:
+  - '4QEnastr^d 1 i 1: […]א° °מ° …'
+  - '4QEnastr^d 1 i 2: […]ו°מטר מחתין […]ל ארעא וזרע'
+  - '4QEnastr^d 1 i 3: […]עשב ארעא ועא ונפ°ק ועל'
+  - '4QEnastr^d 1 i 4: […]ת° ושתוא הוה ועלי כל אילניא'
+  - '4QEnastr^d 1 i 5: […]ע°שר אילנין די לא חזה להון'
+  - '4QEnastr^d 1 i 6: […]ל° °[…]ל[…]ן° מתקימין'
+  - '4QEnastr^d 1 ii 2: דן מן משחתה °[…]'
+  - '4QEnastr^d 1 ii 3: מעשר תשיע ח°[…]'
+  - '4QEnastr^d 1 ii 4: תשיע חד וכוכ[…] נזחו ב°[…] שמיא° קד[…] נ°פ°קו'
+  - '4QEnastr^d 1 ii 5: ביומא קדמיא […] מעשר°[…]ת חד ותנינ⸌י⸍א חד מן חמשת'
+  - '4QEnastr^d 1 ii 6: עשר בשתית ח°[…]ת°לתיא ח[…]ן תלתין בשתית חד vacat'
+  - '4QEnastr^d 1 ii 7: […]ל[…]ל°[…]'
+  - '4QEnastr^d 1 iii 4: ב°[…]ש°ת ע°[…]°[…] ובאותה בימ°[…]'
+  - '4QEnastr^d 1 iii 5: אף°[…]ל°י°ל°יא דן מן ל°[…]לת תשיע ו°ח°מש°[…]'
+  - '4QEnastr^d 1 iii 6: ומעשר תשיע vacat […]'
+  - '4QEnastr^d 1 iii 7: […]ל°[…]'
   translation: |
     In the beginning of the year Melkejal rises first and rules, who is named Tam'aini and sun, and all
     the days of his dominion whilst he bears rule are ninety-one days. And these are the signs of the

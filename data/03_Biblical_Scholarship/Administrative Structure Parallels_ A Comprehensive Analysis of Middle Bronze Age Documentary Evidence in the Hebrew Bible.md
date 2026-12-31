@@ -163,10 +163,10 @@ The "Stratigraphy" document highlights several Hebrew words that are not merely 
 
 ### **6.1 Technical Terminology of the River Civilizations**
 
-* **'Ed (Gen 2:6):** Traditionally translated as "mist," this word is a direct cognate of the Sumerian **a.dé** (Eblaite *i-du*). It refers to the specific irrigation technology of the Mesopotamian alluvial plain—the rising of the water table or the flooding of canals.1 Its presence in the Eden narrative suggests the text's geography and hydrology are rooted in the Sumerian south, preserving technical jargon that would be foreign to a highland Israelite scribe of the Iron Age.  
-* **Tehom (Gen 1:2):** Often linguistically linked to Tiamat, the Babylonian chaos monster. However, Eblaite texts use *ti-a-ma-tum* as a generic, demythologized noun for "ocean" or "abyss".1 This suggests Genesis 1 utilizes the archaic, common Semitic scientific term rather than engaging in a late polemic against the *Enuma Elish*.  
-* **Mabbul (The Flood):** Cognate with Eblaite *ma-ba-lum* and Akkadian *bubbulu*, referring to a specific type of celestial disaster or "destructive rain".1  
-* **Qesitah (Gen 33:19; Job 42:11):** An archaic unit of currency used by Jacob to buy land at Shechem. The term is unknown in the Iron Age (where the *shekel* was standard) but is linked to the Eblaite *qestum*.1 Its appearance in Job and Genesis marks these texts as utilizing a currency system that had been obsolete for a millennium by the time of the Exile.
+* **'Ed (Gen 2:6):** Traditionally translated "mist." E. A. Speiser derived it through Akkadian *edû*, "flood," from Sumerian *a.de.a* and read it of the rise of subterranean waters; Mitchell Dahood compared the Ebla month name *i-du* and read "rain cloud" (*Lexical Fossil Inventory* §2.1). On either derivation the word reaches back into the third millennium.  
+* **Tehom (Gen 1:2):** Often linguistically linked to Tiamat, the Babylonian chaos monster. However, Eblaite texts use *ti-é-ma-tum* as a generic, demythologized noun for "ocean" or "abyss".1 This suggests Genesis 1 utilizes the archaic, common Semitic scientific term rather than engaging in a late polemic against the *Enuma Elish*.  
+* **Mabbul (The Flood):** The word is reserved for Noah's flood and occurs otherwise only in Psalm 29:10. Its derivation is uncertain; the lexicons compare Akkadian *bubbulu*, "flood" (*Lexical Fossil Inventory* §2.3).  
+* **Qesitah (Gen 33:19; Josh 24:32; Job 42:11):** An archaic unit of money or weight with which Jacob buys land at Shechem. The books of the monarchy reckon in shekels, and the Greek translators, who no longer knew the word, wrote "lambs" (*Lexical Fossil Inventory* §5.1). Its appearance in Genesis and Job marks these texts as using a unit that had passed out of knowledge.
 
 ### **6.2 Administrative Titles: *Shoter* and *Mazkir***
 
@@ -273,3 +273,4 @@ The Genesis narratives bear structural features that date to the world from Ebla
 37. Kitchen, Kenneth A. *On the Reliability of the Old Testament*. Grand Rapids: Eerdmans, 2003.
 38. Pettinato, Giovanni. *The Archives of Ebla: An Empire Inscribed in Clay*. With an afterword by Mitchell Dahood, S.J. Garden City, NY: Doubleday, 1981.
 39. Wiseman, P. J. *New Discoveries in Babylonia about Genesis*. London: Marshall, Morgan & Scott, 1936.
+40. [Lexical Fossil Inventory: A Stratigraphic Analysis of Archaic Hebrew Vocabulary](Lexical%20Fossil%20Inventory_%20A%20Stratigraphic%20Analysis%20of%20Archaic%20Hebrew%20Vocabulary.md). The derivations of the archaic words in §6.1.

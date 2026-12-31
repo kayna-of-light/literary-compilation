@@ -876,7 +876,7 @@ They spoke in parables; the people heard a history; the history kept the parable
 | Themes culminating in Josiah's reform | Josianic edition | Cross 1973 |
 | Jehoiachin's release, thirty-seventh year of captivity | Completion after c. 561 BCE | 2 Kgs 25:27 |
 | 2 Kgs 24:18–25:30 taken over as Jer 52 | Completion within the circle that transmitted Jeremiah | de Waard 2020 |
-| *Mamlakah*, not *malkut*; no Persian loanwords | Pre-exilic language core | *The Stratigraphy of the Hebrew Bible* |
+| *Mamlakah* 29 times in Samuel and Kings, *malkut* twice; early lists of officials and districts | Pre-exilic core | *The Stratigraphy of the Hebrew Bible* |
 | Two literary editions (MT; Old Greek) | Text not fixed before the Hasmonean period | Römer 2014; Tov 1999, 2008 |
 | Hasmonean realities | Concern Chronicles | Finkelstein 2018 |
 | Daniel in the Word (2nd c. BCE), Ruth not | Membership in the Word does not date a text | *AC* §10325; *The Danielic Synthesis* |

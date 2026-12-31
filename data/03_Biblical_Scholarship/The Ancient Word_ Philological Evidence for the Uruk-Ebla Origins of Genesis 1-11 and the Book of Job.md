@@ -82,7 +82,7 @@ The term *tehom* (תְּהוֹם), used in Genesis 1:2 to denote the "deep" over
 
 **The Critical Consensus:** Traditional scholarship linked *tehom* directly to *Tiamat*, the Babylonian dragon-goddess of chaos slain by Marduk in the *Enuma Elish*. This etymological link was used to argue that Genesis 1 was a demythologized polemic written in the shadow of Babylonian hegemony (c. 6th century BCE).
 
-**The Philological Reassessment:** Linguistic scrutiny reveals that *tehom* cannot be a direct loanword from *Tiamat*. *Tehom* is grammatically distinct (lacking the feminine *-at* ending), and the Ebla tablets attest to *ti-a-ma-tum* used for "ocean" or "abyss" as a physical, inanimate entity in the 3rd millennium BCE—devoid of the personification found in the later Babylonian myth.
+**The Philological Reassessment:** Linguistic scrutiny reveals that *tehom* cannot be a direct loanword from *Tiamat*. *Tehom* is grammatically distinct (lacking the feminine *-at* ending), and the Ebla tablets attest to *ti-é-ma-tum* used for "ocean" or "abyss" as a physical, inanimate entity in the 3rd millennium BCE—devoid of the personification found in the later Babylonian myth.
 
 **Implication:** The usage in Genesis 1:2 parallels the Eblaite/Ugaritic usage—an impersonal, watery deep—rather than the Babylonian divine monster. The Genesis author was drawing from a West Semitic lexical stock that predates the dominance of the Marduk theology, rooting the text in the Early or Middle Bronze Age. Furthermore, *tehom* appears without the definite article, functioning as a proper noun or archaic absolute—a stylistic trait consistent with ancient poetry and Eblaite administrative lists.
 
@@ -108,7 +108,7 @@ The Noahic deluge narrative (Genesis 6–9) preserves a cluster of rare terms wi
 
 The Hebrew term for the Flood, *mabbul* (מַבּוּל), is reserved almost exclusively for the Noahic event (12 occurrences in Genesis 6–11, once in Psalm 29:10). It is distinct from other words for flood (*shitaphon*, *shetef*).
 
-**Eblaite Connection:** Scholars have linked *mabbul* to Eblaite *ma-ba-lum* and Akkadian *bubbulu* ("mighty deluge" or "destructive rain"). The specificity of this term indicates it is a loanword or shared inheritance from an early Semitic stratum—a specialized designation for a singular, defining event.
+**Mesopotamian Connection:** The derivation of *mabbul* is uncertain. The lexicons compare Babylonian, where *bubbulu* means "flood" (*Lexical Fossil Inventory* §2.3). A term reserved for one event, and absent from the ordinary vocabulary, points to a loanword or an inheritance from an early stratum—a specialized designation for a singular, defining event.
 
 #### 3.2.2 *Tebah*: The Ark as Container
 
@@ -130,35 +130,28 @@ Genesis 6:14 commands Noah to "cover" (*kaphar*) the ark with "pitch" (*kopher*)
 
 Genesis 6:16 commands Noah to make a *tsohar* for the ark. Translators have rendered this "window," "roof," or "light." The word is a *hapax legomenon* in this form. The root *tsahar* means "to glisten" or "noon/midday." In Eblaite and Ugaritic contexts, terms related to "brightness" often carry cultic significance.
 
-### 3.3 The Eden Vocabulary
-
-#### 3.3.1 *Hagoroth*: The Garment of the Fall
-
-In Genesis 3:7, Adam and Eve sew fig leaves into *hagoroth* (חֲגֹרֹת, "aprons" or "girdles"). The Ebla texts mention a profession called *lú a-gu-ra*, translating to "tailor" or "garment-maker." This anchors the vocabulary of the Fall narrative in the professional lexicon of the Eblaite palace economy.
-
-### 3.4 The Job Synchronisms
+### 3.3 The Job Synchronisms
 
 The Book of Job preserves additional lexical fossils that confirm its placement in the same archaic stratum.
 
-#### 3.4.1 *Mw*: The Archaic Water
+#### 3.3.1 *Mw*: The Archaic Water
 
 In Standard Biblical Hebrew, "water" is *mayim* (מַיִם). However, Job 9:30 preserves a textual anomaly: "If I wash myself with snow water (*b'mô*)." The Eblaite word for "water" is *ma-wu*, whose consonants are identical with biblical *mw*; the Masoretes, reading *mê*, no longer recognized the form (Dahood 1981, 303). This connects the dialect of Job directly to the "Eblaite sphere."
 
-#### 3.4.2 *Min'lam*: The Wealth of the Patriarchs
+#### 3.3.2 *Min'lam*: The Wealth of the Patriarchs
 
 In Job 15:29, Eliphaz describes the wicked: "He shall not be rich... neither shall his *min'lam* extend to the earth." The word *min'lam* (מִנְלָם) is a *hapax legomenon*. An Ebla bilingual vocabulary renders Sumerian *ab*, "cow," by *ma-ni-lum*, "cow, possession" (Pettinato 1981, 242); Dahood derives biblical *mnlm* from a root *nyl*, "to acquire," and translates "his property" (Dahood 1981, 303–4). Interpreting *min'lam* as "accumulated wealth" fits the parallelism perfectly and argues for the antiquity of the Joban tradition in the Syrian commercial centers of the Early Bronze Age.
 
-### 3.5 Summary: The Lexical Evidence
+### 3.4 Summary: The Lexical Evidence
 
 | Term | Biblical Location | Meaning | Eblaite/Akkadian Cognate | Implication |
 |------|-------------------|---------|--------------------------|-------------|
 | *ed* | Gen 2:6, Job 36:27 | rain cloud | *i-du* | Shared 3rd-millennium meteorological vocabulary |
-| *tehom* | Gen 1:2 | deep (impersonal) | *ti-a-ma-tum* | Pre-Babylonian West Semitic cosmology |
-| *mabbul* | Gen 6–9 | deluge | *ma-ba-lum*, *bubbulu* | Technical term from early Semitic stratum |
+| *tehom* | Gen 1:2 | deep (impersonal) | *ti-é-ma-tum* | Pre-Babylonian West Semitic cosmology |
+| *mabbul* | Gen 6–9 | deluge | Akkadian *bubbulu* (derivation uncertain) | Reserved for the Flood; inherited or borrowed term |
 | *tebah* | Gen 6:14 | ark/box | Egyptian *ḏb3t*, Akk. containers | Archaic container terminology |
 | *kopher* | Gen 6:14 | pitch | *kupru* | Bilingual pun (pitch/atonement) |
 | *tsohar* | Gen 6:16 | roof/light | related to *tsahar* | Hapax with archaic root |
-| *hagoroth* | Gen 3:7 | garments | *lú a-gu-ra* (tailor) | Eblaite professional vocabulary |
 | *mw* | Job 9:30 | water | *ma-wu* | Archaic form of "water" |
 | *min'lam* | Job 15:29 | wealth | *ma-ni-lum* ("cow, possession") | 3rd-millennium commercial vocabulary |
 
@@ -399,3 +392,5 @@ The evidence speaks to age; it does not speak to intention.
 21. Wiseman, P.J. *Ancient Records and the Structure of Genesis: A Case for Literary Unity*. Nashville: Thomas Nelson, 1985.
 
 22. CDLI Wiki. "Archaic Lexical Texts." Cuneiform Digital Library Initiative, Oxford.
+
+23. [Lexical Fossil Inventory: A Stratigraphic Analysis of Archaic Hebrew Vocabulary](Lexical%20Fossil%20Inventory_%20A%20Stratigraphic%20Analysis%20of%20Archaic%20Hebrew%20Vocabulary.md). The derivations of the archaic words, *mabbul* among them.

@@ -110,9 +110,9 @@ The deepest linguistic stratum corresponds to the intellectual world of Early Br
 
 | Term | Location | Cognate | Significance |
 |------|----------|---------|--------------|
-| *'ed* (אֵד) | Gen 2:6, Job 36:27 | Sumerian *a.dé*, Eblaite *i-du* | Irrigation term from riverine agriculture; alien to rain-fed Judean highlands |
-| *tehom* (תְּהוֹם) | Gen 1:2 | Eblaite *ti-a-ma-tum* | Common noun "ocean/abyss" at Ebla (2400 BCE), predating Babylonian mythological usage |
-| *mabbul* (מַבּוּל) | Gen 6–9, Ps 29:10 | Eblaite *ma-ba-lum*, Akkadian *bubbulu* | Technical term for catastrophic celestial flooding; extinct in post-exilic Hebrew |
+| *'ed* (אֵד) | Gen 2:6, Job 36:27 | Akkadian *edû* from Sumerian *a.de.a* (Speiser), or Eblaite *i-du*, "rain cloud" (Dahood) | On either derivation a word of the third millennium |
+| *tehom* (תְּהוֹם) | Gen 1:2 | Eblaite *ti-é-ma-tum* | Common noun "ocean/abyss" at Ebla (2400 BCE), predating Babylonian mythological usage |
+| *mabbul* (מַבּוּל) | Gen 6–9, Ps 29:10 | Akkadian *bubbulu*, "flood" (derivation uncertain) | Reserved for the Flood; absent from ordinary Hebrew |
 | *min'lam* | Job 15:29 | Eblaite *ma-ni-lum* | Economic term for "accumulated capital/herds"; unknown to Iron Age scribes |
 | *mw* | Job 9:30 | Eblaite *ma-wu*,[^dahood-ebla] Ugaritic *mw* | Archaic form of "water"; replaced by *mayim* in Standard Biblical Hebrew |
 
@@ -362,7 +362,7 @@ The question is no longer "Did an Ancient Word exist?" but "How much of it can w
 | Text Block | Proposed Core Stratum | Key Evidence | Confidence |
 |------------|----------------------|--------------|------------|
 | Genesis 1 | c. 2500–2300 BCE | *Listenwissenschaft*, *tehom* without article | High |
-| Genesis 2–3 (Eden) | Pre-2000 BCE | Pishon River, *'ed* irrigation term | Very High |
+| Genesis 2–3 (Eden) | Pre-2000 BCE | Pishon River, *'ed* | Very High |
 | Genesis 6–9 (Flood) | c. 2500–2000 BCE | *mabbul* technical term, Mesopotamian parallels | High |
 | Genesis 10 (Table of Nations) | c. 2000–1500 BCE | Archaic ethnography, pre-Sea Peoples geography | Moderate |
 | Genesis 12–50 (Patriarchs) | c. 1800 BCE | 20-shekel price, Amorite naming, Nuzi customs | High |

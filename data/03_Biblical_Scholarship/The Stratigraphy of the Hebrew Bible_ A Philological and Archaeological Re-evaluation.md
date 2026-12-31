@@ -313,13 +313,14 @@ The prevailing view makes Job a post-exilic masterpiece, on the strength of its 
 
 #### **1. Eblaite Cognates**
 
-Job is notorious for its difficult words, many of them found nowhere else. Three can be set in an ancient context.
+Job is notorious for its difficult words, many of them found nowhere else. Four can be set in an ancient context.
 
 * **The *qesitah* (Job 42:11):** Job's kin each give him a *qesitah*, a unit of money or weight. The word occurs otherwise only for Jacob's purchase of land at Shechem (Gen 33:19) and in the recollection of that purchase in Joshua 24:32. The books of the monarchy reckon in shekels. The Greek translators no longer knew what it was and wrote "lambs" (*Lexical Fossil Inventory* §5.1).
+* ***Kimah*** **(Job 9:9; 38:31):** The name of the Pleiades, found otherwise only in Amos 5:8. In the vocabularies of Ebla, Sumerian *mul-mul*, the Pleiades, is rendered *kà-ma-tù*, where Akkadian has a different word (Dahood 1981a, 303). The star name was in use in Syria in the third millennium.
 * **The term *mw* (Job 9:30):** The written text reads *bmw šlg*, "with snow water"; the Masoretes corrected it to the usual form. The Eblaite word for "water" is *ma-wu*, "whose consonants are identical with biblical *mw*," and the same *ma-wu* glosses "water" in a cuneiform fragment from Aphek in Canaan (Dahood 1981a, 303 and n. 57; Pettinato 1981, 242). Others take *bmw* as a poetic form of the preposition "in." In Job 6:15–16 *mw* stands beside "snow" a second time.
 * **The term *min'lam* (Job 15:29):** The word is unique and defeated the translators. An Ebla vocabulary renders the Sumerian for "cow" by *ma-ni-lum*, "cow, possession" (Pettinato 1981, 242). Dahood read *min'lam* as "his property," which fits the verse: "He will not be rich, nor will his wealth endure" (Dahood 1981a, 303–304).
 
-The first of these is certain as an archaism, and the other two are proposals that solve real difficulties. Together they place part of the poem's vocabulary in the Syria of the third millennium.
+The first of these is certain as an archaism, the second rests on a bilingual vocabulary, and the other two are proposals that solve real difficulties. Together they place part of the poem's vocabulary in the Syria of the third millennium.
 
 #### **2. The Theological Polemic and Genre**
 
@@ -428,7 +429,7 @@ The "Confidence" column rates confidence in the **antiquity of the core stratum*
 |  | **Joel, Jonah** | Persian period | Undetermined | Persian period | Low | No internal date; "Aramaisms" not diagnostic |
 |  | **Malachi** | Persian period | 5th c. BCE | 5th c. BCE | High | Persian governor; Second Temple priesthood |
 | **Writings** | **Psalms** | Collected after the Exile | 12th–5th c. BCE | Persian–early Hellenistic | Medium | Archaic grammar (Ps 18, 68); Canaanite hymn (Ps 29); royal psalms |
-|  | **Job** | 6th–4th c. BCE | c. 2200 BCE (?) | 600–400 BCE | Medium | *Qesitah*; Eblaite proposals for *mw*, *min'lam*; list form inverted |
+|  | **Job** | 6th–4th c. BCE | c. 2200 BCE (?) | 600–400 BCE | Medium | *Qesitah*; *kimah*; Eblaite proposals for *mw*, *min'lam*; list form inverted |
 |  | **Proverbs** | Persian period, with older sayings | 10th–9th c. BCE | c. 700 BCE and later | High | Third-millennium form; Hezekian collection; no trace of Torah |
 |  | **Ruth** | Disputed | Pre-exilic | Pre-exilic or Persian | Low | Classical prose; setting |
 |  | **Song of Songs** | Persian or Hellenistic | c. 900 BCE | Hellenistic | Medium | Israelian dialect; Egyptian love poetry |

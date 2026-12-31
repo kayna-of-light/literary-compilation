@@ -126,11 +126,13 @@ The Book of Job contains numerous *hapax legomena* (words occurring only once) a
 
 - **Water (*mw*):** In Job 9:30, the text reads *bemo-sheleg* ("with snow water?"). The word *mo* (*mw*) is strange; Hebrew for water is *mayim*. Masoretic scribes attempted to correct this to *mey*. However, the consonantal text proves sound: the Eblaite word for water is *ma-wu*, whose consonants are identical with biblical *mw*; the same *ma-wu* glosses Sumerian "water" in a trilingual cuneiform text from Tell Aphek, and *mw* stands beside *sheleg*, "snow," again in Job 6:15–16 (Dahood 1981, 303 and n. 57). Job preserved an archaic form that the Masoretic tradition no longer recognized.
 
+- **The Pleiades (*kimah*):** Job names the constellation twice (Job 9:9; 38:31), and Amos once (Amos 5:8). In the vocabularies of Ebla, Sumerian *mul-mul*, the Pleiades, is rendered *kà-ma-tù*, where Akkadian has a different word, *zappu* (Dahood 1981, 303).
+
 - **Possessions (*min'lam*):** In Job 15:29, the word *min'lam* appears. It is a hapax. Context suggests "wealth" or "possessions." In an Ebla bilingual vocabulary Sumerian *ab*, "cow," is rendered by *ma-ni-lum*, "cow, possession" (Pettinato 1981, 242), which corresponds to biblical *mnlm*, "his property," from a root *nyl*, "to acquire" (Dahood 1981, 303–4), confirming the Joban usage and pointing to a pastoral, pre-monarchic economic context.
 
 - **Enclitic *mem* (*wm-*):** Both Job and archaic Hebrew poetry use the enclitic *mem* for emphasis, a syntactic feature attested in Eblaite (*u-ma*, "and/indeed") but rare in standard Biblical Hebrew (Gordon 1987; Rendsburg 1987).
 
-These fossils suggest that the author of Job was not an Aramaizing latecomer but a custodian of a deep Semitic linguistic heritage—possibly the "Ancient Word" tradition Swedenborg described.
+The words are older than the book. Dahood dated Job itself to perhaps the eighth or seventh century BCE and spoke of "the tenacity of linguistic terms and traditions" over some eighteen centuries (Dahood 1981, 304). Its author was thus the custodian of a deep Semitic linguistic heritage—possibly the "Ancient Word" tradition Swedenborg described.
 
 ### 5.2 Archaic Features in Proverbs
 
@@ -147,6 +149,7 @@ While Proverbs is often dated to the monarchy (Solomon/Hezekiah), it too contain
 | Hebrew Term | Biblical Citation | Eblaite/Archaic Cognate | Significance |
 |-------------|-------------------|-------------------------|--------------|
 | **מו (*mw*)** | Job 9:30 | *ma-wu* (water) | Archaic spelling preserved; predates standard *mayim* |
+| **כימה (*kimah*)** | Job 9:9; 38:31 | *kà-ma-tù* (the Pleiades) | Star name shared with Ebla and not with Akkadian |
 | **מנלם (*min'lam*)** | Job 15:29 | *ma-ni-lum* (property/cow) | Eblaite economic term found only in Job |
 | **וּמ (*wm-*)** | Job/Proverbs (various) | *u-ma* (and/indeed) | Enclitic *mem* used for emphasis; archaic syntactic feature |
 | **משל (*mšl*)** | Proverbs 1:1 | Akkadian *mašālu* (to be similar, to be equal) | Root shared with Akkadian |

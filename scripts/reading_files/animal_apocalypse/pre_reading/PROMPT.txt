@@ -1,4 +1,6 @@
 # The instructions given to the agents, as used; only the scratch paths are replaced by <WORK>.
+# The skill named below (.claude/skills/correspondential-reading/SKILL.md) has since been replaced by
+# .claude/skills/correspondence/SKILL.md and .claude/skills/correspondential-reading-workflow/SKILL.md.
 
 You are writing an independent correspondential reading of one natural part of the Animal Apocalypse (1 Enoch 85–90). This is a reasoning task, not a research task.
 

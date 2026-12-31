@@ -38,14 +38,16 @@ meta:
     manuscript). They contain no reading and no interpretation.
   reading: Per part, the final reading, written by the compiler from everything in this file (source text,
     witnesses, notes, image lists, the pre-reading and its notes) and from a full critical reading of
-    the whole vision by one agent that had only this file and the skill then in use (.claude/skills/correspondential-reading/SKILL.md);
-    with the correspondence skill and the library as witnesses. Each verse group gives the text (from
-    the Ethiopic, with the witnesses where they differ) and then the reading; what stays open is listed
-    at the end. Swedenborg is quoted word for word, checked against his text.
+    the whole vision by one agent that had only this file and the skill then in use (.claude/skills/correspondential-reading/SKILL.md,
+    since replaced by the correspondence skill and the correspondential reading workflow); with the correspondence
+    skill and the library as witnesses. Each verse group gives the text (from the Ethiopic, with the witnesses
+    where they differ) and then the reading; what stays open is listed at the end. Swedenborg is quoted
+    word for word, checked against his text.
   pre_reading: Per part, text is a reading written by a separate agent that was given only the skill then
-    in use (.claude/skills/correspondential-reading/SKILL.md), that part of this file, and the source
-    text and translation of the whole vision, and was told not to use any other source; it is given unedited.
-    notes are the compiler's critical notes on that reading.
+    in use (.claude/skills/correspondential-reading/SKILL.md, since replaced by the correspondence skill
+    and the correspondential reading workflow), that part of this file, and the source text and translation
+    of the whole vision, and was told not to use any other source; it is given unedited. notes are the
+    compiler's critical notes on that reading.
   last_updated: '2026-12-30'
 sources:
 - id: charles1917

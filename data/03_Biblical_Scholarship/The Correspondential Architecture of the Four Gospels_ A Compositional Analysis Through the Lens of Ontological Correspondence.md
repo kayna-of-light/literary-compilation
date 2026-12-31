@@ -95,7 +95,7 @@ The content arranged along this journey is precisely what correspondential logic
 - Teaching in plain language — the external mind receiving instruction
 
 **On the journey (the transition):**
-- Parables of increasing interiority — the Friend at Midnight (asking), the Lost Sheep and the Lost Coin (the search for what is lost), the Rich Man and Lazarus (the reversal of natural and spiritual values). The Good Samaritan (charity) and the Prodigal Son (repentance) carry the same depth but are not in the Marcionite text: Epiphanius reports the Prodigal Son cut out (*Pan.* 42.11.6, sch. 42), and neither witness cites the Samaritan
+- Parables of increasing interiority — the Friend at Midnight (asking), the Lost Sheep and the Lost Coin (the search for what is lost), the Rich Man and Lazarus (the reversal of natural and spiritual values). The Good Samaritan (charity) and the Prodigal Son (repentance) carry the same depth but are not in the Marcionite text: Epiphanius reports that it did not have the Prodigal Son (*Pan.* 42.11.6, sch. 42), and neither witness cites the Samaritan
 - Teachings about the cost of discipleship — the natural self must be subordinated
 - Progressive revelation of what awaits in Jerusalem
 

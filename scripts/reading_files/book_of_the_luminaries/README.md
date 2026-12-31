@@ -21,6 +21,8 @@ The reading file is generated. Do not edit it by hand: change the data or the sc
 | `images/sw.py` | looks up a work and section in the Swedenborg corpus index built by the Animal Apocalypse scripts (`scripts/reading_files/animal_apocalypse/swedenborg/allidx.py`) |
 | `images/imglist.py` | assembles the image lists and checks terms, verses and keys |
 | `images/check.py`, `images/verify.py` | check the built file: every term in its verses; every quotation verbatim in its section, with no later section heading before it |
+| `build/prepare_agent_inputs.py` | writes the input files for the reading agents into `WORK/pre_reading/` (one file per part, and `text.yaml` with the whole text) or `WORK/full_reading/in/` |
+| `pre_reading/PROMPT.txt`, `pre_reading/out_XX.md` | the instructions given to the 20 pre-reading agents (stage 5), and their readings, which `build/build_yaml.py` puts unedited into `pre_reading.text` |
 | `build/build_yaml.py` | builds the file into `WORK/reading.yaml` and checks it |
 
 ## Not committed
@@ -38,6 +40,7 @@ python build/charles.py       # Charles by part -> build/parts.json (prints ever
 python build/build_yaml.py    # -> work/reading.yaml, with checks
 python images/check.py        # image terms occur in their verses
 python images/verify.py       # Swedenborg quotations verbatim, labels checked
+python build/prepare_agent_inputs.py pre   # inputs for the pre-reading agents
 cp work/reading.yaml ../../../research/book-of-the-luminaries-in-correspondence/reading.yaml
 ```
 

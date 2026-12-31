@@ -120,6 +120,7 @@ META = {
                'These lists only report what he writes; they do not interpret the text, and which rules are listed for an image was decided by the kind of image (a number, a time, a name, a direction, and so on), so an image may carry a rule it does not need or lack one it does. '
                'A name is an image too, and is read from what the text says around it or from the meaning of the name in its source language; so for a name, name_in_text quotes what the text says about it (Ethiopic, with an English rendering), name_meaning gives the meaning of the name as researchers or lexicons give it, with the source, and swedenborg gives his statements on names in general and on the kind of thing named (angels, stars, leaders, the sun, the moon, a quarter). '
                'For a number he does not treat, the statements on its parts are given, and the note says so. Where nothing is given, nothing was found by keyword search, which does not mean he says nothing about it. The Aramaic that continues after 82:20 (part 20) has no Ethiopic and no image list.'),
+    'pre_reading': 'Per part, text is a reading written by a separate agent (Sonnet) that was given only the correspondence skill (.claude/skills/correspondence/SKILL.md), that part of this file, and the source text and translation of the whole book with the notes on the text as a whole, and was told not to use any other source; it is given unedited. The instructions are in scripts/reading_files/book_of_the_luminaries/pre_reading/PROMPT.txt. notes are the compiler\'s critical notes on that reading.',
     'last_updated': '2026-12-31',
 }
 
@@ -136,6 +137,10 @@ for q in parts:
     q['images'] = IMG.get(q['id'], [])
     q['notes'] = q.pop('notes')  # keep notes before images
     q['images'] = q.pop('images')
+for q in parts:
+    f = ROOT + f"pre_reading/out_{q['id']}.md"
+    if _os.path.exists(f):
+        q['pre_reading'] = {'text': open(f, encoding='utf-8').read().strip('\n'), 'notes': []}
 if imglist.PROBLEMS:
     raise SystemExit('image problems: ' + '; '.join(imglist.PROBLEMS))
 ids = {a for a, b in SOURCES}

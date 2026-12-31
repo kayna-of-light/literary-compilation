@@ -1,0 +1,46 @@
+These five verses follow the four quarters of 77:1–3, which end with the three parts of the north, and stand before the names of the sun and the moon (78:1). Three things are seen, each in a seven: mountains (77:4), rivers (77:5–7) and islands (77:8). Each seven is something the seer says he saw (ርኢኩ). The text gives none of them a name, and it does not say that any one of the three stands on, feeds or surrounds another.
+
+## 77:4: the seven mountains
+
+**The text.** "Seven high mountains I saw, which are higher than all the mountains on the earth; and from them goes forth hoar-frost (አስሐትያ), and days and season and year pass and go (ወየኀልፍ ወየሐውር)." Days, season and year stand in both Ethiopic editions in the form of a subject, so it is they that pass and go. The words "from them" belong to the hoar-frost. The verse does not say that days and year come from the mountains, or cross them. Neugebauer brackets the clause about days, seasons and years as probably a gloss, and translates "traverse them". The bracketing is his judgment, and both editions here have the clause, with no "them" after its verbs.
+
+The Aramaic (4QEnastr^b 23 10) preserves "… upon them snow" (תלגא). Milik translates "and snow comes down upon them", and Black holds those words certain. So the Ethiopic has hoar-frost going forth *from* the mountains, and the Aramaic, as these scholars read it, has snow coming down *upon* them. Both are given here, and neither is chosen.
+
+**The reading.** What these mountains do in the sentence, before anything comes from them, is to stand above every other mountain on the earth. Swedenborg says that "'mountain' signifies heaven" (AE 64), that "'High' here denotes what is holy" (AC 795, of the passage he is there explaining), and that "'seven' signifies what is holy" (AC 716). A number is an adjunct that gives a quality to its subject (AR 10, AR 348). Here the subject is what is highest on the earth, and seven gives it the quality of the holy, of what is full and at rest. These are the most elevated states, above all other elevated states in the land where people are (the earth as "the region where the church is", AC 662).
+
+Days, season and year are times, and times are states: "all times signify states" (AC 10605; so also AC 486, AC 2905), and a year is an entire period (AC 2906). What passes and goes is then a succession of states, from the single state to the whole round of them. The verb for "go" is one the book uses of the moving of the lights (72:17; 74:4), and the verb for "pass" returns where the days of the month run out (78:14). The verse sets the passing of states beside the highest mountains in one sentence, and says no more about how the two are related.
+
+The hoar-frost is not explained by the verse, and no statement of Swedenborg on it is at hand. Going by what frost and snow are, this is water that cold holds, and water answers to truth (AR 50 on "waters"), while cold is a lack of warmth. That is only a proposal. The verse says nothing of harm or of benefit, and speaks of no warmth. Elsewhere the same word for hoar-frost stands twice, at the two gates of the winds where the north meets the west (76:11–12), in the company of cloud, snow and cold. That is recorded here without carrying the hurt of those winds over to the mountains.
+
+## 77:5–7: the seven rivers
+
+**The text.** Seven rivers on the earth, great beyond all rivers. One comes from the west and pours its water into the Great Sea (77:5). "Those two" come from the north to the sea and pour their water into the Erythraean Sea in the east (77:6). No two have been mentioned before the words "those two". "The remaining four" go forth on the side of the north to their own sea, the Erythraean Sea, and two are poured into the Great Sea (77:7). The Ethiopic does not say in so many words that the other two of the four go to the Erythraean Sea. The translation supplies this. The verse ends: "and there, they say, the desert", which Charles renders "and some say: into the desert". Dillmann places the "and" differently, but has the same saying. The Greek papyrus (P.Oxy. 2069) preserves, within 77:7–78:1, letters for "Erythraean" and "sea". Its broken lines give nothing further that can be placed with confidence here.
+
+**The reading.** A river is water on its way. It comes from somewhere and gives its water somewhere, and that is all these rivers are said to do. They are not said to water a land, to be drunk from, or to rise on the seven mountains. Swedenborg: waters signify truths (AR 50), and "a 'river' as well as 'crystal' signifies Divine truth" (AE 253a). The seven gives these streams the quality of the holy, and their greatness sets them above all other streams. They are truth flowing, holy and whole, greater than any other course of it.
+
+Where they come from is stated. None is said to come from the east or the south. One comes from the west and two from the north, and the four go forth on the side of the north. The book has its own word about the west: it is named "diminished" because there all the lights of heaven wane and go down (77:2). With the east before the face, the west is behind and the north to the left (HH 142), and the left is truth in shade (AE 600a). "East" and "west" tell where the good of love is clear and obscure, "north" and "south" where the truth of faith is obscure and clear (AE 239a). So these waters have their coming from the sides of lesser light. That is not the same as falsity or evil. The north of 77:3 holds seas, abysses, forests, rivers, darkness and cloud, but it also holds the dwelling of men and the garden of righteousness. Swedenborg's statement that the north signifies those in darkness outside the church (AC 1605) cannot be carried whole into this north. The word for rivers in 77:3 is the same as here, but the text does not say that these seven are those.
+
+Where they go is also stated. Each pours into a sea, and Swedenborg says "'sea' signifies the generals of truth" (AE 275a). The streams give their water into what receives and holds it in general. His other statement, that the sea often signifies hell (TCR 123), is made of the sea that the Lord stills (Mark 4:39). Nothing in these verses rages or threatens, and it is not carried over. The Erythraean Sea is placed in the east (77:6), the quarter of the good of love in its clearness, and of the Lord (AE 239a; AC 658). Waters that come from the north, from obscurity in truth, end in a sea on the side of clear good. The text calls it, for the four, "their own sea": it is the sea that belongs to them. The Great Sea is given no quarter.
+
+The seven are told as one, two and four. Two is said of rivers that come from one side to one sea, and it speaks of conjunction (AE 411d). Four is made of pairs and speaks of union (AC 1686), and the four are the rivers from which two are then told apart. What quality marks the single river from the west does not open.
+
+About where waters end, the verse itself keeps a second account: desert, what is not cultivated or inhabited (AC 3900). It is given as what is said, not as what the seer saw, and the text does not settle it.
+
+## 77:8: the seven islands
+
+**The text.** "Seven great islands I saw in the sea and on the earth: two on the earth and five in the Great Sea." They are great, but unlike the mountains and the rivers they are not said to be greater than all others. Islands "on the earth" are what is written. Dillmann's suggestion of land between rivers, and Milik's supposed Greek "near land", are explanations offered by scholars.
+
+**The reading.** An island is land that stands apart. Swedenborg: "by 'islands' are signified those things which are more remote" (AC 1158). Seven again gives the holy quality: also what lies farther off has it, whole. The text itself divides the seven. Two are on the earth, in the inhabited ground, and two is the conjunction of good and truth, of love and wisdom (AE 411d). Five are out in the Great Sea, among the generals of truth into which rivers pour. Five is the quality of a thing that has its structure and stands as a whole, present through all of it. Swedenborg, where the part file quotes him, takes five as "some or a part" (AE 375d). The verse does not show which of these is at work in the islands, nor what islands on the earth are.
+
+## The three together
+
+The seer sees what stands highest, what flows, and what lies apart, and each is seven. After the quarters, what is holy is seen in the heights of the land, in its streams and in its remoter places. None of these is said to be turned, claimed or judged, and nothing in the five verses shows an opposite state.
+
+## What stays open
+
+- The hoar-frost of the Ethiopic and the snow of the Aramaic: what it is, and whether it goes out from the mountains or comes down on them.
+- How the passing of days, season and year is related to the mountains.
+- The single river from the west, and how the count of one, two and four opens beyond what is said above.
+- The four rivers: the Ethiopic gives the number two only for those that pour into the Great Sea. The saying about the desert also stays open.
+- The Great Sea and the Erythraean Sea as names. The part file gives no meaning for either.
+- The two islands "on the earth", and the quality of five in the islands of the sea.

@@ -1,7 +1,7 @@
 """Build research/book-of-the-luminaries-in-correspondence/reading.yaml (into WORK) from the
 committed data: build/parts.json (Charles by part), build/dill.json (Dillmann by verse),
 build/aram.py, build/greek.py, and edition 2 read from the Beta masahaeft TEI file.
-Stages 2 (source text), 3 (notes, from build/notes.py) and 4 (images, from images/). Later stages add readings."""
+Stages 2 (source text), 3 (notes, from build/notes.py), 4 (images, from images/), 5–6 (pre-readings and critical notes) and 8 (final reading, from final_reading/)."""
 import sys as _sys, os as _os
 _sys.path.insert(0, _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), '..'))
 from paths import ROOT, WORK
@@ -122,6 +122,7 @@ META = {
                'A name is an image too, and is read from what the text says around it or from the meaning of the name in its source language; so for a name, name_in_text quotes what the text says about it (Ethiopic, with an English rendering), name_meaning gives the meaning of the name as researchers or lexicons give it, with the source, and swedenborg gives his statements on names in general and on the kind of thing named (angels, stars, leaders, the sun, the moon, a quarter). '
                'For a number he does not treat, the statements on its parts are given, and the note says so. Where nothing is given, nothing was found by keyword search, which does not mean he says nothing about it. The Aramaic that continues after 82:20 (part 20) has no Ethiopic and no image list.'),
     'pre_reading': 'Per part, text is a reading written by a separate agent (Sonnet) that was given only the correspondence skill (.claude/skills/correspondence/SKILL.md), that part of this file, and the source text and translation of the whole book with the notes on the text as a whole, and was told not to use any other source; it is given unedited. The instructions are in scripts/reading_files/book_of_the_luminaries/pre_reading/PROMPT.txt. notes are the compiler\'s critical notes on that reading.',
+    'reading': 'Per part, the final reading, written by the compiler from everything in this file (source text, witnesses, notes, image lists, the pre-reading and its notes) and from a full critical reading of the whole book by one agent that had only this file and the correspondence skill (instructions in scripts/reading_files/book_of_the_luminaries/full_reading/PROMPT.txt). Each verse group gives the text (from the Ethiopic, with the older witnesses where they are preserved and differ) and then the reading; what stays open is listed at the end. Where an older witness is preserved and differs, the reading rests on it. Swedenborg is quoted word for word, checked against his text.',
     'last_updated': '2026-12-31',
 }
 
@@ -145,6 +146,10 @@ for q in parts:
     if _os.path.exists(f):
         q['pre_reading'] = {'text': open(f, encoding='utf-8').read().strip('\n'),
                             'notes': [{'ref': r, 'note': n} for r, n in _CN['N'].get(q['id'], [])]}
+for q in parts:
+    f = ROOT + f"final_reading/part_{q['id']}.md"
+    if _os.path.exists(f):
+        q['reading'] = open(f, encoding='utf-8').read().strip('\n')
 if imglist.PROBLEMS:
     raise SystemExit('image problems: ' + '; '.join(imglist.PROBLEMS))
 ids = {a for a, b in SOURCES}

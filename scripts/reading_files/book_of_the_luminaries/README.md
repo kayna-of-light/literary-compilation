@@ -24,6 +24,8 @@ The reading file is generated. Do not edit it by hand: change the data or the sc
 | `build/prepare_agent_inputs.py` | writes the input files for the reading agents into `WORK/pre_reading/` (one file per part, and `text.yaml` with the whole text) or `WORK/full_reading/in/` |
 | `pre_reading/PROMPT.txt`, `pre_reading/out_XX.md` | the instructions given to the 20 pre-reading agents (stage 5), and their readings, which `build/build_yaml.py` puts unedited into `pre_reading.text` |
 | `critical_notes/notes.py` | the compiler's critical notes on each pre-reading (stage 6), as (ref, note), which `build/build_yaml.py` puts into `pre_reading.notes`; notes beginning "Checked:" report a search of both Ethiopic editions or a check on Dillmann's printed page |
+| `full_reading/PROMPT.txt` | the instructions given to the one agent that wrote the full critical reading of the whole book (stage 7); its output was a working aid for the compiler and is not kept |
+| `final_reading/part_XX.md` | the final reading of each part (stage 8), written by the compiler, which `build/build_yaml.py` puts into the `reading` field |
 | `build/build_yaml.py` | builds the file into `WORK/reading.yaml` and checks it |
 
 ## Not committed
@@ -42,6 +44,7 @@ python build/build_yaml.py    # -> work/reading.yaml, with checks
 python images/check.py        # image terms occur in their verses
 python images/verify.py       # Swedenborg quotations verbatim, labels checked
 python build/prepare_agent_inputs.py pre   # inputs for the pre-reading agents
+python build/prepare_agent_inputs.py full  # inputs for the full-reading agent
 cp work/reading.yaml ../../../research/book-of-the-luminaries-in-correspondence/reading.yaml
 ```
 
@@ -49,4 +52,4 @@ cp work/reading.yaml ../../../research/book-of-the-luminaries-in-correspondence/
 
 ## Checks
 
-`build/dill.py`: every chapter of Dillmann rejoins exactly from its verses; it lists the verses that do not end in a full stop (none). `build/build_yaml.py`: 20 parts, 154 verses, every verse of edition 2 present once and unchanged, every Aramaic line placed. It also checks that every source id named in a note is in the source list. The notes were further checked by script: every Ge'ez word quoted in a note occurs in the verse in one of the two editions (or, where the note names a page of Dillmann's print, was read there), and every quotation of a researcher was compared with the text of the source; the differences found were OCR noise in the scans, which were then read by eye. `images/check.py`: 718 images, no problems. `images/verify.py`: 249 distinct quotations, all verbatim, no heading flags; 76 images have no statement.
+`build/dill.py`: every chapter of Dillmann rejoins exactly from its verses; it lists the verses that do not end in a full stop (none). `build/build_yaml.py`: 20 parts, 154 verses, every verse of edition 2 present once and unchanged, every Aramaic line placed. It also checks that every source id named in a note is in the source list. The notes were further checked by script: every Ge'ez word quoted in a note occurs in the verse in one of the two editions (or, where the note names a page of Dillmann's print, was read there), and every quotation of a researcher was compared with the text of the source; the differences found were OCR noise in the scans, which were then read by eye. `images/check.py`: 718 images, no problems. `images/verify.py`: 249 distinct quotations, all verbatim, no heading flags; 76 images have no statement. The final reading (stage 8) was checked by script: every quotation of Swedenborg followed by a citation was compared with the text of that section (184, all word for word; the 13 citations without a quotation are paraphrases, checked by hand); every Ge'ez word occurs in one of the two editions or in an image term (except five dictionary forms of words that do); every Aramaic letter group occurs in the Aramaic of the file. Its claims that a word stands "only" in given verses, or first in a verse, were searched in both editions by root.

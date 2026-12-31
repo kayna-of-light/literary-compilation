@@ -5,7 +5,7 @@
 > 
 > This document reflects the **mature project understanding** of Consciousness-Driven Evolution (CDE) as the mechanism of myth formation. The "heart of unity" vs "heart of division" framework is CORRECT and central to the project.
 > 
-> **Minor correction on dating (#20)**: The document correctly identifies a common "proto-myth" ancestor but does not specify when divergence occurred. The philological evidence now shows that Genesis preserves third-millennium material (Eblaite cognates, Sumerian loanwords), suggesting the divergence is VERY ancient—not Persian-period.
+> **Minor correction on dating (#20)**: The document correctly identifies a common "proto-myth" ancestor but does not specify when divergence occurred. Genesis preserves third-millennium material, among it words with counterparts at Ebla, which suggests that the divergence is very ancient and not of the Persian period (*The Stratigraphy of the Hebrew Bible* §II.A).
 > 
 > **Status**: This document requires **no substantive correction**; its CDE framework is sound. The proto-myth hypothesis aligns with the new philological evidence.
 > ---

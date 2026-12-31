@@ -1068,7 +1068,7 @@ This is why the Gospel narrative has spiritual and celestial senses — because 
 
 **Evolution Type**: CORRECTION  
 **Priority**: **CRITICAL**  
-**Status**: ANNOTATED — All documents marked with corrections (2026-01-25)
+**Status**: ANNOTATED (2026-01-25); wording corrected in the strain, its template, and the annotated documents (2026-12-31)
 
 #### Earlier Position
 Genesis 1-11 and other "primordial" biblical texts are **Persian-period literary compositions** (7th-5th c. BCE). Scribes were "master *bricoleurs*" performing "deliberate polemic" against Babylonian myths like Enuma Elish. The texts are "sophisticated theological counter-narratives" produced in response to ANE creation myths.
@@ -1081,7 +1081,7 @@ This framing correctly identifies:
 But incorrectly assumes:
 - ❌ Persian-period **dating** for core Genesis material
 - ❌ Scribes **invented** rather than **transmitted** ancient tradition
-- ❌ Linguistic dating method (EBH/LBH) is valid
+- ❌ That the language of a text can by itself establish a late date
 
 **Documents annotated** (2026-01-25):
 - [x] `data/06_Mythological_Studies/A Critical-Historical Chronology of the Hebrew Bible_ Stratigraphy, Redaction, and the Evolution of Scholarly Consensus.md`
@@ -1093,25 +1093,31 @@ But incorrectly assumes:
 - [x] `data/06_Mythological_Studies/Revelation and Bricolage_ A Comparative Analysis of Swedenborgian and Anthropological Models of the Exodus Narrative.md`
 
 #### Refined Position
-The **linguistic dating method** (Early Biblical Hebrew vs. Late Biblical Hebrew classification) used to assign Persian-period dates **has been comprehensively falsified** by Young, Rezetko, and Ehrensvärd (2008) *Linguistic Dating of Biblical Texts*:
+**Language alone dates these texts neither late nor early. A late form dates the hand that wrote it, not the tradition it carries; a classical form does not exclude a late author.**
 
-1. "Late" features appear in **pre-exilic inscriptions** (Lachish letters, Siloam tunnel)
-2. "Early" features appear in **post-exilic texts** (Chronicles, Qumran)
-3. Feature distribution correlates with **register** (formal/colloquial), not **chronology**
-4. The EBH/LBH distinction is a methodological artifact, not a dating tool
+Young, Rezetko, and Ehrensvärd (2008; summary 2010) dispute that Early and Late Biblical Hebrew are successive periods of the language. For them the two are "co-existing styles." Their critique is contested: Hurvitz's method is defended by Hendel and Joosten, and by Pat-El and Wilson-Wright. It also cuts both ways, for if language cannot prove a text late, it cannot prove it early. The library therefore does not rest a date on the critique, and does not call the method falsified. What the library takes from the debate:
 
-Additionally, **philological evidence proves third-millennium material** in Genesis and Job:
+1. By Young, Rezetko, and Ehrensvärd's count, texts of the monarchy contain "late" features (the Arad inscriptions, c. 600 BCE); and exilic and post-exilic texts can be written in the older style (Zechariah 1–8; Isaiah 40–66)
+2. Copyists modernized: at 1 Samuel 20:31 the received text has the late word *malkut*, the Qumran scroll 4QSamᵇ the older *mamlakah*
+3. By the chronological method itself, the Torah contains no Late Biblical Hebrew (Rendsburg 2013)
+4. The old grammar of the early poems (Exodus 15, Judges 5, and others) clusters, and so is older than the prose around it (Pat-El and Wilson-Wright 2013); this gives an order, not a year
 
-| Evidence | Significance |
-|----------|--------------|
-| **מו (*mw*)** in Job 9:30 | Eblaite cognate; extinct by 2000 BCE; cannot be Persian invention |
-| **מנלם (*min'lam*)** in Job 15:29 | Eblaite economic term; hapax in Hebrew |
-| **אד (*ʾed*)** in Gen 2:6 | Sumerian *a.dé* (irrigation channel); Mesopotamian scribal vocabulary |
-| **Kuwait River (Pishon)** | Geographic knowledge of river that dried up c. 2000 BCE |
-| ***Listenwissenschaft* structure** | Genesis 1 and Job 38-41 use 3rd-millennium Mesopotamian taxonomic genre |
+The late date of the Priestly source never rested on its language. It rests on P's relation to the reform of Josiah, and it dates the document in its present form.
+
+The case for age rests on the **convergence of independent findings**:
+
+| Evidence | What it shows | Its reach |
+|----------|---------------|-----------|
+| **Pishon / Kuwait River** (Gen 2:11–12) | Knowledge of a river dry since between 3500 and 2000 BCE | The least open to circularity |
+| **Slave prices** (Gen 37:28; Exod 21:32; 2 Kgs 15:20) | Twenty shekels is the price of the 18th century BCE; the later prices follow the curve | Dates the tradition, not the persons |
+| **Names** of the "Amorite Imperfective" type | Popular in the early second millennium | A type of name, not proof of the bearers |
+| ***Tehom*** (Gen 1:2) | Eblaite *ti-é-ma-tum*, "the ocean waters," a common noun c. 2400 BCE | Common Semitic inheritance, not a loan from *Enuma Elish* |
+| **אד (*ʾed*)** (Gen 2:6; Job 36:27) | Akkadian *edû*, "flood," from Sumerian (Speiser), or Eblaite *i-du*, "rain cloud" (Dahood) | Two rival derivations, both of the third millennium |
+| **מו (*mw*)** (Job 9:30); **מנלם (*min'lam*)** (Job 15:29) | Eblaite *ma-wu*, "water"; *ma-ni-lum*, "cow, possession" | Dahood's proposals; the first reading is debated, the second rests on one vocabulary entry |
+| **Order by kinds** (Gen 1; Job 38–41) | The form of the third-millennium word lists | Shows the origin of the form; the lists were also taught in Canaan in the second millennium |
 
 **Key corrections**:
-1. Genesis 1-11 and Job **preserve third-millennium linguistic fossils** that predate Hebrew itself
+1. Genesis 1-11 and Job **preserve third-millennium material**, some of it in their vocabulary
 2. The scribes were **curators of ancient tradition**, not Persian-period inventors
 3. Both Genesis and Enuma Elish are **late compilations of earlier proto-myth material**
 4. The "mythic bricolage" happened but worked with **inherited traditions**, not new composition
@@ -1124,43 +1130,43 @@ Proto-Myth (3rd millennium BCE+)
       └── Heart of Unity path → West Semitic/El traditions → Genesis (final form 5th c. BCE)
 ```
 
-The core material is third-millennium; the compilation is late; the linguistic dating method that denied this is broken.
+The core material is third-millennium; the compilation is late; language does not decide between them.
 
 **Documents with refined position**:
-- [x] `data/03_Biblical_Scholarship/The Ancient Word_ Philological Evidence for the Uruk-Ebla Origins of Genesis 1-11 and the Book of Job.md` (PRIMARY)
+- [x] `data/03_Biblical_Scholarship/The Stratigraphy of the Hebrew Bible_ A Philological and Archaeological Re-evaluation.md` (**ESTABLISHES THE CURRENT WORDING**, 2026-12-31)
+- [x] `data/03_Biblical_Scholarship/The Ancient Word_ Philological Evidence for the Uruk-Ebla Origins of Genesis 1-11 and the Book of Job.md` (philological case)
 - [x] `data/03_Biblical_Scholarship/Job vs. Proverbs_ The Theological Contest over Retribution Wisdom in the 3rd Millennium.md`
-- [x] `data/03_Biblical_Scholarship/The Paradigm That Cannot See_ Linguistic Dating and the Suppression of Third-Millennium Origins.md` (META-ANALYSIS)
+- [x] `data/03_Biblical_Scholarship/The Paradigm That Cannot See_ Linguistic Dating and the Suppression of Third-Millennium Origins.md` (META-ANALYSIS; still says that the method is "falsified" — to be restated to the wording above at its audit)
 
 **Key Sources**:
-- Young, Rezetko, and Ehrensvärd (2008) *Linguistic Dating of Biblical Texts* (demolishes EBH/LBH method)
-- Ebla archives (2500 BCE) — vocabulary cognates
-- El-Baz & Sauer (1993) — Kuwait River identification
-- Wiseman Hypothesis — *toledot* colophons as cuneiform archival practice
+- Young, Rezetko, and Ehrensvärd (2008), *Linguistic Dating of Biblical Texts*; summary in *The Bible and Interpretation* (2010)
+- Pat-El and Wilson-Wright (2013), on the archaic poems; Rendsburg (1980, 2013), on the language of P and the Torah
+- Pettinato (1981), with Dahood's afterword — the Eblaite words
+- Kitchen (1995, 2003) — slave prices and names
+- El-Baz's announcement of the Kuwait River (1993) and Sauer's identification of it with the Pishon (1996)
+- Written sources of Genesis: Gen 5:1 names a "book" (*sefer*). The *toledot* formula is a heading, not a colophon; Wiseman (1936) saw the written records behind Genesis but misplaced the formula
 
 #### Annotation Template
 
 For documents using "Persian-period composition" framing:
 
 ```markdown
-> **[CORRECTION #20]** This section frames Genesis as a Persian-period literary composition.
-> While final redaction occurred late, the **core material preserves third-millennium 
-> linguistic fossils** (Eblaite cognates, extinct vocabulary) that predate Hebrew itself.
-> The linguistic dating method (EBH/LBH) used to assign late dates has been **falsified**
-> by Young, Rezetko, and Ehrensvärd (2008). The scribes were curators of ancient tradition,
-> not Persian-period inventors.
-> See: "The Ancient Word: Philological Evidence for the Uruk-Ebla Origins of Genesis 1-11 
-> and the Book of Job" and "The Paradigm That Cannot See" for the corrected understanding.
+> **[CORRECTION #20]** The Persian period is the date of the final form, not of the origin
+> of the material. Language alone dates these texts neither late nor early: a late form dates
+> the hand that wrote it, not the tradition it carries. [Name the finding that bears on this
+> passage.] The scribes were curators of ancient tradition, not Persian-period inventors.
+> See: "The Stratigraphy of the Hebrew Bible" [section].
 ```
 
 For documents that correctly identify proto-myth evolution but assume late composition:
 
 ```markdown
-> **[EVOLVED #20]** This analysis correctly identifies the proto-myth hypothesis and 
-> Heart of Unity/Division divergence, but assumes Persian-period composition. Philological 
-> evidence (Eblaite cognates, Kuwait River, *Listenwissenschaft* structure) proves 
-> third-millennium material in Genesis 1-11. The "mythic bricolage" worked with inherited 
-> ancient traditions, not new invention. Final compilation ≠ original composition.
-> See: "The Ancient Word" (philological case) and "The Paradigm That Cannot See" (method critique).
+> **[EVOLVED #20]** This analysis correctly identifies the proto-myth hypothesis and
+> Heart of Unity/Division divergence, but assumes Persian-period composition. Genesis 1-11
+> preserves third-millennium material (the Pishon, words shared with Ebla, the order of the
+> word lists). The "mythic bricolage" worked with inherited traditions.
+> Final compilation ≠ original composition.
+> See: "The Stratigraphy of the Hebrew Bible" §II.A.
 ```
 
 ---
@@ -1330,7 +1336,7 @@ Use blockquote format at the relevant section:
 
 ## Maintenance
 
-**Last Updated**: 2026-12-27  
+**Last Updated**: 2026-12-31  
 **Next Review**: After completing document review checklist
 
 ### Change Log
@@ -1349,6 +1355,7 @@ Use blockquote format at the relevant section:
 | 2026-12-22 | Added strain #28 (Swedenborg on a Pedestal)—flag list for passages where his name does the work of evidence. The rule itself is in `CLAUDE.md`. |
 | 2026-12-23 | Strain #18 corrected against its sources: direct perception belongs to the Most Ancient Church, living knowledge to the Ancient Church and the Bene Qedem; sources added for each step; Syria added to the geography, Balaam to the exemplars; Ishmael and Isaac stated as the first and second rational (*AC* §2657). Matching lines in #11 and #15. |
 | 2026-12-27 | Strain #18 rewritten at the author's request to what the evidence carries, and around how the knowledge is carried: seen by someone, laid down in a form, handed on through people and offices that need not see it. "Magus" is the title of an office (*AC* §1361; *The River and the Vessel* §6.4; Kreyenbroek, "Early Zoroastrianism and Orality", *Oral Tradition* 35/2, 2022). Withdrawn as claims: that the Magi took the knowledge from the Bene Qedem, that the animal classes of Leviticus and the Persian tradition match point for point, that the Magi perverted the science into magic, and a descent of the Magi from Ishmael. Kept, and given its evidence: Ishmael and Isaac as the parting of the East and Israel (Judg 8:10, 24; RINAP 1, no. 42; *AC* §3268:5). Added: the Gathas, *TCR* §§203, 279, Diogenes Laertius 1.8. New heading and anchor. Matching lines in #7, #11 and #15. |
+| 2026-12-31 | Strain #20 corrected at the author's request: "falsified" and "proves" replaced by what the evidence supports; the rule for the evidence of language stated; *toledot* and El-Baz/Sauer corrected; table given with the reach of each finding; template and the notes in seven `06` documents restated. |
 
 ### 22. The Self and the Proprium: From "Gnostic Impulse" to Self-Sourcing
 

@@ -5,7 +5,7 @@ import sys,re,glob
 sys.path.insert(0,ROOT+'swedenborg'); sys.path.insert(0,ROOT+'images')
 import allidx as X
 from p4 import clean
-W={'Arcana Coelestia':'AC','Apocalypse Revealed':'AR','Apocalypse Explained':'AE','Heaven and Hell':'HH','Divine Wisdom':'Divine Wisdom','Appendix to The White Horse':'WH-App'}
+W={'Arcana Coelestia':'AC','Apocalypse Revealed':'AR','Apocalypse Explained':'AE','Heaven and Hell':'HH','Divine Wisdom':'Divine Wisdom','Appendix to The White Horse':'WH-App','Divine Providence':'DP'}
 QCH='"\u201c\u201d\u2018\u2019\''
 def norm(s): return re.sub(r'\s+',' ',''.join(ch for ch in s if ch not in QCH)).strip().lower()
 bad=0; ok=0

@@ -51,4 +51,6 @@ The agents' input files: `python build/prepare_agent_inputs.py pre` (one part fi
 
 ## Checks on the committed state
 
-The scripts here rebuild the committed `reading.yaml` byte for byte from the committed data and the files in `WORK`. `images/check.py`: 403 images, no problems. `images/verify2.py`: 349 checks verbatim, 0 failures, 345 distinct quotations. `final_reading/qcheck.py`: every quotation of Swedenborg in the final reading found; the remaining flags are quotations of the vision itself, which the script also catches.
+The scripts here rebuild the committed `reading.yaml` byte for byte from the committed data and the files in `WORK`. `images/check.py`: 403 images, no problems. `images/verify2.py`: 349 checks verbatim, 0 failures, 345 distinct quotations. `final_reading/qcheck.py`: every quotation of Swedenborg in the final reading found; the six remaining flags are quotations of the vision itself, which the script also catches.
+
+In the corpus index, *Arcana Coelestia* §§6–31 and *Apocalypse Explained* §§1–20 were merged under one number (AC 31, AE 20), because the Genesis 1 and Revelation 1 verse lines that open those volumes carry the same numbers. `swedenborg/allidx.py` now replaces those headings by the real section headings, and `images/core.py` takes those sections from it. The statement on heaven and earth, earlier labelled AC 31, is now cited by its real section, AC 16.

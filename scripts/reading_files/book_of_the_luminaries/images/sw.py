@@ -14,39 +14,6 @@ import allidx as X  # noqa: E402
 if _saved is not None:
     sys.modules['paths'] = _saved
 
-# In the index, Arcana Coelestia §§6-31 and Apocalypse Explained §§1-20 are merged under one number
-# (AC "31", AE "20"), because the Genesis 1 and Revelation 1 verse lines that open those volumes carry
-# the same numbers; the labels 6-30 and 1-19 resolve to verse lines. Split the merged text at the real
-# section headings, in order, so that every section number resolves to its own text.
-_orig_section_text = X.section_text
-_MERGED = {'AC': ('31', 6, 31), 'AE': ('20', 1, 20)}
-
-
-def _real_section(w, lab):
-    if w not in _MERGED:
-        return None
-    m = re.fullmatch(r'(\d+)', str(lab))
-    key, lo, hi = _MERGED[w]
-    if not m or not lo <= int(m.group(1)) <= hi:
-        return None
-    n = int(m.group(1)); t = _orig_section_text(w, key); pos = 1; heads = {}
-    for k in range(lo, hi + 1):
-        mm = re.compile(r'(?<=\s)(?<!Verse )(?<!Verses )%d\. (?=[A-Z\u201c\[(])' % k).search(t, pos)
-        if mm:
-            heads[k] = mm.start(); pos = mm.end()
-    if n not in heads:
-        return None
-    later = [p for k, p in heads.items() if k > n]
-    return t[heads[n]:min(later) if later else len(t)]
-
-
-def _section_text(w, lab):
-    r = _real_section(w, lab)
-    return r if r is not None else _orig_section_text(w, lab)
-
-
-X.section_text = _section_text
-
 ERR = []
 SENT_END = re.compile(r'[.?!](?:”|\))?(?= [A-Z“\[(]|\s*$)')
 

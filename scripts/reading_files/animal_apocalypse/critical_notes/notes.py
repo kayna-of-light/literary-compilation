@@ -1,7 +1,7 @@
 N={
 '01':[
  ('85:1; 90:42',"Two of the open points can be closed from the book itself, outside 85–90. 'After this' and 'the first dream' look back to 1 Enoch 83–84. There Enoch tells Methuselah of two visions seen before he took a wife, 'the first when I was learning to write: the second before I took thy mother' (83:2), and tells the first: heaven collapsing and the earth swallowed in a great abyss (83:3–9). 85:3 dates the present vision 'before I took thy mother Edna', so it is the second (Charles 1913)."),
- ('85:2',"The father–son reading rests on AC 3794 and AC 8890 as glosses, and the reading says so. It is the weakest step of the part; the turn from seeing to hearing, which the text shows, carries the part without it."),
+ ('85:2',"Father as good (AC 3794) and son as truth, the intellectual (AC 8890), fit the landscape and should be read, not set aside. What the father perceived passes as a word (AC 4692) to the son, who is asked to incline his ear (AC 2942). The relation of the two persons carries the same movement as the turn from seeing to hearing."),
 ],
 '02':[
  ('85:3–10',"The reading opens by fixing all cattle as 'affections of the natural mind' (HH 110) and says the whole part therefore moves in the natural mind. That is a dictionary use of one statement. In this vision the ox stands first and last (85:3; 90:37–38). New kinds come forth from oxen (89:10–12), and from the stars with the cows (86:4); the sheep beget only sheep and lambs (89:12, 89:48, 90:6). By function the ox is the affection for good from which the rest comes forth, and the sheep the affection for truth; HH 110 should be weighed against that, not set in front of it."),
@@ -28,7 +28,7 @@ N={
  ('89:5–6',"'Belonging to the same kind does not decide the outcome; being within what was made after the teaching does' is one of the best observations of the pre-reading, and it rests on the text (bulls sink, bulls float)."),
 ],
 '07':[
- ('89:10–12',"Many images are glossed one after another from the image list. The reading itself notes that their quality shows only where they act (89:13–90:16); the glosses here add little."),
+ ('89:10–12',"The beasts and birds are read here from their statements (AC 9231, AC 6441, AC 6367, AE 780a), and they belong here: these are the kinds the later parts read by the same statements. Where each acts (89:13–90:16) decides its sense."),
  ('89:12',"Right not to carry Swedenborg's statements on swine (ሐንዘር) over to the wild boar (ሐራውያ ገዳም)."),
 ],
 '08':[
@@ -40,7 +40,7 @@ N={
  ('89:22–27',"The one verb for following and pursuing (ተለወ) in the Ethiopic, set against the Aramaic רדפין, is handled correctly: the sameness is claimed for the Ethiopic only."),
 ],
 '10':[
- ('89:28',"'Pasturing is instruction (AC 5201), water is truth (AR 50), and grass is true memory-knowledge (AC 6723)' is a string of glosses. Here the reading uses Swedenborg as a dictionary."),
+ ('89:28',"Pasturing as instruction (AC 5201), water as truth (AR 50) and grass as true memory-knowledge (AC 6723) fit what the landscape does: in a wilderness where truths failed (AC 8347), the Lord instructs and gives truths. Read together they are the reading of the verse, not a list."),
  ('89:31',"A fact the reading does not draw out: after the rock the sheep never again cry to their Lord or petition him. In 89:32–90:42 the verbs of crying and petitioning have other subjects (the saved sheep 89:52, Enoch 89:57, the writer 89:76, the rams and the horned one 90:10–13), or other addressees (the leader 89:38; the sheep 90:6), or none (the sheep crying over their flesh, 90:3). This bears on the Lord's silence (89:58, 89:75)."),
  ('89:34–35',"The reading marks the slaying as its least secure step, and says so. That is honest."),
 ],
@@ -89,7 +89,7 @@ N={
 '21':[
  ('90:28–29',"The reading of the old house as removed rather than abolished, laid on the side of full light, agrees with Swedenborg on the two states of one being regenerated, first from truth and obedience, then from good and affection (AC 8505), on what has been lived being moved from the centre, not erased (AC 5134), and on what served as a means before being removed (AC 3089)."),
  ('90:28',"The reading leans on TCR 539, which concerns sins, and says so. AC 8505 and AC 5134 are closer witnesses."),
- ('90:30–35',"Many glosses again (HH 110, AE 290, AC 9311, AE 67, AC 5293). The function carries the part; the glosses add little."),
+ ('90:30–35',"Many statements are used (HH 110, AE 290, AC 9311, AE 67, AC 5293), and each fits what its image does: falling down as humiliation and acknowledgment, hearing as obedience, wool as good in ultimates, gathering as preserving. The function decides the sense; the statements give it its words."),
 ],
 '22':[
  ('90:37–38',"The open point 'why the end is told in oxen, the natural mind' comes from reading cattle by HH 110 (see the note on part 02). If the ox is the affection for good from which all kinds came forth, the end in oxen is the return to that, now in all kinds."),

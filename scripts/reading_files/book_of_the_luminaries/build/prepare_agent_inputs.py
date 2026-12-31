@@ -6,7 +6,8 @@
                                               the notes on the whole text and, per part, id, ref, title,
                                               source text, translation)
   python build/prepare_agent_inputs.py full   the whole file, unchanged except that the final reading
-                                              is left out, split for the full-reading agent into
+                                              and the compiler's critical notes (pre_reading.notes) are
+                                              left out, split for the full-reading agent into
                                               WORK/full_reading/in/00_meta_sources.yaml and part_XX.yaml
 
 Reads WORK/reading.yaml (built by build/build_yaml.py).
@@ -36,11 +37,15 @@ if stage == 'pre':
 elif stage == 'full':
     out = WORK + 'full_reading/in/'
     _os.makedirs(out, exist_ok=True)
+    meta = {k: v for k, v in d['meta'].items() if k != 'reading'}
+    meta['pre_reading'] = meta['pre_reading'].split(' notes are the compiler')[0]
     open(out + '00_meta_sources.yaml', 'w', encoding='utf-8').write(
-        dump({'meta': d['meta'], 'sources': d['sources'], 'whole_text_notes': d['whole_text_notes']}))
+        dump({'meta': meta, 'sources': d['sources'], 'whole_text_notes': d['whole_text_notes']}))
     for p in d['parts']:
-        open(out + f"part_{p['id']}.yaml", 'w', encoding='utf-8').write(
-            dump({k: v for k, v in p.items() if k != 'reading'}))
+        q = {k: v for k, v in p.items() if k != 'reading'}
+        if 'pre_reading' in q:
+            q['pre_reading'] = {'text': q['pre_reading']['text']}
+        open(out + f"part_{p['id']}.yaml", 'w', encoding='utf-8').write(dump(q))
 else:
     _sys.exit(__doc__)
 print('written to', out)

@@ -1,0 +1,38 @@
+# Build scripts: the Book of the Luminaries reading file
+
+These scripts build `research/book-of-the-luminaries-in-correspondence/reading.yaml` (1 Enoch 72–82). The method is in `.claude/skills/correspondential-reading-workflow/SKILL.md`, which rests on `.claude/skills/correspondence/SKILL.md`.
+
+The reading file is generated. Do not edit it by hand: change the data or the scripts here, rebuild, check, and copy the result.
+
+## Layout
+
+| File or folder | What it holds |
+|---|---|
+| `paths.py` | `ROOT` (this folder), `WORK` (generated files, not committed; `./work` by default, or the folder in `READING_WORK`), `ETH_XML` (the Beta maṣāḥǝft TEI file of 1 Enoch, shared with the Animal Apocalypse scripts in `../animal_apocalypse/sources/`, CC BY-SA 4.0) |
+| `sources/charles_apot_ch72-82.txt` | Charles's translation of chapters 72–82 (APOT vol. 2, 1913), the public-domain CCEL electronic text with its HTML tags removed |
+| `ethiopic/ext.py` | reads edition 2 by verse and Dillmann 1851 (edition 1) by chapter from the TEI file |
+| `build/dill.py` | divides Dillmann into the verses of edition 2 by word alignment, checks that the verses rejoin to his chapter text exactly, and writes `build/dill.json` |
+| `build/charles.py` | removes the margin verse numbers and scan errors from Charles and cuts him into the 20 parts (`build/parts.json`) |
+| `build/aram.py` | the letters preserved on the Qumran fragments (4QEnastr^b, 4QEnastr^c), read from the page images of Milik 1976, by verse, and the list of fragments per part |
+| `build/greek.py` | the letters preserved on P.Oxy. XVII 2069 fr. 3, read from the page image of Hunt 1927, and the list of Greek witnesses per part |
+| `build/build_yaml.py` | builds the file into `WORK/reading.yaml` and checks it |
+
+## Not committed
+
+Milik's edition of the Aramaic fragments (1976) is under copyright and is not needed to build: `build/aram.py` holds only the letters preserved on the fragments. The page images were read from the Internet Archive PDF `MILIKEnochInAramaicQumranCave4`. Hunt 1927 (Internet Archive `oxyrhynchuspapyrunse_81`) and Dillmann 1851 (Internet Archive `bub_gb_DigVAAAAQAAJ`) were read from their scans.
+
+## Build
+
+```bash
+cd scripts/reading_files/book_of_the_luminaries
+python build/dill.py          # Dillmann by verse -> build/dill.json
+python build/charles.py       # Charles by part -> build/parts.json (prints every number removed)
+python build/build_yaml.py    # -> work/reading.yaml, with checks
+cp work/reading.yaml ../../../research/book-of-the-luminaries-in-correspondence/reading.yaml
+```
+
+`build/dill.json` and `build/parts.json` are committed, so the first two steps are only needed when the sources change.
+
+## Checks
+
+`build/dill.py`: every chapter of Dillmann rejoins exactly from its verses; it lists the verses that do not end in a full stop (none). `build/build_yaml.py`: 20 parts, 154 verses, every verse of edition 2 present once and unchanged, every Aramaic line placed.

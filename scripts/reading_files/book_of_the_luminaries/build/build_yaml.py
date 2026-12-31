@@ -1,0 +1,119 @@
+"""Build research/book-of-the-luminaries-in-correspondence/reading.yaml (into WORK) from the
+committed data: build/parts.json (Charles by part), build/dill.json (Dillmann by verse),
+build/aram.py, build/greek.py, and edition 2 read from the Beta masahaeft TEI file.
+Stage 2 (source text). Later stages add notes, images and readings."""
+import sys as _sys, os as _os
+_sys.path.insert(0, _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), '..'))
+from paths import ROOT, WORK
+_sys.path.insert(0, ROOT + 'ethiopic')
+_sys.path.insert(0, ROOT + 'build')
+from ext import VV
+import aram, greek
+import json, textwrap, yaml, re
+
+P = json.load(open(ROOT + 'build/parts.json', encoding='utf-8'))
+DILL = json.load(open(ROOT + 'build/dill.json', encoding='utf-8'))
+
+SOURCES = [
+    ('bm', 'Henok ((Ethiopic Book of) Enoch), LIT1340EnochE. In Beta maṣāḥǝft: Manuscripts of Ethiopia and Eritrea, edited by Alessandro Bausi et al. Hiob-Ludolf-Zentrum für Äthiopistik, Universität Hamburg. https://betamasaheft.eu/works/LIT1340EnochE. "ed. 2" is its modern printed text, divided into verses. Licensed CC BY-SA 4.0 (http://creativecommons.org/licenses/by-sa/4.0/); the ethiopic and ethiopic_dillmann fields of this file are taken from it unchanged and are under that licence.'),
+    ('dillmann', 'August Dillmann, ed. Liber Henoch aethiopice. Leipzig: Vogel, 1851. Read as edition 1 in Beta maṣāḥǝft; compared with the printed edition (Internet Archive bub_gb_DigVAAAAQAAJ) where the notes say so.'),
+    ('milik', 'J. T. Milik, ed., with Matthew Black. The Books of Enoch: Aramaic Fragments of Qumrân Cave 4. Oxford: Clarendon Press, 1976. The Astronomical Book (4QEnastr^a-d = 4Q208-4Q211) on pp. 273-297; cited by siglum, fragment, column and line, and by page.'),
+    ('hunt', 'Arthur S. Hunt, ed. The Oxyrhynchus Papyri, Part XVII. London: Egypt Exploration Society, 1927. No. 2069, "Apocalyptic Fragment", pp. 6-8. Public domain. https://archive.org/details/oxyrhynchuspapyrunse_81.'),
+    ('charles_apot', "R. H. Charles, ed. The Apocrypha and Pseudepigrapha of the Old Testament in English. Vol. 2, Pseudepigrapha. Oxford: Clarendon Press, 1913. The Book of Enoch, section III (chapters 72-82), in the electronic text scanned and edited by Joshua Williams, Northwest Nazarene College, 1995, https://www.ccel.org/c/charles/otpseudepig/enoch/ENOCH_3.HTM. Public domain. The translation of the parts."),
+]
+
+ARAM = {}
+for ref, siglum, letters in aram.A:
+    ARAM.setdefault(ref, []).append(f'{siglum}: {letters}')
+GREEK = {}
+for ref, label, lines in greek.G:
+    head = label.split(' (')[0]
+    GREEK[ref] = [f'{head.rsplit(" ", 1)[0]} {ln}' for ln in lines]
+
+
+def verses(ref):
+    ch_a, rest = ref.split(':')
+    if '–' in rest:
+        a, b = rest.split('–')
+        if ':' in b:
+            raise ValueError(ref)
+        return [(int(ch_a), v) for v in range(int(a), int(b) + 1)]
+    return [(int(ch_a), int(rest))]
+
+
+def src(ref):
+    out = {}
+    for c, v in verses(ref):
+        k = f'{c}:{v}'
+        d = {'ethiopic': VV[(c, v)], 'ethiopic_dillmann': DILL[k]}
+        if k in GREEK:
+            d['greek'] = GREEK[k]
+        if k in ARAM:
+            d['aramaic'] = ARAM[k]
+        out[k] = d
+    return out
+
+
+parts = []
+for p in P:
+    i = p['id']
+    d = {'id': i, 'ref': p['ref'], 'title': p['title'], 'source_text': src(p['ref'])}
+    if i in greek.WITNESSES:
+        d['greek_witnesses'] = greek.WITNESSES[i]
+    if i in aram.WITNESSES:
+        d['aramaic_witnesses'] = aram.WITNESSES[i]
+    d['translation'] = textwrap.fill(p['text'], 100) + '\n'
+    d['notes'] = []
+    parts.append(d)
+
+META = {
+    'work': 'The Book of the Luminaries (1 Enoch 72–82)',
+    'method': 'See the correspondence skill (.claude/skills/correspondence/SKILL.md) and the correspondential reading workflow (.claude/skills/correspondential-reading-workflow/SKILL.md). The build scripts are in scripts/reading_files/book_of_the_luminaries.',
+    'source_text': ('The Ethiopic (Gəʿəz) text of Beta maṣāḥǝft ed. 2, verse by verse, with Dillmann 1851 beside it. '
+                    'The Ethiopic is the only complete witness; it was translated from Greek, which was translated from Aramaic. '
+                    'In this book Milik judges that the translators from the Aramaic shortened the original and adapted it freely, reducing its calendar to tables (Milik 1976, pp. 19, 274-275). '
+                    'Per verse: "ethiopic" is Beta maṣāḥǝft ed. 2; "ethiopic_dillmann" is Dillmann 1851 (edition 1 in Beta maṣāḥǝft), '
+                    'divided into verses here by aligning it word by word with ed. 2, with the word divider ፡ written as a space; '
+                    'where the two editions put a word on either side of a verse boundary, Dillmann is cut at his own full stop. '
+                    '"greek" gives the lines of P.Oxy. XVII 2069 fr. 3, as printed by Hunt 1927 and read from the page image, '
+                    'only the letters on the papyrus: […] a break (Hunt\'s restoration left out), a dot under a letter a doubtful letter, '
+                    'a dot on the line an illegible letter, vacat the short blank space by which the scribe marks a pause. '
+                    '"aramaic" gives the Qumran fragments of the Astronomical Book (4QEnastr^b = 4Q209, 4QEnastr^c = 4Q210) by '
+                    'manuscript, fragment, column and line: only the letters preserved on the fragments, read from the page images '
+                    'of Milik\'s transcriptions (Milik 1976) and checked against his translation; […] marks a gap, where Milik\'s '
+                    'restorations are left out; ° after a letter marks a letter Milik prints as damaged or uncertain, ° standing alone '
+                    'the trace of a letter that cannot be identified, … letters too damaged to read; vacat is a blank space in the '
+                    'manuscript. Milik describes these fragments as corresponding to the Ethiopic "in an approximate fashion" '
+                    '(Milik 1976, p. 284). The fragments covering each part, or the absence of any, are listed under aramaic_witnesses '
+                    'and greek_witnesses. The analysis rests on the source text.'),
+    'translation': 'charles_apot, as an aid only: the margin verse numbers of the printed page are removed from the electronic text, and scan errors are corrected (listed in scripts/reading_files/book_of_the_luminaries/build/charles.py). Verse numbers follow the Ethiopic as divided in Beta maṣāḥǝft ed. 2.',
+    'notes': 'Notes give what researchers have written on the text (editors, translators, commentators), each with its source, and the compiler\'s comparisons of the texts of the witnesses with each other (kind manuscript). They contain no reading and no interpretation.',
+    'last_updated': '2026-12-31',
+}
+
+
+def lit(dumper, data):
+    if '\n' in data:
+        return dumper.represent_scalar('tag:yaml.org,2002:str', data, style='|')
+    return dumper.represent_scalar('tag:yaml.org,2002:str', data)
+
+
+yaml.add_representer(str, lit)
+doc = {'meta': META, 'sources': [{'id': a, 'citation': b} for a, b in SOURCES], 'whole_text_notes': [], 'parts': parts}
+s = yaml.dump(doc, allow_unicode=True, sort_keys=False, width=100, default_flow_style=False)
+hdr = ('# The Book of the Luminaries read in correspondence: the natural parts, their text, and the notes on each.\n'
+       '# Notes and image lists record facts and sources only; a reading is written only in the reading field of each part.\n')
+_os.makedirs(WORK, exist_ok=True)
+open(WORK + 'reading.yaml', 'w', encoding='utf-8').write(hdr + s)
+
+# checks
+d2 = yaml.safe_load(open(WORK + 'reading.yaml', encoding='utf-8'))
+allv = [k for p in d2['parts'] for k in p['source_text']]
+assert len(d2['parts']) == 20, len(d2['parts'])
+assert len(allv) == len(set(allv)) == len(VV) == 154, (len(allv), len(set(allv)), len(VV))
+assert all(p['source_text'][k]['ethiopic'] == VV[tuple(map(int, k.split(':')))] for p in d2['parts'] for k in p['source_text'])
+na = sum(len(v.get('aramaic', [])) for p in d2['parts'] for v in p['source_text'].values())
+ng = sum(len(v.get('greek', [])) for p in d2['parts'] for v in p['source_text'].values())
+assert na == len(aram.A), (na, len(aram.A))
+assert all(re.fullmatch(r'\d\d:\d+', k) for k in ARAM)
+print('parts', len(d2['parts']), 'verses', len(allv), 'aramaic lines', na, 'greek lines', ng, 'words', len(s.split()))

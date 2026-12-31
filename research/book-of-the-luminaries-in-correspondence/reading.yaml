@@ -1,0 +1,1254 @@
+# The Book of the Luminaries read in correspondence: the natural parts, their text, and the notes on each.
+# Notes and image lists record facts and sources only; a reading is written only in the reading field of each part.
+meta:
+  work: The Book of the Luminaries (1 Enoch 72–82)
+  method: See the correspondence skill (.claude/skills/correspondence/SKILL.md) and the correspondential
+    reading workflow (.claude/skills/correspondential-reading-workflow/SKILL.md). The build scripts are
+    in scripts/reading_files/book_of_the_luminaries.
+  source_text: 'The Ethiopic (Gəʿəz) text of Beta maṣāḥǝft ed. 2, verse by verse, with Dillmann 1851 beside
+    it. The Ethiopic is the only complete witness; it was translated from Greek, which was translated
+    from Aramaic. In this book Milik judges that the translators from the Aramaic shortened the original
+    and adapted it freely, reducing its calendar to tables (Milik 1976, pp. 19, 274-275). Per verse: "ethiopic"
+    is Beta maṣāḥǝft ed. 2; "ethiopic_dillmann" is Dillmann 1851 (edition 1 in Beta maṣāḥǝft), divided
+    into verses here by aligning it word by word with ed. 2, with the word divider ፡ written as a space;
+    where the two editions put a word on either side of a verse boundary, Dillmann is cut at his own full
+    stop. "greek" gives the lines of P.Oxy. XVII 2069 fr. 3, as printed by Hunt 1927 and read from the
+    page image, only the letters on the papyrus: […] a break (Hunt''s restoration left out), a dot under
+    a letter a doubtful letter, a dot on the line an illegible letter, vacat the short blank space by
+    which the scribe marks a pause. "aramaic" gives the Qumran fragments of the Astronomical Book (4QEnastr^b
+    = 4Q209, 4QEnastr^c = 4Q210) by manuscript, fragment, column and line: only the letters preserved
+    on the fragments, read from the page images of Milik''s transcriptions (Milik 1976) and checked against
+    his translation; […] marks a gap, where Milik''s restorations are left out; ° after a letter marks
+    a letter Milik prints as damaged or uncertain, ° standing alone the trace of a letter that cannot
+    be identified, … letters too damaged to read; vacat is a blank space in the manuscript. Milik describes
+    these fragments as corresponding to the Ethiopic "in an approximate fashion" (Milik 1976, p. 284).
+    The fragments covering each part, or the absence of any, are listed under aramaic_witnesses and greek_witnesses.
+    The analysis rests on the source text.'
+  translation: 'charles_apot, as an aid only: the margin verse numbers of the printed page are removed
+    from the electronic text, and scan errors are corrected (listed in scripts/reading_files/book_of_the_luminaries/build/charles.py).
+    Verse numbers follow the Ethiopic as divided in Beta maṣāḥǝft ed. 2.'
+  notes: Notes give what researchers have written on the text (editors, translators, commentators), each
+    with its source, and the compiler's comparisons of the texts of the witnesses with each other (kind
+    manuscript). They contain no reading and no interpretation.
+  last_updated: '2026-12-31'
+sources:
+- id: bm
+  citation: 'Henok ((Ethiopic Book of) Enoch), LIT1340EnochE. In Beta maṣāḥǝft: Manuscripts of Ethiopia
+    and Eritrea, edited by Alessandro Bausi et al. Hiob-Ludolf-Zentrum für Äthiopistik, Universität Hamburg.
+    https://betamasaheft.eu/works/LIT1340EnochE. "ed. 2" is its modern printed text, divided into verses.
+    Licensed CC BY-SA 4.0 (http://creativecommons.org/licenses/by-sa/4.0/); the ethiopic and ethiopic_dillmann
+    fields of this file are taken from it unchanged and are under that licence.'
+- id: dillmann
+  citation: 'August Dillmann, ed. Liber Henoch aethiopice. Leipzig: Vogel, 1851. Read as edition 1 in
+    Beta maṣāḥǝft; compared with the printed edition (Internet Archive bub_gb_DigVAAAAQAAJ) where the
+    notes say so.'
+- id: milik
+  citation: 'J. T. Milik, ed., with Matthew Black. The Books of Enoch: Aramaic Fragments of Qumrân Cave
+    4. Oxford: Clarendon Press, 1976. The Astronomical Book (4QEnastr^a-d = 4Q208-4Q211) on pp. 273-297;
+    cited by siglum, fragment, column and line, and by page.'
+- id: hunt
+  citation: 'Arthur S. Hunt, ed. The Oxyrhynchus Papyri, Part XVII. London: Egypt Exploration Society,
+    1927. No. 2069, "Apocalyptic Fragment", pp. 6-8. Public domain. https://archive.org/details/oxyrhynchuspapyrunse_81.'
+- id: charles_apot
+  citation: 'R. H. Charles, ed. The Apocrypha and Pseudepigrapha of the Old Testament in English. Vol.
+    2, Pseudepigrapha. Oxford: Clarendon Press, 1913. The Book of Enoch, section III (chapters 72-82),
+    in the electronic text scanned and edited by Joshua Williams, Northwest Nazarene College, 1995, https://www.ccel.org/c/charles/otpseudepig/enoch/ENOCH_3.HTM.
+    Public domain. The translation of the parts.'
+whole_text_notes: []
+parts:
+- id: '01'
+  ref: '72:1'
+  title: Uriel shows Enoch the book of the courses
+  source_text:
+    '72:1':
+      ethiopic: መጽሐፈ ሚጠተ ብርሃናተ ሰማይ አሐዱ አሐዱ ዘከመ ሀለዉ በበ ሕዘቢሆሙ አሐዱ አሐዱ በበ ሥልጣኖሙ ወበበ ዘመኖሙ አሐዱ አሐዱ በበ ስሞሙ ወሙላዳቲሆሙ
+        ወበበ አውራኂሆሙ እለ አርአየኒ ኡርኤል መልአክ ቅዱስ ዘሀሎ ምስሌየ ዘውእቱ መራሒሆሙ ወኵሎ መጽሐፎሙ በከመ ውእቱ አርአየኒ ወበከመ ኵሉ ዓመተ ዓለም
+        ወእስከ ለዓለም እስከ ይትገበር ግብር ሐዲስ ዘይነብር እስከ ለዓለም።
+      ethiopic_dillmann: መጽሐፈ ሚጠተ ብርሃናተ ሰማይ ፩፩ ዘከመ ሀለዉ በበሕዘቢሆሙ ፩፩ በበሥልጣኖሙ ወበበዘመኖሙ ፩፩ በበስሞሙ ወሙላዳቲሆሙ ወበበአውራኂሆሙ
+        እለ አርአየኒ ኡርኤል መልአክ ቅዱስ ዘሀሎ ምስሌየ ዘውእቱ መራሒሆሙ ወኲሎ መጽሐፎሙ በከመ ውእቱ አርአየኒ ወበከመ ኲሉ ዓመተ ዓለም ወእስከ ለዓለም እስከ
+        ይትገበር ግብር ሐዲስ ዘይነብር እስከ ለዓለም ።
+  translation: |
+    The book of the courses of the luminaries of the heaven, the relations of each, according to their
+    classes, their dominion and their seasons, according to their names and places of origin, and
+    according to their months, which Uriel, the holy angel, who was with me, who is their guide, showed
+    me; and he showed me all their laws exactly as they are, and how it is with regard to all the years
+    of the world and unto eternity, till the new creation is accomplished which dureth till eternity.
+  notes: []
+- id: '02'
+  ref: 72:2–37
+  title: The sun through the six portals
+  source_text:
+    '72:2':
+      ethiopic: ወዝንቱ ውእቱ ትእዛዝ ቀዳማዊ ዘብርሃናት ፀሓይ ብርሃን ሙፃኡ በኀዋኅወ ሰማይ እለ መንገለ ጽባሕ ወምዕራቢሁ በኀዋኅወ ሰማይ ዘምዕራብ።
+      ethiopic_dillmann: ወዝንቱ ውእቱ ትእዛዝ ቀዳማዊ ዘብርሃናት ፀሐይ ብርሃን ሙፃኡ በኀዋኅው ሰማይ እለ መንገለ ጽባሕ ወምዕራቢሁ በኀዋኅው ሰማይ
+        ዘምዕራብ ።
+    '72:3':
+      ethiopic: ወርኢኩ ስሱ ኀዋኅወ እለ እምኀበ ይወፅእ ፀሓይ ወስሱ ኀዋኅወ እለ ኀበ የዐርብ ፀሓይ ወወርኅ በውእቶን ኀዋኅው ይሠርቅ ወየዐርብ ወመራሕያኒሆሙ
+        ለከዋክብተ ሰማይ ምስለ እለ ይመርሕዎሙ ስድስቱ በጽባሕ ወስድስቱ በምዕራበ ፀሓይ ወኵሎሙ አሐዱ አሐዱ እምድኅረ ካልኡ ርቱዕ ወመሳክው ብዙኃት እምየማኑ
+        ወእምጸጋሙ ለዝኩ ኆኅት።
+      ethiopic_dillmann: ወርኢኩ ስሱ ኀዋኅው እለ እምኀበ ይወፅእ ፀሐይ ወስሱ ኀዋኅው ኀበ የዐርብ ፀሐይ ወወርኅ በውእቶን ኀዋኅው ይሠርቅ ወየዐርብ
+        ወመራሒሆሙ ለከዋክብት ምስለ እለ ይመርሕዎሙ ፮በጽባሕ ወ፯በምዕራበ ፀሐይ ወኩሎሙ ፩፩እምድኅረ ካልኡ ርቱዕ ወመሳክው ብዙኃት እምየማኑ ወእምፀጋሙ ለዝኩ
+        ኆኅት ።
+    '72:4':
+      ethiopic: ወቀዳሚ ይወፅእ ብርሃን ዘየዐቢ ዘስሙ ፀሓይ ወክበበ ዚኣሁ ከመ ክበበ ሰማይ ወኵለንታሁ ምሉእ እሳተ ዘያበርህ ወያውዒ።
+      ethiopic_dillmann: ወቀዳሚ ይወፅእ ብርሃን ዘየዐቢ ዘስሙ ፀሐይ ወክበቡ ከመ ክበበ ሰማይ ወኲለንታሁ ምሉእ እሳተ ዘያበርህ ወያውዒ ።
+    '72:5':
+      ethiopic: ወሠረገላተ በኀበ የዐርግ ነፋስ ይነፍኅ ወየዐርብ ፀሓይ እምሰማይ ወይገብእ እንተ መስዕ ከመ ይሑር ምሥራቀ ወይትመራሕ ከመ ይባእ ኀበ ዝኩ
+        ኆኅት ወያበርህ በገጸ ሰማይ።
+      ethiopic_dillmann: ሰረገላተ በኀበ የዐርግ ነፋስ ይነፍሕ ፤ ወየዐርብ ፀሐይ እምሰማይ ወይገብእ እንተ መስዕ ከመ ይሑር ምሥራቀ ወይትመራሕ ከመ
+        ይባእ ኀበ ዝኩ ኆኅት ወያበርህ በገጸ ሰማይ ።
+    '72:6':
+      ethiopic: ወከመ ዝ ይወፅእ በወርኅ ቀዳማዊ በኆኅት ዐባይ ወይወፅእ እንተ ይእቲ ራብዕት እምእልኩ ኀዋኅው ስድስቱ እለ መንገለ ምሥራቀ ፀሓይ።
+      ethiopic_dillmann: ከመዝ ይወፅእ በወርኅ ቀዳማዊ በኆኅት ዐባይ ወይወፅእ እንተ ይእቲ ራብዕት እምእልኩ ኀዋኅው ፷እለ መንገለ ምሥራቀ ፀሐይ ።
+    '72:7':
+      ethiopic: ወበይእቲ ራብዕት ኆኅት እንተ እምኔሃ ይወፅእ ፀሓይ በወርኅ ቀዳማዊ ባቲ ዐሡሩ ወክልኤ ኀዋኅው ርኅዋት ዘእምኔሆን ይወፅእ ላህብ ሶበ ይትረኀዉ
+        እምዘመነ ዚኣሆሙ።
+      ethiopic_dillmann: ወበይእቲ ራብዕት ኆኅት እንተ እምኔሃ ይወፅእ ፀሐይ በወርኅ ቀዳማዊ ባቲ ዐሥሩ ወክልኤ መሳክው ርኋት ዘእምኔሆን ይወፅእ ላህብ
+        ሶበ ይትረኀዉ እምዘመነ ዚአሆሙ ።
+    '72:8':
+      ethiopic: ሶበ ይሠርቅ ፀሓይ እምሰማይ ይወፅእ እንተ ይእቲ ራብዕት ኆኅት ሠላሳ ጽባሐ ወበራብዕት ኆኅት እንተ እምዕራበ ሰማይ ርቱዐ ይወርድ።
+      ethiopic_dillmann: ሶበ ይሠርቅ ፀሐይ እምሰማይ ይወፅእ እንተ ይእቲ ራብዕት ኆኅት ፴ጽባሐ ወበራብዕት ኆኅት እንተ ምዕራበ ሰማይ ርቱዐ ይወርድ
+        ።
+    '72:9':
+      ethiopic: ወበእማንቱ መዋዕል ትነውኅ ዕለት እምዕለት ወተኀጽር ሌሊት እምሌሊት እስከ ሠላሳ ጽባሕ።
+      ethiopic_dillmann: ወበእማንቱ መዋዕል ትነውኅ ዕለት እምዕለት ወተኀጽር ሌሊት እምሌሊት እስከ ፴ጽባሕ ።
+    '72:10':
+      ethiopic: ወበይእቲ ዕለት ትነውኅ ካዕበተ ዕለት እምሌሊት ወትከውን ዕለት ጥንቁቀ ዐሠርተ ክፍለ ወትከውን ሌሊት ሰመንተ ክፍለ።
+      ethiopic_dillmann: ወበይእቲ ዕለት ትነውኅ ካዕበተ ዕለት እምሌሊት ወትከውን ዕለት ጥንቁቀ ፲ክፍለ ወትከውን ሌሊት ፰ክፍለ ።
+    '72:11':
+      ethiopic: ወይወፅእ ፀሓይ እምይእቲ ራብዕት ኆኅት ወየዐርብ በራብዕት ኆኅት ወይገብእ ውስተ ኀምስት ኆኅት እንተ ጽባሕ ሠላሳ ጽባሐ ወይወፅእ እምኔሃ
+        ወየዐርብ ውስተ ኀምስት ኆኅት።
+      ethiopic_dillmann: ወይወፅእ ፀሐይ እምዝኩ ራብዕ ኆኅት ወየዐርብ በራብዕት ወይገብእ ውስተ ኃምስት ኆኅት እንተ ጽባሕ ፴ጽባሐ ወይወፅእ እምኔሃ
+        ወየዐርብ ውስተ ኃምስት ኆኅት ።
+    '72:12':
+      ethiopic: ወአሜሃ ትነውኅ ዕለት ክልኤተ እደ ወትከውን ዕለት ዐሠርተ ወአሐደ ክፍለ ወተኀጽር ሌሊት ወትከውን ሰብዐተ ክፍለ።
+      ethiopic_dillmann: አሜሃ ይነውኅ ዕለት ፳እደ ወትከውን ዕለት ፲ወ፩ክፍለ ወተኀጽር ሌሊት ወትከውን ፯ክፍለ ።
+    '72:13':
+      ethiopic: ወይገብእ ፀሓይ ለጽባሕ ወይበውእ ውስተ ሳድስት ኆኅት ወይወፅእ ወየዐርብ በሳድስት ኆኅት ሠላሳ ወአሐደ ጽባሐ በእንተ ትእምርተ ዚኣሃ።
+      ethiopic_dillmann: ወይገብእ ፀሐይ ለጽባሕ ወይበውእ ውስተ ሳድስት ኆኅት ወይወፅእ ወየዐርብ በሳድስት ኆኅት ፴ወ፩ጽባሐ በእንተ ትእምርተ ዚአሃ
+        ።
+    '72:14':
+      ethiopic: ወበይእቲ ዕለት ትነውኅ ዕለት እምሌሊት ወትከውን ዕለት ካዕበተ ሌሊት ወትከውን ዕለት ዐሠርተ ወክልኤተ ክፍለ ወተኀጽር ሌሊት ወትከውን ስድስተ
+        ክፍለ።
+      ethiopic_dillmann: ወበይእቲ ዕለት ትነውኅ ዕለት እምሌሊት ወትከውን ዕለት ካዕበተ ሌሊት ወትከውን ዕለት ፲ወ፪ክፍለ ወተኀጽር ሌሊት ወትከውን
+        ፷ክፍለ ።
+    '72:15':
+      ethiopic: ወይትነሣእ ፀሓይ ከመ ትኅጽር ዕለት ወትኑኅ ሌሊት ወይገብእ ፀሓይ ለጽባሕ ወይበውእ ውስተ ሳድስት ኆኅት ወይሠርቅ እምኔሃ ወየዐርብ ሠላሳ
+        ጽባሕ።
+      ethiopic_dillmann: ወይትነሣእ ፀሐይ ከመ ትኅጽር ዕለት ወትኑኅ ሌሊት ወይገብእ ፀሐይ ለጽባሕ ወይበውእ ውስተ ሳድስት ኆኅት ወይሠርቅ እምኔሃ
+        ወየዐርብ ፴ጽባሐ ።
+    '72:16':
+      ethiopic: ወሶበ ተፈጸመ ሠላሳ ጽባሕ ተሐጽጽ መዓልት ወትከውን አሐደ ክፍለ ጥንቁቀ ወትከውን ዕለት ዐሠርተ ወአሐደ ክፍለ ወሌሊት ሰብዐተ ክፍለ።
+      ethiopic_dillmann: ወሶበ ተፈጸመ ፴ጽባሕ ተሐፅፅ መዓልት ፩ክፍለ ጥንቁቀ ወትከውን ዕለት ፲ወ፩ክፍለ ወሌሊት ፯ክፍለ ።
+    '72:17':
+      ethiopic: ወይወፅእ ፀሓይ እምነ ምዕራብ እምይእቲ ሳድስት ኆኅት ወየሐውር ምሥራቀ ወይሠርቅ በኀምስት ኆኅት ሠላሳ ጽባሐ ወየዐርብ በምዕራብ ካዕበ በኀምስት
+        ኆኅት እንተ ምዕራብ።
+      ethiopic_dillmann: ወይወፅእ ፀሐይ እምነ ምዕራብ እምይእቲ ሳድስት ኆኅት ወየሐውር ምሥራቀ ወይሠርቅ በኃምስ ኆኅት ፴ጽባሐ ወየዐርብ በምዕራብ
+        ካዕበ በኃምስ ኆኅት እንተ ምዕራብ ።
+    '72:18':
+      ethiopic: ወበይእቲ ዕለት ተሐጽጽ ዕለት ክልኤተ ክፍለ ወትከውን ዕለት ዐሠርተ ክፍለ ወሌሊት ሰመንተ ክፍለ።
+      ethiopic_dillmann: በይእቲ ዕለት ተሐፅፅ ዕለት ፪ክፍለ ወትከውን ዕለት ፲ክፍለ ወሌሊት ፰ክፍለ ።
+    '72:19':
+      ethiopic: ወይወፅእ ፀሓይ እምይእቲ ኀምስት ኆኅት ወየዐርብ በኀምስት ኆኅት እንተ ምዕራብ ወይሠርቅ በራብዕት ኆኅት በእንተ ትእምርተ ዚኣሃ ሠላሳ ወአሐደ
+        ጽባሐ ወየዐርብ በምዕራብ።
+      ethiopic_dillmann: ወይወጽእ ፀሐይ እምይእቲ ኃምስ ኆኅት ወየዐርብ በኃምስ ኆኅት እንተ ምዕራብ ወይሠርቅ በራብዕት ኆኅት በእንተ ትእምርተ ዚአሃ
+        ፴ወ፩ጽባሐ ወየዐርብ በምዕራብ ።
+    '72:20':
+      ethiopic: ወበይእቲ ዕለት ይትዔረይ መዓልት ምስለ ሌሊት ወይከውን ዕሩየ ወትከውን ሌሊት ተስዓተ ክፍለ ወመዓልት ተስዓተ ክፍለ።
+      ethiopic_dillmann: በይእቲ ዕለት ይትዔረይ መዓልት ምስለ ሌሊት ወይከውን ዕሩየ ወትከውን ሌሊት ፱ክፍለ ወመዓልት ፱ክፍለ ።
+    '72:21':
+      ethiopic: ወይወፅእ ፀሓይ እምይእቲ ኆኅት ወየዐርብ በምዕራብ ወይገብእ ለጽባሕ ወይወፅእ በሣልስት ኆኅት ሠላሳ ጽባሐ ወየዐርብ በምዕራብ በሣልስት ኆኅት።
+      ethiopic_dillmann: ወይወፅእ ፀሐይ እምይእቲ ኆኅት ወየዐርብ በምዕራብ ወይገብእ በጽባሕ ወይወፅእ በሣልስት ኆኅት ፴ጽባሐ ወየዐርብ በምዕራብ በሣልስት
+        ኆኅት ።
+    '72:22':
+      ethiopic: ወበይእቲ ዕለት ትነውኅ ሌሊት እምሌሊት እስከ ሠላሳ ጽባሕ ወተኀጽር ዕለት እምዕለት እስከ ሠላሳ ዕለት ወትከውን ሌሊት ዐሠርተ ክፍለ ጥንቁቀ
+        ወመዓልት ሰመንተ ክፍለ።
+      ethiopic_dillmann: ወበይእቲ ዕለት ትነውኅ ሌሊት እምዕለት እስከ ፴ጽባሕ ወተኀጽር ዕለት እምዕለት እስከ ፴ዕለት ወትከውን ሌሊት ፲ክፍለ ጥንቁቀ
+        ወመዓልት ፰ክፍለ ።
+    '72:23':
+      ethiopic: ወይወፅእ ፀሓይ እምይእቲ ሣልስት ኆኅት ወየዐርብ በሣልስት ኆኅት በዐረብ ወይገብእ ውስተ ምሥራቅ ወይወፅእ ፀሓይ ውስተ ካልእት ኆኅት እምሥራቅ
+        ሠላሳ ጽባሐ ወከመ ዝ የዐርብ በካልእ ኆኅት በምዕራበ ሰማይ።
+      ethiopic_dillmann: ወይወፅእ ፀሐይ እምይእቲ ሣልስት ኆኅት ወየዐርብ በሣልስት ኆኅት በዐረብ ወይገብእ ውስተ ምሥራቅ ወይወፅእ ፀሐይ ውስተ ካልእ
+        ኆኅተ ምሥራቅ ፴ጽባሐ ወከመዝ የዐርብ በካልእ ኆኅት በምዕራበ ሰማይ ።
+    '72:24':
+      ethiopic: ወበይእቲ ዕለት ትከውን ሌሊት ዐሠርተ ወአሐደ ክፍለ ወዕለት ሰብዐተ ክፍለ።
+      ethiopic_dillmann: ወበይእቲ ዕለት ትከውን ሌሊት ፲ወ፩ክፍለ ወዕለት ፯ክፍለ ።
+    '72:25':
+      ethiopic: ወይወፅእ ፀሓይ በይእቲ ዕለት እምይእቲ ካልእት ኆኅት ወየዐርብ በምዕራብ በካልእ ኆኅት ወይገብእ በምሥራቅ ወይወፅእ በአሐቲ ኆኅት ሠላሳ
+        ወአሐደ ጽባሐ በእንተ ትእምርተ ዚኣየ ወየዐርብ በምዕራብ በአሐቲ ኆኅት።
+      ethiopic_dillmann: ወይወፅእ ፀሐይ በይእቲ ዕለት እምይእቲ ካልእት ኆኅት ወየዐርብ በምዕራብ በካልእ ኆኅት ወይገብእ በምሥራቅ በአሐቲ ኆኅት ፴ወ፩ጽባሐ
+        ወየዐርብ በምዕራብ በአሐቲ ኆኅት ።
+    '72:26':
+      ethiopic: ወበይእቲ ዕለት ትነውኅ ሌሊት ወትከውን ካዕበታ ለዕለት ወትከውን ሌሊት ዐሠርተ ወክልኤተ ክፍለ ጥንቁቀ ወመዓልት ሰብዐተ ክፍለ።
+      ethiopic_dillmann: ወበይእቲ ዕለት ትነውኅ ሌሊት ወትከውን ካዕበታ ለመዓልት ወትከውን ሌሊት ፲ወ፪ ክፍለ ጥንቁቀ ወመዓት ፯ክፍለ ።
+    '72:27':
+      ethiopic: ወፈጸመ ፀሓይ አርእስቲሁ ወዳግመ የዐውድ ዲበ እሉ አርእስቲሁ ወይበውእ በውእቱ ኆኅት ሠላሳ ጽባሐ ወበምዕራብኒ በአንጻሪሁ የዐርብ።
+      ethiopic_dillmann: ወፈጸመ ፀሐይ አርእስቲሁ ወዳግመ የዐውድ ዲበ እሉ አርእስቲሁ ወይበውእ በውእቱ ኆኅት ፴ጽባሐ ወበምዕራብኒ በአንጻሪሁ የዐርብ
+        ።
+    '72:28':
+      ethiopic: ወበይእቲ ዕለት ተኀጽር እምኑኃ አሐደ እደ ዝ ውእቱ ክፍል አሐዱ ወትከውን ሌሊት ዐሠርተ ወአሐደ ክፍለ ወመዓልት አሐደ ክፍለ።
+      ethiopic_dillmann: ወበይእቲ ዕለት ተኀጽር ሌሊት እምኑኃ ፩እደ ዝውእቱ ክፍል ፩ወትከውን ፲ወ፩ክፍለ ወመዓልት ፯ክፍለ ።
+    '72:29':
+      ethiopic: ወገብአ ፀሓይ ወቦአ ውስተ ካልእ ኆኅት እንተ ምሥራቅ ወይገብእ ዲበ ዝኩ አርእስቲሁ ሠላሳ ጽባሐ ይሠርቅ ወየዐርብ።
+      ethiopic_dillmann: ወገብአ ፀሐይ ወቦአ ውስተ ካልእ ኆኅት እንተ ምሥራቅ ወይገብእ ዲበ ዝኩ አርእስቲሁ ፴ጽባሐ ይሠርቅ ወየዐርብ ።
+    '72:30':
+      ethiopic: ወበይእቲ ዕለት ተኀጽር ሌሊት እምኑኃ ወትከውን ሌሊት ዐሠርተ ክፍለ ወመዓልት ሰመንተ ክፍለ።
+      ethiopic_dillmann: ወበይእቲ ዕለት ተኀጽር ሌሊት እምኑኃ ወትከውን ሌሊት ፲ክፍለ ወመዓልት ፰ክፍለ ።
+    '72:31':
+      ethiopic: ወበይእቲ ዕለት ይወፅእ ፀሓይ እምይእቲ ካልእት ኆኅት ወየዐርብ በምዕራብ ወይገብእ ምሥራቀ ወይሠርቅ በሣልስት ኆኅት ሠላሳ ወአሐደ ጽባሐ
+        በእንተ ትእምርተ ዚኣሃ ወየዐርብ በምዕራበ ሰማይ።
+      ethiopic_dillmann: ወበይእቲ ዕለት ይወፅእ ፀሐይ እምይእቲ ካልእት ኆኅት ወየዐርብ በምዕራብ ወይገብእ ምሥራቀ ወይሠርቅ በሣልስ ኆኅት ፴ወ፩ጽባሐ
+        ወየዐርብ በምዕራበ ሰማይ ።
+    '72:32':
+      ethiopic: ወበይእቲ ዕለት ተኀጽር ሌሊት ወትከውን ተስዓተ ክፍለ ወዕለት ትከውን ተስዓተ ክፍለ ወይትዔረይ ሌሊት ምስለ መዓልት ወይከውን ዓመት ጥንቁቀ
+        መዋዕለ ሠለስተ ምእተ ስሳ ወረቡዐ።
+      ethiopic_dillmann: ወበይእቲ ዕለት ተሐፅፅ ሌሊት ወትከውን ፱ክፍለ ወዕለት ትከውን ፱ክፍለ ወይትዔረይ ሌሊት ምስለ መዓልት ወይከውን ዓመት ጥንቁቀ
+        መዋዕለ ፫፻ወ፷ወረብዐ ።
+    '72:33':
+      ethiopic: ወኑኃ ለዕለት ወለሌሊት ወሕጸራ ለዕለት ወለሌሊት በምሕዋረ ፀሓይ ውእቱ ይትሌለይ።
+      ethiopic_dillmann: ወኑኃ ለዕለት ወለሌሊት ወኅጸራ ለዕለት ወለሌሊት በምኋረ ፀሐይ ውእቱ ይትሌለይ ።
+    '72:34':
+      ethiopic: ወበእንቲኣሁ ይነውኅ ምሕዋሪሁ ወዕለት እምዕለት ይቀርብ ወሌሊት እምሌሊት ይቀርብ።
+      ethiopic_dillmann: በእንቲአሁ ይነውኅ ምኋሪሁ ዕለት እምዕለት ወሌሊት እምሌሊት ይቀርብ ።
+    '72:35':
+      ethiopic: ወዝ ውእቱ ትእዛዙ ወምሕዋሩ ለፀሓይ ወምግባኡ ወሶበ ይገብእ ለእንተ ስሳ ይገብእ ወይወፅእ ወዝ ውእቱ ብርሃን ዐቢይ ዘለዓለም ዘይሰመይ ፀሓየ
+        ለዓለመ ዓለም።
+      ethiopic_dillmann: ወዝውእቱ ትእዛዙ ወምኋሩ ለፀሐይ ወምግባኡ ሶበ ይገብእ ለእንተ ፷ይገብእ ወይወፅእ ዘውእቱ ብርሃን ዐቢይ ዘለዓለም ዘይሰመይ
+        ፀሐየ ለዓለመ ዓለም ።
+    '72:36':
+      ethiopic: ወዝንቱ ውእቱ ዘይወፅእ ብርሃን ዐቢይ ዘይሰመይ በአርአያ ዚኣሁ በከመ አዘዘ እግዚእ።
+      ethiopic_dillmann: ወዝንቱ ውእቱ ዘይወፅእ ብርሃን ዐቢይ ዘይሰመይ በአርአያ ዚአሁ በከመ አዘዘ እግዚእ ።
+    '72:37':
+      ethiopic: ወከመ ዝ ይወፅእ ወይበውእ ኢየሐጽጽ ወኢየዐርፍ አላ ይረውጽ መዓልተ ወሌሊተ በሠረገላ ወብርሃነ ዚኣሁ ሰብዐተ እደ ያበርህ እምዘወርኅ ወአምጣኒሆሙ
+        ለክልኤሆሙ ዘውግ።
+      ethiopic_dillmann: ወከመዝ ይወፅእ ወይበውእ ወኢየሐፅፅ ወኢየዐርፍ አላ ይረውጽ መዓልተ ወሌሊተ በሰረገላ ወብርሃነ ዚአሁ ፯እደ ያበርህ እምዘወርኅ
+        ወአምጣኒሆሙ ለ፪ኤሆሙ ዘውግ ።
+  aramaic_witnesses:
+  - No fragment of the Qumran manuscripts corresponds to En. 72-75 (Milik 1976, p. 274).
+  translation: |
+    And this is the first law of the luminaries: the luminary the Sun has its rising in the eastern
+    portals of the heaven, and its setting in the western portals of the heaven. And I saw six portals
+    in which the sun rises, and six portals in which the sun sets and the moon rises and sets in these
+    portals, and the leaders of the stars and those whom they lead: six in the east and six in the west,
+    and all following each other in accurately corresponding order: also many windows to the right and
+    left of these portals. And first there goes forth the great luminary, named the Sun, and his
+    circumference is like the circumference of the heaven, and he is quite filled with illuminating and
+    heating fire. The chariot on which he ascends, the wind drives, and the sun goes down from the
+    heaven and returns through the north in order to reach the east, and is so guided that he comes to
+    the appropriate (lit. 'that') portal and shines in the face of the heaven. In this way he rises in
+    the first month in the great portal, which is the fourth [those six portals in the cast]. And in
+    that fourth portal from which the sun rises in the first month are twelve window-openings, from
+    which proceed a flame when they are opened in their season. When the sun rises in the heaven, he
+    comes forth through that fourth portal thirty, mornings in succession, and sets accurately in the
+    fourth portal in the west of the heaven. And during this period the day becomes daily longer and the
+    night nightly shorter to the thirtieth morning. On that day the day is longer than the night by a
+    ninth part, and the day amounts exactly to ten parts and the night to eight parts. And the sun rises
+    from that fourth portal, and sets in the fourth and returns to the fifth portal of the east thirty
+    mornings, and rises from it and sets in the fifth portal. And then the day becomes longer by two
+    parts and amounts to eleven parts, and the night becomes shorter and amounts to seven parts. And it
+    returns to the east and enters into the sixth portal, and rises and sets in the sixth portal one-
+    and-thirty mornings on account of its sign. On that day the day becomes longer than the night, and
+    the day becomes double the night, and the day becomes twelve parts, and the night is shortened and
+    becomes six parts. And the sun mounts up to make the day shorter and the night longer, and the sun
+    returns to the east and enters into the sixth portal, and rises from it and sets thirty mornings.
+    And when thirty mornings are accomplished, the day decreases by exactly one part, and becomes eleven
+    parts, and the night seven. And the sun goes forth from that sixth portal in the west, and goes to
+    the east and rises in the fifth portal for thirty mornings, and sets in the west again in the fifth
+    western portal. On that day the day decreases by two parts, and amounts to ten parts and the night
+    to eight parts. And the sun goes forth from that fifth portal and sets in the fifth portal of the
+    west, and rises in the fourth portal for one- and-thirty mornings on account of its sign, and sets
+    in the west. On that day the day is equalized with the night, [and becomes of equal length], and the
+    night amounts to nine parts and the day to nine parts. And the sun rises from that portal and sets
+    in the west, and returns to the east and rises thirty mornings in the third portal and sets in the
+    west in the third portal. And on that day the night becomes longer than the day, and night becomes
+    longer than night, and day shorter than day till the thirtieth morning, and the night amounts
+    exactly to ten parts and the day to eight parts. And the sun rises from that third portal and sets
+    in the third portal in the west and returns to the east, and for thirty mornings rises in the second
+    portal in the east, and in like manner sets in the second portal in the west of the heaven. And on
+    that day the night amounts to eleven parts and the day to seven parts. And the sun rises on that day
+    from that second portal and sets in the west in the second portal, and returns to the east into the
+    first portal for one-and-thirty mornings, and sets in the first portal in the west of the heaven.
+    And on that day the night becomes longer and amounts to the double of the day: and the night amounts
+    exactly to twelve parts and the day to six. And the sun has (therewith) traversed the divisions of
+    his orbit and turns again on those divisions of his orbit, and enters that portal thirty mornings
+    and sets also in the west opposite to it. And on that night has the night decreased in length by a
+    ninth part, and the night has become eleven parts and the day seven parts. And the sun has returned
+    and entered into the second portal in the east, and returns on those his divisions of his orbit for
+    thirty mornings, rising and setting. And on that day the night decreases in length, and the night
+    amounts to ten parts and the day to eight. And on that day the sun rises from that portal, and sets
+    in the west, and returns to the east, and rises in the third portal for one-and-thirty mornings, and
+    sets in the west of the heaven. On that day the night decreases and amounts to nine parts, and the
+    day to nine parts, and the night is equal to the day and the year is exactly as to its days three
+    hundred and sixty-four. And the length of the day and of the night, and the shortness of the day and
+    of the night arise-through the course of the sun these distinctions are made (lit. ' they are
+    separated '). So it comes that its course becomes daily longer, and its course nightly shorter. And
+    this is the law and the course of the sun, and his return as often as he returns sixty times and
+    rises, i.e. the great luminary which is named the sun, for ever and ever. And that which (thus)
+    rises is the great luminary, and is so named according to its appearance, according as the Lord
+    commanded. As he rises, so he sets and decreases not, and rests not, but runs day and night, and his
+    light is sevenfold brighter than that of the moon; but as regards size they are both equal.
+  notes: []
+- id: '03'
+  ref: 73:1–8
+  title: The moon
+  source_text:
+    '73:1':
+      ethiopic: ወድኅሬሁ ለዝ ትእዛዝ ርኢኩ ካልአ ትእዛዘ ለብርሃን ንኡስ ዘስሙ ወርኅ።
+      ethiopic_dillmann: ወድኅሬሁ ለዝ ትእዛዝ ርኢኩ ካልአ ትእዛዘ ለብርሃን ንኡስ ዘስሙ ወርኅ ።
+    '73:2':
+      ethiopic: ወክበቡ ከመ ክበበ ሰማይ ወሠረገላ ዚኣሁ በኀበ ይጼዐን ነፋሰ ይነፍኅ ወበመስፈርት ይትወሀብ ሎቱ ብርሃን።
+      ethiopic_dillmann: ወክበቡ ከመ ክበበ ሰማይ ወሰረገላ ዚአሁ በኀበ ይጼአን ነፋስ ይነፍኅ ወበመስፈርት ይትወሀብ ሎቱ ብርሃን ።
+    '73:3':
+      ethiopic: ወበኵሉ ወርኅ ሙፃኢሁ ወሙባኢሁ ይትዌለጥ ወመዋዕሊሁ ከመ መዋዕለ ፀሓይ ወሶበ ይዔሪ ከዊነ ብርሃኑ ይከውን ብርሃኑ ሳብዐየ እደ እምብርሃነ
+        ፀሓይ።
+      ethiopic_dillmann: ወበኲሉ ወርኅ ሙጻኢሁ ወሙባኢሁ ይትዌለጥ ወመዋዕሊሁ ከመ መዋዕለ ፀሐይ ወሶበ ይኤሪ ከዊነ ብርሃኑ ይከውን ብርሃኑ ሳብዓየ
+        እደ እምብርሃነ ፀሐይ ወከመዝ ይሠርቅ ።
+    '73:4':
+      ethiopic: ወከመ ዝ ይሠርቅ ወርእሱ ዘመንገለ ጽባሕ ይወፅእ ሠላሳ በሠላሳ ጽባሕ ወበይእቲ ዕለት ያስተርኢ ወይከውን ለክሙ ርእሰ ወርኅ ሠላሳ ጽባሐ
+        ምስለ ፀሓይ በኆኅት እንተ ይወፅእ ፀሓይ።
+      ethiopic_dillmann: ወርእሱ ዘመንገለ ጽባሕ ይወጽእ በ፴ጽባሕ ወበይእቲ ዕለት ያስተርኢ ወይከውን ለክሙ ርእሰ ወርኅ ፴ጽባሐ ምስለ ጸሐይ በኆኅት
+        እንተ ይወጽእ ፀሐይ ።
+    '73:5':
+      ethiopic: ወመንፈቁ ርሑቅ ሰብዐቱ እድ አሐዱ ወኵሉ ክበበ ዚኣሁ በክ ዘአልቦቱ ብርሃነ ዘእንበለ ሳብዒት እደ ዚኣሁ እምዐሠርቱ ወአርባዕቱ እደ ብርሃኑ።
+      ethiopic_dillmann: ወመንፈቁ ርኁቅ ፯እደ፩ ወኲሉ ክበበ ዚአሁ በክ ዘአልቦ ብርሃን ዘእንበለ ሳብዒት እደ ዚአሁ እም ፲ወ፬እደ ብርሃኑ ።
+    '73:6':
+      ethiopic: ወበዕለተ ይነሥእ ሳብዐየ እደ መንፈቀ ብርሃኑ ይከውን ሰብዐቱ ሰብዐተ እድ አሐቲ ወመንፈቃ።
+      ethiopic_dillmann: ወበዕለተ ይነሥእ ሳብዓየ እደ ወመንፈቀ ብርሃኑ ይከውን ብርሃኑ ፯ወ፯እደ አሐቲ ወመንፈቃ የዐርብ ምስለ ጸሐይ ።
+    '73:7':
+      ethiopic: የዐርብ ምስለ ፀሓይ ወሶበ ይሠርቅ ፀሓይ ይሠርቅ ወርኅ ምስሌሁ ወይነሥእ መንፈቀ እደ ብርሃን ወበይእቲ ሌሊት በርእሰ ጽባሐ ዚኣሁ በቅድመ
+        ዕለቱ ለወርኅ የዐርብ ወርኅ ምስለ ፀሓይ ወይጸልም በይእቲ ሌሊት ሰብዐቱ ወስድስቱ እድ ወንፍቃ።
+      ethiopic_dillmann: ወሶበ ይሠርቅ ጸሐይ ይሠርቅ ወርኅ ምስሌሁ ወይነሥእ መንፈቀ እደ ብርሃን ወበይእቲ ሌሊት በርእሰ ጽባሐ ዚአሁ በቅድመ ዕለቱ
+        ለወርኅ የዐርብ ወርኅ ምስለ ጸሐይ ወይጸልም በይእቲ ሌሊት ፯ወ፯እደ ወንፍቃ ።
+    '73:8':
+      ethiopic: ወይሠርቅ በይእቲ ዕለት ሳብዐየ እደ ጥንቁቀ ወይወፅእ ወይጸንን እምሥራቀ ፀሓይ ወያበርህ በተረፈ ዕለቱ ሰብዐተ ወሰብዐተ እደ።
+      ethiopic_dillmann: ወይሠርቅ በይእቲ ዕለት ሳብዓየ እደ ጥንቁቀ ወይወጽእ ወይጸንን እምሥራቀ ጸሐይ ወያበርህ በተረፈ ዕለቱ ፯ወ፯እደ ።
+  aramaic_witnesses:
+  - No fragment corresponds verse by verse. 4QEnastr^a (4Q208) and most of 4QEnastr^b (4Q209) preserve
+    a "synchronistic calendar" of the moon and sun, day by day, of which Milik takes En. 73:1-74:9 to
+    be the résumé (Milik 1976, pp. 273-275).
+  translation: |
+    And after this law I saw another law dealing with the smaller luminary, which is named the Moon. And
+    her circumference is like the circumference of the heaven, and her chariot in which she rides is
+    driven by the wind, and light is given to her in (definite) measure. And her rising and setting
+    change every month: and her days are like the days of the sun, and when her light is uniform (i.e.
+    full) it amounts to the seventh part of the light of the sun. And thus she rises. And her first
+    phase in the east comes forth on the thirtieth morning: and on that day she becomes visible, and
+    constitutes for you the first phase of the moon on the thirtieth day together with the sun in the
+    portal where the sun rises. And the one half of her goes forth by a seventh part, and her whole
+    circumference is empty, without light, with the exception of one-seventh part of it, (and) the
+    fourteenth part of her light. And when she receives one-seventh part of the half of her light, her
+    light amounts to one-seventh part and the half thereof. And she sets with the sun, and when the sun
+    rises the moon rises with him and receives the half of one part of light, and in that night in the
+    beginning of her morning [in the commencement of the lunar day] the moon sets with the sun, and is
+    invisible that night with the fourteen parts and the half of one of them. And she rises on that day
+    with exactly a seventh part, and comes forth and recedes from the rising of the sun, and in her
+    remaining days she becomes bright in the (remaining) thirteen parts.
+  notes: []
+- id: '04'
+  ref: 74:1–9
+  title: The course of the moon
+  source_text:
+    '74:1':
+      ethiopic: ወካልአ ምሕዋረ ወትእዛዘ ርኢኩ ሎቱ እንተ በውእቱ ትእዛዝ ይገብር ምሕዋሮ ዘአውራኅ።
+      ethiopic_dillmann: ወካልአ ምኋረ ወትእዛዘ ርኢኩ ሎቱ እንተ በውእቱ ትእዛዝ ይገብር ምኋሮ ዘአውራኅ ።
+    '74:2':
+      ethiopic: ወኵሎ አርአየኒ ኡርኤል መልአክ ቅዱስ ዘውእቱ መራሒሆሙ ለኵሎሙ ወምንባሪሆሙ ጸሐፍኩ በከመ አርአየኒ ወጸሐፍኩ አውራኂሆሙ በከመ ሀለዉ ወርእየተ
+        ብርሃኖሙ እስከ ተፈጸመ ዐሠርቱ ወኀምስቱ መዋዕል።
+      ethiopic_dillmann: ወኲሎ አርአየኒ ኡርኤል መልአክ ቅዱስ ዘውእቱ መራኂሆሙ ለኲሎሙ ወምንባሪሆሙ ጸሐፍኩ በከመ አርአየኒ ወጸሐፍኩ አውራኂሆሙ በከመ
+        ሀለዉ ወርእየ ብርሃኖሙ እስከ ተፈጸመ ፲ወ፭መዋዕል ።
+    '74:3':
+      ethiopic: በአሐዱ ሰብዐተ ሰብዐተ እደ ይፌጽም ኵሎ ብርሃኖ በምሥራቅ ወበበ ሰብዐቱ ሰብዐቱ እድ ይፌጽም ኵሎ ጽልመቶ በምዕራብ።
+      ethiopic_dillmann: በ፩ ፯፯እድ ይፌጽም ኲሎ ብርሃኖ በምሥራቅ ወበበ ፯፯እድ ይፌጽም ኲሎ ጽልመቶ በምዕራብ ።
+    '74:4':
+      ethiopic: ወበአውራኅ እሙራት ይፌጽም ምዕራባቲሁ ወበአውራኅ እሙራት የሐውር ምሕዋሪሁ አሐደ አሐደ።
+      ethiopic_dillmann: ወበአውራኅ እሙራት ይዌልጥ ምዕራባተ ወበአውራኅ እሙራት የሐውር ምኋሪሁ ፩፩ ።
+    '74:5':
+      ethiopic: በክልኤቱ ወርኅ የዐርብ ምስለ ፀሓይ በእሉ ክልኤቱ ኀዋኅው እለ በማእከል በሣልስ ወበራብዕ ኆኅት።
+      ethiopic_dillmann: ወበ፪ወርኅ የዐርብ ምስለ ጸሐይ በእሉ ፪ኀዋኅው እለ በማእከል በሣልስ ወበራብዕ ኆኅት ።
+    '74:6':
+      ethiopic: ይወፅእ ሰብዐተ መዋዕለ ወየዐውድ ወይገብእ ካዕበ በኆኅት እንተ ይወፅእ ፀሓይ ወበውእቱ ይፌጽም ኵሎ ብርሃኖ ወይጸንን እምፀሓይ ወይበውእ
+        ሰሙነ መዋዕለ በሳድስት ኆኅት እንተ እምኔሃ ይወፅእ ፀሓይ።
+      ethiopic_dillmann: ይወጽእ ፯መዋዕለ ወየአውድ ወይገብእ ካዕበ በኆኅት እንተ ይወጽእ ፀሐይ ፤ ወበውእቱ ይፌጽም ኲሎ ብርሃኖ ወይጸንን እምጸሐይ
+        ወይበውእ ሰሙነ መዋዕለ በሳድስት ኆኅት እንተ እምኔሃ ይወጽእ ጸሐይ ።
+    '74:7':
+      ethiopic: ወሶበ ይወፅእ ፀሓይ እምራብዕት ኆኅት ይወፅእ ሰቡዐ መዋዕለ እስከ ይወፅእ እምነ ኀምስት ወካዕበ ይገብእ ሰቡዐ መዋዕለ በኆኅት ራብዕ ወይፌጽም
+        ኵሎ ብርሃኖ ወይጸንን ወይበውእ በቀዳሚት ኆኅት ሰሙነ መዋዕለ።
+      ethiopic_dillmann: ወሶበ ይወጽእ ጸሐይ እምራብዕት ኆኅት ይወጽእ ሰቡዐ መዋዕለ እስከ ይወጽእ እምነ ኃምስት ወካዕበ ይገብእ ሰብዐ መዋዕለ በኆኅት
+        ራብዕ ወይፌጽም ኲሎ ብርሃኖ ወይጸንን ወይበውእ በቀዳሚት ኆኅት ሰሙነ መዋዕለ ።
+    '74:8':
+      ethiopic: ወካዕበ ይገብእ ሰቡዐ መዋዕለ በራብዕት ኆኅት እንተ እምኔሃ ይወፅእ ፀሓይ።
+      ethiopic_dillmann: ወካዕበ ይገብእ ሰቡዐ መዋዕለ በራብዕት ኆኅት እንተ እምኔሃ ይወጽእ ጸሐይ ።
+    '74:9':
+      ethiopic: ወከመ ዝ ርኢኩ ምንባሮሙ በከመ ሥርዐተ አውራኂሆሙ ይሠርቅ ወየዐርብ ፀሐይ።
+      ethiopic_dillmann: ከመዝ ርኢኩ ምንባሮሙ በከመ ሥርዐተ አውራኂሆሙ ይሠርቅ ወየዐርብ ጸሐይ ።
+  aramaic_witnesses:
+  - No fragment corresponds verse by verse; see part 03 on the synchronistic calendar (Milik 1976, pp.
+    273-275).
+  translation: |
+    And I saw another course, a law for her, (and) how according to that law she performs her monthly
+    revolution. And all these Uriel, the holy angel who is the leader of them all, showed to me, and
+    their positions, and I wrote down their positions as he showed them to me, and I wrote down their
+    months as they were, and the appearance of their lights till fifteen days were accomplished. In
+    single seventh parts she accomplishes all her light in the east, and in single seventh parts
+    accomplishes all her darkness in the west. And in certain months she alters her settings, and in
+    certain months she pursues her own peculiar course. In two months the moon sets with the sun: in
+    those two middle portals the third and the fourth. She goes forth for seven days, and turns about
+    and returns again through the portal where the sun rises, and accomplishes all her light: and she
+    recedes from the sun, and in eight days enters the sixth portal from which the sun goes forth. And
+    when the sun goes forth from the fourth portal she goes forth seven days, until she goes forth from
+    the fifth and turns back again in seven days into the fourth portal and accomplishes all her light:
+    and she recedes and enters into the first portal in eight days. And she returns again in seven days
+    into the fourth portal from which the sun goes forth. Thus I saw their position -how the moons rose
+    and the sun set in those days.
+  notes: []
+- id: '05'
+  ref: 74:10–17
+  title: The reckoning of the years
+  source_text:
+    '74:10':
+      ethiopic: ወበእማንቱ መዋዕል ኀምስቱ ዓመት ወይበጽሖ ለፀሓይ ሠላሳ መዋዕል ወኵሎሙ መዋዕላት ይበጽሕዎ ለአሐዱ ዓመት እምእልኩ ኀምስቱ ዓመት ተመሊኦሙ
+        ይከውኑ ሠለስተ ምእተ ወስሳ ወረቡዐ መዋዕለ።
+      ethiopic_dillmann: ወበእማንቱ መዋዕል ይትዌሰክ ፭ዓመት ወይበጽሖ ለጸሐይ ፴መዋዕል ወኲሎሙ መዋዕላት ይበጽሕዎ ለ፩ዓመት እምእልኩ ፭ዓመት ተመሊኦሙ
+        ይከውኑ ፫፻ወ፷ወ፬መዋዕለ ።
+    '74:11':
+      ethiopic: ወይበጽሕ ምብጻሒሆሙ ለፀሓይ ወለከዋክብት ስሱ መዋዕል እምኀምስቱ ዓመታት በበ ስሱ ይበጽሖሙ ሠላሳ ዕለት ወየሐጽጽ ወርኅ እምፀሓይ ወእምከዋክብት
+        ሠላሳ መዋዕለ።
+      ethiopic_dillmann: ወይበጽሕ ምብጻሒሆሙ ለጸሐይ ወለከዋክብት ስሱ መዋዕል እም፭ዓመታት በበስሱ ይበጽሖሙ ፴ዕለት ወየሐጽጽ እምፀሐይ ወእምከዋክብት
+        ወርኅ ፴መዋዕለ ።
+    '74:12':
+      ethiopic: ወወርኅ ያመጽኦሙ ለዓመታት ጥንቁቀ ወኵሎሙ በከመ ምንባሪሆሙ ኢይበድሩ ወኢይዴኀሩ አሐተ ዕለተ አላ ይዌልጡ ዓመተ በጽድቅ ጥንቁቀ በበ ሠለስቱ
+        ምእት ወስሳ ወረቡዕ መዋዕል።
+      ethiopic_dillmann: ወወርኅ ያመጽኦሙ ለዓመታት ጥንቁቀ ኲሎሙ ከመ ምንባሮሙ ለዓለም ኢይበድሩ ወኢይዴኀሩ አሐተ ዕለተ አላ ይዌልጡ ዓመተ በጽድቅ
+        ጥንቁቀ በበ ፫፻ወ፮ወ፬መዋዕል ።
+    '74:13':
+      ethiopic: ለሠለስቱ ዓመት መዋዕሊሁ ዐሠርቱ ምእት ወተስዓ ወክልኤቱ ወለኀምስቱ ዓመት መዋዕሊሁ ዐሠርቱ ወሰመንቱ ምእት ወዕሥራ መዋዕል ከመ ይኩን ለሰመንቱ
+        ዓመት ዕሥራ ወተስዓቱ ምእት ወዐሠርቱ ወክልኤቱ መዋዕልይ።
+      ethiopic_dillmann: ለ፫ዓም መዋዕሊሁ ፲፻ወ፺ወ፪ ወለ፭ዓመት ፲ወ፰፻ወ፳መዋዕል ከመ ይኩን ለ፰ዓመት ፳ወ፱፻ወ፲ወ፪መዋዕል ።
+    '74:14':
+      ethiopic: ለወርኅ ለባሕቲቱ ይበጽሕ መዋዕሊሁ ለሠለስቱ ዓመት ዐሠርቱ ምእት ወስሳ ወክልኤቱ መዋዕል ወለኀምስቱ ዓመት የሐጽጽ ኀምሳ መዋዕለ እስመ ይትዌሰክ
+        በፀአቱ ዲበ ስሳ ወክልኤቱ መዋዕል።
+      ethiopic_dillmann: ለወርኅ ለባሕቲቱ ይበጽሕ መዋዕሊሁ ለ፫ዓም ፲፻ወ፰ወ፪መዋዕል ወለ፭ዓመት የሐፅፅ ፶መዋዕለ እስመ በጸአቱ ይትዌሰክ ዲበ ፰ወ፪መዋዕል
+        ።
+    '74:15':
+      ethiopic: ወይከውን ለኀምስቱ ዓመት ዐሠርቱ ወሰብዐቱ ምእት ወሰብዓ መዋዕል ከመ ይኩን ለወርኅ በሰመንቱ ዓመት መዋዕሊሁ ዕሥራ ምእት ወሰመንቱ ምእት
+        ሠላሳ ወክልኤቱ መዋዕል።
+      ethiopic_dillmann: ወይከውን ለ፭ዓም ፲ወ፯፻ወ፸መዋዕል ከመ ይኩን ለወርኅ ለ፰ዓመት መዋዕሊሁ ፳፻ወ፰፻ወ፴ወ፪መዋዕል ።
+    '74:16':
+      ethiopic: እስመ ሕጸጹ ለሰመንቱ ዓመት መዋዕሊሁ ሰማንያ ወኵሎሙ መዋዕል ዘሐጸ እምሰመንቱ ዓም ሰማንያ።
+      ethiopic_dillmann: እስመ ሕፀፅ ለ፰ዓመት መዋዕሊሁ ፹ ወኲሎሙ መዋዕል ዘሐፀፀ እም፰ዓም መዋዕለ ፹ ።
+    '74:17':
+      ethiopic: ወይትፌጸም ዓመት በጽድቅ በከመ መንበረ ዚኣሆሙ ወመንበረ ፀሓይ እለ ይሠርቁ እምነ ኆኅት እለ እምኔሆሙ ይሠርቅ ወየዐርብ መዋዕለ ሠላሳ።
+      ethiopic_dillmann: ወይትፌጸም ዓመት በጽድቅ በከመ መንበረ ዚአሆሙ ወመንበረ ጸሐይ እለ ይሠርቁ እምነ ኆኅት እለ እምኔሆሙ ይሠርቅ ወየዐርብ መዋዕለ
+        ፴ ።
+  aramaic_witnesses:
+  - No fragment corresponds verse by verse. Milik takes En. 74:10-17 and 79:3-5 to contain the remains
+    of a summary of the synchronistic calendar (Milik 1976, pp. 274-275).
+  translation: |
+    And if five years are added together the sun has an overplus of thirty days, and all the days which
+    accrue to it for one of those five years, when they are full, amount to 364 days. And the overplus
+    of the sun and of the stars amounts to six days: in 5 years 6 days every year come to 30 days: and
+    the moon falls behind the sun and stars to the number of 30 days. And the sun and the stars bring in
+    all the years exactly, so that they do not advance or delay their position by a single day unto
+    eternity; but complete the years with perfect justice in 364 days. In 3 years there are 1,092 days,
+    and in 5 years 1,820 days, so that in 8 years there are 2,912 days. For the moon alone the days
+    amount in 3 years to 1,062 days, and in 5 years she falls 50 days behind: [i.e. to the sum (of
+    1,770) there is to be added (1,000 and) 62 days.] And in 5 years there are 1,770 days, so that for
+    the moon the days in 8 years amount to 21,832 days. [For in 8 years she falls behind to the amount
+    of 80 days], all the days she falls behind in 8 years are 80. And the year is accurately completed
+    in conformity with their world-stations and the stations of the sun, which rise from the portals
+    through which it (the sun) rises and sets 30 days.
+  notes: []
+- id: '06'
+  ref: 75:1–3
+  title: The four added days; Uriel over the lights
+  source_text:
+    '75:1':
+      ethiopic: ወመራሕያኒሆሙ ለአርእስተ አእላፍ እለ ዲበ ኵሉ ፍጥረት ወዲበ ኵሉ ከዋክብት ወምስለ አርባዕቱ እለ ይትዌሰኩ ወኢይትሌለዩ እምንባሮሙ በከመ
+        ኵሉ ሐሳበ ዓመት ወእሉ ይትቀነዩ አርባዕተ መዋዕለ እለ ኢይትሐሰቡ በሐሳበ ዓመት።
+      ethiopic_dillmann: ወመራኅያኒሆሙ ለአርእስተ አእላፍ እለ ዲበ ኲሉ ፍጥረት ወዲበ ኲሉ ከዋክብት ወምስለ ፬እለ ይትዌሰኩ ወኢይትሌለዩ እምንባሮሙ
+        በከመ ኲሉ ሐሳበ ዓመት ወእሉ ይትቀነዩ ፬መዋዕለ እለ እይትሐሰቡ በሐሳበ ዓመት ።
+    '75:2':
+      ethiopic: ወበእንቲኣሆሙ ይጌግዩ ቦሙ ሰብእ እስመ እሙንቱ ብርሃናት ይትቀነዩ በጽድቅ በምንባረ ዓለም አሐዱ በቀዳሚት ኆኅት ወአሐዱ በሣልስት ኆኅት
+        ወአሐዱ በራብዕት ኆኅት ወአሐዱ በሳድስት ኆኅት ወይትፌጸም ጥንቃቄ ዓለም በበ ሠለስቱ ምእት ወስሳ ወረቡዕ መንበረ ዓለም።
+      ethiopic_dillmann: ወበእንቲአሆሙ ይጌግዩ ቦሙ ሰብእ እስመ እሙንቱ ብርሃናት ይትቀነዩ በጽድቅ በምንባረ ዓለም ፩በቀዳሚ ኆኅት ወ፩በሣልስ ኆኅት
+        ወ፩በራብዕ ኆኅት ወ፩በሳድስ ኆኅት ወይትፌጸም ጥንቃዌ ዓለም በበ ፫፻ወ፰ወ፬መንበረ ዓለም ።
+    '75:3':
+      ethiopic: እስመ ለትእምርት ወለአዝማን ወለዓመታት ወለመዋዕል አርአየኒ ኡርኤል መልአክ ዘአንበሮ እግዚአ ስብሐት ዘለዓለም ዲበ ኵሎሙ ብርሃናተ ሰማይ
+        ወበዓለም ከመ ይምልኩ በገጸ ሰማይ ወይትረአዩ ዲበ ምድር ወይኩኑ መራሕያነ ለመዓልት ወለሌሊት ፀሓይ ወወርኅ ወከዋክብት ወኵሎሙ ቅንየታት እለ የዐውዱ
+        በኵሎሙ ሠረገላተ ሰማይ።
+      ethiopic_dillmann: እስመ ለትእምርት ወለአዝማን ወለዓመታት ወለመዋዕል አርአየኒ ኡርኤል መልአክ ዘአንበሮ እግዚአ ስብሐት ዘለዓለም ዲበ ኲሎሙ
+        ብርሃናተ ሰማይ በሰማይ ወበዓለም ከመ ይምልኩ በገጸ ሰማይ ወይትረአዩ ዲበ ምድር ወይኩኑ መራኅያነ ለመዓልት ወለሌሊት ፀሐይ ወወርኅ ወከዋክብት ወኲሉ
+        ቅንየታት እለ የአውዱ በኲሎሙ ሰረገላተ ሰማይ ።
+  aramaic_witnesses:
+  - No fragment of the Qumran manuscripts corresponds to En. 72-75 (Milik 1976, p. 274).
+  translation: |
+    And the leaders of the heads of the thousands, who are placed over the whole creation and over all
+    the stars, have also to do with the four intercalary days, being inseparable from their office,
+    according to the reckoning of the year, and these render service on the four days which are not
+    reckoned in the reckoning of the year. And owing to them men go wrong therein, for those luminaries
+    truly render service on the world-stations, one in the first portal, one in the third portal of the
+    heaven, one in the fourth portal, and one in the sixth portal, and the exactness of the year is
+    accomplished through its separate three hundred and sixty-four stations. For the signs and the times
+    and the years and the days the angel Uriel showed to me, whom the Lord of glory hath set for ever
+    over all the luminaries of the heaven, in the heaven and in the world, that they should rule on the
+    face of the heaven and be seen on the earth, and be leaders for the day and the night, i.e. the sun,
+    moon, and stars, and all the ministering creatures which make their revolution in all the chariots
+    of the heaven.
+  notes: []
+- id: '07'
+  ref: 75:4–9
+  title: Openings, windows and chariots
+  source_text:
+    '75:4':
+      ethiopic: ከመ ዝ ዐሠርተ ወክልኤተ ኀዋኅወ ርኅዋተ አርአየኒ ኡርኤል ርኅዋተ በክበበ ሠረገላተ ዘፀሓይ በሰማይ እለ እምኔሆሙ ይወፅኡ እገሪሃ ለፀሓይ
+        ወእምኔሆሙ ይወፅእ ሞቅ ዲበ ምድር ሶበ ይትረኀዉ በአዝማን እለ እሙራን ቦሙ።
+      ethiopic_dillmann: ከመዝ ፲ወ፪ኀዋኅው ርኋተ አርአየኒ ኡርኤል በክበበ ሰረገላት ዘጸሐይ በሰማይ እለ እምኔሆሙ ይወጽኡ እገሪሃ ለጸሐይ ወእምኔሆሙ
+        ይወጽእ ሞቅ ዲበ ምድር ሶበ ይትረኀዉ በአዝማን እለ እሙራን ቦሙ ።
+    '75:5':
+      ethiopic: ወለነፋሳት ወለመንፈሰ ጠል ሶበ ይትረኀዉ በአዝማን ርኅዋተ በሰማይ ዲበ አጽናፍ።
+      ethiopic_dillmann: ወለነፋሳት ወለመንፈሰ ጠል ሶበ ይትረኀዉ በአዝማን ርኋተ በሰማያት ዲበ አጽናፍ ።
+    '75:6':
+      ethiopic: ዐሥርተ ወክልኤተ ኀዋኅወ ርኢኩ በሰማይ በአጽናፈ ምድር እለ እምኔሆሙ ይወፅኡ ፀሓይ ወወርኅ ወከዋክብት ወኵሎሙ ግብራተ ሰማይ እምሥራቅ ወእምዕራብ።
+      ethiopic_dillmann: ፲ወ፪ኀዋኅው ርኢኩ በሰማይ በአጽናፈ ምድር እለ እምኔሆሙ ይወጽኡ ፀሐይ ወወርኅ ወከዋክብት ወኲሉ ግብራተ ሰማይ እምነ ምሥራቅ
+        ወእምነ ምዕራብ ።
+    '75:7':
+      ethiopic: ወመሳክው ርኅዋት ብዙኃት እምየማኑ እምጸጋሙ ወአሐቲ መስኮት በዘመነ ዚኣሃ ታመውቅ ሞቀ ዘከመ እልኩ ኀዋኅው እለ ይወፅኡ እምኔሆሙ ከዋክብት
+        በከመ አዘዞሙ ወእለ ቦሙ የዐርቡ በከመ ኍልቆሙ።
+      ethiopic_dillmann: ወመሳክው ርኋት ብዙኃት እምፀጋሙ ወእምየማኑ ወአሐቲ መስኮት በዘመነ ዚአሃ ታመውቅ ሞቀ ዘከመ እልኩ ኀዋኅው እለ ይወጽኡ እምኔሆሙ
+        ከዋክብት በከመ አዘዞሙ ወእለ ቦሙ የዐርቡ በከመ ኊልቆሙ ።
+    '75:8':
+      ethiopic: ወርኢኩ ሠረገላተ በሰማይ እንዘ ይረውጹ በዓለም እመልዕልቴሆሙ ወእመትሕቴሆሙ ለእልኩ ኀዋኅው እለ ቦሙ ይትመየጡ ከዋክብት እለ ኢየዐርቡ።
+      ethiopic_dillmann: ወርኢኩ ሰረገላተ በሰማይ እንዘ ይረውፁ በዓለም እመልዕልቶሙ ወእመትሕቶሙ ለእልኩ ኀዋኅው እለ ቦሙ ይትመየጡ ከዋክብት እለ
+        ኢየዐርቡ ።
+    '75:9':
+      ethiopic: ወአሐዱ የዐብዮሙ ለኵሎሙ ወውእቱ የዐውድ ለኵሉ ዓለም።
+      ethiopic_dillmann: ወ፩የዐብዮሙ ለኲሎሙ ወውእቱ የአውድ ለኲሉ ዓለም ።
+  aramaic_witnesses:
+  - No fragment of the Qumran manuscripts corresponds to En. 72-75 (Milik 1976, p. 274).
+  translation: |
+    In like manner twelve doors Uriel showed me, open in the circumference of the sun's chariot in the
+    heaven, through which the rays of the sun break forth: and from them is warmth diffused over the
+    earth, when they are opened at their appointed seasons. [And for the winds and the spirit of the dew
+    when they are opened, standing open in the heavens at the ends.] As for the twelve portals in the
+    heaven, at the ends of the earth, out of which go forth the sun, moon, and stars, and all the works
+    of heaven in the east and in the west, There are many windows open to the left and right of them,
+    and one window at its (appointed) season produces warmth, corresponding (as these do) to those doors
+    from which the stars come forth according as He has commanded them, and wherein they set
+    corresponding to their number. And I saw chariots in the heaven, running in the world, above those
+    portals in which revolve the stars that never set. And one is larger than all the rest, and it is
+    that that makes its course through the entire world.
+  notes: []
+- id: 08
+  ref: 76:1–14
+  title: The twelve gates of the winds
+  source_text:
+    '76:1':
+      ethiopic: ወበአጽናፈ ምድር ርኢኩ ዐሥሩ ወክልኤ ኀዋኅወ ርኅዋተ ለኵሎሙ ነፋሳት እለ እምኔሆሙ ይወፅኡ ነፋሳት ወይነፍሱ ዲበ ምድር።
+      ethiopic_dillmann: ወበአጽናፈ ምድር ርኢኩ ፲ወ፪ኀዋኅው ርኋተ ለኲሎሙ ነፋሳት እለ እምኔሆሙ ይወጽኡ ነፋሳት ወይነፍሱ ዲበ ምድር ።
+    '76:2':
+      ethiopic: ወሠለስቱ እምኔሆሙ ርኅዋት በገጸ ሰማይ ወሠለስቱ በምዕራብ ወሠለስቱ በየማነ ሰማይ ወሠለስቱ በፀጋም።
+      ethiopic_dillmann: ፫እምኔሆሙ ርኋት በገጸ ሰማይ ወ፫በምዕራብ ወ፫በየማነ ሰማይ ወ፫በፀጋም ።
+    '76:3':
+      ethiopic: ወሠለስቱ ቀዳምያት እለ መንገለ ጽባሕ ወሠለስቱ እለ መንገለ መስዕ ወሠለስቱ በድኅር እለ በፀጋም ለመንገለ አዜብ ወሠለስቱ በዐረብ።
+      ethiopic_dillmann: ወ፫ቀዳምያት እለ መንገለ ጽባሕ ወ፫መንገለ መስዕ ወ፫በድኅር እለ በጸጋም ለመንገለ አዜብ ወ፫በዓረብ ።
+      aramaic:
+      - '4QEnastr^c 1 ii 1: ותלתת די בתריהון על שמאל vacat […]'
+    '76:4':
+      ethiopic: በበ አርባዕቱ እምኔሆሙ ይወፅኡ ነፋሳተ በረከት ወሰላም ወእምእልኩ ሰመንቱ ይወፅኡ ነፋሳተ መቅሠፍት ወሶበ ይትፌነዉ ይደመስስዋ ለኵላ ምድር
+        ወለማይ ዘዲቤሃ ወለኵሎሙ እለ የኀድሩ ዲቤሃ ወለኵሉ ዘሀሎ ውስተ ማይ ወዲበ የብስ።
+      ethiopic_dillmann: በ፬እምኔሆሙ ይወጽኡ ነፋሳተ በረከት ወሰላም ወእምእልኩ ፰ይወጽኡ ነፋሳተ መቅሠፍት ሶበ ይትፌነዉ ይደመስስዋ ለኲላ ምድር ወለማይ
+        ዘዲቤሃ ወለኲሎሙ እለ የኀድፉ ዲቤሃ ወኲሉ ዘሀሎ ውስተ ማይ ወዲበ የብስ ።
+      aramaic:
+      - '4QEnastr^c 1 ii 2: להין לרפיא ארעא ולאחיתה vacat ו°[…]'
+      - '4QEnastr^c 1 ii 3: ומיא וכל מה די בהן די רבין וצמחין ורחש[…]'
+    '76:5':
+      ethiopic: ወይወፅእ ቀዳማይ ነፋስ እምእልኩ ኀዋኅው ዘስሙ ጽባሓይ በቀዳሚት ኆኅት እንተ መንገለ ጽባሕ ዘታጸንን ለአዜብ ይወፅእ እምኔሃ ድምሳሴ የብስ
+        ወሞቅ ወሀጕል።
+      ethiopic_dillmann: ወይወጽእ ቀዳማይ ነፋስ እምእልኩ ኀዋኅው ዘስሙ ጽባሓይ በቀዳሚት ኆኅት እንተ መንገለ ጽባሕ እንተ ታጸንን ለአዜብ ይወጽእ
+        እምኔሃ ድምሳሴ የብስ ወሞቅ ወሐጒል ።
+      aramaic:
+      - '4QEnastr^c 1 ii 4: בתרעא קדמיא נפקא רוח קדים די ב°[…]'
+    '76:6':
+      ethiopic: ወበካልእት ኆኅት ማእከላዊት ይወፅእ ርትዕ ወይወፅእ እምኔሃ ዝናም ወፍሬ ወሰላም ወጠል ወበሣልስ ኆኅት እንተ መንገለ መስዕ ይወፅእ ቍር
+        ወየብስ።
+      ethiopic_dillmann: ወበካልእት ኆኅት ማእከላይት ይወጽእ ርትዕ ወይወጽእ እምኔሃ ዝናም ወፍሬ ወሰላም ወጠል ፤ ወበሣልስት ኆኅት እንተ መንገለ
+        መስዕ ይወጽእ ቊር ወየብስ ።
+      aramaic:
+      - '4QEnastr^c 1 ii 5: ובתרעא תנינא נפקא° רוח קדי°ם קד°[…]'
+      - '4QEnastr^c 1 ii 6: קדים גר°בה די קריב לרוח גרי°[…]'
+    '76:7':
+      ethiopic: ወእምድኅረ እሉ ነፋሳት ዘመንገለ አዜብ ይወፅኡ በሠለስቱ ኀዋኅዋት ቀዳምያት በቀዳሚት ኆኅት እምኔሆሙ እንተ ትጸንን ለመንገለ ምሥራቅ ይወፅእ
+        ነፋሰ ሞቅ።
+      ethiopic_dillmann: ወእምድኅረ እሉ ነፋሳት በመንገለ አዜብ ይወጽእ በ፫ኆኅት ፤ ቀዳምያት በቀዳሚት ኆኅት እምኔሆን እንተ ትጸንን ለመንገለ ምሥራቅ
+        ይወጽእ ነፋሰ ሞቅ ።
+      aramaic:
+      - '4QEnastr^c 1 ii 7: נפק לקדמין בתרעא קדמיא […]'
+    '76:8':
+      ethiopic: ወበኆኅት እንተ ኀቤሃ ማእከላዊት ይወፅእ እምኔሃ መዐዛ ሠናይ ወጠል ወዝናም ወሰላም ወሕይወት።
+      ethiopic_dillmann: ወበኆኅት እንተ ኀቤሃ ማእከላይት ይወጽእ እምኔሃ መዐዛ ሠናይ ወጠል ወዝናም ወሰላም ወሕይወት ።
+      aramaic:
+      - '4QEnastr^c 1 ii 8: די קרין לה נגבה ט°ל […]'
+    '76:9':
+      ethiopic: ወበሣልስ ኆኅት እንተ መንገለ ምዕራብ ይወፅእ እምኔሃ ጠል ወዝናም ወአናኵዕ ወድምሳሴ።
+      ethiopic_dillmann: ወበሣልስት ኆኅት እንተ መንገለ ምዕራብ ይወጽእ እምኔሃ ጠል ወዝናም ወአናኲዕ ወድምሳሴ ።
+    '76:10':
+      ethiopic: ወእምድኅረ እሉ ነፋሳት ዘመንገለ መስዕ ዘስሙ ባሕር እምሠለስቱ ሳብዓይ ኆኅት እንተ መንገለ ምሥራቅ ዘታጸንን መንገለ አዜብ ይወፅእ እምኔሃ
+        ጠል ወዝናም አናኵዕ ወድምሳሴ።
+      ethiopic_dillmann: ወእምድኅረ እሉ ነፋሳት ዘመንገለ መስዕ [ ዘስሙ ባሕር ] እም [ ፫ ] ሳብዓይ ኆኅት እንተ መንገለ ምሥራቅ ዘታጸንን መንገለ
+        አዜብ ይወጽእ እምኔሃ ጠል ወዝናም አናኲዕ ወድምሳሴ ።
+      aramaic:
+      - '4QEnastr^c 1 ii 9: […]ב°תרה נפק רוחא ג°[…]'
+      - '4QEnastr^c 1 ii 10: […]ד°ן° vacat […]'
+    '76:11':
+      ethiopic: ወእማእከላዊት ኆኅት ርትዕት ይወፅእ እምኔሃ ዝናም ወጠል ወሕይወት ወሰላም ወበሣልስ ኆኅት እንተ መንገለ ምዕራብ እንተ ታጸንን ለመስዕ ይወፅእ
+        እምኔሃ ጊሜ ወአስሐትያ ወሐመዳ ወዝናም ወጠል ወአናኵዕ።
+      ethiopic_dillmann: ወእማእከላይት ኆኅት ርትዕት ይወጽእ እምኔሃ ዝናም ወጠል ወሕይወት ወሰላም ወበሣልስት ኆኅት እንተ መንገለ ምዕራብ እንተ ታጸንን
+        ለመስዕ ይወጽእ እምኔሃ ጊሜ ወአስሐትያ ወሐመዳ ወዝናም ወጠል ወአናኲዕ ።
+    '76:12':
+      ethiopic: ወእምድኅረ እሉ አርባዕቱ ነፋሳት እለ መንገለ ምዕራብ በቀዳሚት ኆኅት እንተ ታጸንን ለመንገለ መስዕ እምኔሃ ይወፅእ ጠል ወዝናም ወአስሐትያ
+        ወቍር ወሐመዳ ወደደክ።
+      ethiopic_dillmann: ወእምድኅረ እሉ [ ፬ ] ነፋሳት እለ መንገለ ምዕራብ በቀዳሚት ኆኅት እንት ታጸንን ለመንገለ መስዕ ወእምኔሃ ይወጽእ ጠል
+        ወዝናም ወአስሐትያ ወቊር ወሐመዳ ወደደክ ።
+    '76:13':
+      ethiopic: ወእምነ ኆኅት ማእከላዊት ይወፅእ ጠል ወዝናም ሰላም ወበረከት ወበደኃሪት ኆኅት እንተ መንገለ አዜብ ይወፅእ እምኔሃ የብስ ወድምሳሴ ዋዕይ
+        ወሀጕል።
+      ethiopic_dillmann: ወእምነ ኆኅት ማእከላይት ይወጽእ ጠል ወዝናም ሰላም ወበረከት ወበደኃሪት ኆኅት እንተ መንገለ አዜብ ይወጽእ እምኔሃ የብስ
+        ወድምሳሴ ዋዕይ ወሐጒል ።
+      aramaic:
+      - '4QEnastr^c 1 ii 13: […]°[…]'
+      - '4QEnastr^c 1 ii 14: וחרבן'
+      - '4QEnastr^b 23 1: […]ב°ד°ן° […]מ°ו°ת° ו[…] וחרבן'
+    '76:14':
+      ethiopic: ወተፈጸማ ዐሥሩ ወክልኤ ኀዋኅው ዘአርባዕቱ ኀዋኅወ ሰማይ ወኵሎ ትእዛዞሙ ወኵሎ መቅሠፍቶሙ ወኵሎ ሰላሞሙ አርአይኩከ ወልድየ ማቱሳላ።
+      ethiopic_dillmann: ወተፈጸማ ፲ወ፪ኀዋኅው ዘ፬ኀዋኅው ሰማይ ወኩሎ ትእዛዞሙ ወኲሎ መቅሠፍቶሙ ወሰላሞሙ አርአይኩከ ወልድየ ማቱሳላ ።
+      aramaic:
+      - '4QEnastr^c 1 ii 14: ושלמו תרי עשר תרעי ארבע רוחי שמ°[…]'
+      - '4QEnastr^b 23 1: ושלמו'
+      - '4QEnastr^b 23 2: […] ש°מיא שלמהון ופרשהון אח°[…]'
+  aramaic_witnesses:
+  - '4QEnastr^c (4Q210) 1 ii 1-10: 76:3-10; 4QEnastr^c 1 ii 13-20 and 4QEnastr^b (4Q209) 23: 76:13-77:4.
+    Milik 1976, pp. 284-290, Pls. XXVII-XXVIII. The fragments correspond to the Ethiopic "in an approximate
+    fashion" (Milik 1976, p. 284).'
+  translation: |
+    And at the ends of the earth I saw twelve portals open to all the quarters (of the heaven), from
+    which the winds go forth and blow over the earth. Three of them are open on the face (i.e. the east)
+    of the heavens, and three in the west, and three on the right (i.e. the south) of the heaven, and
+    three on the left (i.e. the north). And the three first are those of the east, and three are of the
+    north, and three [after those on the left] of the south, and three of the west. Through four of
+    these come winds of blessing and prosperity, and from those eight come hurtful winds: when they are
+    sent, they bring destruction on all the earth and on the water upon it, and on all who dwell
+    thereon, and on everything which is in the water and on the land. And the first wind from those
+    portals, called the east wind, comes forth through the first portal which is in the east, inclining
+    towards the south: from it come forth desolation, drought, heat, and destruction. And through the
+    second portal in the middle comes what is fitting, and from it there come rain and fruitfulness and
+    prosperity and dew; and through the third portal which lies toward the north come cold and drought.
+    And after these come forth the south winds through three portals: through the first portal of them
+    inclining to the east comes forth a hot wind. And through the middle portal next to it there come
+    forth fragrant smells, and dew and rain, and prosperity and health. And through the third portal
+    lying to the west come forth dew and rain, locusts and desolation. And after these the north winds:
+    from the seventh portal in the east come dew and rain, locusts and desolation. And from the middle
+    portal come in a direct direction health and rain and dew and prosperity; and through the third
+    portal in the west come cloud and hoar-frost, and snow and rain, and dew and locusts. And after
+    these [four] are the west winds: through the first portal adjoining the north come forth dew and
+    hoar-frost, and cold and snow and frost. And from the middle portal come forth dew and rain, and
+    prosperity and blessing; and through the last portal which adjoins the south come forth drought and
+    desolation, and burning and destruction. And the twelve portals of the four quarters of the heaven
+    are therewith completed, and all their laws and all their plagues and all their benefactions have I
+    shown to thee, my son Methuselah.
+  notes: []
+- id: 09
+  ref: 77:1–3
+  title: The four quarters
+  source_text:
+    '77:1':
+      ethiopic: ይጼውዕዎ ለነፋስ ቀዳማዊ ጽባሓዊ እስመ ቀዳማዊ ውእቱ ወይጼውዕዎ ለካልእ አዜብ እስመ ልዑል ህየ ይወርድ ወፈድፋደ ህየ ይወርድ ቡሩክ ዘለዓለም።
+      ethiopic_dillmann: ይጼውዕዎ ለነፋስ ቀዳማዊ ጽባሓዊ እስመ ቀዳማዊ ውእቱ ወይጼውዕዎ ለካልእ አዜብ እስመ ልዑል ህየ ይወርድ ወፈድፋደ ህየ ይወርድ
+        ቡሩክ ለዓለም ።
+      aramaic:
+      - '4QEnastr^c 1 ii 15: בדי הוא קדמיא וקרין לדרומא דרום בד[…]'
+      - '4QEnastr^b 23 3: […] קדמיה וקרין לדרומא דרום בדיל לתמן ד°א°ר רבא וב°[…]'
+      - '4QEnastr^b 23 4: ד°אר […]ך° עלמא vacat'
+    '77:2':
+      ethiopic: ወለነፋስ ዘእምዕራብ ስሙ ንቱግ እስመ በህየ የሐጽጹ ኵሉ ብርሃናተ ሰማይ ወይወርዱ።
+      ethiopic_dillmann: ወለነፋስ ዘእምዕራብ ስሙ ንቱግ እስመ በህየ የሐፅፅ ኲሉ ብርሃናተ ሰማይ ወይወርዱ ።
+      aramaic:
+      - '4QEnastr^c 1 ii 16: שמיא מנאין ערבין ומנאן על°[…]כ°וכביא בדיל כ[…]'
+      - '4QEnastr^b 23 4: ולרוחא רבא רוח מערבא בדי תמן'
+      - '4QEnastr^b 23 5: א°ת°[…]כ°בי שמיא מאין ערבין ומאין עללין וכלהון כוכבין ובדכן קרין מער°בא'
+    '77:3':
+      ethiopic: ወራብዕ ነፋስ ዘስሙ መስዕ ይትከፈል ሠለስተ ክፍለ ወአሐዱ እምኔሆሙ ማኅደር ለሰብእ ወካልእ በአብሕርተ ማያት ወበቀላያት ወበዖም ወበአፍላግ
+        ወበጽልመት ወበጊሜ ወሣልስ ክፍል በገነተ ጽድቅ።
+      ethiopic_dillmann: ወራብዕ ነፋስ ዘስሙ መስዕ ይትከፈል ፫ክፍለ ፩እምኔሆሙ ማኅደር ለሰብእ ወካልእ ለአብሕርተ ማያት ወበቀላያት ወበኦም ወበአፍላግ
+        ወበጽልመት ወበጊሜ ወሣልስ ክፍል በገነተ ጽድቅ ።
+      aramaic:
+      - '4QEnastr^c 1 ii 17: ומתכסין וסחרין וכל ערבי […] למדנח שמיא ו°[…]'
+      - '4QEnastr^c 1 ii 18: די מנאין דרחין ירחין בהשת°ל°[…]ו°ם° לאתחזיא ע°[…]'
+      - '4QEnastr^c 1 ii 19: […] vacat וחד מנה°ן […]'
+      - '4QEnastr^b 23 6: […] בדי בה צפנין ומתכנסין וסחרין כל ערבי שמיא ואזלין למדנחי ש°מ°יא'
+      - '4QEnastr^b 23 7: […]ד°נח בדי מן ת°מן דנחין מאני שמיא ואף מזרח בדי מא°[…]ן° זרחין vacat'
+      - '4QEnastr^b 23 8: […]ת° ארעא חד מנהון למדבר בה° בני אנשא וחד מנהון […]ל° […]'
+      - '4QEnastr^b 23 9: […] למדברין ולש°[…]ע° […]ל°[…]ס° קושטא vacat'
+  aramaic_witnesses:
+  - '4QEnastr^c (4Q210) 1 ii 15-19 and 4QEnastr^b (4Q209) 23 3-9: 77:1-3. Milik 1976, pp. 287-290, Pls.
+    XXVII-XXVIII.'
+  translation: |
+    And the first quarter is called the east, because it is the first: and the second, the south,
+    because the Most High will descend there, yea, there in quite a special sense will He who is blessed
+    for ever descend. And the west quarter is named the diminished, because there all the luminaries of
+    the heaven wane and go down. And the fourth quarter, named the north, is divided into three parts:
+    the first of them is for the dwelling of men: and the second contains seas of water, and the abysses
+    and forests and rivers, and darkness and clouds; and the third part contains the garden of
+    righteousness.
+  notes: []
+- id: '10'
+  ref: 77:4–8
+  title: Seven mountains, seven rivers, seven islands
+  source_text:
+    '77:4':
+      ethiopic: ወሰብዐተ አድባረ ነዊኀነ ርኢኩ እለ ይነውኁ እምኵሉ አድባር እለ ውስተ ምድር ወእምኔሆሙ ይወፅእ አስሐትያ ወየኀልፍ ወየሐውር መዋዕል ወዘመን
+        ወዓመት።
+      ethiopic_dillmann: ፯አድባረ ነዋኃነ ርኢኩ እለ ይነውኁ እምኲሉ አድባር እለ ውስተ ምድር ወእምኔሆሙ ይወጽእ አስሐትያ ወየኀልፍ ወየሐውር መዋዕል
+        ወዘመን ወዓመት ።
+      aramaic:
+      - '4QEnastr^c 1 ii 20: […]ע°ת ט°[…]'
+      - '4QEnastr^b 23 10: […]ל ט°[…]ל°[…]חת עליהון תלגא°[…]'
+    '77:5':
+      ethiopic: ወሰብዐተ አፍላገ ዲበ ምድር ርኢኩ ዐበይት እምኵሎሙ አፍላግ አሐዱ እምኔሆሙ ይመጽእ እምዐረብ ወውስተ ባሕር ዐቢይ ይክዑ ማዮ።
+      ethiopic_dillmann: ፯አፍላገ ዲበ ምድር ርኢኩ ዐበይተ እምኲሎሙ አፍላግ ፩እምኔሆሙ ይመጽእ እምዓረብ ውስተ ባሕር ዐቢይ ይክዑ ማዮ ።
+    '77:6':
+      ethiopic: ወእልክቱ ክልኤቱ ይመጽኡ እመስዕ እስከ ባሕር ወይክዕዉ ማዮሙ በባሕረ ኤርትራ እምሥራቅ።
+      ethiopic_dillmann: ወእልክቱ ፪ይመጽኡ እመስዕ እስከ ባሕር ወይክዕዉ ማዮሙ በባሕረ ኤርትራ እምሥራቅ ።
+    '77:7':
+      ethiopic: ወእለ ተርፉ አርባዕቱ ይወፅኡ በገቦ መስዕ እስከ ባሕረ ዚኣሆሙ ባሕረ ኤርትራ ወክልኤቱ በባሕር ዐቢይ ይሠወጡ ወበህየ ይቤሉ መድበራ።
+      ethiopic_dillmann: ወእለ ተርፉ ፬ይወጽኡ በገቦ መስዕ እስከ ባሕረ ዚአሆሙ ባሕረ ኤርትራ ወ፪በባሕር ዐቢይ ይሰወጡ በህየ ወይቤሉ መድበራ ።
+      greek:
+      - 'P.Oxy. 2069 fr. 3 verso 32: […]ερυθραν θ[…]'
+      - 'P.Oxy. 2069 fr. 3 verso 33: […]εις την μ.[…]'
+      - 'P.Oxy. 2069 fr. 3 verso 34: […]τα πολυ ο̣.[…]'
+      - 'P.Oxy. 2069 fr. 3 verso 35: […]να . δ̣ε̣ι̣ρ̣ .[…]'
+      - 'P.Oxy. 2069 fr. 3 verso 36: […]. θαλασση[…]'
+      - 'P.Oxy. 2069 fr. 3 verso 37: […]τη ερυθρα θ̣[…]'
+      - 'P.Oxy. 2069 fr. 3 verso 38: […]τα καλε[…]'
+    '77:8':
+      ethiopic: ሰብዐ ደሰያተ ዐበይተ ርኢኩ በባሕር ወበምድር ክልኤቱ በምድር ወኀምስቱ በባሕር ዐቢይ።
+      ethiopic_dillmann: ሰቡዐ ደሰያተ ዐበይተ ርኢኩ በባሕር ወበምድር ፪በምድር ወ፭በባሕር ዐቢይ ።
+  greek_witnesses:
+  - 'P.Oxy. XVII 2069 fr. 3 verso (Hunt 1927, pp. 6-8), late fourth century: 77:7-78:1, identified by
+    Milik (Milik 1976, p. 75 n. 3). Where each line falls within 77:7-78:1 is given in Milik, Chronique
+    d''Égypte 46, no. 92 (1971), which was not available here; the whole side is given under 77:7.'
+  aramaic_witnesses:
+  - '4QEnastr^c (4Q210) 1 ii 20 and 4QEnastr^b (4Q209) 23 10: 77:4. Milik 1976, pp. 287-290.'
+  translation: |
+    I saw seven high mountains, higher than all the mountains which are on the earth: and thence comes
+    forth hoar-frost, and days, seasons, and years pass away. I saw seven rivers on the earth larger
+    than all the rivers: one of them coming from the west pours its waters into the Great Sea. And these
+    two come from the north to the sea and pour their waters into the Erythraean Sea in the east. And
+    the remaining, four come forth on the side of the north to their own sea, two of them to the
+    Erythraean Sea, and two into the Great Sea and discharge themselves there [and some say: into the
+    desert]. Seven great islands I saw in the sea and in the mainland: two in the mainland and five in
+    the Great Sea.
+  notes: []
+- id: '11'
+  ref: 78:1–9
+  title: The names of sun and moon; the moon filling and waning
+  source_text:
+    '78:1':
+      ethiopic: አስማቱ ለፀሓይ ከመ ዝ አሐዱ ኦርያሬስ ወካልኡ ቶማስስ።
+      ethiopic_dillmann: አስማቱ ለፀሐይ ከመዝ ፩ኦርያሬስ ወካልኡ ቶማስ ።
+    '78:2':
+      ethiopic: ወለወርኅ አርባዕቱ አስማት ቦቱ አሐዱ ስሙ አሶንያ ወካልኡ እብላ ወሣልሱ ብናሴ ወራብዑ ኤራዕ።
+      ethiopic_dillmann: ወለወርኅ ፬አስማት ቦቱ ፩ስሙ አሶንያ ወካልእ እብላ ወሣልስ ብናሴ ወራብዕ ኤራዕ ።
+    '78:3':
+      ethiopic: እሉ እሙንቱ ክልኤቱ ብርሃናት ዐበይት ወክበቦሙ ከመ ክበበ ሰማይ ወአምጣኒሆሙ ለክልኤሆሙ ዕሩያን።
+      ethiopic_dillmann: እሉ እሙንቱ ፪ብርሃናት ዐበይት ክበቦሙ ከመ ክበበ ሰማይ ወአምጣኒሆሙ ለክልኤሆሙ ዕሩያን ።
+    '78:4':
+      ethiopic: በክበበ ፀሓይ ሰብዐቱ ክፍለ ብርሃን ዘይትዌሰክ ቦቱ እምወርኅ ወበመስፈርት ትትወደይ እስከ የኀልፍ ሳብዕ ክፍለ ፀሓይ።
+      ethiopic_dillmann: በክበበ ፀሐይ ፯ክፍለ ብርሃን ዘይትዌሰክ ቦቱ እምወርኅ ወበመስፈርት ትትወደይ እስከ የኀልፍ ሳብዕ ክፍለ ፀሐይ ።
+    '78:5':
+      ethiopic: ወየዐርቡ ወይበውኡ ውስተ ኀዋኅወ ምዕራብ ወየዐውዱ እንተ መስዕ ወእንተ ኀዋኅወ ምሥራቅ ይወፅኡ ዲበ ገጸ ሰማይ።
+      ethiopic_dillmann: ወየዐርቡ ወይበውኡ ውስተ ኀዋኅው ምዕራብ ወየዐውዱ እንተ መስዕ ወእንተ ኀዋኅው ምሥራቅ ይወጽኡ ዲበ ገጸ ሰማይ ።
+    '78:6':
+      ethiopic: ወሶበ ይትነሣእ ወርኅ ያስተርኢ በሰማይ ወመንፈቀ ሳብዕ እደ ብርሃን ይከውን ቦቱ ወበዐሡር ወረቡዕ ይፌጽም ኵሎ ብርሃኖ።
+      ethiopic_dillmann: ወሶበ ይትነሣእ ወርኅ ያስተርኢ በሰማይ ወመንፈቀ ሳብዕ እደ ብርሃን ይከውን ቦቱ ወበዐሡር ወረቡዕ ይፌጽም ኲሎ ብርሃኖ ።
+      aramaic:
+      - '4QEnastr^c 1 iii 3: […]י°ר° ב°שמיא לאת°ח°[…]'
+      - '4QEnastr^c 1 iii 4: […]מין בכל יום ויום° עד יום ארבעת עשר ומש°[…]'
+    '78:7':
+      ethiopic: ወሠለስቱ ትኅምስተ ብርሃን ይትወደይ ውስቴታ እስከ ዐሥር ወኀምስ ይትፌጸም ብርሃነ ዚኣሁ ለትእምርተ ዓመት ወይከውን ሠለስተ ትኅምስተ ወይከውን
+        ወርኅ በመንፈቀ ሳብዕተ እድ።
+      ethiopic_dillmann: ወ፫ትኅምስተ ብርሃን ይትወደይ ውስቴታ እስከ ዐሡር ወኃምስ ይትፌጸም ብርሃነ ዚአሁ ለትእምርተ ዓመት ወይከውን ፫ትኅምስተ ወይከውን
+        ወርኅ በመንፈቀ ሳብዕት እድ ።
+      aramaic:
+      - '4QEnastr^c 1 iii 5: […]חמשת עשר ומשלמין בה כל נהורה°'
+      - '4QEnastr^c 1 iii 6: […]ו°דבר ירחיא בפלגי שביעין vacat […]'
+    '78:8':
+      ethiopic: ወበሕጸጸ ዚኣሁ በቀዳሚት ዕለት የሐጽጽ ዐሠርተ ወአርባዕተ እደ ብርሃነ ዚኣሁ ወበሣኒታ የሐጽጽ ዐሠርተ ወሠለስተ እደ ወበሣልስ የሐጽጽ ዐሠርተ
+        ወክልኤተ እደ ወበራብዑ የሐጽጽ ዐሠርተ ወአሐደ ክፍለ ወበኀምስ የሐጽጽ ዐሠርተ ክፍለ ወበሳድስ የሐጽጽ ተስዓተ ክፍለ ወበሳብዕ የሐጽጽ ሰመንተ ክፍለ
+        ወበሳምን የሐጽጽ ሰብዐተ ክፍለ ወበታስዕ የሐጽጽ ስድስተ ክፍለ ወበዐሥር የሐጽጽ ኀምስተ ክፍለ ወበዐሥር ወአሚር የሐጽጽ አርባዕተ ክፍለ ወበዐሥር ወሰኑይ
+        የሐጽጽ ሠለስተ ክፍለ ወበዐሥር ወሠሉስ የሐጽጽ ክልኤተ ክፍለ ወበዐሥር ወረቡዕ የሐጽጽ መንፈቀ ሰብዐቱ እደ ወኵሉ ብርሃኑ በዐሥር ወኀምስ ዕለት ይትዌዳእ
+        ዘተርፈ እምኵሉ።
+      ethiopic_dillmann: ወበሕፀፀ ዚአሁ በቀዳሚት ዕለት የሐፅፅ ፲ወ፬እደ ብርሃነ ዚአሁ ወበሳኒታ የሐፅፅ ፲ወ፫እደ ወበሣልስ የሐፅፅ ፲ወ፪እደ ወበራብዕ
+        የሐፅፅ ፲ወ፩ክፍለ ወበኃምስ የሐፅፅ ፲ክፍለ ወበሳድስ የሐፅፅ ፱ክፍለ ወበሳብዕ የሐፅፅ ፰ክፍለ ወበሳምን የሐፅፅ ፯ክፍለ ወበታስዕ የሐፅፅ ፮ክፍለ ወበዓሥር
+        የሐፅፅ ፭ክፍለ ወበ ፲ወ፩የሐፅፅ ፬ክፍለ ወበ ፲ወ፪የሐ ፅፅ ፫ክፍለ ወበ ፲ወ፫የሐ ፅፅ ፪ወበ ፲ወ፬የሐፅፅ መንፈቀ ፯እድ ወኲሉ ብርሃኑ በ፲ወ፭ዕለት ይትዌዳዕ
+        ዘተርፈ እምኲሉ ።
+      greek:
+      - 'P.Oxy. 2069 fr. 3 recto 26: […]ημερα το̣[…]'
+      - 'P.Oxy. 2069 fr. 3 recto 27: […]ο̣ς vacat και εν τ[…]'
+      - 'P.Oxy. 2069 fr. 3 recto 28: […]νʼολου του̣[…]'
+      - 'P.Oxy. 2069 fr. 3 recto 29: […]. ημερα τ[…]'
+      - 'P.Oxy. 2069 fr. 3 recto 30: […]τ̣ος vacat και .[…]'
+      - 'P.Oxy. 2069 fr. 3 recto 31: […]βδομον ου̣[…]'
+      aramaic:
+      - '4QEnastr^c 1 iii 7: […]ר°יא וביומא תנינא חד מן תל[…]'
+      - '4QEnastr^c 1 iii 8: […]י°עיא חד מן חד ע°ש°[…]'
+      - '4QEnastr^c 1 iii 9: […]° °[…]'
+    '78:9':
+      ethiopic: ወበአውራኅ እሙራት ይከውን በበ ዕሥራ ወተሱዕ መዋዕል ለወርኅ ወቦ ጊዜ በበ ዕሥራ ወሰሙን።
+      ethiopic_dillmann: ወበአውራኅ እሙራት ይከውን በበ ፳ወ፱መዋዕል ለወርኅ ወቦ ጊዜ ፳ወ፰ ።
+      aramaic:
+      - '4QEnastr^b 25 1: […]שניא ל° °[…]'
+      - '4QEnastr^b 25 2: […] vacat […]'
+  greek_witnesses:
+  - 'P.Oxy. XVII 2069 fr. 3 verso runs on into 78:1 (given under 77:7, part 10). Fr. 3 recto: 78:8 (Milik
+    1976, p. 75 n. 3 and p. 293; text in Milik, Chronique d''Égypte 46, no. 92 (1971), 339-41). Fr. 5
+    is listed with 78:8 in Milik''s index (Milik 1976, p. 414) without the side being named; Hunt prints
+    recto 44-45 "]κ / ]π̣υλη" and verso "..[ / λουτ̣[ / ....[". It is not placed in a verse here.'
+  aramaic_witnesses:
+  - '4QEnastr^c (4Q210) 1 iii 3-9: 78:6-8 (Milik 1976, pp. 292-293, Pl. XXX); 4QEnastr^b (4Q209) 25 1-2:
+    78:9 (Milik 1976, p. 293, Pl. XXVII).'
+  translation: |
+    And the names of the sun are the following: the first Orjares, and the second Tomas. And the moon
+    has four names: the first name is Asonja, the second Ebla, the third Benase, and the fourth Erae.
+    These are the two great luminaries: their circumference is like the circumference of the heaven, and
+    the size of the circumference of both is alike. In the circumference of the sun there are seven
+    portions of light which are added to it more than to the moon, and in definite measures it is
+    transferred till the seventh portion of the sun is exhausted. And they set and enter the portals of
+    the west, and make their revolution by the north, and come forth through the eastern portals on the
+    face of the heaven. And when the moon rises one-fourteenth part appears in the heaven: [the light
+    becomes full in her]: on the fourteenth day she accomplishes her light. And fifteen parts of light
+    are transferred to her till the fifteenth day (when) her light is accomplished, according to the
+    sign of the year, and she becomes fifteen parts, and the moon grows by (the addition of) fourteenth
+    parts. And in her waning (the moon) decreases on the first day to fourteen parts of her light, on
+    the second to thirteen parts of light, on the third to twelve, on the fourth to eleven, on the fifth
+    to ten, on the sixth to nine, on the seventh to eight, on the eighth to seven, on the ninth to six,
+    on the tenth to five, on the eleventh to four, on the twelfth to three, on the thirteenth to two, on
+    the fourteenth to the half of a seventh, and all her remaining light disappears wholly on the
+    fifteenth. And in certain months the month has twenty-nine days and once twenty-eight.
+  notes: []
+- id: '12'
+  ref: 78:10–17
+  title: 'Another law: from where the moon receives light'
+  source_text:
+    '78:10':
+      ethiopic: ወካልኣተ ሥርዐተ አርአየኒ ኡርኤል መልአክ ሶበ ይትወደይ ብርሃን ውስተ ወርኅ ወእምኀበ ይትወደይ እምፀሓይ።
+      ethiopic_dillmann: ወካልእተ ሥርዐተ አርአየኒ ኡርኤል ሶበ ይትወደይ ብርሃን ውስተ ወርኅ ወእምኀበ ይትወደይ እምፀሐይ ።
+      aramaic:
+      - '4QEnastr^b 25 3: […]ש°בון אחרן אחזית לה די אזל ו°[…]'
+    '78:11':
+      ethiopic: ኵሎ ዘመነ ዘተሐውር ወርኅ ብርሃነ ዚኣሃ ትወዲ በቅድመ ፀሓይ ወእስከ ዐሥር ወኀምስ መዋዕል ይትፌጸም ብርሃና ውስተ ሰማይ ወሶበ ይውዒ ኵሉ
+        ይትፌጸም ብርሃና ውስተ ሰማይ።
+      ethiopic_dillmann: ኲሎ ዘመነ ዘተሐውር ወርኅ በብርሃነ ዚአሃ ትወዲ በቅድመ ፀሐይ እስከ ፲ወ፬መዋዕል ይትፌጸም ብርሃና ውስተ ሰማይ ወሶበ ይውዒ
+        ኲሉ ይትፌጸም ብርሃኑ ውስተ ሰማይ ።
+    '78:12':
+      ethiopic: ወቀዳሚት ዕለት ሠርቀ ትሰመይ እስመ በይእቲ ዕለት ይትነሣእ ላዕሌሃ ብርሃን።
+      ethiopic_dillmann: ወቀዳሚት ዕለት ሠርቀ ትሰመይ እስመ በይእቲ ዕለት ይትነሣእ ላዕሌሃ ብርሃን ።
+      aramaic:
+      - '4QEnastr^b 25 4: […]ל[…]ח°ד°ש°ין ע°[…]'
+    '78:13':
+      ethiopic: ወይትፌጸም ጥንቁቀ በዕለተ ይወርድ ፀሓይ ውስተ ዓረብ ወእምነ ምሥራቅ የዐርግ በሌሊት ወያበርህ ወርኅ በኵሉ ሌሊት እስከ ይሠርቅ ፀሓይ በቅድሜሁ
+        ወይትረአይ ወርኅ በቅድመ ፀሓይ።
+      ethiopic_dillmann: ወይትፌጸም ጥንቁቀ በዕለተ ይወርድ ፀሐይ ውስተ ዓረብ ወእምነ ምሥራቅ የዐርግ በሌሊት ወያበርህ ወርኅ በኲሉ ሌሊት እስከ ይሠርቅ
+        ፀሓይ በቅድሜሁ ወይትረአይ ወርኅ በቅድመ ጸሐይ ።
+    '78:14':
+      ethiopic: ወእምኀበ ይወፅእ ብርሃኑ ለወርኅ እምህየ ካዕበ የሐጽጽ እስከ ይትዌዳእ ኵሉ ብርሃን ወየኀልፍ መዋዕለ ወርኅ ወይነብር ክበቡ በከ ዘእንበለ
+        ብርሃን።
+      ethiopic_dillmann: እምኀበ ይወጽእ ብርሃኑ ለወርኅ እምህየ ካዕበ የሐፅፅ እስከ ይትዌዳዕ ኲሉ ብርሃኑ ወየኀልፍ መዋዕለ ወርኅ ወይነብር ክበቡ
+        በከ ዘእንበለ ብርሃን ።
+    '78:15':
+      ethiopic: ወሠለስተ ወርኀ ይገብር ሠላሳ መዋዕለ ለዘመነ ዚኣሁ ወሠለስተ ወርኀ ይገብር በበ ዕሥራ ወተሱዕ መዋዕል እለ ቦሙ ይገብር ታሕጻጺተ ዚኣሁ
+        በዘመን ቀዳማዊ ወበኆኅት ቀዳማዊ በመዋዕል ምእት ወሰብዓ ወሰብዐቱ።
+      ethiopic_dillmann: ወ፫ወርኀ ይገብር ፴መዋዕለ በዘመነ ዚአሁ ወ፫ወርኀ ይገብር በበ ፳ወ፱መዋዕል እለ ቦሙ ይገብር ታሕፃፂተ ዚአሁ በዘመን ቀዳማዊ
+        ወበኆኅት ቀዳማዊ በመዋዕል ፻ወ፸ወ፯ ።
+    '78:16':
+      ethiopic: ወበዘመነ ሙፃኡ ሠለስተ ወርኀ ያስተርኢ በበ ሠላሳ መዋዕል ወሠለስተ ወርኀ ያስተርኢ በበ ዕሥራ ወተሱዕ መዋዕል።
+      ethiopic_dillmann: ወበዘመነ ሙፃኡ ፫ወርኀ ያስተርኢ በበ ፴መዋዕል ወ፫ወርኀ ያስተርኢ በበ ፳ወ፱መዋዕል ።
+    '78:17':
+      ethiopic: በሌሊት ያስተርኢ በበ ዕሥራ ከመ ብእሲ ወመዓልተ ከመ ሰማይ እስመ ካልእ ምንትኒ አልባቲ ዘእንበለ ብርሃነ ዚኣሃ።
+      ethiopic_dillmann: በሌሊት ያስተርኢ በበ ፳ ከመ ብእሲ ወመዓልተ ከመ ሰማይ እስመ ካልእ ምንትኒ አልባቲ ዘእንበለ ብርሃነ ዚአሃ ።
+      aramaic:
+      - '4QEnastr^b 26 5: […]ק°צ°ת דמי חזוא דן כדמות אנש° ו°ביממא מן°[…]'
+      - '4QEnastr^b 26 6: […]ה בלחודהי'
+  aramaic_witnesses:
+  - '4QEnastr^b (4Q209) 25 3-4: 78:10-12 (Milik 1976, p. 293, Pl. XXVII); 4QEnastr^b 26 5-6: 78:17 (Milik
+    1976, pp. 294-295, Pl. XXVII).'
+  translation: |
+    And Uriel showed me another law: when light is transferred to the moon, and on which side it is
+    transferred to her by the sun. During all the period during which the moon is growing in her light,
+    she is transferring it to herself when opposite to the sun during fourteen days [her light is
+    accomplished in the heaven, and when she is illumined throughout, her light is accomplished full in
+    the heaven. And on the first day she is called the new moon, for on that day the light rises upon
+    her. She becomes full moon exactly on the day when the sun sets in the west, and from the east she
+    rises at night, and the moon shines the whole night through till the sun rises over against her and
+    the moon is seen over against the sun. On the side whence the light of the moon comes forth, there
+    again she wanes till all the light vanishes and all the days of the month are at an end, and her
+    circumference is empty, void of light. And three months she makes of thirty days, and at her time
+    she makes three months of twenty-nine days each, in which she accomplishes her waning in the first
+    period of time, and in the first portal for one hundred and seventy-seven days. And in the time of
+    her going out she appears for three months (of) thirty days each, and for three months she appears
+    (of) twenty-nine each. At night she appears like a man for twenty days each time, and by day she
+    appears like the heaven, and there is nothing else in her save her light.
+  notes: []
+- id: '13'
+  ref: 79:1–6
+  title: '"I have shown you everything"'
+  source_text:
+    '79:1':
+      ethiopic: ወይእዜኒ ወልድየ ማቱሳላ አርአይኩከ ኵሎ ወተፈጸመ ኵሉ ሥርዐተ ከዋክብተ ሰማይ።
+      ethiopic_dillmann: ወይእዜኒ ወልድየ ማቱሳላ አርአይኩከ ኲሎ ወተፈጸመ ኲሉ ሥርዐተ ከዋክብት ዘሰማይ ።
+      aramaic:
+      - '4QEnastr^b 26 6: וכען מחוא אנה לך ברי […]'
+      - '4QEnastr^b 26 7: […]ח°שבון אח°ר°ן°[…]'
+    '79:2':
+      ethiopic: ወአርአየኒ ኵሎ ሥርዐቶሙ ለእሉ እንተ በኵሉ መዋዕል ወበኵሉ ዘመን ዘበኵሉ ሥልጣን ወበኵሉ ዓመት ወበሙፃኡ ወበትእዛዙ ወበኵሉ ወርኅ ወበኵሉ
+        ሰንበታት።
+      ethiopic_dillmann: ወአርአየኒ ኲሎ ሥርዐቶሙ ለእሉ እንተ በኲሉ መዋዕል ወበኲሉ ዘመን ዘበኲሉ ሥልጣን ወበኲሉ ዓመት ወበሙፃኡ ወበትእዛዙ በኲሉ
+        ወርኅ ወበኲሉ ሰንበታት ።
+    '79:3':
+      ethiopic: ወሕጸጸ ወርኅ ዘይትገበር በሳድስ ኆኅት እስመ በዛቲ ኆኅት ሳድሲት ይትፌጸም ብርሃነ ዚኣሁ ወእምኔሁ ይከውን ርእሰ ወርኅ ወታሕጻጺት።
+      ethiopic_dillmann: ወኅፀፀ ወርኅ ዘይትገበር በሳድስት ኆኅት እስመ በዛቲ ኆኅት ሳድስት ይትፌጸም ብርሃነ ዚአሁ ወእምኔሁ ይከውን ርእሰ ወርኅ
+        ።
+      aramaic:
+      - '4QEnastr^b 26 1: […]…[…]'
+      - '4QEnastr^b 26 2: […]ב°תרעא שתיתיא בה°[…]'
+    '79:4':
+      ethiopic: ዘይትገበር በኆኅት ቀዳሚት በዘመነ ዚኣሁ እስከ ይትፌጸም መዋዕል ምእት ወሰብዓ ወሰብዐቱ በሥርዐተ ሰንበት ዕሥራ ወኀምስቱ ወክልኤ መዋዕል።
+      ethiopic_dillmann: ወታኅፃፂት ዘይትገበር በኆኅት ቀዳሚት በዘመነ ዚአሁ እስከ ይትፌጸም መዋዕል ፻ወ፸ወ፯ወበሥርዐተ ሰንበት ፳ወ፭ወ፪መዋዕል ።
+      aramaic:
+      - '4QEnastr^b 26 3: […]ומין תרן'
+    '79:5':
+      ethiopic: ወዘየሐጽጽ እምፀሓይ ወሥርዐተ ከዋክብት ኀሙሰ መዋዕለ በዘመን አሐዱ ጥንቁቀ ወሶበ ይትፌጸም ዝ መካን ዘትሬኢ።
+      ethiopic_dillmann: ወዘየሐፅፅ እምፀሐይ ወበሥርዐተ ከዋክብት ኀሙሰ መዋዕለ በዘመን ፩ጥንቁቀ ወሶበ ይትፌጸም ዝመካን ዘትሬኢ ።
+      aramaic:
+      - '4QEnastr^b 26 3: ומחסר מן דבר שמשא°[…]'
+      - '4QEnastr^b 26 4: […]ק°ן° בה כדמות חזו דמי כדי נהורה בה האח°[…]'
+    '79:6':
+      ethiopic: ከመ ዝ አርአያ ወአምሳል እምኵሉ ብርሃን ዘአርአየኒ ኡርኤል መልአክ ዐቢይ ዘውእቱ መራሒሆሙ።
+      ethiopic_dillmann: ከመዝ አርአያ ወአምሳል እምኲሉ ብርሃን ዘአርአየኒ ኡርኤል መልአክ ዐቢይ ዘውእቱ መራኂሆሙ ።
+  aramaic_witnesses:
+  - '4QEnastr^b (4Q209) 26: 79:3-5 and 78:17-79:2, in that order on the fragment (Milik 1976, pp. 294-295,
+    Pl. XXVII). Milik places line 4 at 79:5, though its wording is close to 79:6 (Milik 1976, p. 295).'
+  translation: |
+    And now, my son, I have shown thee everything, and the law of all the stars of the heaven is
+    completed. And he showed me all the laws of these for every day, and for every season of bearing
+    rule, and for every year, and for its going forth, and for the order prescribed to it every month
+    and every week: And the waning of the moon which takes place in the sixth portal: for in this sixth
+    portal her light is accomplished, and after that there is the beginning of the waning: (And the
+    waning) which takes place in the first portal in its season, till one hundred and seventy-seven days
+    are accomplished: reckoned according to weeks, twenty-five (weeks) and two days. She falls behind
+    the sun and the order of the stars exactly five days in the course of one period, and when this
+    place which thou seest has been traversed. Such is the picture and sketch of every luminary which
+    Uriel the archangel, who is their leader, showed unto me.
+  notes: []
+- id: '14'
+  ref: 80:1–8
+  title: The days of the sinners
+  source_text:
+    '80:1':
+      ethiopic: ወበውእቱ መዋዕል አውሥአኒ ኡርኤል መልአክ ወይቤለኒ ነዋ አርአይኩከ ኵሎ ኦ ሄኖክ ወኵሎ ከሠትኩ ለከ ትርአዮ ለዝ ፀሓይ ወለዝ ወርኅ ወለእለ
+        ይመርሕዎሙ ለከዋክብተ ሰማይ ወለኵሎሙ እለ ይመይጥዎሙ ግብሮሙ ወአዝማኖሙ ወሙፃኢሆሙ።
+      ethiopic_dillmann: ወበውእቱ መዋዕል አውሥአኒ ኡርኤል ወይቤለኒ ነዋ አርአይኩከ ኲሎ ኦሄኖክ ወኲሎ ከሠትኩ ለከ ትርአዮ ለዝ ፀሐይ ወለዝ ወርኅ
+        ወለእለ ይመርሕዎሙ ለከዋክብተ ሰማይ ወለኲሎሙ እለ ይመይጥዎሙ ግብሮሙ ወአዝማኖሙ ወሙፃኢሆሙ ።
+    '80:2':
+      ethiopic: ወበመዋዕለ ኃጥኣን የሐጽራ ክራማት ወዘርዐ ዚኣሆሙ ይከውን ደኃራዊ በምድሮሙ ወበሙፋሮሙ ወኵሉ ግብር ዘዲበ ምድር ይትመየጥ ወኢያስተርኢ በዘመኑ
+        ወዝናም ይትከላእ ወሰማይ ታቀውም።
+      ethiopic_dillmann: ወበመዋዕለ ኃጥአን ክራማት የሐፅራ ወዘርአ ዚአሆሙ ይከውን ደኀራዌ በምድሮሙ ወበሙፋሮሙ ወኲሉ ግብር ዘዲበ ምድር ይትመየጥ
+        ወኢያስተርኢ በዘመኑ ወዝናም ይትከላእ ወሰማይ ታቀውም ።
+    '80:3':
+      ethiopic: ወውእቱ አዝማን ፍሬ ምድር ደኃራዌ ይከውን ወኢይበቍል በዘመኑ ወፍሬ ዕፅ ይትከላእ በዘመነ ዚኣሁ።
+      ethiopic_dillmann: ወበውእቱ አዝማን ፍሬ ምድር ደኃራዌ ይከውን ወኢይበቊል በዘመኑ ወፍሬ ዕፅ ይትከላእ በዘመነ ዚአሁ ።
+    '80:4':
+      ethiopic: ወወርኅ ይዌልጥ ሥርዐቶ ወኢይትረአይ በዘመነ ዚኣሁ።
+      ethiopic_dillmann: ወወርኅ ይዌልጥ ሥርአቶ ወኢይትረአይ በዘመነ ዚአሁ ።
+    '80:5':
+      ethiopic: ወበእማንቱ መዋዕለ ይትረአይ ሰማይ ወይበጽሕ ዓባር በጽንፈ ሠረገላት ዐቢይ በምዕራብ ወይበርህ ፈድፋደ እምሥርዐተ ብርሃን።
+      ethiopic_dillmann: ወበእማንቱ መዋዕል ይትረአይ ሰማይ ወይበጽሕ ዐባር በጽንፈ ሰረገላት ዐቢይ በምዕራብ ወይበርህ ፈድፋደ እምሥርዐተ ብርሃን ።
+    '80:6':
+      ethiopic: ወይስሕቱ ብዙኃን አርእስቲሆሙ ለከዋክብተ ትእዛዝ ወእሉ ይመይጡ ፍናዊሆሙ ወግብሮሙ ወኢይትመየጡ በአዝማነ ዚኣሆሙ እለ ተአዘዘ ሎሙ።
+      ethiopic_dillmann: ወይስሕቱ ብዙኃን አርእስቲሆሙ ለከዋክብተ ትእዛዝ ወእሉ ይመይጡ ፍናዊሆሙ ወግብሮሙ ወኢይትረአዩ በአዝማነ ዚአሆሙ እለ ተአዘዙ
+        ሎሙ ።
+    '80:7':
+      ethiopic: ወኵሉ ሥርዐተ ከዋክብት ይትዐጸው ላዕለ ኃጥኣን ወኅሊናሆሙ ለእለ ይነብሩ ዲበ ምድር ይስሕቱ ዲቤሆሙ ወይትመየጡ እምኵሉ ፍናዊሆሙ ወይስሕቱ
+        ወያመስልዎሙ አማልክተ።
+      ethiopic_dillmann: ወኲሉ ሥርዐተ ከዋክብት ይትዐፀዉ ላዕለ ኃጥኣን ወሕሊናሆሙ ለእለ ይነብሩ ዲበ ምድር ይስሕቱ ዲቤሆሙ ወይትመየጡ እምኲሉ ፍናዊሆሙ
+        ወይስሕቱ ወይመስዎሙ አማልክተ ።
+    '80:8':
+      ethiopic: ወይበዝኅ ላዕሌሆሙ እከይ ወመቅሠፍት ይመጽእ ዲቤሆሙ ከመ ያህጕሎሙ ለኵሎሙ።
+      ethiopic_dillmann: ወይበዝኅ ላዕሌሆሙ እከይ ወመቅሠፍት ይመጽእ ዲቤሆሙ ከመ ያኅጒሎሙ ለኲሎሙ ።
+  translation: |
+    And in those days the angel Uriel answered and said to me: ' Behold, I have shown thee everything,
+    Enoch, and I have revealed everything to thee that thou shouldst see this sun and this moon, and the
+    leaders of the stars of the heaven and all those who turn them, their tasks and times and
+    departures. And in the days of the sinners the years shall be shortened, And their seed shall be
+    tardy on their lands and fields, And all things on the earth shall alter, And shall not appear in
+    their time: And the rain shall be kept back And the heaven shall withhold (it). And in those times
+    the fruits of the earth shall be backward, And shall not grow in their time, And the fruits of the
+    trees shall be withheld in their time. And the moon shall alter her order, And not appear at her
+    time. [And in those days the sun shall be seen and he shall journey in the evening on the extremity
+    of the great chariot in the west] And shall shine more brightly than accords with the order of
+    light. And many chiefs of the stars shall transgress the order (prescribed). And these shall alter
+    their orbits and tasks, And not appear at the seasons prescribed to them. And the whole order of the
+    stars shall be concealed from the sinners, And the thoughts of those on the earth shall err
+    concerning them, [And they shall be altered from all their ways], Yea, they shall err and take them
+    to be gods. And evil shall be multiplied upon them, And punishment shall come upon them So as to
+    destroy all.'
+  notes: []
+- id: '15'
+  ref: 81:1–4
+  title: The heavenly tablets
+  source_text:
+    '81:1':
+      ethiopic: ወይቤለኒ ኦ ሄኖክ ነጽር መጽሐፈ ዘጸፍጸፈ ሰማይ ወአንብብ ዘጽሑፍ ዲቤሆሙ ወአእምር ኵሎ አሐደ አሐደ።
+      ethiopic_dillmann: ወይቤለኒ ኦሄኖክ ነጽር መጽሐፈ ዘጸፍጸፈ ሰማይ ወአንብብ ዘጽሑፍ ዲቤሆሙ ወአእምር ኲሎ ፩፩ ።
+    '81:2':
+      ethiopic: ወነጸርኩ ኵሎ ዘበጸፍጸፈ ሰማይ ወአንበብኩ ኵሎ ዘጽሑፍ ወአእመርኩ ኵሎ ወአንበብክዋ ለመጽሐፍ ወኵሎ ዘጽሑፍ ውስቴታ ኵሎ ምግባሮሙ ለሰብእ
+        ወኵሎ ውሉደ ሥጋ ዘዲበ ምድር እስከ ትውልደ ዓለም።
+      ethiopic_dillmann: ወነጸርኩ ኲሎ ዘጸፍጸፈ ሰማይ ወአንበብኩ ኲሎ ዘጽሑፍ ወአእመርኩ ኲሎ ወአንበብክዋ ለመጽሐፍ ወኲሎ ዘጽሑፍ ውስቴታ ኲሎ ምግባሮሙ
+        ለሰብእ ወኲሎ ውሉደ ሥጋ ዘዲበ ምድር እስከ ትውልደ ዓለም ።
+    '81:3':
+      ethiopic: ወእም ዝ ሶቤሃ ባረክዎ ለእግዚእ ዐቢይ ወንጉሠ ስብሐት ዘለዓለም በከመ ገብረ ኵሎ ግብረ ዓለም ወሰባሕክዎ ለእግዚእ በእንተ ትዕግሥቱ ወባረኩ
+        ወበከይኩ ዲበ ውሉደ አዳም።
+      ethiopic_dillmann: ወእምዝ ሶቤሃ ባረክዎ ለእግዚእ ለንጉሠ ስብሐት ዘለዓለም በከመ ገብረ ኲሎ ግብረ ዓለም ወሰባሕክዎ ለእግዚእ በእንተ ትእግሥቱ
+        ወባረኩ ዲበ ውሉደ ዓለም ።
+    '81:4':
+      ethiopic: ወይእተ ጊዜ እቤ ብፁዕ ብእሲ ዘይመውት እንዘ ጻድቅ ወኄር ወኵሉ መጽሐፈ ዐመፃ ዘኢተጽሕፈ ዲቤሁ ወኢተረክበ ጌጋይ በላዕሌሁ በዕለተ ኵነኔ።
+      ethiopic_dillmann: ወይእተ ጊዜ እቤ ብፁዕ ብእሲ ዘይመውት እንዘ ጻድቅ ወኄር ወኲሉ መጽሐፈ ዐመፃ ዘኢተጽሕፈ ዲቤሁ ወኢተረክበ ጌጋይ ላዕሌሁ
+        ።
+  translation: |
+    And he said unto me: ' Observe, Enoch, these heavenly tablets, And read what is written thereon, And
+    mark every individual fact.' And I observed the heavenly tablets, and read everything which was
+    written (thereon) and understood everything, and read the book of all the deeds of mankind, and of
+    all the children of flesh that shall be upon the earth to the remotest generations. And forthwith I
+    blessed the great Lord the King of glory for ever, in that He has made all the works of the world,
+    And I extolled the Lord because of His patience, And blessed Him because of the children of men. And
+    after that I said: ' Blessed is the man who dies in righteousness and goodness, Concerning whom
+    there is no book of unrighteousness written, And against whom no day of judgement shall be found.'
+  notes: []
+- id: '16'
+  ref: 81:5–10
+  title: Brought back to his door; one year with his son
+  source_text:
+    '81:5':
+      ethiopic: ወእሙንቱ ሠለስቱ ቅዱሳን አቅረቡኒ ወአንበሩኒ ውስተ ምድር በቅድመ ኆኅተ ቤትየ ወይቤሉኒ አይድዕ ኵሎ ለማቱሳላ ወልድከ ወአርኢ ለኵሎሙ ውሉድከ
+        ከመ ኢይጸድቅ ኵሉ ዘሥጋ በቅድመ እግዚእ እስመ ውእቱ ፈጠሮሙ።
+      ethiopic_dillmann: ወእሙንቱ ፫ቅዱሳን አቅረቡኒ ወአንበሩኒ ውስተ ምድር በቅድመ ኆኅተ ቤትየ ወይቤሉኒ አይድዕ ኲሎ ለማቱሳላ ወልድከ ወአርኢ ለኲሎሙ
+        ውሉድከ ከመ ኢይጸድቅ ኲሉ ዘሥጋ በቅድመ እግዚእ እስመ ውእቱ ፈጠሮሙ ።
+    '81:6':
+      ethiopic: አሐደ ዓመተ ነኀድገከ በኀበ ውሉድከ እስከ ካዕበ ትኤዝዝ ከመ ትምሀሮሙ ለውሉድከ ወትጽሐፍ ሎሙ ወታስምዕ ለኵሎሙ ውሉድከ ወበካልእ ዓም ይነሥኡከ
+        እማእከሎሙ።
+      ethiopic_dillmann: ፩ዓመተ ነኀድገከ በኀበ ውሉድከ እስከ ካዕበ ትዔዝዝ ከመ ትምሀሮሙ ለውሉድከ ወትጽሐፍ ሎሙ ወታስምዕ ሎሙ ለኲሎሙ ውሉድከ ፤
+        ወበካልእ ዓም ይነሥኡከ እማእከሎሙ ።
+    '81:7':
+      ethiopic: ወይጽናዕ ልብከ እስመ ኄራን ለኄራን ያየድዑ ጽድቀ ጻድቅ ምስለ ጻድቅ ይትፌሣሕ ወይትአምኁ በበይናቲሆሙ።
+      ethiopic_dillmann: ይጽናዕ ልብከ እስመ ኄራን ለኄራን ያየድዑ ጽድቀ ጻድቅ ምስለ ጻድቅ ይትፌሣሕ ወይትአምኁ በበይናቲሆሙ ።
+    '81:8':
+      ethiopic: ወኃጥእ ምስለ ኃጥእ ይመውት ወምዩጥ ምስለ ምዩጥ ይሰጠም።
+      ethiopic_dillmann: ወኃጥእ ምስለ ኃጥእ ይመውት ወምዩጥ ምስለ ምዩጥ ይሠጠም ።
+    '81:9':
+      ethiopic: ወእለ ይገብሩ ጽድቀ ይመውቱ በእንተ ምግባረ ሰብእ ወይትጋብኡ በእንተ ምግባሮሙ ለረሲዓን።
+      ethiopic_dillmann: ወእለ ይገብሩ ጽድቀ ይመውቱ በእንተ ምግባረ ሰብእ ወይትጋብኡ በእንተ ምግባሮሙ ለረሲዓን ።
+    '81:10':
+      ethiopic: ወበእማንቱ መዋዕል ፈጸሙ እንዘ ይትናገሩ ምስሌየ ወቦእኩ በኀበ ሰብእየ እንዘ እባርኮ ለእግዚአ ዓለማት።
+      ethiopic_dillmann: ወበእማንቱ መዋዕል ፈጸሙ እንዘ ይትናገሩ ምስሌየ ወቦእኩ ኀበ ሰብእየ እንዘ እባርኮ ለእግዚአ ዓለማት ።
+  translation: |
+    And those seven holy ones brought me and placed me on the earth before the door of my house, and
+    said to me: ' Declare everything to thy son Methuselah, and show to all thy children that no flesh
+    is righteous in the sight of the Lord, for He is their Creator. One year we will leave thee with thy
+    son, till thou givest thy (last) commands, that thou mayest teach thy children and record (it) for
+    them, and testify to all thy children; and in the second year they shall take thee from their midst.
+    Let thy heart be strong, For the good shall announce righteousness to the good; The righteous with
+    the righteous shall rejoice, And shall offer congratulation to one another. But the sinners shall
+    die with the sinners, And the apostate go down with the apostate. And those who practice
+    righteousness shall die on account of the deeds of men, And be taken away on account of the doings
+    of the godless.' And in those days they ceased to speak to me, and I came to my people, blessing the
+    Lord of the world.
+  notes: []
+- id: '17'
+  ref: 82:1–3
+  title: The books and the wisdom handed on
+  source_text:
+    '82:1':
+      ethiopic: ወይእዜኒ ወልድየ ማቱሳላ ኵሎ እሎንተ ለከ እነግር ወእጽሕፍ ለከ ወኵሎ ከሠትኩ ለከ ወወሀብኩከ መጻሕፍቲሆሙ ለእሉ ኵሎሙ ወዕቀብ ወልድየ
+        ማቱሳላ መጻሕፍተ እዴሁ ለአቡከ ወከመ ተሀብ ለትውልደ ዓለም።
+      ethiopic_dillmann: ወይእዜኒ ወልድየ ማቱሳላ ኲሎ እላንተ ለከ እነግር ወእጽሕፍ ለከ ወኲሎ ከሠትኩ ለከ ወወሀብኩከ መጻሕፍቲሆሙ ለእሉ ኲሎሙ ፤
+        ዕቀብ ወልድየ ማቱሳላ መጻሕፍተ እዴሁ ለአቡከ ወከመ ተሀብ ለትውልደ ዓለም ።
+    '82:2':
+      ethiopic: ጥበበ ወሀብኩከ ለከ ወለውሉድከ ወለእለ ይከውኑ ለከ ውሉደ ከመ የሀቡ ለውሉዶሙ ወለትውልዳት እስከ ለዓለም ለዛ ጥበብ ዲበ ኅሊናሆሙ።
+      ethiopic_dillmann: ጥበበ ወሀብኩ ለከ ወለውሉድከ ወለእለ ይከውኑ ለከ ውሉደ ከመ የሀቡ ለውሉዶሙ ለትውልዳት እስከ ለዓለም ለዛ ጥበብ ዲበ ሕሊናሆሙ
+        ።
+    '82:3':
+      ethiopic: ወኢይነውሙ እለ ይሌብዉ ወያጸምኡ በእዝኖሙ ከመ ይትመሀርዋ ለዛ ጥበብ ወትደልዎሙ እመባልዕት ሠናያት ለእለ ይበልዑ።
+      ethiopic_dillmann: ወኢይነውሙ እለ ይሌብውዋ ወያፀምኡ በእዝኖሙ ከመ ይትመሀርዋ ለዛ ጥበብ ወትደልዎሙ እመባልዕት ሠናያት ለእለ ይበልዑ ።
+  translation: |
+    And now, my son Methuselah, all these things I am recounting to thee and writing down for thee! and
+    I have revealed to thee everything, and given thee books concerning all these: so preserve, my son
+    Methuselah, the books from thy father's hand, and (see) that thou deliver them to the generations of
+    the world. I have given Wisdom to thee and to thy children, [And thy children that shall be to
+    thee], That they may give it to their children for generations, This wisdom (namely) that passeth
+    their thought. And those who understand it shall not sleep, But shall listen with the ear that they
+    may learn this wisdom, And it shall please those that eat thereof better than good food.
+  notes: []
+- id: '18'
+  ref: 82:4–8
+  title: The righteous and the reckoning of the days
+  source_text:
+    '82:4':
+      ethiopic: ብፁዓን ጻድቃን ኵሎሙ ወብፁዓን ኵሎሙ እለ የሐውሩ በፍኖተ ጽድቅ ወአልቦሙ ኀጢአት ከመ ኃጥኣን በኍልቈ ኵሉ መዋዕሊሆሙ ዘየሐውር ፀሓይ በሰማይ
+        በአናቅጽ ይበውእ ወይወፅእ ሠላሳ ዕለተ ምስለ አርእስተ ዐሠርቱ ምእት ዝ ሥርዐቶሙ ለከዋክብት ምስለ አርባዕቱ እለ ይትዌሰኩ እለ ይሌልዩ ማእከለ አርባዕቱ
+        ክፍለ ዓመት እለ ይመርሕዎሙ ወምስሌሆሙ ይበውኡ አርባዕተ መዋዕለ።
+      ethiopic_dillmann: ብፁዓን ጻድቃን ኲሎሙ ብፁዓን ኲሎሙ እለ የሐውሩ በፍኖተ ጽድቅ ወአልቦሙ ኀጢአት ከመ ኃጥኣን በኊልቈ ኲሉ መዋዕሊሆሙ ለዘየሐውር
+        ፀሐይ በሰማይ በአናቅጽ ይበውእ ወይወጽእ ፴ዕለተ ምስለ አርእስተ ፲፻ ዝሥርዐቶሙ ለከዋክብት ምስለ ፬እለ ይትዌሰኩ ወይሌልዩ ማእከለ ፬ክፍለ ዓመት እለ
+        ይመርሕዎሙ ወምስሌሆሙ ይበውኡ ፬መዋዕለ ።
+    '82:5':
+      ethiopic: ወበእንቲኣሆሙ ይጌግዩ ሰብእ ወኢየሐስብዎሙ በሐሳበ ኵሉ ዓለም እስመ ይጌግይዎሙ ወኢየአምርዎሙ ሰብእ ጥንቁቀ።
+      ethiopic_dillmann: በእንቲአሆሙ ይጌግዩ ሰብእ ወኢየሐስብዎሙ በሐሳበ ኵሉ ዓለም እስመ ይጌግይዎሙ ወኢየአምርዎሙ ሰብእ ጥንቁቀ ።
+    '82:6':
+      ethiopic: እስመ ሀለዉ በሐሳበ ዓመት ወአማን ልኩኣን እሙንቱ ለዓለም አሐዱ በቀዳሚት ኆኅት ወአሐዱ በሣልሲት ኆኅት ወአሐዱ በራብዒት ኆኅት ወአሐዱ
+        በሳድሲት ኆኅት ወይትፌጸም ዓመት በመዋዕል ሠለስቱ ምእት ወስሳ ወረቡዕ።
+      ethiopic_dillmann: እስመ ሀለዉ በሐሳበ ዓመት ወአማን ልኩዓን እሙንቱ ለዓለም ፩በቀዳሚት ኆኅት ወ፩በሣልሲት ወ፩በራብዕት ወ፩በሳድስት ወይትፌጸም
+        ዓመት በመዋዕል ፫፻ወ፰ወ፬ ።
+    '82:7':
+      ethiopic: ወአማን ነገሩ ወጥንቁቅ ሐሳቡ ዘልኩእ እስመ ለብርሃናት ወለአውራኅ ወለበዐላት ወለክራማት ወለመዋዕል አርአየኒ ወነፍኀ ዲቤየ ኡርኤል መልአክ
+        ዘአዘዘ ሊተ እግዚአ ኵሉ ፍጥረት በኀይለ ሰማይ።
+      ethiopic_dillmann: ወአማን ነገሩ ወጥንቁቅ ሐሳብ ዘልኩዕ እስመ ለብርሃናት ወለአውራኅ ወለበዓላት ወለክራማት ወለመዋዕል አርአየኒ ወነፍሐ ዲቤየ
+        ኡርኤል ዘአዘዞ ሊተ እግዚአ ኲሉ ፍጥረተ ዓለም በኀይለ ሰማይ ።
+    '82:8':
+      ethiopic: ወሥልጣን ቦቱ በመዓልት ወበሌሊት ውስተ ሰማይ ከመ ያርኢ ብርሃነ ዲበ ሰብእ ፀሓየ ወወርኀ ወከዋክብተ ወኵሎሙ ሥልጣናተ ሰማይ እለ ይትመየጡ
+        በክበቦሙ።
+      ethiopic_dillmann: ወሥልጣን ቦቱ በሌሊት ወበመዓልት ውስተ ሰማይ ከመ ያርኢ ብርሃነ ዲበ ሰብእ ፀሐየ ወወርኀ ወከዋክብተ ወኲሎሙ ሥልጣናተ ሰማይ
+        እለ ይትመየጡ በክበቦሙ ።
+  translation: |
+    Blessed are all the righteous, blessed are all those who walk In the way of righteousness and sin
+    not as the sinners, in the reckoning of all their days in which the sun traverses the heaven,
+    entering into and departing from the portals for thirty days with the heads of thousands of the
+    order of the stars, together with the four which are intercalated which divide the four portions of
+    the year, which lead them and enter with them four days. Owing to them men shall be at fault and not
+    reckon them in the whole reckoning of the year: yea, men shall be at fault, and not recognize them
+    accurately. For they belong to the reckoning of the year and are truly recorded (thereon) for ever,
+    one in the first portal and one in the third, and one in the fourth and one in the sixth, and the
+    year is completed in three hundred and sixty-four days. And the account thereof is accurate and the
+    recorded reckoning thereof exact; for the luminaries, and months and festivals, and years and days,
+    has Uriel shown and revealed to me, to whom the Lord of the whole creation of the world hath
+    subjected the host of heaven. And he has power over night and day in the heaven to cause the light
+    to give light to men -sun, moon, and stars, and all the powers of the heaven which revolve in their
+    circular chariots.
+  notes: []
+- id: '19'
+  ref: 82:9–14
+  title: The orders of the stars and the names of the leaders
+  source_text:
+    '82:9':
+      ethiopic: ወዛቲ ይእቲ ሥርዐተ ከዋክብት እለ የዐርቡ በመካናቲሆሙ ወበአዝማናቲሆሙ ወበበዓላቲሆሙ ወበአውራኂሆሙ።
+      ethiopic_dillmann: ወዛቲ ይእቲ ሥርዐተ ከዋክብት እለ የዐርብ በመካናቲሆሙ ወበአዝማኒሆሙ ወበበዓላቲሆሙ ወበአውራኂሆሙ ።
+      aramaic:
+      - '4QEnastr^b 28 1: […]מעדיהון לחדשיהון לדגליהון'
+    '82:10':
+      ethiopic: ወእሉ አስማቲሆሙ ለእለ ይመርሕዎሙ ለእለ የዐቅቡ ወይበውኡ በአዝማነ ዚኣሆሙ ወበሥርዐታቲሆሙ ወበጊዜያቲሆሙ ወበአውራኂሆሙ ወበሥልጣናቲሆሙ
+        ወበምቅዋማቲሆሙ።
+      ethiopic_dillmann: ወእሉ አስማቲሆሙ ለእለ ይመርሕዎሙ ለእለ የዐቅብ ወይበውኡ በአዝማነ ዚአሆሙ ወበሥርዐታቲሆሙ ወበጊዜያቲሆሙ ወበአውራኂሆሙ ወበሥልጣናቲሆሙ
+        ወበምቅዋማቲሆሙ ።
+      aramaic:
+      - '4QEnastr^b 28 1: ו°[…]'
+      - '4QEnastr^b 28 2: […]לט°נהון לכל מסרתהון'
+    '82:11':
+      ethiopic: አርባዕቱ መራሕያኒሆሙ ይበውኡ ቀዳሚ እለ ይሌልዩ አርባዕተ ክፍለ ዓመት ወእምድኅሬሆሙ ዐሠርቱ ወክልኤቱ መራሕያን ዘሥርዐታት እለ ይሌልይዎሙ
+        ለአውራኅ ወለዓመት ሠለስቱ ምእት ወስሳ ወአርባዕቱ ምስለ አርእስተ ዐሠርቱ ምእት እለ ይፈልጥዎሙ ለመዋዕል ወለአርባዕቱ እለ ይትዌሰኩ ዲቤሆሙ ወእለ ይፈልጡ
+        መራሕያን አርባዕተ መክፈልተ ዓመታት።
+      ethiopic_dillmann: ፬መራኅያኒሆሙ ይበውኡ ቀዳሚ እለ ይሌልዩ ፬ክፍለ ዓመት ወእምድኅሬሆሙ ፲ወ፪መራኅያን ዘሥርዐታት እለ ይሌልይዎሙ ለአውራኅ ወለዓመት
+        ፫፻ወ፷ወ፬ምስለ አርእስተ ፲፻እለ ይፈልጥዎሙ ለመዋዕል ወለ ፬እለ ይትዌሰኩ ዲቤሆሙ እለ ይፈልጡ መራኅያን ፬መክፈልተ ዓመታት ።
+      aramaic:
+      - '4QEnastr^b 28 2: אר°[…]'
+      - '4QEnastr^b 28 3: […]ן ראשין ד°[…]ל°[…]'
+      - '4QEnastr^b 28 4: […]רשין בי[…]'
+    '82:12':
+      ethiopic: ወእሙንቱ አርእስተ ዐሠርቱ ምእት ማእከለ መራሒ ወተመራሒ ወይትዌሰክ አሐዱ በድኅረ ምቅዋም ወመራሕያኒሆሙ ይፈልጡ።
+      ethiopic_dillmann: ወእሙንቱ አርእስተ ፲፻ማእከለ መራሒ ወተመራሒ ይትዌሰክ ፩በድኅረ ምቅዋም ወመራህያኒሆሙ ይፈልጡ ።
+    '82:13':
+      ethiopic: ወእሉ አስማቲሆሙ ለመራሕያን እለ ይፈልጡ አርባዕተ መክፈልተ ዓመት እለ ሥሩዓን ምልክኤል ወሕልመልሜሌክ ወሚልኤል ወናሬል።
+      ethiopic_dillmann: ወእሉ አስማቲሆሙ ለመራኅያን እለ ይፈልጡ ፬መክፈልተ ዓመት እለ ሥሩዓን ምልክኤል ወህልእምሜሌክ ወሜልኤየል ወናሬል ።
+      aramaic:
+      - '4QEnastr^b 28 5: […]לן° שמהת°[…]'
+    '82:14':
+      ethiopic: ወአስማቲሆሙ ለእለ ይመርሕዎሙ አድናርኤል ወኢየሱሳኤል ወኢይሉሚኤል እሉ ሠለስቱ እለ ይተልዉ ድኅሬሆሙ ለመራሕያነ ሥርዐታት ወአሐዱ ዘይተሉ
+        ድኅረ ሠለስቱ መራሕያነ ሥርዐታት እለ ይተልዉ ድኅረ እልኩ መራሕያነ ምቅዋማት እለ ይፈልጡ አርባዕተ ክፍለ ዓመት።
+      ethiopic_dillmann: ወአስማቲሆሙ ለእለ ይመርሕዎሙ አድናርኤል ወኢየሱሳኤል ወኢይሉሚኤል እሉ ፫እለ ይተልዉ ድኅሬሆሙ ለመራሕያነ ሥርዐታት ወ፩ዘይተሉ
+        ድኅረ ፫መራኅያነ ሥርዐታት እለ ይተልዉ ድኅረ እልክቱ መራሕያነ ምቅዋማት እለ ይፈልጡ ፬ክፍለ ዓመት ።
+  aramaic_witnesses:
+  - '4QEnastr^b (4Q209) 28: 82:9-13 (Milik 1976, pp. 295-296, Pl. XXX).'
+  translation: |
+    And these are the orders of the stars, which set in their places, and in their seasons and festivals
+    and months. And these are the names of those who lead them, who watch that they enter at their
+    times, in their orders, in their seasons, in their months, in their periods of dominion, and in
+    their positions. Their four leaders who divide the four parts of the year enter first; and after
+    them the twelve leaders of the orders who divide the months; and for the three hundred and sixty
+    (days) there are heads over thousands who divide the days; and for the four intercalary days there
+    are the leaders which sunder the four parts of the year. And these heads over thousands are
+    intercalated between leader and leader, each behind a station, but their leaders make the division.
+    And these are the names of the leaders who divide the four parts of the year which are ordained:
+    Milki'el, Hel'emmelek, and Mel'ejal, and Narel. And the names of those who lead them: Adnar'el, and
+    Ijasusa'el, and 'Elome'el- these three follow the leaders of the orders, and there is one that
+    follows the three leaders of the orders which follow those leaders of stations that divide the four
+    parts of the year.
+  notes: []
+- id: '20'
+  ref: 82:15–20
+  title: Two of the four seasons
+  source_text:
+    '82:15':
+      ethiopic: በቅድመ ዓመት ቀዳማዊ ይሠርቅ ወይመልክ ምልክኤል ዘይሰመይ ስሙ ተመዓኔ ወፀሓየ ወኵሎሙ መዋዕላት ዘበሥልጣነ ዚኣሁ ይመልክ ተስዓ ወአሐዱ
+        ዕለት።
+      ethiopic_dillmann: በቅድመ ዓመት ቀዳማዊ ይሠርቅ ወይመልክ ምልክያል ዘይሰመይ ስሙ ተመዓኒ ወፀሐየ ወኲሎሙ መዋዕላት ዘበሥልጣነ ዚአሁ እለ ይመልክ
+        ፺ወ፩ዕለት ።
+    '82:16':
+      ethiopic: ወእሉ ትእምርታተ መዋዕል እለ ሀለዉ ያስተርእዩ ዲበ ምድር በመዋዕለ ሥልጣነ ዚኣሁ ሐፍ ወሞቅ ወሐዘን ወኵሎሙ ዕፀው ይፈርዩ ወቈጽል ይወፅእ
+        በኵሉ ዕፀው ወማእረረ ሥርናይ ወጽጌ ረዳ ወኵሉ ጽጌያት ይጸግዩ በገዳም ወዕፀወ ክረምት ይየብሱ።
+      ethiopic_dillmann: ወእሉ ትእምርተ መዋዕል እለ ሀለዉ ያስተርእዩ ዲበ ምድር በመዋዕለ ሥልጣነ ዚአሁ ሐፍ ወሞቅ ወሐዘን ወኲሎሙ ዕፀው ይፈርዩ
+        ወቈጽል ይወጽእ በኲሉ ዕፀው ወማእረረ ሥርናይ ወጽጌ ረዳ ወኲሉ ጽጌያት ይጸግዩ በገዳም ወዕፀወ ክረምት ይየብሱ ።
+    '82:17':
+      ethiopic: ወእሉ አስማቲሆሙ ለመራሕያኒሆሙ እለ መትሕቴሆሙ ብርክኤል ዘልብሳኤል ወካልእ ዘይትዌሰክ ርእሰ ዐሠርቱ ምእት ስሙ ሄሉያሴፍ ወተፈጸመ መዋዕለ
+        ሥልጣኑ ለዝ።
+      ethiopic_dillmann: ወእሉ አስማቲሆሙ ለመራኅያን እለ መትሕቴሆሙ ብርክኤል ዘልብሳኤል ወካልእ ዘይትዌሰክ ርእሰ ፲፻ስሙ ሄሎያሴፍ ወተፈጸመ መዋዕለ
+        ሥልጣኑ ለዝ ።
+    '82:18':
+      ethiopic: ወካልእ መራሒ ዘድኅሬሆሙ ሕልመልሜሌክ ዘይጼውዕዎ ስሞ ፀሓየ ብሩሀ ወኵሉ መዋዕለ ሥልጣኑ ተስዓ ወአሐዱ ዕለት።
+      ethiopic_dillmann: ካልእ መራኂ ዘድኅረሆሙ ህልዕምሜሌክ ዘይጼውዕዎ ስሞ ፀሐየ ብሩሐ ወኲሉ መዋዕለ ብርሃኑ ፺ወ፩ዕለት ።
+    '82:19':
+      ethiopic: ወእሉ ትእምርታተ መዋዕል ዘዲበ ምድር ሐሩር ወየብስ ወዕፀው ያወፅኡ ፍሬሆሙ ርሱነ ወብሱለ ወይሁቡ ፍሬሆሙ ይቡሰ ወአባግዕ ይታለዋ ወይፀንሳ
+        ወያስተጋብኡ ኵሎ ፍሬ ምድር ወኵሎ ዘሀሎ ውስተ ገራውህ ወምክያደ ወይን ወይከውን በመዋዕለ ሥልጣኑ።
+      ethiopic_dillmann: ወእሉ ትእምርተ መዋዕ በዲበ ምድር ሐሩር ወየብስ ወዕፀው ያወጽኡ ፍሬሆሙ ርሱነ ወብሱለ ወይሁብ ፍሬሆሙ ይየብስ ወአባግዕ ይታለዋ
+        ወይጸንሳ ወያስተጋብኡ ኲሎ ፍሬ ምድር ወኲሎ ዘሀሎ ውስተ ገራውህ ወምክያደ ወይን ወይከውን በመዋዕለ ሥልጣኑ ።
+    '82:20':
+      ethiopic: ወእሉ እሙንቱ ስሞሙ ወሥርዐታቲሆሙ ወመራሕያኒሆሙ እለ መትሕቴሆሙ ለእሉ አርእስተ ዐሠርቱ ምእት ጊዳኤል ወኪኤል ወሄኤል ወስሙ ለዘይትዌሰክ
+        ምስሌሆሙ ርእሰ ዐሠርቱ ምእት አስፋኤል ወተፈጸመ መዋዕለ ሥልጣነ ዚኣሁ።
+      ethiopic_dillmann: ወእሉ እሙንቱ ስሞሙ ወሥርዐቶሙ ወመራኅያኒሆሙ እለ መትሕቴሆሙ ለእሉ አርእስተ ፲፻ጌዳኤል ወኬኤል ወሄኤል ወስሙ ለዘይትዌሰክ
+        ምስሌሆሙ ርእሰ ፲፻አስፋኤል ወተፈጸመ መዋዕለ ሥልጣነ ዚአሁ ።
+  aramaic_witnesses:
+  - '4QEnastr^d (4Q211) 1 i-iii continues after 82:20 with a description of winter and further lunar reckonings,
+    which the Ethiopic does not have (Milik 1976, pp. 296-297, Pl. XXIX). Not given here: it corresponds
+    to no verse of the Ethiopic.'
+  translation: |
+    In the beginning of the year Melkejal rises first and rules, who is named Tam'aini and sun, and all
+    the days of his dominion whilst he bears rule are ninety-one days. And these are the signs of the
+    days which are to be seen on earth in the days of his dominion: sweat, and heat, and calms; and all
+    the trees bear fruit, and leaves are produced on all the trees, and the harvest of wheat, and the
+    rose-flowers, and all the flowers which come forth in the field, but the trees of the winter season
+    become withered. And these are the names of the leaders which are under them: Berka'el, Zelebs'el,
+    and another who is added a head of a thousand, called Hilujaseph: and the days of the dominion of
+    this (leader) are at an end. The next leader after him is Hel'emmelek, whom one names the shining
+    sun, and all the days of his light are ninety-one days. And these are the signs of (his) days on the
+    earth: glowing heat and dryness, and the trees ripen their fruits and produce all their fruits ripe
+    and ready, and the sheep pair and become pregnant, and all the fruits of the earth are gathered in,
+    and everything that is in the fields, and the winepress: these things take place in the days of his
+    dominion. These are the names, and the orders, and the leaders of those heads of thousands:
+    Gida'ljal, Ke'el, and He'el, and the name of the head of a thousand which is added to them, Asfa'el:
+    and the days of his dominion are at an end.
+  notes: []

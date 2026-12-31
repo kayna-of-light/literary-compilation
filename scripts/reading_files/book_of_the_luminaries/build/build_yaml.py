@@ -137,10 +137,13 @@ for q in parts:
     q['images'] = IMG.get(q['id'], [])
     q['notes'] = q.pop('notes')  # keep notes before images
     q['images'] = q.pop('images')
+_CN = {}
+exec(open(ROOT + 'critical_notes/notes.py', encoding='utf-8').read(), _CN)
 for q in parts:
     f = ROOT + f"pre_reading/out_{q['id']}.md"
     if _os.path.exists(f):
-        q['pre_reading'] = {'text': open(f, encoding='utf-8').read().strip('\n'), 'notes': []}
+        q['pre_reading'] = {'text': open(f, encoding='utf-8').read().strip('\n'),
+                            'notes': [{'ref': r, 'note': n} for r, n in _CN['N'].get(q['id'], [])]}
 if imglist.PROBLEMS:
     raise SystemExit('image problems: ' + '; '.join(imglist.PROBLEMS))
 ids = {a for a, b in SOURCES}

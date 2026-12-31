@@ -23,6 +23,7 @@ The reading file is generated. Do not edit it by hand: change the data or the sc
 | `images/check.py`, `images/verify.py` | check the built file: every term in its verses; every quotation verbatim in its section, with no later section heading before it |
 | `build/prepare_agent_inputs.py` | writes the input files for the reading agents into `WORK/pre_reading/` (one file per part, and `text.yaml` with the whole text) or `WORK/full_reading/in/` |
 | `pre_reading/PROMPT.txt`, `pre_reading/out_XX.md` | the instructions given to the 20 pre-reading agents (stage 5), and their readings, which `build/build_yaml.py` puts unedited into `pre_reading.text` |
+| `critical_notes/notes.py` | the compiler's critical notes on each pre-reading (stage 6), as (ref, note), which `build/build_yaml.py` puts into `pre_reading.notes`; notes beginning "Checked:" report a search of both Ethiopic editions or a check on Dillmann's printed page |
 | `build/build_yaml.py` | builds the file into `WORK/reading.yaml` and checks it |
 
 ## Not committed

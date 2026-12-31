@@ -449,7 +449,30 @@ parts:
       - Whether "unto eternity" and "until a new work" are to be joined as one limit, or as two statements laid side by side. The Ethiopic sets them next to each other without saying.
       - Which meaning of the name Uriel is meant, "flame" or "light"; both are recorded and neither is chosen.
       - What the lights' "births" are. The word is not used again of the lights in the book.
-    notes: []
+    notes:
+    - ref: '72:1'
+      note: 'Checked: the forms of ''turning'' stand in both editions at 72:1 (ሚጠተ), 75:8, 80:1, 80:2,
+        80:6, 80:7, 81:8 (ምዩጥ) and 82:8. They share the consonants m-y-ṭ. That ሚጠት is the verbal noun
+        of the same verb is standard Ge''ez morphology; it was not checked against a printed lexicon here.
+        ''One, one'' (አሐዱ አሐዱ; Dillmann ፩፩) stands three times in both editions.'
+    - ref: '72:1'
+      note: '''All the years of the world'' is read with ''world'' as the church (AC 10248). The same
+        word ዓለም stands two words later in ''unto eternity'' (እስከ ለዓለም) and twice more at the end of the
+        verse. A gloss that fits one use of the word and not the other, inside one phrase, is a dictionary
+        use. What ዓለም does in this verse is to name the whole span of the years and what lasts beyond
+        it.'
+    - ref: '72:1'
+      note: A word link the reading does not use. The new work 'abides' (ዘይነብር) with the root of the stations
+        (ምንባር, መንበር) in which the lights are set and kept (74:2, 74:9, 74:12, 74:17, 75:1–2). It is also
+        the root of the verb by which the Lord set Uriel (አንበሮ, 75:3) and the holy ones set Enoch (አንበሩኒ,
+        81:5), and of the moon's empty circle that 'stays' (ይነብር, 78:14). Checked in both editions. In
+        the book's own words, what abides is said with the word for what is set in its place; AC 4600
+        adds nothing to that.
+    - ref: '72:1'
+      note: Two things are done well. The reading keeps Swedenborg's glosses apart from the text ('the
+        rest is the reading of them'). It also says that Uriel's name is read by his rule on angels' names
+        and not from a statement about Uriel, since Chronicles, where the name stands, is not among the
+        books he counts as the Word.
 - id: '02'
   ref: 72:2–37
   title: The sun through the six portals
@@ -2040,7 +2063,31 @@ parts:
       - The sense of "draws near" at 72:34.
       - The quality of three hundred and sixty-four, and of the separate counts of parts other than the level nine.
       - What the likeness of the sun's circle to the circle of heaven gives (72:4).
-    notes: []
+    notes:
+    - ref: 72:13; 72:19; 72:25; 72:31
+      note: 'Checked: the thirty-first morning stands only at these four places in both editions, in the
+        sixth, fourth, first and third gates, which are the gates of the four added days in 75:2 and 82:6.
+        Of the three parts that discuss this (02, 06, 18), this one alone gives the witnesses fully: ''on
+        account of its sign'' four times in ed. 2, and in Dillmann only at 72:13 and 72:19. One correction:
+        at 72:25 ed. 2 has ''my sign'' (ትእምርተ ዚኣየ), not ''its sign''.'
+    - ref: '72:3'
+      note: The reading of six is the kind the skill asks for. Six is read as two and three shown in the
+        subject (the longer day and the longer night, each passing through three gates), and not left
+        at 'all as to truth and good'.
+    - ref: '72:6'
+      note: On 'the great gate' (ኆኅት ዐባይ). The text gives no reason. The word is the one used for the
+        sun as 'the greater light' (72:4) and 'the great light' (72:35–36), for Uriel 'the great angel'
+        (79:6), and for the one 'greater than all' (75:9). Checked in both editions. This shows what the
+        gate shares a word with; it does not say why it is great.
+    - ref: '72:15'
+      note: 'Checked: the verb by which the sun ''rises up'' to shorten the day (ይትነሣእ) is the verb of
+        the moon rising (78:6) and of the light rising upon the moon (78:12). Its active form is the moon''s
+        ''receives'' (ይነሥእ, 73:6–7). See the first note on part 12.'
+    - ref: 72:35–37
+      note: 'The reading keeps the Lord and the sun apart because the text does: the Lord commands, and
+        the sun is named and runs as commanded (72:35–36). It quotes Swedenborg''s statement that the
+        sun signifies the Lord as to Divine love (AE 72) without letting it replace the text. Every part
+        that reads the sun should hold to this (see part 04, 74:9).'
 - id: '03'
   ref: 73:1–8
   title: The moon
@@ -2696,7 +2743,26 @@ parts:
       - Thirty (73:4), beyond its being the full round of mornings.
       - What the chariot and the wind are, beyond what bears and moves the light (73:2).
       - No Aramaic fragment answers to these verses one by one, so the wording rests on the Ethiopic.
-    notes: []
+    notes:
+    - ref: '73:3'
+      note: A seventh part is a part, not the number seven. The reading says that 'the fullness of what
+        is received is named by the holy number'. The book states the same relation from the sun's side
+        at 72:37 (its light is seven parts brighter than the moon's) and from within the sun at 78:4 (seven
+        parts of light in the sun's circle, added beyond the moon). Read with those, seven is said of
+        the source's light, and one of its parts is the receiver's fullness. Part 11 reads it so, and
+        that is closer to the text than making the fraction itself holy.
+    - ref: '73:4'
+      note: Thirty is left at 'the full round of mornings'. The skill reads a composite number from its
+        factors. Part 05 reads thirty from six and five, as the text builds it (74:11); part 18 calls
+        it 'the regular measure'. The parts disagree, and none yet shows what two, three and five give
+        to the round of a month here.
+    - ref: 73:3; 73:4; 80:4
+      note: 'Checked: 73:3 has ይትዌለጥ and 80:4 ይዌልጥ; 73:4 has ያስተርኢ and 80:4 ኢይትረአይ. These are the same
+        roots in different stems, not the same verbs. The reading''s point stands on the roots.'
+    - ref: 73:7; 73:8
+      note: 'Checked: 73:8 has ''seven and seven'' in both editions (ሰብዐተ ወሰብዐተ; ፯ወ፯), against the ''thirteen''
+        of the translation used as an aid. At 73:7 ed. 2 has ''seven and six'' and Dillmann ''seven and
+        seven''; Dillmann''s printed page has his reading (p. 49).'
 - id: '04'
   ref: 74:1–9
   title: The course of the moon
@@ -3311,7 +3377,27 @@ parts:
       - The fifth gate in 74:7. The moon goes out from it and turns back, and the verses give nothing more from which to read the five.
       - Whom "their" covers in 74:2 and 74:9 (luminaries, moons or months) is not said.
       - Here the writing runs to fifteen days. At 78:6 the light is completed on the fourteenth day and at 78:7–8 the fifteenth is named. The two are not reconciled here.
-    notes: []
+    notes:
+    - ref: 74:1–9
+      note: 'Checked: the moon is not named in 74:1–9; at 74:5 ወርኅ follows ''two'' and counts months (በክልኤቱ
+        ወርኅ). At 74:3 one verb (ይፌጽም) and one ''all'' (ኵሎ) serve both light and darkness, in both editions.
+        At 74:4 ed. 2 has ይፌጽም and Dillmann ይዌልጥ. At 74:9 the one who rises and sets is the sun (ፀሓይ)
+        in both.'
+    - ref: '74:5'
+      note: Two is read as 'conjunction by love' (AE 411d) because the two lights set together. But the
+        number is said of the months and of the gates, not of the two lights. The togetherness is in the
+        verb, 'sets with the sun', and not in the count. Reading it from the count is rote.
+    - ref: 74:6–7
+      note: 'Eight is read with AC 2866, ''something that is distinct from what has gone before'', and
+        here the landscape bears it out: each time, the eight days follow the completing of the light
+        and the moon''s turning away into another gate. Part 08 leaves the eight harmful gates of 76:4
+        unread. In 76 the text builds those eight as the two side gates of each of four quarters, so there
+        it shows eight as four and two, and nothing goes before them. The difference between the two parts
+        should stay visible rather than be forced into one sense.'
+    - ref: '74:9'
+      note: The reading closes by quoting that the sun 'signifies the Lord in respect to Divine love'
+        (AE 72). The verse says only that the sun rises and sets according to the order of the months.
+        That the sun is the Lord is Swedenborg's step and not the text's; part 02 keeps the two apart.
 - id: '05'
   ref: 74:10–17
   title: The reckoning of the years
@@ -3926,7 +4012,28 @@ parts:
       - The end of 74:14.
       - The thirty and the fifty days of shortfall (74:11, 74:14).
       - The construction of the gate clause in 74:17.
-    notes: []
+    notes:
+    - ref: '74:12'
+      note: 'Checked: both editions read ''the moon brings them exactly'' (ወወርኅ ያመጽኦሙ), against the ''sun
+        and the stars'' of the translation used as an aid, and Dillmann adds ''for ever'' (ለዓለም). ''Do
+        not fall behind'' (ኢይዴኀሩ) shares its root with ''late'' in 80:2–3 (ደኃራዊ, ደኃራዌ), and ''change''
+        (ይዌልጡ) is the verb of 80:4 (ይዌልጥ). The distinction the reading draws, that the moon of 74 falls
+        short and keeps its station while the moon of 80 changes its order, is the best observation of
+        the part.'
+    - ref: 74:14; 74:15
+      note: 'Checked on Dillmann''s printed page (p. 51): 1062 (፲፻ወ፷ወ፪) and 62 (፷ወ፪), as in ed. 2. The
+        transcription''s 1082 and 82 misread ፷ (sixty) as ፰ (eight), as at 74:12, so this open point is
+        closed. At 74:15 both editions have 2832; the translation used as an aid has ''21,832''.'
+    - ref: 74:13–16
+      note: Eight is read as 'made from' three and five because the text adds the years. That treats the
+        number as a sum, which the skill rules out; a composite is read from its factors, and eight from
+        two. The text adds days because it is reckoning a calendar. The quality of eight does not come
+        from the addition.
+    - ref: '74:14'
+      note: A word link the reading does not use. 'There is added' (ይትዌሰክ) at the end of 74:14 is the
+        verb of the four added days (75:1; 82:4, 82:11) and of the added heads of thousands (82:12, 82:17,
+        82:20). At 78:4 it is said of the seven parts of light added in the sun beyond the moon, and Dillmann
+        also has it at 74:10 ('five years are added'). Checked in both editions.
 - id: '06'
   ref: 75:1–3
   title: The four added days; Uriel over the lights
@@ -4473,7 +4580,24 @@ parts:
       - In the Beta maṣāḥǝft transcription of Dillmann, the number in 75:2 is written ፫፻ወ፰ወ፬, not as 364, and the negation in 75:1 is spelled irregularly (እይትሐሰቡ). The printed page has not been checked.
       - The thirteen in 364.
       - What quality the ordinals first, third, fourth and sixth give to their gates, beyond the states of day and night that chapter 72 sets there.
-    notes: []
+    notes:
+    - ref: 75:1; 75:2
+      note: 'Checked on Dillmann''s printed page (p. 51): the negation in 75:1 is ኢይትሐሰቡ, as in ed. 2,
+        and the number in 75:2 is 364 (፫፻ወ፷ወ፬). The transcription''s እይትሐሰቡ and ፫፻ወ፰ወ፬ are misreadings,
+        so both open points are closed.'
+    - ref: '75:2'
+      note: Matching the four gates of the added ones with the four thirty-first mornings and the turns
+        of day and night is a strong observation; parts 02 and 18 make it too. It should add that Dillmann
+        has 'on account of its sign' only at 72:13 and 72:19, and that at 72:25 ed. 2 has 'my sign'.
+    - ref: '75:3'
+      note: '''Rule on the face of heaven'' is read with AR 562, the face as what is interior. Checked:
+        ገጸ ሰማይ is the book''s phrase for the sky where the lights come into view (72:5; 75:3; 76:2; 78:5).
+        Part 08 reads it as the quarter that is faced, the east, which is how the book uses it at 76:2.
+        Reading ''face'' by itself as ''interior'' is a dictionary use that breaks the phrase.'
+    - ref: '75:2'
+      note: Reading 364 through ninety-one (four times ninety-one), with 82:15 and 82:18, is good. The
+        text gives ninety-one days to a leader's dominion, so the factor is shown in the book and not
+        only computed.
 - id: '07'
   ref: 75:4–9
   title: Openings, windows and chariots
@@ -4967,7 +5091,29 @@ parts:
       - What "its" right and left belong to (75:7), and exactly what the one warming window is compared with in the openings of the stars.
       - Whether the stars that do not set turn in the openings or in the chariots (75:8), and what "above" and "below" add.
       - Which the "one" of 75:9 is.
-    notes: []
+    notes:
+    - ref: '75:4'
+      note: 'The reading says the part file gives no statement on the sun''s ''feet'' (እገሪሃ). That is
+        a gap in the image list, not in Swedenborg: ''That “feet” signify natural things'' (AC 2162),
+        and ''In reference to the Lord, “feet” signify the ultimate of Divine order, and this is the natural''
+        (AE 69). Checked against his text. Whether either applies here must still be shown from what the
+        feet do: they go out from the openings with the heat, toward the earth.'
+    - ref: '75:7'
+      note: The reading says no one is facing in 75:7 and holds right and left 'lightly', and then reads
+        them as truth in light and in shade anyway. Either the facing is shown or it is not. Neugebauer
+        (p. 10) notes on 72:3 that right and left there are not south and north. In 76–77 the book faces
+        east, 'on the face of heaven' (76:2; Neugebauer p. 25), and parts 08 and 09 read right and left
+        from that. Here they are better left open.
+    - ref: 75:4; 75:5; 75:7; 75:8
+      note: 'Checked: ed. 2 has ''open'' (ርኅዋተ) twice in 75:4, Dillmann once. At 75:5 Dillmann has ''in
+        the heavens''; at 75:7 Dillmann names the left first; at 75:8 both editions have ''above them
+        and below them''. At 72:7 ed. 2 has twelve ''openings'' (ኀዋኅው) and Dillmann twelve ''windows''
+        (መሳክው), which bears on how the twelve of 72:7 stand to those of 75:4.'
+    - ref: '75:9'
+      note: '''The world signifies the church'' (AC 10248) is set on the one that ''goes round the whole
+        world''. In this book ዓለም names the span of all the years and ''for ever'' (72:1), and the stations
+        of the world (75:2). The gloss is a dictionary use. What the verse shows is a compass that takes
+        in everything.'
 - id: 08
   ref: 76:1–14
   title: The twelve gates of the winds
@@ -5965,7 +6111,30 @@ parts:
       - The harm that the eight do to "all who dwell" with no fault stated.
       - Whether these twelve gates are the gates of the sun, moon and stars (75:6). The number and the place "at the ends of the earth" are the same, but the sun's are six in the east and six in the west (72:3), and these are three to each quarter.
       - The meaning of ደደክ (76:12).
-    notes: []
+    notes:
+    - ref: 76:4–13
+      note: 'Checked: ''peace'' (ሰላም) stands only in chapter 76: at 76:4 and at the four middle gates
+        (76:6, 76:8, 76:11, 76:13), and at no side gate. ''Blessing'' (በረከት) stands only at 76:4 and 76:13.
+        ''Straight'' stands at 76:6 (ርትዕ) and 76:11 (ርትዕት). The identification of the four winds of blessing
+        and peace with the four middle gates holds in both editions and is the strongest finding of the
+        part.'
+    - ref: 76:5; 76:13; 80:8
+      note: 'Checked: the first and last gates share ''devastation'' (ድምሳሴ), ''dryness'' (የብስ) and ''ruin''
+        (ሀጕል), and the root of ''ruin'' is the verb of 80:8 (ያህጕሎሙ). ''Dryness'' is also the word of 82:19,
+        where it stands with ripe fruit, and the winter trees of 82:16 ''dry up'' with the same root (ይየብሱ).
+        So the opposite sense the reading draws for heat holds for dryness too, in the book''s own words.'
+    - ref: '76:2'
+      note: The reading grounds right and left in the facing the text gives ('on the face of heaven' for
+        the east), and so earns its use of HH 142 and AE 600a. Neugebauer (p. 25) also takes 76–77 as
+        facing east. Part 07 should be read against this.
+    - ref: '76:4'
+      note: The eight are left unread. The text builds them as the two side gates of each of four quarters,
+        so here the landscape shows eight as four and two. Part 04 reads eight with AC 2866; that sense
+        does not show here, where the eight follow nothing.
+    - ref: '76:10'
+      note: 'On why only the north''s first gate has a running number: the count runs east 1–3 and south
+        4–6, so the north''s first gate is the seventh. That explains the number. Why the text gives the
+        running count only there stays open.'
 - id: 09
   ref: 77:1–3
   title: The four quarters
@@ -6536,7 +6705,23 @@ parts:
       - North: why the Ethiopic gives this name no reason.
       - The relation of the three parts to one another, and whether they stand in an order of degrees.
       - Why the garden of righteousness is in the north rather than in the south, where the Highest descends.
-    notes: []
+    notes:
+    - ref: 77:1–2
+      note: 'Checked: ''they call'' (ይጼውዕዎ) for east and south, ''its name'' (ስሙ) for the west, ''whose
+        name'' (ዘስሙ) for the north; ''first'' (ቀዳማዊ), ''other'' (ካልእ), ''fourth'' (ራብዕ), and no ordinal
+        for the west. ''Most High'' (ልዑል) stands only at 77:1. Apart from 77:1, ''go down'' (ወረደ) is said
+        only of the lights: 72:8, 77:2, 78:13.'
+    - ref: '77:3'
+      note: 'Proposal, not established: the open point of why the garden of righteousness is in the north
+        can be approached from the reading''s own material. The north is where the lights go round between
+        setting and rising (72:5; 78:5), and in the Aramaic it is named from the bodies of heaven hidden
+        and gathered there before they go on to the east. A garden of righteousness in the north then
+        stands where what has passed from view is kept and brought round. The Ethiopic gives the north
+        no reason for its name.'
+    - ref: '77:3'
+      note: Two things are right. The reading tests AC 1605 (the north as those outside the church) against
+        the landscape and does not carry it over, because the garden stands there. It also declines to
+        assign the three parts to degrees, because the text does not order them so.
 - id: '10'
   ref: 77:4–8
   title: Seven mountains, seven rivers, seven islands
@@ -6941,7 +7126,21 @@ parts:
       - The four rivers: the Ethiopic gives the number two only for those that pour into the Great Sea. The saying about the desert also stays open.
       - The Great Sea and the Erythraean Sea as names. The part file gives no meaning for either.
       - The two islands "on the earth", and the quality of five in the islands of the sea.
-    notes: []
+    notes:
+    - ref: '77:4'
+      note: 'The reading says no statement of Swedenborg on hoar-frost is at hand. There is one, on the
+        manna: ''“small as the hoar frost upon the earth,” signifies truth in the form of good consistent
+        and flowing'' (AC 8450, of Exod 16:14). Checked against his text. It belongs to that passage.
+        What the hoar-frost does here is to go forth from the seven highest mountains.'
+    - ref: 77:4–8
+      note: Seven is read three times as 'the holy', and two and four as conjunction and union, with little
+        shown in the subject. The mountains are highest of all, the rivers greatest of all, the islands
+        great but not said to be greatest. What seven gives each of these is not said, and saying the
+        same thing three times is rote.
+    - ref: 77:4; 77:7
+      note: 'Checked: in ''pass and go'' (ወየኀልፍ ወየሐውር) the subject is days, season and year, in both editions.
+        ''Go'' is the verb of the sun''s going (72:17) and of the righteous walking (82:4). At 77:7 neither
+        edition sends the other two of the four rivers to the Erythraean Sea.'
 - id: '11'
   ref: 78:1–9
   title: The names of sun and moon; the moon filling and waning
@@ -7837,7 +8036,25 @@ parts:
       - "Half of seven parts" in 78:8 against "half of a seventh".
       - The change from እደ to ክፍል, and the separate numbers of the waning.
       - Twenty-nine and twenty-eight.
-    notes: []
+    notes:
+    - ref: '78:1'
+      note: 'The names of the sun are reported with their proposed source meanings (Halévy as reported
+        by Charles, and Black) and then not used. The skill says a name can be read from its source meaning.
+        The book does tie the sun to its seasons: the longest day and the longest night (72:13–14; 72:25–26),
+        and the heat in the days of the leaders called ''sun'' (82:15–19). A sun named for a wet and a
+        hot season would fit that. This is a lead only: the meanings are scholars'' proposals, and the
+        text does not make the connection.'
+    - ref: '78:4'
+      note: 'Checked: the seven parts of the sun''s light are those ''added'' (ዘይትዌሰክ) beyond the moon,
+        with the verb of the four added days (75:1; 82:4). The reading of seven here, the source''s light
+        whole and one part of it the receiver''s fullness, is right, and it corrects part 03''s reading
+        of 73:3.'
+    - ref: '78:3'
+      note: 'Checked: ''two great lights'' (ክልኤቱ ብርሃናት ዐበይት) stands only here. HH 118 is used as a witness
+        to the equal size without being made the meaning: done well.'
+    - ref: '78:8'
+      note: 'Declining to give each number of the waning a sense of its own is right: no day of the waning
+        does anything of its own.'
 - id: '12'
   ref: 78:10–17
   title: 'Another law: from where the moon receives light'
@@ -8568,7 +8785,26 @@ parts:
       - What thirty, twenty-nine and 177 give their subjects, and what the "first period" and "first gate" add (v. 15).
       - What the "time of its going out" (v. 16) is, as distinct from the time of v. 15.
       - Why the day appearance is "like heaven".
-    notes: []
+    notes:
+    - ref: '78:12'
+      note: 'The reason given for the name ''rising'' (ሠርቀ) is that light ይትነሣእ upon the moon. This is
+        the root of ''take, receive'': its active form is the moon''s ''receives'' (ይነሥእ, 73:6–7), and
+        the same reflexive form is used of the sun rising up (72:15) and of the moon rising (78:6). Checked
+        in both editions. So the reason for the name is given in the word of receiving. The reading does
+        not see this; it would strengthen its point that the day is named for what comes upon the moon.'
+    - ref: '78:14'
+      note: 'Checked: the empty circle ''stays'' (ይነብር) with the root of the stations in which the lights
+        are set (74:2; 74:17; 75:1–2) and of the new work that abides (72:1). The form that receives keeps
+        its station while it has nothing.'
+    - ref: '78:17'
+      note: '''Like a man'' is read with AE 280c (man as the church). Another statement of Swedenborg
+        bears on the pair ''like a man … like heaven'': ''That heaven in its whole complex reflects a
+        single man'' (HH 59). Checked against his text; it is not in the image list. The verse does not
+        show whether its two likenesses are one in that sense. This is a lead to test, not a reading.'
+    - ref: '78:11'
+      note: 'Checked on Dillmann''s printed page (p. 55): fourteen (፲ወ፬), against ed. 2''s fifteen, so
+        the difference is real. ''Burns'' (ይውዒ) is the verb of the sun''s fire at 72:4 (ያውዒ), and the
+        reading''s point on it holds.'
 - id: '13'
   ref: 79:1–6
   title: '"I have shown you everything"'
@@ -9127,7 +9363,22 @@ parts:
       - How the waning "in the sixth gate" and "in the first gate" fit together, and the head of the month here beside 73:4.
       - The number 177, and whether its division into weeks and days opens further than suggested.
       - The unfinished clause at the end of 79:5, and who is addressed by "you see".
-    notes: []
+    notes:
+    - ref: 79:3–4
+      note: 177 is read as twenty-five weeks and two days, 'five fives of sevens, and two', with the two
+        left over read as conjunction. That builds the quality from a sum and its remainder, which the
+        skill rules out. The text divides 177 into weeks to give it in the order of weeks; that does not
+        give 177 the qualities of its pieces. As a product, 177 is three times fifty-nine, and fifty-nine
+        is a prime the text does not show.
+    - ref: '79:5'
+      note: Five is read with AE 375d, 'some or a part'. Part 05 rejects that statement for five, and
+        the skill reads five as a thing existing as a whole, with its structure throughout. The moon falls
+        short by five days 'exactly'. The reading should say what that shows, rather than take the statement
+        that suits a shortfall.
+    - ref: 79:1; 79:6
+      note: 'Checked: ''I have shown you all'' (አርአይኩከ ኵሎ) at 79:1 and 80:1; ''the whole order of the
+        stars'' at 79:1 and 80:7; ''the great angel'' (መልአክ ዐቢይ) only at 79:6, where 72:1 and 74:2 have
+        ''the holy angel''.'
 - id: '14'
   ref: 80:1–8
   title: The days of the sinners
@@ -9732,7 +9983,24 @@ parts:
       - Ed. 2's "they will not turn" against Dillmann's "they will not be seen" in 80:6; neither is chosen.
       - Who turns from all their ways in 80:7.
       - How the erring of many heads of stars stands with the lights keeping their reckoning exactly and for ever (74:12; cf. 72:33–35). The text says both. That the order is shut to the sinners (80:7) does not by itself remove the statement that the heads err (80:6).
-    notes: []
+    notes:
+    - ref: 80:2–3
+      note: 'Seed, field, earth, rain, fruit and tree are read one after another from AE 48, AC 366, AC
+        662, AE 340c, AE 365d and AC 102. That is a string of glosses. What the verses show is enough
+        without them: the ''fruit of the earth'' (ፍሬ ምድር) that is gathered in under its leader at 82:19
+        is late here, and the turning that keeps order is the turning that leaves it.'
+    - ref: '80:2'
+      note: 'The reading says the shortening is ''a word the book has used all along'' for day and night
+        (72). Checked: the root stands once in 72, at 72:15 (ትኅጽር, spelled with ኅ), and 80:2 has የሐጽራ.
+        ''All along'' is too strong. ''Late'' (ደኃራዊ, 80:2–3) does share the root of ''do not fall behind''
+        (ኢይዴኀሩ, 74:12).'
+    - ref: '80:7'
+      note: 'Checked: the sinners'' error about the stars is ይስሕቱ (80:6–7), and people''s error about
+        the four days is ይጌግዩ (75:2; 82:5), as the reading says. Its sentence ''what has received is put
+        in the place of the source from which it received'' states the turned state exactly.'
+    - ref: 80:5; 80:6
+      note: The reading follows the editions against the translation used as an aid at 80:5, and at 80:6
+        it gives both editions ('do not turn', 'are not seen') and builds on neither. Both are right.
 - id: '15'
   ref: 81:1–4
   title: The heavenly tablets
@@ -10100,7 +10368,19 @@ parts:
       - Whether "on the day of judgment" belongs to 81:4.
       - Whether the "book of unrighteousness" is the book of 81:1–2 seen in what it holds of wrong, or a book distinct from it.
       - What relation the tablets have to the books handed to Methuselah (82:1).
-    notes: []
+    notes:
+    - ref: 81:1–3
+      note: 'Checked: ነጽር/ነጸርኩ and አንብብ/አንበብኩ stand only in 81:1–2; ''book'' (መጽሐፈ) is in both editions
+        at 81:1; ''to the generations of the world'' stands at 81:2 and 82:1; ''patience'' (ትዕግሥቱ; Dillmann
+        ትእግሥቱ) only at 81:3. ''Deeds'' (ምግባር, 81:2) and ''work'' (ግብር, 81:3) share a root.'
+    - ref: '81:3'
+      note: The contrast between Enoch, who blesses the maker once everything is laid open, and the sinners
+        of 80:7, who take the stars for gods, is one the text sets side by side. It is the strongest point
+        of the part.
+    - ref: '81:4'
+      note: 'Checked: the guilt not found (ጌጋይ) has the root of people''s error about the four days (ይጌግዩ,
+        75:2; 82:5). The reading of the righteous man as named with the lights'' word (ጽድቅ, 74:12, 74:17,
+        75:2) is borne out.'
 - id: '16'
   ref: 81:5–10
   title: Brought back to his door; one year with his son
@@ -10530,7 +10810,20 @@ parts:
       - The name Methuselah.
       - Who gathers those who do righteousness, and to where (81:9).
       - How their death comes "on account of" the deeds of others: the text gives the ground and not the manner.
-    notes: []
+    notes:
+    - ref: '81:5'
+      note: 'Checked: three holy ones (ሠለስቱ; ፫) in both editions and on Dillmann''s printed page (p. 57).
+        The door is ኆኅት, the word for the gates of heaven, and ''set me'' (አንበሩኒ) is the verb of 75:3
+        (አንበሮ). Both observations hold.'
+    - ref: '81:5'
+      note: The reading takes 'to create' as 'to reform and regenerate' (AC 3704; AR 254) to say that
+        the maker is also the remaker. It marks this as 'read so' and adds that the verse says only 'created'.
+        The step rests on a gloss of one verb and adds a sense the verse does not give; it is better left
+        out.
+    - ref: '81:6'
+      note: 'A word link not used: ''they will take you'' (ይነሥኡከ) is the verb of the moon''s ''receives''
+        (73:6–7), and in its reflexive form of the sun and moon rising (72:15; 78:6; 78:12). Checked in
+        both editions. Whether this bears on Enoch''s being taken, the verse does not show.'
 - id: '17'
   ref: 82:1–3
   title: The books and the wisdom handed on
@@ -10775,7 +11068,20 @@ parts:
       - The meaning of the name Methuselah: the text gives nothing that takes up "man of a dart".
       - Whether ዲበ ኅሊናሆሙ is "above their thought" or "upon their thought".
       - Whether 82:3 speaks of those who eat the wisdom, or compares their pleasure in it with that of eaters in good food.
-    notes: []
+    notes:
+    - ref: '82:2'
+      note: 'Checked: ''thought'' (ኅሊና; Dillmann ሕሊና) stands only at 80:7 and 82:2. The wisdom given ''above
+        their thought'' answers the thoughts that went astray and took the stars for gods. This is the
+        strongest finding of the part.'
+    - ref: '82:1'
+      note: 'Checked: ''revealed'' (ከሠትኩ) only at 80:1 and 82:1; ''keep'' (ዕቀብ) has the root of 82:10
+        (የዐቅቡ); ''write'' and ''teach'' return from 81:6 (ትጽሐፍ, እጽሕፍ; ትምሀሮሙ, ይትመሀርዋ). The reading tests
+        AC 878 on ''hand'' and leaves out its self-confidence side because nothing in the verse shows
+        it: done well.'
+    - ref: '82:1'
+      note: Generation (AC 6239) and world (AC 10248) are glossed as 'faith and charity' and 'the church'.
+        'To the generations of the world' is the phrase of 81:2, and the reading has already said that.
+        The glosses add nothing the phrase does not give.
 - id: '18'
   ref: 82:4–8
   title: The righteous and the reckoning of the days
@@ -11464,7 +11770,24 @@ parts:
       - Who is meant by "them" in "which lead them" (82:4).
       - How "not reckoned" in 75:1 and "in the reckoning" in 82:6 are to be held together.
       - Why men go wrong about the four. The text does not say.
-    notes: []
+    notes:
+    - ref: '82:4'
+      note: 'Checked: the righteous ''walk'' (የሐውሩ) and the sun ''goes'' (የሐውር) with one verb in the same
+        verse, in both editions. This is the best observation of the part.'
+    - ref: 82:6; 72:25; 72:31
+      note: 'Checked on Dillmann''s printed page (p. 58): 364 (፫፻ወ፷ወ፬) at 82:6; the transcription''s ፰
+        is a misreading, so the open point is closed. At 72:25 Dillmann lacks ''on account of its sign'',
+        as the reading says; he lacks it at 72:31 too. Ed. 2 has it at all four places, with ''my sign''
+        at 72:25.'
+    - ref: '82:7'
+      note: 'Checked: ''breathed upon me'' (ወነፍኀ; Dillmann ወነፍሐ) is the verb of the wind that blows the
+        chariots (72:5; 73:2), with the same variation in spelling between the editions. The reading''s
+        point holds in both.'
+    - ref: '82:6'
+      note: '''Light signifies Divine truth'' (AE 27) is brought in to read the turns of day and night
+        as the waxing and waning of truth. The verse speaks of gates and days, not of light. The comparison
+        with 72 already shows that the four added ones stand at the turns; the gloss is not needed for
+        it.'
 - id: '19'
   ref: 82:9–14
   title: The orders of the stars and the names of the leaders
@@ -12053,7 +12376,20 @@ parts:
       - The one added "behind a station" (82:12).
       - The meaning of these names in the source language, and the quality of Miliel and Narel.
       - Whether 82:14 names those who lead or those who are led, who the unnamed one is, and the distinct places of the three.
-    notes: []
+    notes:
+    - ref: 82:13; 82:15
+      note: The reading notes that 82:15 sets 'rules' (ይመልክ) beside Milkiel (ምልክኤል) and builds nothing
+        on it. The same consonants m-l-k stand in Helemmelek, the second leader whose rule is described.
+        The file gives no source meaning for either name. Whether the names carry the root of ruling needs
+        a lexical source; it is a lead.
+    - ref: '82:11'
+      note: '''This is the work of light, which lets one thing be seen as distinct from another'' brings
+        light into a verse that does not name it. The link is to 82:8, where Uriel shows light upon men,
+        and the reading should say so.'
+    - ref: '82:12'
+      note: 'Checked: ''between leader and led'' (መራሒ ወተመራሒ) in both editions, against ''leader and leader''
+        in the translation used as an aid. The reading of the head of a thousand as a middle that receives
+        guidance and gives it follows the text.'
 - id: '20'
   ref: 82:15–20
   title: Two of the four seasons
@@ -12930,4 +13266,25 @@ parts:
       - Who gathers in 82:19.
       - "Dominion" or "light" at 82:18, and the two forms of the fruit clause at 82:19.
       - The Aramaic after 82:20.
-    notes: []
+    notes:
+    - ref: '82:16'
+      note: 'Tree, leaf, fruit, wheat harvest, wheat and flower are read in a row from AC 102, AC 885,
+        AE 365d, AC 9294, AC 3941 and AC 9553. That is a string of glosses set in front of what the verse
+        shows: all the trees bear and come into leaf, and the winter trees dry up, in one season under
+        one leader.'
+    - ref: 82:16; 82:19
+      note: 'Checked: the winter trees ''dry up'' (ይየብሱ) with the root of the ''dryness'' (የብስ) that stands
+        with ripe fruit at 82:19, where the fruit is also given ''dry'' (ይቡሰ; Dillmann ይየብስ), and of the
+        dryness of the destructive winds (76:5, 76:6, 76:13). The reading takes the dryness of 82:19 as
+        belonging to the finishing of what has grown, and leaves the withering of 82:16 without fault.
+        The shared root shows one quality standing in both, in two states.'
+    - ref: '82:15'
+      note: 'Checked: Melkiel ''rises'' (ይሠርቅ) with the root of the sun''s rising and of the moon''s first
+        day, ''rising'' (ሠርቀ, 78:12), and ''rules'' (ይመልክ) with the verb of 75:3 (ይምልኩ). Heluyasef''s
+        proposed meaning, ''God adds'' (Charles), is used as the skill asks: a source meaning tested against
+        what the text says of him, the one ''added''.'
+    - ref: '82:19'
+      note: 'Checked: the sheep''s verbs are feminine plural (ይታለዋ, ይፀንሳ) and ''they gather'' is masculine
+        plural (ያስተጋብኡ), as the reading says. ''Gather'' has the root of 81:9, where those who do righteousness
+        ''are gathered'' (ይትጋብኡ). The reading cites AE 427a and sets it aside; the link in the book''s
+        own words is the closer witness.'

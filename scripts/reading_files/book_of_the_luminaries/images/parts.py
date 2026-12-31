@@ -8,12 +8,28 @@ I(term, gloss, keys, rules, verses=None, aram=None, greek=None, note=None)
   morning); otherwise found by build.py as every verse of the part where a form occurs."""
 
 NF = 'No statement found by keyword search.'
-NAME = 'A name not found in the Word; no statement found.'
 
 
-def I(term, gloss, keys=(), rules=(), verses=None, aram=None, greek=None, note=None):
+def I(term, gloss, keys=(), rules=(), verses=None, aram=None, greek=None, note=None, intext=None, meaning=None):
     return {'term': term, 'gloss': gloss, 'keys': list(keys), 'rules': list(rules), 'verses': verses,
-            'aram': aram, 'greek': greek, 'note': note}
+            'aram': aram, 'greek': greek, 'note': note, 'intext': intext, 'meaning': meaning}
+
+
+def M(meaning, source):
+    return {'meaning': meaning, 'source': source}
+
+
+# Names (the owner's understanding): a name is read from what the text says around it, or from the
+# meaning of the name in its source language; what bears the name is an image in its own right.
+# Each name carries Swedenborg's statements on names in general and on the kind of thing named.
+NAMEK = ['name', 'names_quality']
+URIEL = dict(keys=NAMEK + ['angel_names', 'angel'], rules=['names'],
+             meaning=[M('"flame of God"', 'strong 222'), M('"flame of El or my light is El"', 'bdb s.v. אוּרִיאֵל')],
+             note='In the Bible the name occurs only in 1 Chronicles 6:24; 15:5, 11 and 2 Chronicles 13:2, books Swedenborg does not count among the books of the Word (AC 10325).')
+LEADERS = NAMEK + ['angel_names', 'stars_societies', 'leader']
+LEADNOTE = 'The text calls them leaders of the stars; Neugebauer (p. 33): "These leaders are presumably angels." No source meaning found for this name.'
+METH = dict(keys=NAMEK + ['methuselah'], rules=['names'], meaning=[M('"man of a dart"', 'strong 4968'), M('"? man of the dart"', 'bdb s.v. מְתוּשֶׁלַח')])
+ENOCH = dict(keys=NAMEK + ['enoch'], rules=['names'], meaning=[M('"initiated"', 'strong 2585')])
 
 
 IM = {}
@@ -25,11 +41,11 @@ IM['01'] = [
     I('ሕዘቢሆሙ', 'their peoples, tribes', ['people', 'tribes']),
     I('ሥልጣኖሙ', 'their dominions, powers', [], ['power']),
     I('ዘመኖሙ', 'their times', ['times'], ['time']),
-    I('ስሞሙ', 'their names', ['name'], ['names']),
+    I('ስሞሙ', 'their names', NAMEK, ['names']),
     I('ሙላዳቲሆሙ', 'their places of birth, origins', ['births']),
     I('አውራኂሆሙ', 'their months', ['month'], ['time']),
     I('አርአየኒ', 'he showed me', ['show']),
-    I('ኡርኤል', 'Uriel', [], ['names'], note=NAME),
+    I('ኡርኤል', 'Uriel', **URIEL),
     I('መልአክ ቅዱስ', 'holy angel', ['angel', 'holy']),
     I('መራሒሆሙ', 'their leader', ['leader']),
     I('ዓመተ ዓለም', 'the years of the world', ['year', 'world'], ['time']),
@@ -109,7 +125,10 @@ IM['02'] = [
     I('ይበውእ; ቦአ', 'it enters; it entered', note=NF),
     I('ስሳ', 'sixty', ['sixty'], ['numbers']),
     I('ዘለዓለም; ለዓለመ ዓለም', 'eternal; for ever and ever', note=NF),
-    I('ይሰመይ', 'it is called', ['call'], ['names']),
+    I('ዘስሙ ፀሓይ', 'whose name is sun', NAMEK + ['sun'], ['names'], intext=['72:4: ወቀዳሚ ይወፅእ ብርሃን ዘየዐቢ ዘስሙ ፀሓይ — and first goes out the greater light, whose name is sun.']),
+    I('ይሰመይ', 'it is called', NAMEK + ['call', 'sun'], ['names'],
+      intext=['72:35: ብርሃን ዐቢይ ዘለዓለም ዘይሰመይ ፀሓየ ለዓለመ ዓለም — the great light, eternal, which is called sun for ever and ever.',
+              '72:36: ብርሃን ዐቢይ ዘይሰመይ በአርአያ ዚኣሁ በከመ አዘዘ እግዚእ — the great light, which is named according to its appearance, as the Lord commanded.']),
     I('አርአያ', 'appearance, form', note=NF),
     I('አዘዘ እግዚእ', 'the Lord commanded', note=NF),
     I('ኢየሐጽጽ ወኢየዐርፍ', 'it does not diminish and does not rest', note=NF),
@@ -121,6 +140,7 @@ IM['02'] = [
 IM['03'] = [
     I('ትእዛዝ; ትእዛዘ', 'law, command', ['law']),
     I('ብርሃን ንኡስ', 'the lesser light', ['luminaries', 'great_small']),
+    I('ዘስሙ ወርኅ', 'whose name is moon', NAMEK + ['moon'], ['names'], intext=['73:1: ትእዛዘ ለብርሃን ንኡስ ዘስሙ ወርኅ — a law for the lesser light, whose name is moon.']),
     I('ወርኅ', 'moon', ['moon'], verses=['73:1', '73:7']),
     I('በኵሉ ወርኅ; ርእሰ ወርኅ', 'every month; the beginning (head) of the month', ['month', 'head'], ['time'], verses=['73:3', '73:4']),
     I('ክበቡ; ክበበ', 'its roundness; roundness', note=NF),
@@ -162,7 +182,7 @@ IM['04'] = [
     I('ትእዛዘ; ትእዛዝ', 'law, command', ['law']),
     I('አውራኅ; አውራኂሆሙ', 'months; their months', ['month'], ['time']),
     I('አርአየኒ', 'he showed me', ['show']),
-    I('ኡርኤል', 'Uriel', [], ['names'], note=NAME),
+    I('ኡርኤል', 'Uriel', **URIEL),
     I('መልአክ ቅዱስ', 'holy angel', ['angel', 'holy']),
     I('መራሒሆሙ', 'their leader', ['leader']),
     I('ምንባሪሆሙ; ምንባሮሙ', 'their stations, positions', ['place']),
@@ -255,7 +275,7 @@ IM['06'] = [
     I('ዓመታት', 'years', ['year'], ['time']),
     I('መዋዕል', 'days', ['day'], ['time']),
     I('አርአየኒ', 'he showed me', ['show']),
-    I('ኡርኤል', 'Uriel', [], ['names'], note=NAME),
+    I('ኡርኤል', 'Uriel', **URIEL),
     I('መልአክ', 'angel', ['angel']),
     I('አንበሮ', 'he set him (appointed him)', note=NF),
     I('እግዚአ ስብሐት ዘለዓለም', 'the eternal Lord of glory', ['glory']),
@@ -273,7 +293,7 @@ IM['06'] = [
 IM['07'] = [
     I('ዐሠርተ ወክልኤተ ኀዋኅወ; ዐሥርተ ወክልኤተ ኀዋኅወ', 'twelve gates', ['twelve', 'gate'], ['numbers']),
     I('ርኅዋተ; ርኅዋት; ይትረኀዉ', 'open; they are opened', note=NF),
-    I('ኡርኤል', 'Uriel', [], ['names'], note=NAME),
+    I('ኡርኤል', 'Uriel', **URIEL),
     I('ክበበ ሠረገላተ ዘፀሓይ', 'the circle of the chariots of the sun', ['chariot', 'sun']),
     I('ሰማይ', 'heaven', ['heaven']),
     I('እገሪሃ', 'its feet (Charles: "rays")', note=NF),
@@ -320,6 +340,7 @@ IM['08'] = [
     I('ምዕራብ; ዐረብ', 'west', ['west'], ['right']),
     I('ቀዳምያት', 'the first ones', note=NF),
     I('ጽባሕ; ምሥራቅ; ጽባሓይ', 'east; eastern', ['east'], ['right'], aram=['קדים (4QEnastr^c 1 ii 4, 5, 6)']),
+    I('ዘስሙ ጽባሓይ', 'whose name is eastern', NAMEK + ['east', 'wind'], ['names', 'right'], intext=['76:5: ወይወፅእ ቀዳማይ ነፋስ እምእልኩ ኀዋኅው ዘስሙ ጽባሓይ — and the first wind goes out from these gates, whose name is eastern.']),
     I('መስዕ', 'north', ['north'], ['right']),
     I('ድኅር', 'behind', note=NF),
     I('አዜብ', 'south', ['south'], ['right'], aram=['נגבה (4QEnastr^c 1 ii 8)']),
@@ -346,7 +367,9 @@ IM['08'] = [
     I('ሕይወት', 'life, health', note=NF),
     I('አናኵዕ', 'locusts', ['locust']),
     I('ሳብዓይ ኆኅት', 'the seventh gate', ['seven', 'gate'], ['numbers']),
-    I('ባሕር', 'sea (the name given to the north)', ['sea'], ['names']),
+    I('ባሕር', 'sea (the name given to the north)', NAMEK + ['sea', 'north'], ['names'],
+      intext=['76:10: ነፋሳት ዘመንገለ መስዕ ዘስሙ ባሕር — the winds of the north, whose name is baḥr (sea).'],
+      meaning=[M('"the name bāḥr, \'north,\' being unrelated to any great sea, may also be the result of a learned scribal interpretation of βορέας"; "All these explanations are glosses, introduced by zasemu \'which is called ...\'"', 'neugebauer 26')]),
     I('ጊሜ', 'mist', ['cloud']),
     I('አስሐትያ', 'hoar-frost', note=NF),
     I('ሐመዳ', 'snow', ['snow']),
@@ -357,25 +380,37 @@ IM['08'] = [
     I('ትእዛዞሙ', 'their laws', ['law']),
     I('አርአይኩከ', 'I have shown you', ['show']),
     I('ወልድየ', 'my son', ['son']),
-    I('ማቱሳላ', 'Methuselah', ['methuselah'], ['names']),
+    I('ማቱሳላ', 'Methuselah', **METH),
 ]
 
 IM['09'] = [
-    I('ይጼውዕዎ', 'they call it', ['call'], ['names']),
+    I('ይጼውዕዎ', 'they call it', NAMEK + ['call'], ['names']),
     I('ነፋስ', 'wind (quarter)', ['wind'], aram=['ולרוחא רבא רוח (4QEnastr^b 23 4)']),
     I('ቀዳማዊ', 'first', note=NF, aram=['קדמיא (4QEnastr^c 1 ii 15)', 'קדמיה (4QEnastr^b 23 3)']),
-    I('ጽባሓዊ', 'eastern (east)', ['east'], ['right']),
-    I('አዜብ', 'south', ['south'], ['right'], aram=['לדרומא דרום (4QEnastr^c 1 ii 15; 4QEnastr^b 23 3)']),
+    I('ጽባሓዊ', 'eastern (east)', NAMEK + ['east'], ['names', 'right'],
+      intext=['77:1: ይጼውዕዎ ለነፋስ ቀዳማዊ ጽባሓዊ እስመ ቀዳማዊ ውእቱ — they call the first quarter eastern, because it is the first.'],
+      meaning=[M('"At 77.1 Eth. the wind is called \'east\' because it is qadāmāwi, \'chief, first\'"; after Dillmann, the Aramaic word "can mean both \'first, chief\' or \'in front\' — The East is \'in front\'"', 'black 35–36'),
+               M('the Aramaic of 77:3 (Milik\'s translation): "[And the east (they call)] East (midnaḥ) because from there arise (dᵉnaḥ) the bodies of the heavens; and also (they call it) mizraḥ because thence they arise (zᵉraḥ)"', 'milik 290')]),
+    I('አዜብ', 'south', NAMEK + ['south'], ['names', 'right'], aram=['לדרומא דרום (4QEnastr^c 1 ii 15; 4QEnastr^b 23 3)'],
+      intext=['77:1: ወይጼውዕዎ ለካልእ አዜብ እስመ ልዑል ህየ ይወርድ — and they call the second south, because the Most High descends there.'],
+      meaning=[M('Milik\'s translation of the Aramaic: "and they call the south South (darôm), because the Great One dwells (dā\'er rabbâ) there"; "The popular etymology of the name of the southern region, דרומא, is דאר רבא, \'the Great One dwells (there)\', darômâ being close to dār-robbâ"; "Martin, p. 178, explains darôm alternatively by yarad ram or by dar ram"', 'milik 289–290'),
+               M('"The Aram. assumes an etymology from Heb. …; the translator reads the text as … καταβαίνει ὁ ὕψιστος"', 'black 36')]),
     I('ልዑል', 'the Most High', ['most_high'], ['appears'], aram=['ד°א°ר רבא (4QEnastr^b 23 3)']),
     I('ይወርድ', 'he descends', ['descend']),
     I('ቡሩክ ዘለዓለም', 'the one blessed for ever', ['blessing'], aram=['עלמא (4QEnastr^b 23 4)']),
     I('ምዕራብ', 'west', ['west'], ['right'], aram=['מערבא (4QEnastr^b 23 4, 5)']),
-    I('ስሙ ንቱግ', 'its name, "diminished"', ['name'], ['names']),
+    I('ስሙ ንቱግ', 'its name, "diminished"', NAMEK + ['west'], ['names', 'right'],
+      intext=['77:2: ወለነፋስ ዘእምዕራብ ስሙ ንቱግ እስመ በህየ የሐጽጹ ኵሉ ብርሃናተ ሰማይ ወይወርዱ — and the quarter of the west, its name is "diminished", because there all the lights of heaven wane and go down.'],
+      meaning=[M('"In 77,2 netug is assigned to the west and derived from the meaning \'diminish\'"', 'neugebauer 25'),
+               M('Milik\'s translation of the Aramaic: "And the great quarter (they call) the West quarter, because there go the stars of heaven; there they set and there all stars enter. And for this reason they call it West."', 'milik 289')]),
     I('የሐጽጹ', 'they wane', note=NF),
     I('ብርሃናተ ሰማይ', 'the lights of heaven', ['luminaries', 'heaven'], aram=['כוכבין (4QEnastr^b 23 5)']),
     I('ይወርዱ', 'they go down (set)', ['west']),
     I('ራብዕ ነፋስ', 'the fourth quarter', ['four'], ['numbers']),
     I('መስዕ', 'north', ['north'], ['right']),
+    I('ዘስሙ መስዕ', 'whose name is north', NAMEK + ['north'], ['names', 'right'],
+      intext=['77:3: ወራብዕ ነፋስ ዘስሙ መስዕ ይትከፈል ሠለስተ ክፍለ — and the fourth quarter, whose name is north, is divided into three parts.'],
+      meaning=[M('Milik\'s translation of the Aramaic: "[And the north (they call) North], because in it all the bodies (lit. vessels) of the heavens hide and gather together and revolve, and proceed to the east of the heavens."', 'milik 289–290')]),
     I('ሠለስተ ክፍለ; ሣልስ ክፍል', 'three parts; the third part', ['three'], ['numbers']),
     I('ማኅደር ለሰብእ', 'a dwelling for men', ['dwelling', 'man'], aram=['בני אנשא (4QEnastr^b 23 8)']),
     I('አብሕርተ ማያት', 'seas of waters', ['sea', 'water']),
@@ -412,12 +447,16 @@ IM['10'] = [
 ]
 
 IM['11'] = [
-    I('አስማቱ; አስማት', 'its names; names', ['name'], ['names']),
-    I('ኦርያሬስ; ቶማስስ', 'Oryares; Tomas (names of the sun)', [], ['names'], note=NAME),
+    I('አስማቱ; አስማት', 'its names; names', NAMEK, ['names']),
+    I('ኦርያሬስ; ቶማስስ', 'Oryares; Tomas (names of the sun)', NAMEK + ['sun'], ['names'],
+      meaning=[M('"Halévy points out that the two names of the sun given here correspond to the two seasons of the year in Palestine"; Oryares "is the sun when his power is diminished in the winter season"; the second name, "altered into Tomas", "denotes the sun when the heat is powerful in the summer"', 'charles1912 166–167'),
+               M('"the two names for the sun correspond to the two seasons of the year"; "the \'wet\' season Oryāres … followed by summer, the \'dry\' or \'hot\' season (Tomas …)"', 'black 37')]),
     I('ፀሓይ', 'sun', ['sun']),
     I('ወርኅ', 'moon', ['moon']),
     I('አርባዕቱ', 'four', ['four'], ['numbers']),
-    I('አሶንያ; እብላ; ብናሴ; ኤራዕ', 'Asonya; Ebla; Benase; Eraʿ (names of the moon)', [], ['names'], note=NAME),
+    I('አሶንያ; እብላ; ብናሴ; ኤራዕ', 'Asonya; Ebla; Benase; Eraʿ (names of the moon)', NAMEK + ['moon'], ['names'],
+      meaning=[M('"Halévy attempts to show that the four names of the moon are connected with its various phases. But this seems improbable." The derivations then given: Asonya "the name of the moon in connexion with its likeness to the human face; cf. ver. 17"; Ebla "the pale star", "the moon in her waning period"; Benase, from "to cover", "the moon in the period of conjunction when she is invisible"; Eraʿe "a designation of the waxing or full moon"', 'charles1912 167'),
+               M('Asonya "may be connected with Accadian sin, sen, \'moon\'"; Ebla "can only be … \'the white one\'"; Eraʿe "\'moon\'"; Benase "is probably corrupt in the first syllable (Dillmann) unless it stands for … \'man\' (cf. 78.17)"', 'black 37')]),
     I('ክልኤቱ ብርሃናት ዐበይት', 'the two great lights', ['two', 'luminaries', 'great_small'], ['numbers']),
     I('ክበቦሙ; ክበበ', 'their roundness; roundness', note=NF),
     I('ሰማይ', 'heaven', ['heaven'], aram=['ב°שמיא (4QEnastr^c 1 iii 3)']),
@@ -462,7 +501,7 @@ IM['11'] = [
 
 IM['12'] = [
     I('ሥርዐተ', 'order', note=NF),
-    I('ኡርኤል', 'Uriel', [], ['names'], note=NAME),
+    I('ኡርኤል', 'Uriel', **URIEL),
     I('መልአክ', 'angel', ['angel']),
     I('ብርሃን; ብርሃነ; ብርሃና; ብርሃኑ', 'light', ['light']),
     I('ወርኅ', 'moon', ['moon']),
@@ -475,8 +514,10 @@ IM['12'] = [
     I('ሰማይ', 'heaven', ['heaven']),
     I('ይውዒ', 'it burns (is aflame)', ['fire']),
     I('ቀዳሚት ዕለት', 'the first day', ['day'], ['time']),
-    I('ሠርቀ', 'new moon (literally "rising")', ['new_moon'], aram=['ח°ד°ש°ין (4QEnastr^b 25 4)']),
-    I('ትሰመይ', 'it is called', ['call'], ['names']),
+    I('ሠርቀ', 'new moon (literally "rising")', NAMEK + ['new_moon', 'rise'], ['names'], aram=['ח°ד°ש°ין (4QEnastr^b 25 4)'],
+      intext=['78:12: ወቀዳሚት ዕለት ሠርቀ ትሰመይ እስመ በይእቲ ዕለት ይትነሣእ ላዕሌሃ ብርሃን — and the first day is called "rising", because on that day light rises upon it.'],
+      meaning=[M('"When our translator wishes to render \'new moon\' he puts" ሠርቅ "as in" 78:12', 'charles1912 167')]),
+    I('ትሰመይ', 'it is called', NAMEK + ['call'], ['names']),
     I('ይትነሣእ', 'it rises', ['rise']),
     I('ይወርድ ፀሓይ ውስተ ዓረብ', 'the sun goes down into the west', ['west']),
     I('ምሥራቅ', 'east', ['east'], ['right']),
@@ -508,7 +549,7 @@ IM['12'] = [
 
 IM['13'] = [
     I('ወልድየ', 'my son', ['son'], aram=['ברי (4QEnastr^b 26 6)']),
-    I('ማቱሳላ', 'Methuselah', ['methuselah'], ['names']),
+    I('ማቱሳላ', 'Methuselah', **METH),
     I('አርአይኩከ; አርአየኒ', 'I have shown you; he showed me', ['show'], aram=['מחוא (4QEnastr^b 26 6)']),
     I('ሥርዐተ; ሥርዐቶሙ', 'order', note=NF),
     I('ከዋክብተ ሰማይ; ከዋክብት', 'the stars of heaven; stars', ['stars', 'heaven']),
@@ -534,16 +575,16 @@ IM['13'] = [
     I('መካን', 'place', ['place']),
     I('ትሬኢ', 'you see', note=NF),
     I('አርአያ ወአምሳል', 'appearance and likeness', note=NF, aram=['כדמות חזו (4QEnastr^b 26 4)']),
-    I('ኡርኤል', 'Uriel', [], ['names'], note=NAME),
+    I('ኡርኤል', 'Uriel', **URIEL),
     I('መልአክ ዐቢይ', 'the great angel', ['angel', 'great_small']),
     I('መራሒሆሙ', 'their leader', ['leader']),
 ]
 
 IM['14'] = [
-    I('ኡርኤል', 'Uriel', [], ['names'], note=NAME),
+    I('ኡርኤል', 'Uriel', **URIEL),
     I('መልአክ', 'angel', ['angel']),
     I('አርአይኩከ; ከሠትኩ', 'I have shown you; I have revealed', ['show']),
-    I('ሄኖክ', 'Enoch', ['enoch'], ['names']),
+    I('ሄኖክ', 'Enoch', **ENOCH),
     I('ፀሓይ', 'sun', ['sun']),
     I('ወርኅ', 'moon', ['moon']),
     I('ይመርሕዎሙ ለከዋክብተ ሰማይ', 'those who lead the stars of heaven', ['leader', 'stars']),
@@ -587,7 +628,7 @@ IM['14'] = [
 ]
 
 IM['15'] = [
-    I('ሄኖክ', 'Enoch', ['enoch'], ['names']),
+    I('ሄኖክ', 'Enoch', **ENOCH),
     I('ነጽር; ነጸርኩ', 'look; I looked', note=NF),
     I('መጽሐፈ; መጽሐፍ', 'book', ['book']),
     I('ጸፍጸፈ ሰማይ', 'the tablets of heaven', ['tablets', 'heaven']),
@@ -618,7 +659,7 @@ IM['16'] = [
     I('አቅረቡኒ ወአንበሩኒ', 'they brought me and set me', note=NF),
     I('ምድር', 'earth', ['earth']),
     I('ኆኅተ ቤትየ', 'the door of my house', ['door', 'house']),
-    I('ማቱሳላ', 'Methuselah', ['methuselah'], ['names']),
+    I('ማቱሳላ', 'Methuselah', **METH),
     I('ወልድከ; ውሉድከ', 'your son; your children', ['son']),
     I('ኢይጸድቅ ኵሉ ዘሥጋ', 'no flesh is righteous', ['flesh', 'righteousness']),
     I('እግዚእ', 'the Lord', note=NF),
@@ -650,7 +691,7 @@ IM['16'] = [
 
 IM['17'] = [
     I('ወልድየ', 'my son', ['son']),
-    I('ማቱሳላ', 'Methuselah', ['methuselah'], ['names']),
+    I('ማቱሳላ', 'Methuselah', **METH),
     I('እነግር', 'I tell', note=NF),
     I('እጽሕፍ', 'I write', ['writing']),
     I('ከሠትኩ', 'I have revealed', ['show']),
@@ -703,7 +744,7 @@ IM['18'] = [
     I('በዐላት', 'feasts, festivals', ['feast']),
     I('ክራማት', 'winters (years)', ['winter'], ['time']),
     I('ነፍኀ ዲቤየ', 'he breathed upon me', note=NF),
-    I('ኡርኤል', 'Uriel', [], ['names'], note=NAME),
+    I('ኡርኤል', 'Uriel', **URIEL),
     I('መልአክ', 'angel', ['angel']),
     I('እግዚአ ኵሉ ፍጥረት', 'the Lord of all creation', ['create']),
     I('ኀይለ ሰማይ', 'the power (host) of heaven', ['heaven'], ['power']),
@@ -722,7 +763,7 @@ IM['19'] = [
     I('አዝማናቲሆሙ; አዝማነ', 'their times', ['times'], ['time']),
     I('በዓላቲሆሙ', 'their feasts', ['feast'], aram=['מעדיהון (4QEnastr^b 28 1)']),
     I('አውራኂሆሙ; አውራኅ', 'their months; months', ['month'], ['time'], aram=['לחדשיהון (4QEnastr^b 28 1)']),
-    I('አስማቲሆሙ', 'their names', ['name'], ['names'], aram=['שמהת° (4QEnastr^b 28 5)']),
+    I('አስማቲሆሙ', 'their names', NAMEK, ['names'], aram=['שמהת° (4QEnastr^b 28 5)']),
     I('ይመርሕዎሙ; መራሕያን; መራሕያኒሆሙ; መራሕያነ; መራሒ; ተመራሒ', 'they lead; leaders; leader; the one led', ['leader']),
     I('የዐቅቡ', 'they watch', note=NF),
     I('ይበውኡ', 'they enter', note=NF),
@@ -741,8 +782,14 @@ IM['19'] = [
     I('ይትዌሰኩ; ይትዌሰክ', 'they are added; it is added', note=NF),
     I('ማእከለ', 'between', ['midst']),
     I('አሐዱ', 'one', [], ['numbers'], note=NF),
-    I('ምልክኤል ወሕልመልሜሌክ ወሚልኤል ወናሬል', 'Melkiel, Helemmelek, Miliel and Narel', [], ['names'], note=NAME),
-    I('አድናርኤል ወኢየሱሳኤል ወኢይሉሚኤል', 'Adnarel, Iyasusael and Iyelumiel', [], ['names'], note=NAME),
+    I('ምልክኤል ወሕልመልሜሌክ ወሚልኤል ወናሬል', 'Melkiel, Helemmelek, Miliel and Narel', LEADERS, ['names'],
+      intext=['82:13: ወእሉ አስማቲሆሙ ለመራሕያን እለ ይፈልጡ አርባዕተ መክፈልተ ዓመት — and these are the names of the leaders who separate the four parts of the year.'],
+      meaning=[M('"Milkiel … is simply an inversion of Helemmelek … as Halévy has shown"; Charles also gives Hebrew derivations of Meleyal (after Schwab) and Narel, without a meaning', 'charles1912 177'),
+               M('"one of those lists of freely invented names which enhance the authority of cosmologic revelations"', 'neugebauer 33')],
+      note=LEADNOTE.replace(' No source meaning found for this name.', '')),
+    I('አድናርኤል ወኢየሱሳኤል ወኢይሉሚኤል', 'Adnarel, Iyasusael and Iyelumiel', LEADERS, ['names'],
+      intext=['82:14: ወአስማቲሆሙ ለእለ ይመርሕዎሙ … እሉ ሠለስቱ እለ ይተልዉ ድኅሬሆሙ ለመራሕያነ ሥርዐታት — and the names of those whom they lead … these three who follow the leaders of the orders.'],
+      note=LEADNOTE.replace('this name', 'these names')),
     I('ሠለስቱ', 'three', ['three'], ['numbers']),
     I('ይተልዉ; ይተሉ', 'they follow; he follows', note=NF),
 ]
@@ -751,8 +798,13 @@ IM['20'] = [
     I('ቅድመ ዓመት', 'the beginning of the year', ['year'], ['time']),
     I('ይሠርቅ', 'he rises', ['rise']),
     I('ይመልክ', 'he rules', note=NF),
-    I('ምልክኤል', 'Melkiel', [], ['names'], note=NAME),
-    I('ተመዓኔ ወፀሓየ', 'Tamaʿane and sun', ['sun'], ['names']),
+    I('ምልክኤል', 'Melkiel', LEADERS + ['sun'], ['names'],
+      intext=['82:15: ይሠርቅ ወይመልክ ምልክኤል ዘይሰመይ ስሙ ተመዓኔ ወፀሓየ — Melkiel rises and rules, whose name is called Tamaʿane and sun.'],
+      meaning=[M('"Milkiel … is simply an inversion of Helemmelek … as Halévy has shown"', 'charles1912 177')],
+      note=LEADNOTE.replace(' No source meaning found for this name.', '')),
+    I('ተመዓኔ ወፀሓየ', 'Tamaʿane and sun', NAMEK + ['sun', 'south'], ['names'],
+      meaning=[M('Neugebauer translates: "to whom is (also) given the name \'Southern Sun\'"', 'neugebauer 32'),
+               M('"The leader of this period is named \'Tam\'aini\' and \'sun\'"; "\'the southern sun\'. This explanation is not possible through Aramaic."', 'charles1912 177')]),
     I('መዋዕላት; መዋዕል; መዋዕለ', 'days', ['day'], ['time']),
     I('ሥልጣነ; ሥልጣኑ', 'dominion; his dominion', [], ['power'], note=NF),
     I('ተስዓ ወአሐዱ ዕለት', 'ninety-one days', ['day'], ['numbers', 'time'], note='No statement on ninety-one; the statement given is on days.'),
@@ -772,13 +824,23 @@ IM['20'] = [
     I('ዕፀወ ክረምት', 'the trees of winter', ['tree', 'winter']),
     I('ይየብሱ', 'they wither', ['wither']),
     I('መራሕያኒሆሙ; መራሒ', 'their leaders; leader', ['leader']),
-    I('ብርክኤል ዘልብሳኤል', 'Berkiel, Zelbesael', [], ['names'], note=NAME),
-    I('ሄሉያሴፍ', 'Heluyasef', [], ['names'], note=NAME),
+    I('ብርክኤል ዘልብሳኤል', 'Berkiel, Zelbesael', LEADERS, ['names'],
+      intext=['82:17: ወእሉ አስማቲሆሙ ለመራሕያኒሆሙ እለ መትሕቴሆሙ — and these are the names of their leaders who are under them.'],
+      meaning=[M('Zelbesael "= \'this is the heart of God\' (Schwab)"; Charles gives a Hebrew derivation of Berkiel without a meaning', 'charles1912 177')],
+      note=LEADNOTE.replace(' No source meaning found for this name.', '')),
+    I('ሄሉያሴፍ', 'Heluyasef', LEADERS, ['names'],
+      intext=['82:17: ወካልእ ዘይትዌሰክ ርእሰ ዐሠርቱ ምእት ስሙ ሄሉያሴፍ — and another who is added, a head of a thousand, whose name is Heluyasef.'],
+      meaning=[M('on Asfael and Heluyasef: "There is here a play on … \'God adds\'"', 'charles1912 178')],
+      note=LEADNOTE.replace(' No source meaning found for this name.', '')),
     I('ርእሰ ዐሠርቱ ምእት; አርእስተ ዐሠርቱ ምእት', 'head of a thousand; heads of thousands', ['head', 'thousand'], ['numbers']),
     I('ይትዌሰክ', 'he is added', note=NF),
     I('ተፈጸመ', 'it is completed', ['fullness']),
-    I('ሕልመልሜሌክ', 'Helemmelek', [], ['names'], note=NAME),
-    I('ፀሓየ ብሩሀ', 'the luminous sun', ['sun', 'light'], ['names']),
+    I('ሕልመልሜሌክ', 'Helemmelek', LEADERS + ['sun', 'light'], ['names'],
+      intext=['82:18: ወካልእ መራሒ ዘድኅሬሆሙ ሕልመልሜሌክ ዘይጼውዕዎ ስሞ ፀሓየ ብሩሀ — and the second leader after them, Helemmelek, whom they call by the name luminous sun.'],
+      meaning=[M('"Milkiel … is simply an inversion of Helemmelek … as Halévy has shown"', 'charles1912 177')],
+      note=LEADNOTE.replace(' No source meaning found for this name.', '')),
+    I('ፀሓየ ብሩሀ', 'the luminous sun', NAMEK + ['sun', 'light'], ['names'],
+      meaning=[M('"The names \'Southern Sun\' and \'Luminous Sun\', associated with seasonal leaders, do not fit very well, respectively, spring and summer, where they are mentioned."', 'neugebauer 34')]),
     I('ሐሩር', 'heat', ['heat']),
     I('የብስ', 'drought, dryness', ['drought']),
     I('ፍሬሆሙ ርሱነ ወብሱለ', 'their fruit ripe and cooked', ['fruit']),
@@ -789,6 +851,12 @@ IM['20'] = [
     I('ፍሬ ምድር', 'the fruit of the earth', ['fruit', 'earth']),
     I('ገራውህ', 'fields', ['field']),
     I('ምክያደ ወይን', 'the winepresses', ['winepress', 'wine']),
-    I('ጊዳኤል ወኪኤል ወሄኤል', 'Gidaʾel, Keʾel and Heʾel', [], ['names'], note=NAME),
-    I('አስፋኤል', 'Asfael', [], ['names'], note=NAME),
+    I('ጊዳኤል ወኪኤል ወሄኤል', 'Gidaʾel, Keʾel and Heʾel', LEADERS, ['names'],
+      intext=['82:20: ወእሉ እሙንቱ ስሞሙ ወሥርዐታቲሆሙ ወመራሕያኒሆሙ እለ መትሕቴሆሙ ለእሉ አርእስተ ዐሠርቱ ምእት — and these are the names and the orders and the leaders under them of these heads of a thousand.'],
+      note=LEADNOTE.replace('this name', 'these names')),
+    I('አስፋኤል', 'Asfael', LEADERS, ['names'],
+      intext=['82:20: ወስሙ ለዘይትዌሰክ ምስሌሆሙ ርእሰ ዐሠርቱ ምእት አስፋኤል — and the name of the one who is added to them, a head of a thousand, Asfael.'],
+      meaning=[M('Charles "considers the name Asfael as \'merely an inversion\' of Heloyaseph"', 'neugebauer 34 n. 36'),
+               M('on Asfael and Heluyasef: "There is here a play on … \'God adds\'"', 'charles1912 178')],
+      note=LEADNOTE.replace(' No source meaning found for this name.', '')),
 ]

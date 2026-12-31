@@ -97,6 +97,14 @@ This is easy to say and very easy to break. Two ways to break it:
 
 **Persons are states.** A named figure in such a text is a state, not a character. Test it by behaviour: the same figure should act the same way in unrelated places. Derive a person from the relation in which it stands, not from its name. A shared name does not make two figures one.
 
+**Names are images.** A name that no witness explains is not a dead end, and "a name not found in the Word" is not a reading. Read a name the way any other element is read:
+
+1. **What bears the name is an image in its own right.** An angel, a star, a leader of stars, the sun, a quarter of the sky: list and read the thing named, not only the name.
+2. **Look at what the text says around the name.** Texts often give their own reason for a name ("they call it south, because the Most High descends there"; "its name is 'diminished', because there the lights wane"; the light "named according to its appearance"). Where the context gives the reason, that reason is the first evidence.
+3. **Look at what the name means in its source language.** The meaning of a name can carry the state that is meant ("God adds" for the one "who is added"). Take that meaning from a lexicon or from a researcher who gives it, with the source. Where scholars disagree or doubt, say so. An etymology a scholar calls improbable, or a name a scholar calls "freely invented", is still recorded as what that scholar wrote.
+4. **Use what Swedenborg says about names in general, and about the kind of thing named.** In the spiritual world "everyone … is named according to his quality" (*AR* §165); an angel has no name of its own, and the angels named in the Word "bear these names from the office they fill" (*AC* §1705; *AE* §735); the stars appear "from the angelic societies in heaven" (*AR* §65). These are statements of rule. Apply them to a name the way any rule is applied (§13): by what the named thing does in the text.
+5. **A shared name still does not make two figures one** (above). The meaning of a name gives a quality; the relation in which the figure stands decides the state.
+
 **Universals must be tested.** Every "only", "first", "never", "every" and every count you write about a text must be tested against the whole text before it is written. These are exactly the claims a reader can check, and exactly the claims that fail most often.
 
 ---

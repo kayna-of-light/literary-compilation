@@ -47,10 +47,14 @@ meta:
     to, where it belongs to his exposition of a passage. These lists only report what he writes; they
     do not interpret the text, and which rules are listed for an image was decided by the kind of image
     (a number, a time, a name, a direction, and so on), so an image may carry a rule it does not need
-    or lack one it does. For a number he does not treat, the statements on its parts are given, and the
-    note says so. Where nothing is given, nothing was found by keyword search, which does not mean he
-    says nothing about it. The Aramaic that continues after 82:20 (part 20) has no Ethiopic and no image
-    list.'
+    or lack one it does. A name is an image too, and is read from what the text says around it or from
+    the meaning of the name in its source language; so for a name, name_in_text quotes what the text says
+    about it (Ethiopic, with an English rendering), name_meaning gives the meaning of the name as researchers
+    or lexicons give it, with the source, and swedenborg gives his statements on names in general and
+    on the kind of thing named (angels, stars, leaders, the sun, the moon, a quarter). For a number he
+    does not treat, the statements on its parts are given, and the note says so. Where nothing is given,
+    nothing was found by keyword search, which does not mean he says nothing about it. The Aramaic that
+    continues after 82:20 (part 20) has no Ethiopic and no image list.'
   last_updated: '2026-12-31'
 sources:
 - id: bm
@@ -105,6 +109,13 @@ sources:
   citation: 'Emanuel Swedenborg. Divine Wisdom (posthumous). Printed with Apocalypse Explained, vol. 6,
     translated by John C. Ager, revised by John Whitehead. Standard Edition. West Chester, PA: Swedenborg
     Foundation, 2009 (PDF from swedenborg.com). Cited by section.'
+- id: strong
+  citation: 'James Strong. "A Concise Dictionary of the Words in the Hebrew Bible." In The Exhaustive
+    Concordance of the Bible. New York: Hunt & Eaton, 1890. Public domain. Cited by entry number (as given
+    at blueletterbible.org).'
+- id: bdb
+  citation: 'Francis Brown, S. R. Driver and Charles A. Briggs. A Hebrew and English Lexicon of the Old
+    Testament. Oxford: Clarendon Press, 1906. Public domain. Cited s.v. (as given at blueletterbible.org).'
 - id: swedenborg_search
   citation: 'The corpus searched for the images, with the index built for the Animal Apocalypse (scripts/reading_files/animal_apocalypse/swedenborg):
     Arcana Coelestia, Apocalypse Explained, Heaven and Hell, Apocalypse Revealed, True Christian Religion,
@@ -238,6 +249,11 @@ parts:
     - ref: AC 145
       text: In the Word also by “name” is signified the essence of a thing, and by “seeing and calling
         by name” is signified to know the quality.
+    - ref: AR 165
+      text: “name” signifies the quality of anyone; the reason is that everyone in the spiritual world
+        is named according to his quality
+    - ref: AE 676
+      text: In the spiritual world all are named according to the quality of their life
     rules:
     - rule: names are things
       ref: AC 6674
@@ -277,8 +293,37 @@ parts:
     gloss: Uriel
     verses:
     - '72:1'
-    swedenborg: []
-    note: A name not found in the Word; no statement found.
+    name_meaning: &id001
+    - meaning: '"flame of God"'
+      source: strong 222
+    - meaning: '"flame of El or my light is El"'
+      source: bdb s.v. אוּרִיאֵל
+    swedenborg:
+    - ref: AC 145
+      text: In the Word also by “name” is signified the essence of a thing, and by “seeing and calling
+        by name” is signified to know the quality.
+    - ref: AR 165
+      text: “name” signifies the quality of anyone; the reason is that everyone in the spiritual world
+        is named according to his quality
+    - ref: AE 676
+      text: In the spiritual world all are named according to the quality of their life
+    - ref: AC 1705
+      text: In no case does an angel in heaven have any name; it is goods and truths from which names
+        are predicated of them; for instance, “Michael” and the other angels named in the Word are not
+        angels with such names; but they bear these names from the office they fill, whatever it may be.
+    - ref: AC 1754
+      text: The case is similar with the names of angels; and is so here with the names of Eshcol, Aner,
+        and Mamre, who represent angels, in that these names signify the things appertaining to the angels.
+    - ref: AE 735
+      text: by those angels that are mentioned in the Word, as “Michael” and “Raphael,” administrations
+        and functions are meant
+    - ref: AE 90
+      text: in the Word by “angel” nothing else is meant but good and truth which are from the Lord with
+        angel and man
+    - ref: AR 5
+      text: by “angel” the Lord is meant in the supreme sense
+    note: In the Bible the name occurs only in 1 Chronicles 6:24; 15:5, 11 and 2 Chronicles 13:2, books
+      Swedenborg does not count among the books of the Word (AC 10325).
     rules:
     - rule: names are things
       ref: AC 6674
@@ -1732,14 +1777,61 @@ parts:
     - '72:35'
     swedenborg: []
     note: No statement found by keyword search.
+  - term: ዘስሙ ፀሓይ
+    gloss: whose name is sun
+    verses:
+    - '72:4'
+    name_in_text:
+    - '72:4: ወቀዳሚ ይወፅእ ብርሃን ዘየዐቢ ዘስሙ ፀሓይ — and first goes out the greater light, whose name is sun.'
+    swedenborg:
+    - ref: AC 145
+      text: In the Word also by “name” is signified the essence of a thing, and by “seeing and calling
+        by name” is signified to know the quality.
+    - ref: AR 165
+      text: “name” signifies the quality of anyone; the reason is that everyone in the spiritual world
+        is named according to his quality
+    - ref: AE 676
+      text: In the spiritual world all are named according to the quality of their life
+    - ref: AC 337
+      text: By the “sun” is signified love; by the “moon,” faith
+    - ref: AE 72
+      text: the “sun” signifies the Lord in respect to Divine love, thus also Divine love from the Lord
+    - ref: AR 53
+      text: the “sun” when mentioned in reference to the Lord signifies his Divine love, and at the same
+        time his Divine wisdom
+    rules:
+    - rule: names are things
+      ref: AC 6674
+      text: for all names in the Word signify things, and comprise in sum total all things that belong
+        to the subject that is being treated of, thus its quality and state
   - term: ይሰመይ
     gloss: it is called
     verses:
     - '72:35'
     - '72:36'
+    name_in_text:
+    - '72:35: ብርሃን ዐቢይ ዘለዓለም ዘይሰመይ ፀሓየ ለዓለመ ዓለም — the great light, eternal, which is called sun for ever
+      and ever.'
+    - '72:36: ብርሃን ዐቢይ ዘይሰመይ በአርአያ ዚኣሁ በከመ አዘዘ እግዚእ — the great light, which is named according to its
+      appearance, as the Lord commanded.'
     swedenborg:
+    - ref: AC 145
+      text: In the Word also by “name” is signified the essence of a thing, and by “seeing and calling
+        by name” is signified to know the quality.
+    - ref: AR 165
+      text: “name” signifies the quality of anyone; the reason is that everyone in the spiritual world
+        is named according to his quality
+    - ref: AE 676
+      text: In the spiritual world all are named according to the quality of their life
     - ref: AC 3421
       text: as “to call names” or “a name” signifies the quality
+    - ref: AC 337
+      text: By the “sun” is signified love; by the “moon,” faith
+    - ref: AE 72
+      text: the “sun” signifies the Lord in respect to Divine love, thus also Divine love from the Lord
+    - ref: AR 53
+      text: the “sun” when mentioned in reference to the Lord signifies his Divine love, and at the same
+        time his Divine wisdom
     rules:
     - rule: names are things
       ref: AC 6674
@@ -1922,6 +2014,34 @@ parts:
       text: In all these passages, “luminaries” signify love and faith.
     - ref: AR 832
       text: By “small and great” those are signified who are in a lesser and in a greater degree
+  - term: ዘስሙ ወርኅ
+    gloss: whose name is moon
+    verses:
+    - '73:1'
+    name_in_text:
+    - '73:1: ትእዛዘ ለብርሃን ንኡስ ዘስሙ ወርኅ — a law for the lesser light, whose name is moon.'
+    swedenborg:
+    - ref: AC 145
+      text: In the Word also by “name” is signified the essence of a thing, and by “seeing and calling
+        by name” is signified to know the quality.
+    - ref: AR 165
+      text: “name” signifies the quality of anyone; the reason is that everyone in the spiritual world
+        is named according to his quality
+    - ref: AE 676
+      text: In the spiritual world all are named according to the quality of their life
+    - ref: AC 3693
+      text: the “moon” denotes intelligence, and the “sun” wisdom, from the Lord
+    - ref: AR 935
+      text: truth of the understanding and of faith is signified by “the moon”
+    - ref: HH 118
+      text: Before the right eye he is seen exactly like a sun, as it were, with a glow and size like
+        that of the sun of the world. But before the left eye he is not seen as a sun, but as a moon,
+        glowing white like the moon of our earth, and of like size, but more brilliant
+    rules:
+    - rule: names are things
+      ref: AC 6674
+      text: for all names in the Word signify things, and comprise in sum total all things that belong
+        to the subject that is being treated of, thus its quality and state
   - term: ወርኅ
     gloss: moon
     verses:
@@ -2458,8 +2578,33 @@ parts:
     gloss: Uriel
     verses:
     - '74:2'
-    swedenborg: []
-    note: A name not found in the Word; no statement found.
+    name_meaning: *id001
+    swedenborg:
+    - ref: AC 145
+      text: In the Word also by “name” is signified the essence of a thing, and by “seeing and calling
+        by name” is signified to know the quality.
+    - ref: AR 165
+      text: “name” signifies the quality of anyone; the reason is that everyone in the spiritual world
+        is named according to his quality
+    - ref: AE 676
+      text: In the spiritual world all are named according to the quality of their life
+    - ref: AC 1705
+      text: In no case does an angel in heaven have any name; it is goods and truths from which names
+        are predicated of them; for instance, “Michael” and the other angels named in the Word are not
+        angels with such names; but they bear these names from the office they fill, whatever it may be.
+    - ref: AC 1754
+      text: The case is similar with the names of angels; and is so here with the names of Eshcol, Aner,
+        and Mamre, who represent angels, in that these names signify the things appertaining to the angels.
+    - ref: AE 735
+      text: by those angels that are mentioned in the Word, as “Michael” and “Raphael,” administrations
+        and functions are meant
+    - ref: AE 90
+      text: in the Word by “angel” nothing else is meant but good and truth which are from the Lord with
+        angel and man
+    - ref: AR 5
+      text: by “angel” the Lord is meant in the supreme sense
+    note: In the Bible the name occurs only in 1 Chronicles 6:24; 15:5, 11 and 2 Chronicles 13:2, books
+      Swedenborg does not count among the books of the Word (AC 10325).
     rules:
     - rule: names are things
       ref: AC 6674
@@ -3744,8 +3889,33 @@ parts:
     gloss: Uriel
     verses:
     - '75:3'
-    swedenborg: []
-    note: A name not found in the Word; no statement found.
+    name_meaning: *id001
+    swedenborg:
+    - ref: AC 145
+      text: In the Word also by “name” is signified the essence of a thing, and by “seeing and calling
+        by name” is signified to know the quality.
+    - ref: AR 165
+      text: “name” signifies the quality of anyone; the reason is that everyone in the spiritual world
+        is named according to his quality
+    - ref: AE 676
+      text: In the spiritual world all are named according to the quality of their life
+    - ref: AC 1705
+      text: In no case does an angel in heaven have any name; it is goods and truths from which names
+        are predicated of them; for instance, “Michael” and the other angels named in the Word are not
+        angels with such names; but they bear these names from the office they fill, whatever it may be.
+    - ref: AC 1754
+      text: The case is similar with the names of angels; and is so here with the names of Eshcol, Aner,
+        and Mamre, who represent angels, in that these names signify the things appertaining to the angels.
+    - ref: AE 735
+      text: by those angels that are mentioned in the Word, as “Michael” and “Raphael,” administrations
+        and functions are meant
+    - ref: AE 90
+      text: in the Word by “angel” nothing else is meant but good and truth which are from the Lord with
+        angel and man
+    - ref: AR 5
+      text: by “angel” the Lord is meant in the supreme sense
+    note: In the Bible the name occurs only in 1 Chronicles 6:24; 15:5, 11 and 2 Chronicles 13:2, books
+      Swedenborg does not count among the books of the Word (AC 10325).
     rules:
     - rule: names are things
       ref: AC 6674
@@ -3960,8 +4130,33 @@ parts:
     gloss: Uriel
     verses:
     - '75:4'
-    swedenborg: []
-    note: A name not found in the Word; no statement found.
+    name_meaning: *id001
+    swedenborg:
+    - ref: AC 145
+      text: In the Word also by “name” is signified the essence of a thing, and by “seeing and calling
+        by name” is signified to know the quality.
+    - ref: AR 165
+      text: “name” signifies the quality of anyone; the reason is that everyone in the spiritual world
+        is named according to his quality
+    - ref: AE 676
+      text: In the spiritual world all are named according to the quality of their life
+    - ref: AC 1705
+      text: In no case does an angel in heaven have any name; it is goods and truths from which names
+        are predicated of them; for instance, “Michael” and the other angels named in the Word are not
+        angels with such names; but they bear these names from the office they fill, whatever it may be.
+    - ref: AC 1754
+      text: The case is similar with the names of angels; and is so here with the names of Eshcol, Aner,
+        and Mamre, who represent angels, in that these names signify the things appertaining to the angels.
+    - ref: AE 735
+      text: by those angels that are mentioned in the Word, as “Michael” and “Raphael,” administrations
+        and functions are meant
+    - ref: AE 90
+      text: in the Word by “angel” nothing else is meant but good and truth which are from the Lord with
+        angel and man
+    - ref: AR 5
+      text: by “angel” the Lord is meant in the supreme sense
+    note: In the Bible the name occurs only in 1 Chronicles 6:24; 15:5, 11 and 2 Chronicles 13:2, books
+      Swedenborg does not count among the books of the Word (AC 10325).
     rules:
     - rule: names are things
       ref: AC 6674
@@ -4668,6 +4863,43 @@ parts:
       ref: AE 600a
       text: It is from this way of facing that the “right” signifies truth in light, and the “left” truth
         in shade
+  - term: ዘስሙ ጽባሓይ
+    gloss: whose name is eastern
+    verses:
+    - '76:5'
+    name_in_text:
+    - '76:5: ወይወፅእ ቀዳማይ ነፋስ እምእልኩ ኀዋኅው ዘስሙ ጽባሓይ — and the first wind goes out from these gates, whose
+      name is eastern.'
+    swedenborg:
+    - ref: AC 145
+      text: In the Word also by “name” is signified the essence of a thing, and by “seeing and calling
+        by name” is signified to know the quality.
+    - ref: AR 165
+      text: “name” signifies the quality of anyone; the reason is that everyone in the spiritual world
+        is named according to his quality
+    - ref: AE 676
+      text: In the spiritual world all are named according to the quality of their life
+    - ref: AC 658
+      text: The “east” there signifies the Lord
+    - ref: AE 239a
+      text: for “east” and “west” signify where the good of love is clear and obscure
+    - ref: AE 130b
+      text: the “wind” of Jehovah in the Word signifies Divine truth
+    - ref: AR 334
+      text: That “wind” and “storm” signify reasoning
+    rules:
+    - rule: names are things
+      ref: AC 6674
+      text: for all names in the Word signify things, and comprise in sum total all things that belong
+        to the subject that is being treated of, thus its quality and state
+    - rule: east, right and south
+      ref: HH 142
+      text: to the angels the east is always before the face, the west behind, the south to the right,
+        and the north to the left.
+    - rule: east, right and south
+      ref: AE 600a
+      text: It is from this way of facing that the “right” signifies truth in light, and the “left” truth
+        in shade
   - term: መስዕ
     gloss: north
     verses:
@@ -5002,12 +5234,32 @@ parts:
     gloss: sea (the name given to the north)
     verses:
     - '76:10'
+    name_in_text:
+    - '76:10: ነፋሳት ዘመንገለ መስዕ ዘስሙ ባሕር — the winds of the north, whose name is baḥr (sea).'
+    name_meaning:
+    - meaning: '"the name bāḥr, ''north,'' being unrelated to any great sea, may also be the result of
+        a learned scribal interpretation of βορέας"; "All these explanations are glosses, introduced by
+        zasemu ''which is called ...''"'
+      source: neugebauer 26
     swedenborg:
+    - ref: AC 145
+      text: In the Word also by “name” is signified the essence of a thing, and by “seeing and calling
+        by name” is signified to know the quality.
+    - ref: AR 165
+      text: “name” signifies the quality of anyone; the reason is that everyone in the spiritual world
+        is named according to his quality
+    - ref: AE 676
+      text: In the spiritual world all are named according to the quality of their life
     - ref: AE 275a
       text: “sea” signifies the generals of truth
     - ref: TCR 123
       passage: citing Mark 4:39
       text: for here, as in many other places, the “sea” signifies hell.
+    - ref: AE 239a
+      text: and “north” and “south” where the truth of faith is in obscurity and where it is in clearness
+    - ref: AC 1605
+      text: The “north” signifies those who are out of the church, namely, those who are in darkness as
+        regards the truths
     rules:
     - rule: names are things
       ref: AC 6674
@@ -5091,7 +5343,20 @@ parts:
     gloss: Methuselah
     verses:
     - '76:14'
+    name_meaning: &id002
+    - meaning: '"man of a dart"'
+      source: strong 4968
+    - meaning: '"? man of the dart"'
+      source: bdb s.v. מְתוּשֶׁלַח
     swedenborg:
+    - ref: AC 145
+      text: In the Word also by “name” is signified the essence of a thing, and by “seeing and calling
+        by name” is signified to know the quality.
+    - ref: AR 165
+      text: “name” signifies the quality of anyone; the reason is that everyone in the spiritual world
+        is named according to his quality
+    - ref: AE 676
+      text: In the spiritual world all are named according to the quality of their life
     - ref: AC 483
       passage: Gen 5
       text: “Seth,” “Enosh,” “Kenan,” “Mahalalel,” “Jared,” “Enoch,” “Methuselah,” “Lamech,” “Noah,” are
@@ -5154,7 +5419,7 @@ parts:
     ref: '77:1'
     note: 'Black: the Aramaic (4QEnastr^b 23 2) has "because there the Great One dwells"; "The Aram. assumes
       an etymology from Heb. …; the translator reads the text as … καταβαίνει ὁ ὕψιστος". Milik''s translation
-      of the Aramaic: "and they call the south South (dārōm), because the Great One dwells (dāʾer rabbā)
+      of the Aramaic: "and they call the south South (darôm), because the Great One dwells (dā''er rabbâ)
       there, and in it dwells [. . .] blessed forever." He calls it a "popular etymology".'
     source: black 36; milik 289–290
   - kind: text
@@ -5183,13 +5448,21 @@ parts:
       of them was for the dwelling of the sons of men in it; and one of them for all [the seas, and the
       rivers; and one of them] for the deserts and for the Seven and for the Paradise of righteousness."
       Black calls "the Seven" "a fascinating but unsupported guess".'
-    source: milik 289, 291; black 37
+    source: milik 290, 291; black 37
   images:
   - term: ይጼውዕዎ
     gloss: they call it
     verses:
     - '77:1'
     swedenborg:
+    - ref: AC 145
+      text: In the Word also by “name” is signified the essence of a thing, and by “seeing and calling
+        by name” is signified to know the quality.
+    - ref: AR 165
+      text: “name” signifies the quality of anyone; the reason is that everyone in the spiritual world
+        is named according to his quality
+    - ref: AE 676
+      text: In the spiritual world all are named according to the quality of their life
     - ref: AC 3421
       text: as “to call names” or “a name” signifies the quality
     rules:
@@ -5223,12 +5496,36 @@ parts:
     gloss: eastern (east)
     verses:
     - '77:1'
+    name_in_text:
+    - '77:1: ይጼውዕዎ ለነፋስ ቀዳማዊ ጽባሓዊ እስመ ቀዳማዊ ውእቱ — they call the first quarter eastern, because it is the
+      first.'
+    name_meaning:
+    - meaning: '"At 77.1 Eth. the wind is called ''east'' because it is qadāmāwi, ''chief, first''"; after
+        Dillmann, the Aramaic word "can mean both ''first, chief'' or ''in front'' — The East is ''in
+        front''"'
+      source: black 35–36
+    - meaning: 'the Aramaic of 77:3 (Milik''s translation): "[And the east (they call)] East (midnaḥ)
+        because from there arise (dᵉnaḥ) the bodies of the heavens; and also (they call it) mizraḥ because
+        thence they arise (zᵉraḥ)"'
+      source: milik 290
     swedenborg:
+    - ref: AC 145
+      text: In the Word also by “name” is signified the essence of a thing, and by “seeing and calling
+        by name” is signified to know the quality.
+    - ref: AR 165
+      text: “name” signifies the quality of anyone; the reason is that everyone in the spiritual world
+        is named according to his quality
+    - ref: AE 676
+      text: In the spiritual world all are named according to the quality of their life
     - ref: AC 658
       text: The “east” there signifies the Lord
     - ref: AE 239a
       text: for “east” and “west” signify where the good of love is clear and obscure
     rules:
+    - rule: names are things
+      ref: AC 6674
+      text: for all names in the Word signify things, and comprise in sum total all things that belong
+        to the subject that is being treated of, thus its quality and state
     - rule: east, right and south
       ref: HH 142
       text: to the angels the east is always before the face, the west behind, the south to the right,
@@ -5243,13 +5540,37 @@ parts:
     - '77:1'
     aramaic:
     - לדרומא דרום (4QEnastr^c 1 ii 15; 4QEnastr^b 23 3)
+    name_in_text:
+    - '77:1: ወይጼውዕዎ ለካልእ አዜብ እስመ ልዑል ህየ ይወርድ — and they call the second south, because the Most High descends
+      there.'
+    name_meaning:
+    - meaning: 'Milik''s translation of the Aramaic: "and they call the south South (darôm), because the
+        Great One dwells (dā''er rabbâ) there"; "The popular etymology of the name of the southern region,
+        דרומא, is דאר רבא, ''the Great One dwells (there)'', darômâ being close to dār-robbâ"; "Martin,
+        p. 178, explains darôm alternatively by yarad ram or by dar ram"'
+      source: milik 289–290
+    - meaning: '"The Aram. assumes an etymology from Heb. …; the translator reads the text as … καταβαίνει
+        ὁ ὕψιστος"'
+      source: black 36
     swedenborg:
+    - ref: AC 145
+      text: In the Word also by “name” is signified the essence of a thing, and by “seeing and calling
+        by name” is signified to know the quality.
+    - ref: AR 165
+      text: “name” signifies the quality of anyone; the reason is that everyone in the spiritual world
+        is named according to his quality
+    - ref: AE 676
+      text: In the spiritual world all are named according to the quality of their life
     - ref: AE 239a
       text: and “north” and “south” where the truth of faith is in obscurity and where it is in clearness
     - ref: AC 1605
       text: But the “south” signifies those who are within the church, that is, who are in the light as
         regards knowledges; and it likewise signifies the light itself.
     rules:
+    - rule: names are things
+      ref: AC 6674
+      text: for all names in the Word signify things, and comprise in sum total all things that belong
+        to the subject that is being treated of, thus its quality and state
     - rule: east, right and south
       ref: HH 142
       text: to the angels the east is always before the face, the west behind, the south to the right,
@@ -5318,15 +5639,42 @@ parts:
     gloss: its name, "diminished"
     verses:
     - '77:2'
+    name_in_text:
+    - '77:2: ወለነፋስ ዘእምዕራብ ስሙ ንቱግ እስመ በህየ የሐጽጹ ኵሉ ብርሃናተ ሰማይ ወይወርዱ — and the quarter of the west, its name
+      is "diminished", because there all the lights of heaven wane and go down.'
+    name_meaning:
+    - meaning: '"In 77,2 netug is assigned to the west and derived from the meaning ''diminish''"'
+      source: neugebauer 25
+    - meaning: 'Milik''s translation of the Aramaic: "And the great quarter (they call) the West quarter,
+        because there go the stars of heaven; there they set and there all stars enter. And for this reason
+        they call it West."'
+      source: milik 289
     swedenborg:
     - ref: AC 145
       text: In the Word also by “name” is signified the essence of a thing, and by “seeing and calling
         by name” is signified to know the quality.
+    - ref: AR 165
+      text: “name” signifies the quality of anyone; the reason is that everyone in the spiritual world
+        is named according to his quality
+    - ref: AE 676
+      text: In the spiritual world all are named according to the quality of their life
+    - ref: AE 239a
+      text: for “east” and “west” signify where the good of love is clear and obscure
+    - ref: AC 3693
+      text: the “going down of the sun” denotes the obscurity of each
     rules:
     - rule: names are things
       ref: AC 6674
       text: for all names in the Word signify things, and comprise in sum total all things that belong
         to the subject that is being treated of, thus its quality and state
+    - rule: east, right and south
+      ref: HH 142
+      text: to the angels the east is always before the face, the west behind, the south to the right,
+        and the north to the left.
+    - rule: east, right and south
+      ref: AE 600a
+      text: It is from this way of facing that the “right” signifies truth in light, and the “left” truth
+        in shade
   - term: የሐጽጹ
     gloss: they wane
     verses:
@@ -5380,6 +5728,45 @@ parts:
       text: The “north” signifies those who are out of the church, namely, those who are in darkness as
         regards the truths
     rules:
+    - rule: east, right and south
+      ref: HH 142
+      text: to the angels the east is always before the face, the west behind, the south to the right,
+        and the north to the left.
+    - rule: east, right and south
+      ref: AE 600a
+      text: It is from this way of facing that the “right” signifies truth in light, and the “left” truth
+        in shade
+  - term: ዘስሙ መስዕ
+    gloss: whose name is north
+    verses:
+    - '77:3'
+    name_in_text:
+    - '77:3: ወራብዕ ነፋስ ዘስሙ መስዕ ይትከፈል ሠለስተ ክፍለ — and the fourth quarter, whose name is north, is divided
+      into three parts.'
+    name_meaning:
+    - meaning: 'Milik''s translation of the Aramaic: "[And the north (they call) North], because in it
+        all the bodies (lit. vessels) of the heavens hide and gather together and revolve, and proceed
+        to the east of the heavens."'
+      source: milik 289–290
+    swedenborg:
+    - ref: AC 145
+      text: In the Word also by “name” is signified the essence of a thing, and by “seeing and calling
+        by name” is signified to know the quality.
+    - ref: AR 165
+      text: “name” signifies the quality of anyone; the reason is that everyone in the spiritual world
+        is named according to his quality
+    - ref: AE 676
+      text: In the spiritual world all are named according to the quality of their life
+    - ref: AE 239a
+      text: and “north” and “south” where the truth of faith is in obscurity and where it is in clearness
+    - ref: AC 1605
+      text: The “north” signifies those who are out of the church, namely, those who are in darkness as
+        regards the truths
+    rules:
+    - rule: names are things
+      ref: AC 6674
+      text: for all names in the Word signify things, and comprise in sum total all things that belong
+        to the subject that is being treated of, thus its quality and state
     - rule: east, right and south
       ref: HH 142
       text: to the angels the east is always before the face, the west behind, the south to the right,
@@ -5541,7 +5928,7 @@ parts:
     note: 'Milik''s translation of the Aramaic: "[And I saw] seven mountains, [higher than] all the mountains
       [which are on the] earth; and snow comes down upon them". Black: "and snow comes down upon them"
       is certain.'
-    source: milik 289; black 37
+    source: milik 290; black 37
   - kind: manuscript
     ref: 77:4–8
     note: 'Square brackets in the translation are Charles''s: [and some say: into the desert].'
@@ -5966,6 +6353,11 @@ parts:
     - ref: AC 145
       text: In the Word also by “name” is signified the essence of a thing, and by “seeing and calling
         by name” is signified to know the quality.
+    - ref: AR 165
+      text: “name” signifies the quality of anyone; the reason is that everyone in the spiritual world
+        is named according to his quality
+    - ref: AE 676
+      text: In the spiritual world all are named according to the quality of their life
     rules:
     - rule: names are things
       ref: AC 6674
@@ -5975,8 +6367,30 @@ parts:
     gloss: Oryares; Tomas (names of the sun)
     verses:
     - '78:1'
-    swedenborg: []
-    note: A name not found in the Word; no statement found.
+    name_meaning:
+    - meaning: '"Halévy points out that the two names of the sun given here correspond to the two seasons
+        of the year in Palestine"; Oryares "is the sun when his power is diminished in the winter season";
+        the second name, "altered into Tomas", "denotes the sun when the heat is powerful in the summer"'
+      source: charles1912 166–167
+    - meaning: '"the two names for the sun correspond to the two seasons of the year"; "the ''wet'' season
+        Oryāres … followed by summer, the ''dry'' or ''hot'' season (Tomas …)"'
+      source: black 37
+    swedenborg:
+    - ref: AC 145
+      text: In the Word also by “name” is signified the essence of a thing, and by “seeing and calling
+        by name” is signified to know the quality.
+    - ref: AR 165
+      text: “name” signifies the quality of anyone; the reason is that everyone in the spiritual world
+        is named according to his quality
+    - ref: AE 676
+      text: In the spiritual world all are named according to the quality of their life
+    - ref: AC 337
+      text: By the “sun” is signified love; by the “moon,” faith
+    - ref: AE 72
+      text: the “sun” signifies the Lord in respect to Divine love, thus also Divine love from the Lord
+    - ref: AR 53
+      text: the “sun” when mentioned in reference to the Lord signifies his Divine love, and at the same
+        time his Divine wisdom
     rules:
     - rule: names are things
       ref: AC 6674
@@ -6032,8 +6446,34 @@ parts:
     gloss: Asonya; Ebla; Benase; Eraʿ (names of the moon)
     verses:
     - '78:2'
-    swedenborg: []
-    note: A name not found in the Word; no statement found.
+    name_meaning:
+    - meaning: '"Halévy attempts to show that the four names of the moon are connected with its various
+        phases. But this seems improbable." The derivations then given: Asonya "the name of the moon in
+        connexion with its likeness to the human face; cf. ver. 17"; Ebla "the pale star", "the moon in
+        her waning period"; Benase, from "to cover", "the moon in the period of conjunction when she is
+        invisible"; Eraʿe "a designation of the waxing or full moon"'
+      source: charles1912 167
+    - meaning: Asonya "may be connected with Accadian sin, sen, 'moon'"; Ebla "can only be … 'the white
+        one'"; Eraʿe "'moon'"; Benase "is probably corrupt in the first syllable (Dillmann) unless it
+        stands for … 'man' (cf. 78.17)"
+      source: black 37
+    swedenborg:
+    - ref: AC 145
+      text: In the Word also by “name” is signified the essence of a thing, and by “seeing and calling
+        by name” is signified to know the quality.
+    - ref: AR 165
+      text: “name” signifies the quality of anyone; the reason is that everyone in the spiritual world
+        is named according to his quality
+    - ref: AE 676
+      text: In the spiritual world all are named according to the quality of their life
+    - ref: AC 3693
+      text: the “moon” denotes intelligence, and the “sun” wisdom, from the Lord
+    - ref: AR 935
+      text: truth of the understanding and of faith is signified by “the moon”
+    - ref: HH 118
+      text: Before the right eye he is seen exactly like a sun, as it were, with a glow and size like
+        that of the sun of the world. But before the left eye he is not seen as a sun, but as a moon,
+        glowing white like the moon of our earth, and of like size, but more brilliant
     rules:
     - rule: names are things
       ref: AC 6674
@@ -6727,8 +7167,33 @@ parts:
     gloss: Uriel
     verses:
     - '78:10'
-    swedenborg: []
-    note: A name not found in the Word; no statement found.
+    name_meaning: *id001
+    swedenborg:
+    - ref: AC 145
+      text: In the Word also by “name” is signified the essence of a thing, and by “seeing and calling
+        by name” is signified to know the quality.
+    - ref: AR 165
+      text: “name” signifies the quality of anyone; the reason is that everyone in the spiritual world
+        is named according to his quality
+    - ref: AE 676
+      text: In the spiritual world all are named according to the quality of their life
+    - ref: AC 1705
+      text: In no case does an angel in heaven have any name; it is goods and truths from which names
+        are predicated of them; for instance, “Michael” and the other angels named in the Word are not
+        angels with such names; but they bear these names from the office they fill, whatever it may be.
+    - ref: AC 1754
+      text: The case is similar with the names of angels; and is so here with the names of Eshcol, Aner,
+        and Mamre, who represent angels, in that these names signify the things appertaining to the angels.
+    - ref: AE 735
+      text: by those angels that are mentioned in the Word, as “Michael” and “Raphael,” administrations
+        and functions are meant
+    - ref: AE 90
+      text: in the Word by “angel” nothing else is meant but good and truth which are from the Lord with
+        angel and man
+    - ref: AR 5
+      text: by “angel” the Lord is meant in the supreme sense
+    note: In the Bible the name occurs only in 1 Chronicles 6:24; 15:5, 11 and 2 Chronicles 13:2, books
+      Swedenborg does not count among the books of the Word (AC 10325).
     rules:
     - rule: names are things
       ref: AC 6674
@@ -6890,14 +7355,44 @@ parts:
     - '78:12'
     aramaic:
     - ח°ד°ש°ין (4QEnastr^b 25 4)
+    name_in_text:
+    - '78:12: ወቀዳሚት ዕለት ሠርቀ ትሰመይ እስመ በይእቲ ዕለት ይትነሣእ ላዕሌሃ ብርሃን — and the first day is called "rising",
+      because on that day light rises upon it.'
+    name_meaning:
+    - meaning: '"When our translator wishes to render ''new moon'' he puts" ሠርቅ "as in" 78:12'
+      source: charles1912 167
     swedenborg:
+    - ref: AC 145
+      text: In the Word also by “name” is signified the essence of a thing, and by “seeing and calling
+        by name” is signified to know the quality.
+    - ref: AR 165
+      text: “name” signifies the quality of anyone; the reason is that everyone in the spiritual world
+        is named according to his quality
+    - ref: AE 676
+      text: In the spiritual world all are named according to the quality of their life
     - ref: AC 9188
       text: “heaven,” the “stars,” and “new moons” denote knowledges and memory-knowledges
+    - ref: AE 644c
+      text: “the sun that He maketh to rise on the evil and on the good” signifies the Divine good flowing
+        in
+    rules:
+    - rule: names are things
+      ref: AC 6674
+      text: for all names in the Word signify things, and comprise in sum total all things that belong
+        to the subject that is being treated of, thus its quality and state
   - term: ትሰመይ
     gloss: it is called
     verses:
     - '78:12'
     swedenborg:
+    - ref: AC 145
+      text: In the Word also by “name” is signified the essence of a thing, and by “seeing and calling
+        by name” is signified to know the quality.
+    - ref: AR 165
+      text: “name” signifies the quality of anyone; the reason is that everyone in the spiritual world
+        is named according to his quality
+    - ref: AE 676
+      text: In the spiritual world all are named according to the quality of their life
     - ref: AC 3421
       text: as “to call names” or “a name” signifies the quality
     rules:
@@ -7305,7 +7800,16 @@ parts:
     gloss: Methuselah
     verses:
     - '79:1'
+    name_meaning: *id002
     swedenborg:
+    - ref: AC 145
+      text: In the Word also by “name” is signified the essence of a thing, and by “seeing and calling
+        by name” is signified to know the quality.
+    - ref: AR 165
+      text: “name” signifies the quality of anyone; the reason is that everyone in the spiritual world
+        is named according to his quality
+    - ref: AE 676
+      text: In the spiritual world all are named according to the quality of their life
     - ref: AC 483
       passage: Gen 5
       text: “Seth,” “Enosh,” “Kenan,” “Mahalalel,” “Jared,” “Enoch,” “Methuselah,” “Lamech,” “Noah,” are
@@ -7647,8 +8151,33 @@ parts:
     gloss: Uriel
     verses:
     - '79:6'
-    swedenborg: []
-    note: A name not found in the Word; no statement found.
+    name_meaning: *id001
+    swedenborg:
+    - ref: AC 145
+      text: In the Word also by “name” is signified the essence of a thing, and by “seeing and calling
+        by name” is signified to know the quality.
+    - ref: AR 165
+      text: “name” signifies the quality of anyone; the reason is that everyone in the spiritual world
+        is named according to his quality
+    - ref: AE 676
+      text: In the spiritual world all are named according to the quality of their life
+    - ref: AC 1705
+      text: In no case does an angel in heaven have any name; it is goods and truths from which names
+        are predicated of them; for instance, “Michael” and the other angels named in the Word are not
+        angels with such names; but they bear these names from the office they fill, whatever it may be.
+    - ref: AC 1754
+      text: The case is similar with the names of angels; and is so here with the names of Eshcol, Aner,
+        and Mamre, who represent angels, in that these names signify the things appertaining to the angels.
+    - ref: AE 735
+      text: by those angels that are mentioned in the Word, as “Michael” and “Raphael,” administrations
+        and functions are meant
+    - ref: AE 90
+      text: in the Word by “angel” nothing else is meant but good and truth which are from the Lord with
+        angel and man
+    - ref: AR 5
+      text: by “angel” the Lord is meant in the supreme sense
+    note: In the Bible the name occurs only in 1 Chronicles 6:24; 15:5, 11 and 2 Chronicles 13:2, books
+      Swedenborg does not count among the books of the Word (AC 10325).
     rules:
     - rule: names are things
       ref: AC 6674
@@ -7754,8 +8283,33 @@ parts:
     gloss: Uriel
     verses:
     - '80:1'
-    swedenborg: []
-    note: A name not found in the Word; no statement found.
+    name_meaning: *id001
+    swedenborg:
+    - ref: AC 145
+      text: In the Word also by “name” is signified the essence of a thing, and by “seeing and calling
+        by name” is signified to know the quality.
+    - ref: AR 165
+      text: “name” signifies the quality of anyone; the reason is that everyone in the spiritual world
+        is named according to his quality
+    - ref: AE 676
+      text: In the spiritual world all are named according to the quality of their life
+    - ref: AC 1705
+      text: In no case does an angel in heaven have any name; it is goods and truths from which names
+        are predicated of them; for instance, “Michael” and the other angels named in the Word are not
+        angels with such names; but they bear these names from the office they fill, whatever it may be.
+    - ref: AC 1754
+      text: The case is similar with the names of angels; and is so here with the names of Eshcol, Aner,
+        and Mamre, who represent angels, in that these names signify the things appertaining to the angels.
+    - ref: AE 735
+      text: by those angels that are mentioned in the Word, as “Michael” and “Raphael,” administrations
+        and functions are meant
+    - ref: AE 90
+      text: in the Word by “angel” nothing else is meant but good and truth which are from the Lord with
+        angel and man
+    - ref: AR 5
+      text: by “angel” the Lord is meant in the supreme sense
+    note: In the Bible the name occurs only in 1 Chronicles 6:24; 15:5, 11 and 2 Chronicles 13:2, books
+      Swedenborg does not count among the books of the Word (AC 10325).
     rules:
     - rule: names are things
       ref: AC 6674
@@ -7782,7 +8336,18 @@ parts:
     gloss: Enoch
     verses:
     - '80:1'
+    name_meaning: &id003
+    - meaning: '"initiated"'
+      source: strong 2585
     swedenborg:
+    - ref: AC 145
+      text: In the Word also by “name” is signified the essence of a thing, and by “seeing and calling
+        by name” is signified to know the quality.
+    - ref: AR 165
+      text: “name” signifies the quality of anyone; the reason is that everyone in the spiritual world
+        is named according to his quality
+    - ref: AE 676
+      text: In the spiritual world all are named according to the quality of their life
     - ref: AE 728
       passage: Gen 5:24
       text: Who are here meant by “Enoch,” and what “Enoch” signifies, has been disclosed to me from heaven,
@@ -8240,7 +8805,16 @@ parts:
     gloss: Enoch
     verses:
     - '81:1'
+    name_meaning: *id003
     swedenborg:
+    - ref: AC 145
+      text: In the Word also by “name” is signified the essence of a thing, and by “seeing and calling
+        by name” is signified to know the quality.
+    - ref: AR 165
+      text: “name” signifies the quality of anyone; the reason is that everyone in the spiritual world
+        is named according to his quality
+    - ref: AE 676
+      text: In the spiritual world all are named according to the quality of their life
     - ref: AE 728
       passage: Gen 5:24
       text: Who are here meant by “Enoch,” and what “Enoch” signifies, has been disclosed to me from heaven,
@@ -8560,7 +9134,16 @@ parts:
     gloss: Methuselah
     verses:
     - '81:5'
+    name_meaning: *id002
     swedenborg:
+    - ref: AC 145
+      text: In the Word also by “name” is signified the essence of a thing, and by “seeing and calling
+        by name” is signified to know the quality.
+    - ref: AR 165
+      text: “name” signifies the quality of anyone; the reason is that everyone in the spiritual world
+        is named according to his quality
+    - ref: AE 676
+      text: In the spiritual world all are named according to the quality of their life
     - ref: AC 483
       passage: Gen 5
       text: “Seth,” “Enosh,” “Kenan,” “Mahalalel,” “Jared,” “Enoch,” “Methuselah,” “Lamech,” “Noah,” are
@@ -8863,7 +9446,16 @@ parts:
     gloss: Methuselah
     verses:
     - '82:1'
+    name_meaning: *id002
     swedenborg:
+    - ref: AC 145
+      text: In the Word also by “name” is signified the essence of a thing, and by “seeing and calling
+        by name” is signified to know the quality.
+    - ref: AR 165
+      text: “name” signifies the quality of anyone; the reason is that everyone in the spiritual world
+        is named according to his quality
+    - ref: AE 676
+      text: In the spiritual world all are named according to the quality of their life
     - ref: AC 483
       passage: Gen 5
       text: “Seth,” “Enosh,” “Kenan,” “Mahalalel,” “Jared,” “Enoch,” “Methuselah,” “Lamech,” “Noah,” are
@@ -9469,8 +10061,33 @@ parts:
     gloss: Uriel
     verses:
     - '82:7'
-    swedenborg: []
-    note: A name not found in the Word; no statement found.
+    name_meaning: *id001
+    swedenborg:
+    - ref: AC 145
+      text: In the Word also by “name” is signified the essence of a thing, and by “seeing and calling
+        by name” is signified to know the quality.
+    - ref: AR 165
+      text: “name” signifies the quality of anyone; the reason is that everyone in the spiritual world
+        is named according to his quality
+    - ref: AE 676
+      text: In the spiritual world all are named according to the quality of their life
+    - ref: AC 1705
+      text: In no case does an angel in heaven have any name; it is goods and truths from which names
+        are predicated of them; for instance, “Michael” and the other angels named in the Word are not
+        angels with such names; but they bear these names from the office they fill, whatever it may be.
+    - ref: AC 1754
+      text: The case is similar with the names of angels; and is so here with the names of Eshcol, Aner,
+        and Mamre, who represent angels, in that these names signify the things appertaining to the angels.
+    - ref: AE 735
+      text: by those angels that are mentioned in the Word, as “Michael” and “Raphael,” administrations
+        and functions are meant
+    - ref: AE 90
+      text: in the Word by “angel” nothing else is meant but good and truth which are from the Lord with
+        angel and man
+    - ref: AR 5
+      text: by “angel” the Lord is meant in the supreme sense
+    note: In the Bible the name occurs only in 1 Chronicles 6:24; 15:5, 11 and 2 Chronicles 13:2, books
+      Swedenborg does not count among the books of the Word (AC 10325).
     rules:
     - rule: names are things
       ref: AC 6674
@@ -9743,6 +10360,11 @@ parts:
     - ref: AC 145
       text: In the Word also by “name” is signified the essence of a thing, and by “seeing and calling
         by name” is signified to know the quality.
+    - ref: AR 165
+      text: “name” signifies the quality of anyone; the reason is that everyone in the spiritual world
+        is named according to his quality
+    - ref: AE 676
+      text: In the spiritual world all are named according to the quality of their life
     rules:
     - rule: names are things
       ref: AC 6674
@@ -9974,8 +10596,45 @@ parts:
     gloss: Melkiel, Helemmelek, Miliel and Narel
     verses:
     - '82:13'
-    swedenborg: []
-    note: A name not found in the Word; no statement found.
+    name_in_text:
+    - '82:13: ወእሉ አስማቲሆሙ ለመራሕያን እለ ይፈልጡ አርባዕተ መክፈልተ ዓመት — and these are the names of the leaders who separate
+      the four parts of the year.'
+    name_meaning:
+    - meaning: '"Milkiel … is simply an inversion of Helemmelek … as Halévy has shown"; Charles also gives
+        Hebrew derivations of Meleyal (after Schwab) and Narel, without a meaning'
+      source: charles1912 177
+    - meaning: '"one of those lists of freely invented names which enhance the authority of cosmologic
+        revelations"'
+      source: neugebauer 33
+    swedenborg:
+    - ref: AC 145
+      text: In the Word also by “name” is signified the essence of a thing, and by “seeing and calling
+        by name” is signified to know the quality.
+    - ref: AR 165
+      text: “name” signifies the quality of anyone; the reason is that everyone in the spiritual world
+        is named according to his quality
+    - ref: AE 676
+      text: In the spiritual world all are named according to the quality of their life
+    - ref: AC 1705
+      text: In no case does an angel in heaven have any name; it is goods and truths from which names
+        are predicated of them; for instance, “Michael” and the other angels named in the Word are not
+        angels with such names; but they bear these names from the office they fill, whatever it may be.
+    - ref: AC 1754
+      text: The case is similar with the names of angels; and is so here with the names of Eshcol, Aner,
+        and Mamre, who represent angels, in that these names signify the things appertaining to the angels.
+    - ref: AE 735
+      text: by those angels that are mentioned in the Word, as “Michael” and “Raphael,” administrations
+        and functions are meant
+    - ref: AR 65
+      text: In the spiritual world there appears an expanse full of stars, as in the natural world, and
+        this appearance is from the angelic societies in heaven. Each society there shines like a star
+        before those who are below
+    - ref: AC 5044
+      text: That a “prince” denotes primary truth
+    - ref: AC 3448
+      text: for a “captain,” like a “prince” signifies the things that are primary
+    note: 'The text calls them leaders of the stars; Neugebauer (p. 33): "These leaders are presumably
+      angels."'
     rules:
     - rule: names are things
       ref: AC 6674
@@ -9985,8 +10644,38 @@ parts:
     gloss: Adnarel, Iyasusael and Iyelumiel
     verses:
     - '82:14'
-    swedenborg: []
-    note: A name not found in the Word; no statement found.
+    name_in_text:
+    - '82:14: ወአስማቲሆሙ ለእለ ይመርሕዎሙ … እሉ ሠለስቱ እለ ይተልዉ ድኅሬሆሙ ለመራሕያነ ሥርዐታት — and the names of those whom they
+      lead … these three who follow the leaders of the orders.'
+    swedenborg:
+    - ref: AC 145
+      text: In the Word also by “name” is signified the essence of a thing, and by “seeing and calling
+        by name” is signified to know the quality.
+    - ref: AR 165
+      text: “name” signifies the quality of anyone; the reason is that everyone in the spiritual world
+        is named according to his quality
+    - ref: AE 676
+      text: In the spiritual world all are named according to the quality of their life
+    - ref: AC 1705
+      text: In no case does an angel in heaven have any name; it is goods and truths from which names
+        are predicated of them; for instance, “Michael” and the other angels named in the Word are not
+        angels with such names; but they bear these names from the office they fill, whatever it may be.
+    - ref: AC 1754
+      text: The case is similar with the names of angels; and is so here with the names of Eshcol, Aner,
+        and Mamre, who represent angels, in that these names signify the things appertaining to the angels.
+    - ref: AE 735
+      text: by those angels that are mentioned in the Word, as “Michael” and “Raphael,” administrations
+        and functions are meant
+    - ref: AR 65
+      text: In the spiritual world there appears an expanse full of stars, as in the natural world, and
+        this appearance is from the angelic societies in heaven. Each society there shines like a star
+        before those who are below
+    - ref: AC 5044
+      text: That a “prince” denotes primary truth
+    - ref: AC 3448
+      text: for a “captain,” like a “prince” signifies the things that are primary
+    note: 'The text calls them leaders of the stars; Neugebauer (p. 33): "These leaders are presumably
+      angels." No source meaning found for these names.'
     rules:
     - rule: names are things
       ref: AC 6674
@@ -10156,8 +10845,48 @@ parts:
     gloss: Melkiel
     verses:
     - '82:15'
-    swedenborg: []
-    note: A name not found in the Word; no statement found.
+    name_in_text:
+    - '82:15: ይሠርቅ ወይመልክ ምልክኤል ዘይሰመይ ስሙ ተመዓኔ ወፀሓየ — Melkiel rises and rules, whose name is called Tamaʿane
+      and sun.'
+    name_meaning:
+    - meaning: '"Milkiel … is simply an inversion of Helemmelek … as Halévy has shown"'
+      source: charles1912 177
+    swedenborg:
+    - ref: AC 145
+      text: In the Word also by “name” is signified the essence of a thing, and by “seeing and calling
+        by name” is signified to know the quality.
+    - ref: AR 165
+      text: “name” signifies the quality of anyone; the reason is that everyone in the spiritual world
+        is named according to his quality
+    - ref: AE 676
+      text: In the spiritual world all are named according to the quality of their life
+    - ref: AC 1705
+      text: In no case does an angel in heaven have any name; it is goods and truths from which names
+        are predicated of them; for instance, “Michael” and the other angels named in the Word are not
+        angels with such names; but they bear these names from the office they fill, whatever it may be.
+    - ref: AC 1754
+      text: The case is similar with the names of angels; and is so here with the names of Eshcol, Aner,
+        and Mamre, who represent angels, in that these names signify the things appertaining to the angels.
+    - ref: AE 735
+      text: by those angels that are mentioned in the Word, as “Michael” and “Raphael,” administrations
+        and functions are meant
+    - ref: AR 65
+      text: In the spiritual world there appears an expanse full of stars, as in the natural world, and
+        this appearance is from the angelic societies in heaven. Each society there shines like a star
+        before those who are below
+    - ref: AC 5044
+      text: That a “prince” denotes primary truth
+    - ref: AC 3448
+      text: for a “captain,” like a “prince” signifies the things that are primary
+    - ref: AC 337
+      text: By the “sun” is signified love; by the “moon,” faith
+    - ref: AE 72
+      text: the “sun” signifies the Lord in respect to Divine love, thus also Divine love from the Lord
+    - ref: AR 53
+      text: the “sun” when mentioned in reference to the Lord signifies his Divine love, and at the same
+        time his Divine wisdom
+    note: 'The text calls them leaders of the stars; Neugebauer (p. 33): "These leaders are presumably
+      angels."'
     rules:
     - rule: names are things
       ref: AC 6674
@@ -10167,7 +10896,21 @@ parts:
     gloss: Tamaʿane and sun
     verses:
     - '82:15'
+    name_meaning:
+    - meaning: 'Neugebauer translates: "to whom is (also) given the name ''Southern Sun''"'
+      source: neugebauer 32
+    - meaning: '"The leader of this period is named ''Tam''aini'' and ''sun''"; "''the southern sun''.
+        This explanation is not possible through Aramaic."'
+      source: charles1912 177
     swedenborg:
+    - ref: AC 145
+      text: In the Word also by “name” is signified the essence of a thing, and by “seeing and calling
+        by name” is signified to know the quality.
+    - ref: AR 165
+      text: “name” signifies the quality of anyone; the reason is that everyone in the spiritual world
+        is named according to his quality
+    - ref: AE 676
+      text: In the spiritual world all are named according to the quality of their life
     - ref: AC 337
       text: By the “sun” is signified love; by the “moon,” faith
     - ref: AE 72
@@ -10175,6 +10918,11 @@ parts:
     - ref: AR 53
       text: the “sun” when mentioned in reference to the Lord signifies his Divine love, and at the same
         time his Divine wisdom
+    - ref: AE 239a
+      text: and “north” and “south” where the truth of faith is in obscurity and where it is in clearness
+    - ref: AC 1605
+      text: But the “south” signifies those who are within the church, that is, who are in the light as
+        regards knowledges; and it likewise signifies the light itself.
     rules:
     - rule: names are things
       ref: AC 6674
@@ -10371,8 +11119,41 @@ parts:
     gloss: Berkiel, Zelbesael
     verses:
     - '82:17'
-    swedenborg: []
-    note: A name not found in the Word; no statement found.
+    name_in_text:
+    - '82:17: ወእሉ አስማቲሆሙ ለመራሕያኒሆሙ እለ መትሕቴሆሙ — and these are the names of their leaders who are under them.'
+    name_meaning:
+    - meaning: Zelbesael "= 'this is the heart of God' (Schwab)"; Charles gives a Hebrew derivation of
+        Berkiel without a meaning
+      source: charles1912 177
+    swedenborg:
+    - ref: AC 145
+      text: In the Word also by “name” is signified the essence of a thing, and by “seeing and calling
+        by name” is signified to know the quality.
+    - ref: AR 165
+      text: “name” signifies the quality of anyone; the reason is that everyone in the spiritual world
+        is named according to his quality
+    - ref: AE 676
+      text: In the spiritual world all are named according to the quality of their life
+    - ref: AC 1705
+      text: In no case does an angel in heaven have any name; it is goods and truths from which names
+        are predicated of them; for instance, “Michael” and the other angels named in the Word are not
+        angels with such names; but they bear these names from the office they fill, whatever it may be.
+    - ref: AC 1754
+      text: The case is similar with the names of angels; and is so here with the names of Eshcol, Aner,
+        and Mamre, who represent angels, in that these names signify the things appertaining to the angels.
+    - ref: AE 735
+      text: by those angels that are mentioned in the Word, as “Michael” and “Raphael,” administrations
+        and functions are meant
+    - ref: AR 65
+      text: In the spiritual world there appears an expanse full of stars, as in the natural world, and
+        this appearance is from the angelic societies in heaven. Each society there shines like a star
+        before those who are below
+    - ref: AC 5044
+      text: That a “prince” denotes primary truth
+    - ref: AC 3448
+      text: for a “captain,” like a “prince” signifies the things that are primary
+    note: 'The text calls them leaders of the stars; Neugebauer (p. 33): "These leaders are presumably
+      angels."'
     rules:
     - rule: names are things
       ref: AC 6674
@@ -10382,8 +11163,41 @@ parts:
     gloss: Heluyasef
     verses:
     - '82:17'
-    swedenborg: []
-    note: A name not found in the Word; no statement found.
+    name_in_text:
+    - '82:17: ወካልእ ዘይትዌሰክ ርእሰ ዐሠርቱ ምእት ስሙ ሄሉያሴፍ — and another who is added, a head of a thousand, whose
+      name is Heluyasef.'
+    name_meaning:
+    - meaning: 'on Asfael and Heluyasef: "There is here a play on … ''God adds''"'
+      source: charles1912 178
+    swedenborg:
+    - ref: AC 145
+      text: In the Word also by “name” is signified the essence of a thing, and by “seeing and calling
+        by name” is signified to know the quality.
+    - ref: AR 165
+      text: “name” signifies the quality of anyone; the reason is that everyone in the spiritual world
+        is named according to his quality
+    - ref: AE 676
+      text: In the spiritual world all are named according to the quality of their life
+    - ref: AC 1705
+      text: In no case does an angel in heaven have any name; it is goods and truths from which names
+        are predicated of them; for instance, “Michael” and the other angels named in the Word are not
+        angels with such names; but they bear these names from the office they fill, whatever it may be.
+    - ref: AC 1754
+      text: The case is similar with the names of angels; and is so here with the names of Eshcol, Aner,
+        and Mamre, who represent angels, in that these names signify the things appertaining to the angels.
+    - ref: AE 735
+      text: by those angels that are mentioned in the Word, as “Michael” and “Raphael,” administrations
+        and functions are meant
+    - ref: AR 65
+      text: In the spiritual world there appears an expanse full of stars, as in the natural world, and
+        this appearance is from the angelic societies in heaven. Each society there shines like a star
+        before those who are below
+    - ref: AC 5044
+      text: That a “prince” denotes primary truth
+    - ref: AC 3448
+      text: for a “captain,” like a “prince” signifies the things that are primary
+    note: 'The text calls them leaders of the stars; Neugebauer (p. 33): "These leaders are presumably
+      angels."'
     rules:
     - rule: names are things
       ref: AC 6674
@@ -10427,8 +11241,50 @@ parts:
     gloss: Helemmelek
     verses:
     - '82:18'
-    swedenborg: []
-    note: A name not found in the Word; no statement found.
+    name_in_text:
+    - '82:18: ወካልእ መራሒ ዘድኅሬሆሙ ሕልመልሜሌክ ዘይጼውዕዎ ስሞ ፀሓየ ብሩሀ — and the second leader after them, Helemmelek,
+      whom they call by the name luminous sun.'
+    name_meaning:
+    - meaning: '"Milkiel … is simply an inversion of Helemmelek … as Halévy has shown"'
+      source: charles1912 177
+    swedenborg:
+    - ref: AC 145
+      text: In the Word also by “name” is signified the essence of a thing, and by “seeing and calling
+        by name” is signified to know the quality.
+    - ref: AR 165
+      text: “name” signifies the quality of anyone; the reason is that everyone in the spiritual world
+        is named according to his quality
+    - ref: AE 676
+      text: In the spiritual world all are named according to the quality of their life
+    - ref: AC 1705
+      text: In no case does an angel in heaven have any name; it is goods and truths from which names
+        are predicated of them; for instance, “Michael” and the other angels named in the Word are not
+        angels with such names; but they bear these names from the office they fill, whatever it may be.
+    - ref: AC 1754
+      text: The case is similar with the names of angels; and is so here with the names of Eshcol, Aner,
+        and Mamre, who represent angels, in that these names signify the things appertaining to the angels.
+    - ref: AE 735
+      text: by those angels that are mentioned in the Word, as “Michael” and “Raphael,” administrations
+        and functions are meant
+    - ref: AR 65
+      text: In the spiritual world there appears an expanse full of stars, as in the natural world, and
+        this appearance is from the angelic societies in heaven. Each society there shines like a star
+        before those who are below
+    - ref: AC 5044
+      text: That a “prince” denotes primary truth
+    - ref: AC 3448
+      text: for a “captain,” like a “prince” signifies the things that are primary
+    - ref: AC 337
+      text: By the “sun” is signified love; by the “moon,” faith
+    - ref: AE 72
+      text: the “sun” signifies the Lord in respect to Divine love, thus also Divine love from the Lord
+    - ref: AR 53
+      text: the “sun” when mentioned in reference to the Lord signifies his Divine love, and at the same
+        time his Divine wisdom
+    - ref: AE 27
+      text: “Light” signifies Divine truth
+    note: 'The text calls them leaders of the stars; Neugebauer (p. 33): "These leaders are presumably
+      angels."'
     rules:
     - rule: names are things
       ref: AC 6674
@@ -10438,7 +11294,19 @@ parts:
     gloss: the luminous sun
     verses:
     - '82:18'
+    name_meaning:
+    - meaning: '"The names ''Southern Sun'' and ''Luminous Sun'', associated with seasonal leaders, do
+        not fit very well, respectively, spring and summer, where they are mentioned."'
+      source: neugebauer 34
     swedenborg:
+    - ref: AC 145
+      text: In the Word also by “name” is signified the essence of a thing, and by “seeing and calling
+        by name” is signified to know the quality.
+    - ref: AR 165
+      text: “name” signifies the quality of anyone; the reason is that everyone in the spiritual world
+        is named according to his quality
+    - ref: AE 676
+      text: In the spiritual world all are named according to the quality of their life
     - ref: AC 337
       text: By the “sun” is signified love; by the “moon,” faith
     - ref: AE 72
@@ -10535,8 +11403,38 @@ parts:
     gloss: Gidaʾel, Keʾel and Heʾel
     verses:
     - '82:20'
-    swedenborg: []
-    note: A name not found in the Word; no statement found.
+    name_in_text:
+    - '82:20: ወእሉ እሙንቱ ስሞሙ ወሥርዐታቲሆሙ ወመራሕያኒሆሙ እለ መትሕቴሆሙ ለእሉ አርእስተ ዐሠርቱ ምእት — and these are the names and
+      the orders and the leaders under them of these heads of a thousand.'
+    swedenborg:
+    - ref: AC 145
+      text: In the Word also by “name” is signified the essence of a thing, and by “seeing and calling
+        by name” is signified to know the quality.
+    - ref: AR 165
+      text: “name” signifies the quality of anyone; the reason is that everyone in the spiritual world
+        is named according to his quality
+    - ref: AE 676
+      text: In the spiritual world all are named according to the quality of their life
+    - ref: AC 1705
+      text: In no case does an angel in heaven have any name; it is goods and truths from which names
+        are predicated of them; for instance, “Michael” and the other angels named in the Word are not
+        angels with such names; but they bear these names from the office they fill, whatever it may be.
+    - ref: AC 1754
+      text: The case is similar with the names of angels; and is so here with the names of Eshcol, Aner,
+        and Mamre, who represent angels, in that these names signify the things appertaining to the angels.
+    - ref: AE 735
+      text: by those angels that are mentioned in the Word, as “Michael” and “Raphael,” administrations
+        and functions are meant
+    - ref: AR 65
+      text: In the spiritual world there appears an expanse full of stars, as in the natural world, and
+        this appearance is from the angelic societies in heaven. Each society there shines like a star
+        before those who are below
+    - ref: AC 5044
+      text: That a “prince” denotes primary truth
+    - ref: AC 3448
+      text: for a “captain,” like a “prince” signifies the things that are primary
+    note: 'The text calls them leaders of the stars; Neugebauer (p. 33): "These leaders are presumably
+      angels." No source meaning found for these names.'
     rules:
     - rule: names are things
       ref: AC 6674
@@ -10546,8 +11444,43 @@ parts:
     gloss: Asfael
     verses:
     - '82:20'
-    swedenborg: []
-    note: A name not found in the Word; no statement found.
+    name_in_text:
+    - '82:20: ወስሙ ለዘይትዌሰክ ምስሌሆሙ ርእሰ ዐሠርቱ ምእት አስፋኤል — and the name of the one who is added to them, a head
+      of a thousand, Asfael.'
+    name_meaning:
+    - meaning: Charles "considers the name Asfael as 'merely an inversion' of Heloyaseph"
+      source: neugebauer 34 n. 36
+    - meaning: 'on Asfael and Heluyasef: "There is here a play on … ''God adds''"'
+      source: charles1912 178
+    swedenborg:
+    - ref: AC 145
+      text: In the Word also by “name” is signified the essence of a thing, and by “seeing and calling
+        by name” is signified to know the quality.
+    - ref: AR 165
+      text: “name” signifies the quality of anyone; the reason is that everyone in the spiritual world
+        is named according to his quality
+    - ref: AE 676
+      text: In the spiritual world all are named according to the quality of their life
+    - ref: AC 1705
+      text: In no case does an angel in heaven have any name; it is goods and truths from which names
+        are predicated of them; for instance, “Michael” and the other angels named in the Word are not
+        angels with such names; but they bear these names from the office they fill, whatever it may be.
+    - ref: AC 1754
+      text: The case is similar with the names of angels; and is so here with the names of Eshcol, Aner,
+        and Mamre, who represent angels, in that these names signify the things appertaining to the angels.
+    - ref: AE 735
+      text: by those angels that are mentioned in the Word, as “Michael” and “Raphael,” administrations
+        and functions are meant
+    - ref: AR 65
+      text: In the spiritual world there appears an expanse full of stars, as in the natural world, and
+        this appearance is from the angelic societies in heaven. Each society there shines like a star
+        before those who are below
+    - ref: AC 5044
+      text: That a “prince” denotes primary truth
+    - ref: AC 3448
+      text: for a “captain,” like a “prince” signifies the things that are primary
+    note: 'The text calls them leaders of the stars; Neugebauer (p. 33): "These leaders are presumably
+      angels."'
     rules:
     - rule: names are things
       ref: AC 6674

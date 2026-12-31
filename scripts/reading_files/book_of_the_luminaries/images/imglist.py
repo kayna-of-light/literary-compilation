@@ -46,6 +46,10 @@ def images(parts):
                 d['aramaic'] = e['aram']
             if e['greek']:
                 d['greek'] = e['greek']
+            if e.get('intext'):
+                d['name_in_text'] = e['intext']
+            if e.get('meaning'):
+                d['name_meaning'] = e['meaning']
             seen, sws = set(), []
             for k in e['keys']:
                 if k not in STAT:

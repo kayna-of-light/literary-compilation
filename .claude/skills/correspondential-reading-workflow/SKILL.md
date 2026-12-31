@@ -229,7 +229,11 @@ For each part, `images` lists every image and element of the part: every actor, 
 - `aramaic` and `greek`: the form preserved in a fragment, with siglum and line, where there is one.
 - `swedenborg`: his closest statements on the image itself.
 - `rules`: his statements of a rule that applies to the image directly.
-- `note`: only where nothing is given. It says whether nothing was found or nothing has been searched yet.
+- `name_in_text` (names only): what the text itself says about the name, in the Ethiopic with an English rendering, by verse.
+- `name_meaning` (names only): the meaning of the name in its source language as a researcher or a lexicon gives it, each with `meaning` and `source`. Quote doubts and dismissals too.
+- `note`: only where nothing is given. It says whether nothing was found or nothing has been searched yet. A note on a name never ends at "not found in the Word": see the correspondence skill, "Names are images".
+
+**Names.** For every name, list Swedenborg's statements on names in general (*AR* §165, *AE* §676, *AC* §145) and on the kind of thing named (angels: *AC* §§1705, 1754, *AE* §735; stars: *AR* §65; leaders, the sun, the moon, the quarters). Make sure what bears the name is listed as its own image. On the Book of the Luminaries a first version gave each name only "a name not found in the Word"; that was too thin, and for Uriel wrong, since the name occurs in 1–2 Chronicles, which Swedenborg does not count among the books of the Word (*AC* §10325).
 
 Check by script that every `term` occurs in every verse listed for it, in at least one Ethiopic edition. On this text: 403 images, no failures.
 
@@ -492,6 +496,10 @@ parts:
     gloss: …
     verses: ['89:1', '89:6']
     aramaic: [form (siglum fragment column line)]
+    name_in_text: ['77:2: ስሙ ንቱግ … — its name is "diminished", because …']   # names only
+    name_meaning:             # names only
+    - meaning: what the name means, quoted
+      source: id with locator
     swedenborg:
     - ref: AC 639
       passage: Gen 6:14

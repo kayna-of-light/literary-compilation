@@ -93,11 +93,11 @@ Check the boundaries against the source text, not the translation. The first div
 
 The analysis rests on the text in its original language, or on the oldest complete witness where the original is lost. A translation is an interpretation and can hide the image that matters. It is kept as an aid only.
 
-For 1 Enoch 85–90 the chain is: Aramaic original (fragments only, from Qumran), Greek translation (one excerpt), Ethiopic (Ge'ez) translation from the Greek (the only complete witness). So:
+For 1 Enoch the chain is: Aramaic original (fragments only, from Qumran), Greek translation (an excerpt and papyrus fragments), Ethiopic (Ge'ez) translation from the Greek (the only complete witness). So:
 
-- the Ethiopic is the base, in two editions;
-- the Greek is given where it survives;
-- the Aramaic is given where it survives.
+- the Ethiopic is given in full, in two editions, because it is the only complete witness;
+- the Greek and the Aramaic are given verse by verse wherever they survive;
+- where preserved Aramaic letters or Greek words differ from the Ethiopic, the closer witness weighs more (correspondence skill §13.8): the reading rests on it, and the Ethiopic is given as the later form. Only preserved letters count, not restorations; where there is no fragment, the Ethiopic is the witness.
 
 ### 4.2 The Ethiopic: Beta maṣāḥǝft edition 2
 
@@ -226,7 +226,7 @@ For each part, `images` lists every image and element of the part: every actor, 
 - `term`: the Ethiopic word or phrase exactly as it stands in the text. Where it occurs in several forms, join them with `; `. **Never name an image from the translation.**
 - `gloss`: its lexical meaning, marked where uncertain.
 - `verses`: where it stands in the part.
-- `aramaic` and `greek`: the form preserved in a fragment, with siglum and line, where there is one.
+- `aramaic` and `greek`: the form preserved in a fragment, with siglum and line, where there is one. Where the fragment has a different image from the Ethiopic (snow where the Ethiopic has hoar-frost, "the Great One dwells" where it has "the Most High descends"), say so in the image's note and add Swedenborg's statements for the closer witness's image too.
 - `swedenborg`: his closest statements on the image itself.
 - `rules`: his statements of a rule that applies to the image directly.
 - `name_in_text` (names only): what the text itself says about the name, in the Ethiopic with an English rendering, by verse.
@@ -355,7 +355,7 @@ Each agent receives the same instructions, with only its part number changed:
 - **Do not search the web.** Do not open any other file, including library documents the skill mentions. Where the skill says to consult the library or other corpora, skip that step.
 - **Work from the source text.** The translation is an aid. Say which witness a reading rests on.
 - **State nothing the text does not state.** Silence is not a statement. Test every "only", "never", "first" and count against `vision.yaml`.
-- **Follow the manuscripts, not editors.** Where the witnesses conflict, give both and choose neither.
+- **Follow the manuscripts, not editors.** Weigh the witnesses by their distance from the original: where preserved Aramaic letters or Greek words differ from the Ethiopic, the closer witness weighs more and the reading rests on it. Give both and choose neither only where manuscripts of one version disagree.
 - **Use Swedenborg as a witness in context,** not as a dictionary.
 - **Build no framework** around the reading. Leave open what does not open.
 - **Write the reading in English prose,** in order through the part. Keep what the text states apart from what the reading is. Cite verses, and cite Swedenborg only as he appears in the part file. End with the open points.
@@ -412,7 +412,7 @@ On this text there were 55 notes, at least one per part.
 3. **Instructions:**
    - Read everything first.
    - Treat the vision as one landscape.
-   - Work from the Ethiopic; follow the manuscripts.
+   - Work from the source text, the closer witness weighing more (§4.1); follow the manuscripts.
    - Add nothing; test universals.
    - Use Swedenborg as a witness, not a dictionary.
    - Apply the principles: numbers as qualities, never sums.
@@ -550,6 +550,7 @@ Each was met in this work. Each is now a rule.
 - **Writing the reading before the file.** The thesis failed (§2). Build the file first.
 - **Following editors.** 35 for 37, "lamb" for "word", "they folded" for "he rolled up". Follow the manuscripts and record the conjecture as a conjecture.
 - **Following the translation.** "Four" at 87:2 was taken from Charles, but both editions read "one". Read the source text.
+- **Resting on the later witness.** On the Book of the Luminaries the agents were told "where the witnesses conflict, give both and choose neither". They gave the Aramaic and then read the Ethiopic: "descends" for "dwells" (77:1), "diminished" for "the great quarter" (77:2), a garden in the north where the Aramaic divides the earth (77:3), hoar-frost going out for snow coming down (77:4), and "twenty" where the Aramaic has no number (78:17). The compiler's own critical notes did the same twice. The closer witness weighs more (§4.1).
 - **Adding elements.** Dogs as loyal guards, a "gentle" Abel, a star that "had light", a calf that struck "with a horn", lions that devoured "for generations". The landscape is what is there.
 - **Inferring a fact.** "Born out of their midst" was written as text, but the text names no parents. A wink was taken as a claim.
 - **Universals that fail.** "Evil has no words of its own" failed: devouring, swallowing, snatching and trampling are told of one side only. "No one stands between the flock and the truth" failed: a sheep leads them (89:28). "All help comes from above" failed: the rams were raised from among the sheep (89:42). Test every universal.

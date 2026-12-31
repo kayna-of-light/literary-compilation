@@ -316,11 +316,24 @@ The opposite failure is also real. Where a point can be settled by looking at wh
 
 ### 13.7 Scholars, and the text they changed
 
-Follow the manuscripts, not editors' conjectures. Where every manuscript has a reading, that is the text, however strange it seems. A correction that no manuscript supports changes the evidence to make the reader comfortable. Editors who think of a text's numbers as sums, or of a strange word as a slip, have often replaced what was written with what they expected. Record their conjecture as a conjecture. Read the line as it stands first. A strange line should be read before it is repaired.
+Follow the manuscripts, not editors' conjectures. Where every manuscript has a reading, that is the text, however strange it seems. A reading that the oldest manuscript supports is not a conjecture, even where every later manuscript has something else. A correction that no manuscript supports changes the evidence to make the reader comfortable. Editors who think of a text's numbers as sums, or of a strange word as a slip, have often replaced what was written with what they expected. Record their conjecture as a conjecture. Read the line as it stands first. A strange line should be read before it is repaired.
 
-Where the manuscripts themselves disagree, give both readings and choose neither.
+### 13.8 Weigh witnesses by their distance from the original
 
-### 13.8 Do not recruit objections
+Witnesses are not equal. A text that survives in several languages has come down a chain: the original, a translation, a translation of that translation. Each step is an interpretation, and each copy can lose or change a word. A translator who misread one letter could turn "after the likeness" into "by twenties", or "dwells" into "descends", and every manuscript made after him carries the change. So the closer a witness stands to the original, the more it weighs.
+
+Where the original language survives, even in fragments, its preserved letters weigh more than a later version of the same passage. Where an older translation survives, it weighs more than the one made from it. Rest the reading on the closer witness, and give the later one beside it as the later form.
+
+Three limits keep this honest:
+- **Only what is preserved counts.** A scholar's restoration of a gap is a conjecture, however learned, and decides nothing.
+- **A fragment too damaged to read, or one whose place in the text is doubted, cannot decide.** Say so, and leave the question open.
+- **Where no closer witness survives, the later one is the witness,** and it is read as it stands.
+
+A later witness that differs is not worthless: it shows how the passage was received and handed on. But a word link or an image that exists only in the translation belongs to the translation. A reading built on it must say so, and must not set it above what the closer witness has.
+
+Where manuscripts of one version disagree, and nothing shows which is closer to the original, give both readings and choose neither. Do not carry that rule over to two versions of different age: applied to the original language against a late translation, "choose neither" quietly lets the reading rest on the later witness.
+
+### 13.9 Do not recruit objections
 
 Do not decide that an objection is owed and then go looking for one to fill the slot. Read what a source actually says. Report it, including where it supports the reading. A tension that is real will survive an accurate description. Do not fall back on materialist or orthodox defaults. Do not hedge a reading that the text supports in order to look balanced. Broad confirmation is what you expect if a reading is true.
 

@@ -530,7 +530,7 @@ parts:
   - every unedited field equals its source file exactly;
   - the reading fields hold only what the current stage allows.
 - **Then copy, commit and push.** Copy the built file to the repository, commit with a message that says what changed, and push the branch.
-- **The scratchpad is not permanent.** The scripts and data that build the file live there, and a new session will not have them. If the file is to be rebuilt later, the owner must decide whether the build scripts are committed. Until then, extend the file with the same care: by script, verified, never by hand-typing statements of Swedenborg.
+- **The build scripts are in `scripts/reading_files/animal_apocalypse/`,** with a README listing the order of the steps, the committed data, and the downloaded sources (the Swedenborg texts) that are kept in a `work/` folder and not committed. A new reading file gets its own folder under `scripts/reading_files/`. Extend a file by script, verified, never by hand-typing statements of Swedenborg.
 
 ---
 

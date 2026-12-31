@@ -37,7 +37,7 @@ N = {
 '06': [
  ('75:1; 75:2', "Checked on Dillmann's printed page (p. 51): the negation in 75:1 is ኢይትሐሰቡ, as in ed. 2, and the number in 75:2 is 364 (፫፻ወ፷ወ፬). The transcription's እይትሐሰቡ and ፫፻ወ፰ወ፬ are misreadings, so both open points are closed."),
  ('75:2', "Matching the four gates of the added ones with the four thirty-first mornings and the turns of day and night is a strong observation; parts 02 and 18 make it too. It should add that Dillmann has 'on account of its sign' only at 72:13 and 72:19, and that at 72:25 ed. 2 has 'my sign'."),
- ('75:3', "'Rule on the face of heaven' is read with AR 562, the face as 'that which is interior', and that holds. It agrees with the book's own use: ገጸ ሰማይ is the sky where the lights come into view (72:5; 75:3; 78:5), and at 76:2 it is the quarter before the face, the east, and 'The “east” there signifies the Lord' (AC 658). Heaven itself 'signifies the internal man' (AC 31). The lights rule in what is interior and are seen on the earth, the external."),
+ ('75:3', "'Rule on the face of heaven' is read with AR 562, the face as 'that which is interior', and that holds. It agrees with the book's own use: ገጸ ሰማይ is the sky where the lights come into view (72:5; 75:3; 78:5), and at 76:2 it is the quarter before the face, the east, and 'The “east” there signifies the Lord' (AC 658). Heaven itself 'signifies the internal man' (AC 16). The lights rule in what is interior and are seen on the earth, the external."),
  ('75:2', "Reading 364 through ninety-one (four times ninety-one), with 82:15 and 82:18, is good. The text gives ninety-one days to a leader's dominion, so the factor is shown in the book and not only computed."),
 ],
 '07': [

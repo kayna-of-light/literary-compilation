@@ -1,13 +1,13 @@
 # **The Two Hearts of Creation: An Evolutionary Analysis of a Primordial Myth**
 
 > ---
-> **📋 Editorial Notes** | Last reviewed: 2026-01-25
+> **📋 Editorial Notes** | Last reviewed: 2026-12-31
 > 
 > This document reflects **evolved understanding** on:
-> - **#20** [Hebrew Bible Dating](../../docs/EVOLVING_CONCEPTUAL_STRAINS.md#strain-20-hebrew-bible-dating) — The proto-myth comparative analysis and "heart of unity" vs "heart of division" framework is CORRECT. However, the document's framing of *tehom* as a "polemic" against Tiamat assumes exilic encounter. The philological evidence shows shared third-millennium inheritance, not polemical counter-narrative.
+> - **#20** [Hebrew Bible Dating](../../docs/EVOLVING_CONCEPTUAL_STRAINS.md#20-hebrew-bible-dating-proto-myth-origins-vs-persian-period-composition) — The proto-myth comparative analysis and "heart of unity" vs "heart of division" framework is CORRECT. However, the document's framing of *tehom* as a "polemic" against Tiamat assumes exilic encounter. The philological evidence shows shared third-millennium inheritance, not polemical counter-narrative.
 > 
 > **Summary**: The *tehom*/Tiamat parallel reflects common Semitic inheritance (Eblaite cognates, 2400 BCE), not Persian-period polemic. The "taming of chaos" in Genesis may represent the ORIGINAL unified cosmology preserved through transmission.
-> **Established correction (library)**: "The Ancient Word: Philological Evidence for the Uruk-Ebla Origins of Genesis 1-11 and the Book of Job"; "The Paradigm That Cannot See"
+> **Established correction (library)**: [The Stratigraphy of the Hebrew Bible: A Philological and Archaeological Re-evaluation](../03_Biblical_Scholarship/The%20Stratigraphy%20of%20the%20Hebrew%20Bible_%20A%20Philological%20and%20Archaeological%20Re-evaluation.md); [The Ancient Word: Philological Evidence for the Uruk-Ebla Origins of Genesis 1-11 and the Book of Job](../03_Biblical_Scholarship/The%20Ancient%20Word_%20Philological%20Evidence%20for%20the%20Uruk-Ebla%20Origins%20of%20Genesis%201-11%20and%20the%20Book%20of%20Job.md)
 > ---
 
 ## **I. The Primordial Matrix: Reconstructing a Common Ancestor Myth**

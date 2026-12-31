@@ -5,7 +5,7 @@
 > 
 > This document presents a **valid synthesis** of Swedenborgian spiritual hermeneutics with anthropological bricolage methodology. The core argument—that the spiritual sense does not depend on whether the narrated events happened—aligns with the project's mature understanding. It does depend on who composed the text: the scribes are read here as knowing *bricoleurs*, not unconscious ones (strain #27; established in *Those Who Spoke in Parables* §5.4).
 > 
-> **Minor dating note (#20)**: The document correctly identifies Genesis 1-11 as "made-up history" containing ancient allegorical material (the "Ancient Word"). The philological evidence now confirms this: Genesis 1-11 contains third-millennium linguistic fossils (Eblaite cognates, Sumerian loanwords) consistent with Swedenborg's claim of an ancient source. This strengthens, rather than corrects, the document's framework.
+> **Minor dating note (#20)**: The document correctly identifies Genesis 1-11 as "made-up history" containing ancient allegorical material (the "Ancient Word"). The philological evidence points the same way: Genesis 1-11 contains words with counterparts at third-millennium Ebla (*The Stratigraphy of the Hebrew Bible* §II.A). This strengthens, rather than corrects, the document's framework.
 > 
 > **Status**: Its synthesis of bricolage and Swedenborgian hermeneutics is sound.
 > ---

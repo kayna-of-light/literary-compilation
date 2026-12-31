@@ -2,7 +2,9 @@
 # Notes and image lists record facts and sources only; a reading is written only in the reading field of each part.
 meta:
   work: The Animal Apocalypse (1 Enoch 85–90)
-  method: See .claude/skills/correspondential-reading/SKILL.md.
+  method: See the correspondence skill (.claude/skills/correspondence/SKILL.md) and the correspondential
+    reading workflow (.claude/skills/correspondential-reading-workflow/SKILL.md). The build scripts are
+    in scripts/reading_files/animal_apocalypse.
   source_text: 'The Ethiopic (Gəʿəz) text of Beta maṣāḥǝft ed. 2, verse by verse, compared with Dillmann
     1851 where noted. The Ethiopic is the only complete witness; it was translated from Greek, which was
     translated from Aramaic. Per verse: "ethiopic" is Beta maṣāḥǝft ed. 2; "ethiopic_dillmann" is Dillmann
@@ -36,13 +38,14 @@ meta:
     manuscript). They contain no reading and no interpretation.
   reading: Per part, the final reading, written by the compiler from everything in this file (source text,
     witnesses, notes, image lists, the pre-reading and its notes) and from a full critical reading of
-    the whole vision by one agent that had this file and the skill only; with the correspondence skill
-    and the library as witnesses. Each verse group gives the text (from the Ethiopic, with the witnesses
-    where they differ) and then the reading; what stays open is listed at the end. Swedenborg is quoted
-    word for word, checked against his text.
-  pre_reading: Per part, text is a reading written by a separate agent that was given only the skill,
-    that part of this file, and the source text and translation of the whole vision, and was told not
-    to use any other source; it is given unedited. notes are the compiler's critical notes on that reading.
+    the whole vision by one agent that had only this file and the skill then in use (.claude/skills/correspondential-reading/SKILL.md);
+    with the correspondence skill and the library as witnesses. Each verse group gives the text (from
+    the Ethiopic, with the witnesses where they differ) and then the reading; what stays open is listed
+    at the end. Swedenborg is quoted word for word, checked against his text.
+  pre_reading: Per part, text is a reading written by a separate agent that was given only the skill then
+    in use (.claude/skills/correspondential-reading/SKILL.md), that part of this file, and the source
+    text and translation of the whole vision, and was told not to use any other source; it is given unedited.
+    notes are the compiler's critical notes on that reading.
   last_updated: '2026-12-30'
 sources:
 - id: charles1917
@@ -10289,7 +10292,11 @@ parts:
 
     *Reading.* The joy is over "them" and over "all the oxen": over the whole. The verb was said of the Lord when the sheep were devoured (89:58) and when all were good and returned to his house (90:33). The vision ends on it.
 
-    **The state and its history.** The vision names no one, and it is exact about a state and not about its form in history. What it describes is this: after the whole history of the affection for truth, the affection for good is born again, all who devoured come to petition it, all kinds are changed into it, and the Word stands within, not outside. The library reads that state as fulfilled in Jesus, who lived it and gave it to all (*The Bridge That Became the Path*). That is a reading on the plane of history, and it rests on its own evidence, not on this text. The text gives the state.
+    **The state and its history.** The vision names no one, and it is exact about a state, not about its form in history. Read in correspondence, it describes this state: after the whole history of the affection for truth, the affection for good is born again; all who devoured come to petition it; all kinds are changed into it; and the Word stands within, not outside.
+
+    For that state, history knows one figure who connects to it and seems to do exactly this: Jesus, in whom the library sees the state lived and opened to all (*The Bridge That Became the Path*). That is a claim about history, and it is hard to prove from this text, which gives no name, no date and no outward form. Other historical readings exist. Modern scholars have read the white ox as a new Adam (Pedersen, Milik, Tiller, Nickelsburg) or as an idealized Jacob (Olson); others find hardly anything messianic in it (Collins, Novenson), and some take 90:37–38 for a later addition; Dillmann and Charles read it as messianic (all as reported by Dugan, "The Nature of the Beast", 179–80). The argument here is not historical. It is correspondence: the state the text describes, and the one figure in history known to fit it.
+
+    It also counts for something that those who kept the text read it the same way. The complete text survives only in Christian transmission, in Ethiopia. The traditional Ethiopian commentary, the Andəmta, reads the end of the vision as the time of the Romans and of Jesus Christ, with Jesus as the white ox of 90:37 (Dugan, 133–34, 183–84). It does not take the "word" of 90:38 as Christ, however: it reads it as the Antichrist, a reading Dugan rejects (Dugan, 180–84). Dugan notes how closely "the word became a great beast" stands to "the Word became flesh" (John 1:14) and how easily the verses could be taken into a Christian reading (Dugan, 182–84). None of this proves the identification. It shows that the reading of this state as fulfilled in Jesus is old, and that it was held by those through whom the text came down.
 
     **Open.** Whose kinds are changed: the beasts and birds, or all. Who "them" are in "rejoiced over them". Whether "the first" is the white ox of 90:37. Whether the black horns are the great horns of the ox. Where red is at the end.
   pre_reading:

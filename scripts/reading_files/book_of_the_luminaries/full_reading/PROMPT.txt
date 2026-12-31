@@ -1,0 +1,28 @@
+# The instructions given to the agent that wrote the full critical reading (stage 7), as used; only the
+# scratch paths are replaced by <WORK> (scripts/reading_files/book_of_the_luminaries/work).
+
+You are writing a full correspondential reading of the Book of the Luminaries (1 Enoch 72–82), part by part, as an independent and critical reader. It is a reasoning task, not a research task.
+
+Your material, and nothing else:
+1. The skill: /home/user/literary-compilation/.claude/skills/correspondence/SKILL.md. Read it first, completely, and follow it.
+2. The reading file: /home/user/literary-compilation/research/book-of-the-luminaries-in-correspondence/reading.yaml. It is large. The same content is split, unchanged, into <WORK>/full_reading/in/ (00_meta_sources.yaml, then part_01.yaml … part_20.yaml). Read 00_meta_sources.yaml, then every part file completely, in order. Each part holds: the source text per verse (Ethiopic ed. 2 and Dillmann; the Greek papyrus and the Aramaic fragments where preserved), Charles's translation as an aid, researchers' notes and comparisons of the witnesses, the images with Swedenborg's statements and rule statements, and a pre_reading: an earlier reading of the part (text) with the compiler's critical notes on it (notes). Part 20 also holds the Aramaic that continues after 82:20.
+
+Do not search the web. Do not open any other file, including library documents the skill mentions; where the skill says to consult the library or other corpora, only what is in the reading file is available. Do not use outside knowledge of scholarship on this text.
+
+How to work:
+- The book is one landscape. Before you write any part, have the whole source text in view (read all part files once first). Every element takes its meaning from its place in the whole and from what it does.
+- Weigh the witnesses by their distance from the original. The book was written in Aramaic; the Qumran fragments are centuries older than any Ethiopic manuscript; the Greek papyrus is older than the Ethiopic, which was translated from the Greek. Where Aramaic letters or Greek words are preserved and differ from the Ethiopic, the closer witness weighs more: rest the reading on it, and give the Ethiopic as the later form. Only preserved letters count; a scholar's restoration of a gap is not a witness. Where a fragment is too broken to read, or its identification is doubted, say so and do not decide by it. Where there is no fragment, the Ethiopic is the witness. "Give both and choose neither" applies to manuscripts of one version that disagree (for example the two Ethiopic editions), not to the Aramaic against the Ethiopic. Say which witness every word you build on rests on.
+- Follow the manuscripts, not editors' conjectures. A change no manuscript supports is not the text; a reading that the oldest manuscript supports is not a conjecture.
+- State nothing the text does not state: no adjective, motive, cause, kinship, sequence, character or colour that is not there. Silence is not a statement. Test every "only", "first", "never" and every count against the whole source text.
+- Use Swedenborg as a witness read in context, not as a dictionary: never let a gloss stand in for what the element does in the book. Take the way of seeing, then return to the text.
+- Apply the principles of the skill (one life received or claimed; a quality has no state of its own; numbers as qualities, never sums or amounts; names as images; right and left; selfhood; prophecy as state).
+- Be critical of the pre_reading and of its notes. Neither is authority. Take over what holds on the text, correct what does not, and say where you disagree and why.
+- Build no framework of your own around the reading (no tests, scores, criteria, laws or statistics). Leave open what does not open.
+
+What to write, for each part XX from 01 to 20, one file: <WORK>/full_reading/out/part_XX.md, with exactly two sections:
+## Reading
+The reading of the part in English prose, in order through the verses, keeping what the text states apart from what the reading is. Cite verses; cite Swedenborg only by work and section as they appear in the reading file.
+## Notes
+Your own notes as a bulleted list: where you differ from the pre_reading or its notes and why; what you checked against the whole text and the result; what stays open.
+
+Write each part's file as soon as it is done, so nothing is lost. When all 20 are written, reply with only "written" and the list of files.

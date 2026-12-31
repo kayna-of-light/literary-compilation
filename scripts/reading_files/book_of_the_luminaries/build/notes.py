@@ -73,12 +73,13 @@ NOTES['05'] = [
     n(T, '74:10–16', 'Neugebauer gives no translation of these verses: "It seems pointless to attempt to give an accurate translation of the confused nonsense which some scribes produced from some trivial arithmetical relations".', 'neugebauer 16'),
     n(M, '74:10', 'Dillmann has "is added" (ይትዌሰክ) before "five years"; ed. 2 lacks it. Charles: "if five years are added together".', 'bm ed. 2; dillmann; charles_apot'),
     n(M, '74:12', 'Dillmann adds "for ever" (ለዓለም). For the number of days ed. 2 reads 364; Beta maṣāḥǝft\'s transcription of Dillmann has ፫፻ወ፮ወ፬, and Dillmann\'s printed page has ፫፻ወ፷ወ፬ (364), as in 74:10.', 'bm ed. 2; bm ed. 1; dillmann 50'),
-    n(M, '74:14', 'Ed. 2: 1062 days (ዐሠርቱ ምእት ወስሳ ወክልኤቱ) and "sixty-two days" at the end of the verse. Beta maṣāḥǝft\'s transcription of Dillmann has ፲፻ወ፰ወ፪ and ፰ወ፪ (eight and two). Not checked on Dillmann\'s printed page. Charles: "1,062 days" and "(1,000 and) 62 days".', 'bm ed. 2; bm ed. 1; charles_apot'),
+    n(M, '74:14', 'Ed. 2: 1062 days (ዐሠርቱ ምእት ወስሳ ወክልኤቱ) and "sixty-two days" at the end of the verse. Beta maṣāḥǝft\'s transcription of Dillmann has ፲፻ወ፰ወ፪ and ፰ወ፪ (eight and two); Dillmann\'s printed page has ፲፻ወ፷ወ፪ and ፷ወ፪ (1062 and 62), as in ed. 2. Charles: "1,062 days" and "(1,000 and) 62 days".', 'bm ed. 2; bm ed. 1; dillmann 51; charles_apot'),
 ]
 
 NOTES['06'] = [
     n(M, '75:1–2', 'Neugebauer on the four days "not counted in the computus of the year": "This admission of a contradiction between theory and practice is obviously due to a gloss that intruded into the text."', 'neugebauer 20'),
-    n(M, '75:2', 'Ed. 2: 364 (ሠለስቱ ምእት ወስሳ ወረቡዕ). Beta maṣāḥǝft\'s transcription of Dillmann has ፫፻ወ፰ወ፬. Not checked on Dillmann\'s printed page.', 'bm ed. 2; bm ed. 1'),
+    n(M, '75:1', 'Ed. 2: "which are not reckoned" (እለ ኢይትሐሰቡ). Beta maṣāḥǝft\'s transcription of Dillmann has እይትሐሰቡ; Dillmann\'s printed page has ኢይትሐሰቡ, as in ed. 2.', 'bm ed. 2; bm ed. 1; dillmann 51'),
+    n(M, '75:2', 'Ed. 2: 364 (ሠለስቱ ምእት ወስሳ ወረቡዕ). Beta maṣāḥǝft\'s transcription of Dillmann has ፫፻ወ፰ወ፬; Dillmann\'s printed page has ፫፻ወ፷ወ፬ (364), as in ed. 2.', 'bm ed. 2; bm ed. 1; dillmann 51'),
 ]
 
 NOTES['07'] = [
@@ -129,7 +130,7 @@ NOTES['11'] = [
 NOTES['12'] = [
     n(M, '78:10', 'Black: "Milik equates the fragment Enastr^b 25.1-4 with this verse but the identification is doubtful. All that is now visible in the photograph are the words: \'Another calculation I was shown with regard to it (the moon?).\'"', 'black 38'),
     n(T, '78:11', 'Neugebauer: "Prof. E. Isaac suggests … translating baqedma dahay as \'facing the sun\'."', 'neugebauer 29'),
-    n(M, '78:11', 'Ed. 2: "until fifteen (ዐሥር ወኀምስ) days". Dillmann: ፲ወ፬ (fourteen); not checked on his printed page. Charles and Neugebauer have fourteen.', 'bm ed. 2; dillmann; charles_apot; neugebauer 28'),
+    n(M, '78:11', 'Ed. 2: "until fifteen (ዐሥር ወኀምስ) days". Dillmann: ፲ወ፬ (fourteen), in the transcription and on his printed page. Charles and Neugebauer have fourteen.', 'bm ed. 2; dillmann 55; charles_apot; neugebauer 28'),
     n(M, '78:12', 'Milik: the Aramaic (4QEnastr^b 25 4) uses the Hebrew word for "new moons".', 'milik 293'),
     n(M, '78:17', 'Both editions read "twenty" (ዕሥራ, ፳). Neugebauer: "The reading 20 in the MSS is obviously a scribal error, unfortunately not emended by Dillmann and thus retained ever since. The Aramaic version has no number." Black: "There is nothing in the Aram. text about \'twenty (nine) days\', which could have arisen in the Eth. text from the Greek κατ\' εἰκόνα read as κατ\' εἴκοσι".', 'bm ed. 2; dillmann; neugebauer 29 n. 32; black 38'),
     n(M, '78:17', 'Black: the Aramaic (4QEnastr^b 26 4–5) is longer: "it resembles the likeness of a mirror when the light shines on it. On some nights this appearance resembles the image of a man". Milik\'s translation: "[In the night] this appearance looks a little as if it was the image of a man; and in the day this appearance [looks a little like the sun in the sky, and there is nothing else in her save] her light only." Black: "There is no evidence to support Milik\'s \'like the sun in the sky\'."', 'black 38–39; milik 294'),
@@ -158,7 +159,7 @@ NOTES['15'] = [
 ]
 
 NOTES['16'] = [
-    n(M, '81:5', 'Both editions: "three holy ones" (ሠለስቱ, ፫). Charles: "those seven holy ones"; his note: "Seven holy ones (a). β \'three holy ones\'". Nickelsburg translates "seven", with "three" in β.', 'bm ed. 2; dillmann; charles_apot; charles1912 175; nickelsburg 333–334'),
+    n(M, '81:5', 'Both editions: "three holy ones" (ሠለስቱ, ፫; Dillmann\'s printed page, p. 57, has ፫). Charles: "those seven holy ones"; his note: "Seven holy ones (a). β \'three holy ones\'". Nickelsburg translates "seven", with "three" in β.', 'bm ed. 2; dillmann; charles_apot; charles1912 175; nickelsburg 333–334'),
     n(T, '81:5', 'Nickelsburg: "Although Enoch\'s interpreter throughout chaps. 72-80 has been the angel Uriel, 81:5 unexpectedly mentions a plurality of holy ones who return him to earth."', 'nickelsburg 335'),
     n(M, '81:6', 'Dillmann adds "to them" (ሎሙ) in "and testify to them, to all your sons". Nickelsburg\'s apparatus: some manuscripts read "your son" (waldeka) for "your children" (weludeka).', 'bm ed. 2; dillmann; nickelsburg 334'),
     n(M, '81:10', 'Nickelsburg\'s apparatus: "the Lord of eternity" (ʿālam); some manuscripts "of the ages" (ʿālamāt).', 'nickelsburg 334'),
@@ -173,7 +174,7 @@ NOTES['17'] = [
 NOTES['18'] = [
     n(M, '82:4', 'Nickelsburg prints "«who listen to the words of the wise»" and "«For they will be saved.»" in his translation and refers to his commentary for the textual problem. Neither edition given here has these words.', 'nickelsburg 334; bm ed. 2; dillmann'),
     n(T, '82:4', 'Neugebauer: "In verse 4 ʾanqaṣ \'door\' (also \'division,\' \'chapter\' and \'cycle\') probably means here not the gates but the divisions between the seasons."', 'neugebauer 33'),
-    n(M, '82:6', 'Ed. 2: 364 (ሠለስቱ ምእት ወስሳ ወረቡዕ). Beta maṣāḥǝft\'s transcription of Dillmann has ፫፻ወ፰ወ፬. Not checked on Dillmann\'s printed page.', 'bm ed. 2; bm ed. 1'),
+    n(M, '82:6', 'Ed. 2: 364 (ሠለስቱ ምእት ወስሳ ወረቡዕ). Beta maṣāḥǝft\'s transcription of Dillmann has ፫፻ወ፰ወ፬; Dillmann\'s printed page has ፫፻ወ፷ወ፬ (364), as in ed. 2.', 'bm ed. 2; bm ed. 1; dillmann 58'),
     n(M, '82:7', 'Ed. 2: "Uriel the angel (ኡርኤል መልአክ), whom (ዘአዘዘ) the Lord of all creation commanded for me". Dillmann: "Uriel, whom (ዘአዘዞ) the Lord of all the creation of the world (ፍጥረተ ዓለም) commanded for me". Charles: the manuscripts read "whom He hath commanded for me", "which I have emended into za\'azaza lotu = ἐπέταξε. But ἐπέταξε is corrupt for ὑπέταξε."', 'bm ed. 2; dillmann; charles1912 176'),
     n(M, '82:8', 'Ed. 2: "by day and by night" (በመዓልት ወበሌሊት). Dillmann: "by night and by day" (በሌሊት ወበመዓልት).', 'bm ed. 2; dillmann'),
 ]

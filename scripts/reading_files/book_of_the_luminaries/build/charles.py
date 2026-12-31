@@ -15,7 +15,8 @@ MAXV = {72: 37, 73: 8, 74: 17, 75: 9, 76: 14, 77: 8, 78: 17, 79: 6, 80: 8, 81: 1
 # Margin numbers that the scan damaged (a dropped "1", or "5" read as "s"), removed by hand.
 FIXES = {
     74: [('there is 5 to be added', 'there is to be added'),          # margin 15
-         ('for the moon the days 6 in 8 years', 'for the moon the days in 8 years')],  # margin 16
+         ('for the moon the days 6 in 8 years', 'for the moon the days in 8 years'),  # margin 16
+         ('amount to 21,832 days', 'amount to 2,832 days')],  # the "1" of margin 16; Charles 1912, p. 161: "2832 days"
     78: [('it is s transferred', 'it is transferred'),                # margin 5
          ('void of 5 light', 'void of light'),                        # margin 15
          ('in the first 6 portal', 'in the first portal')],           # margin 16

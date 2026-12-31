@@ -110,6 +110,10 @@ sources:
 - id: TCR
   citation: 'Emanuel Swedenborg. True Christian Religion. Translated by John C. Ager. 2 vols. Standard
     Edition. West Chester, PA: Swedenborg Foundation, 2009 (PDF from swedenborg.com). Cited by section.'
+- id: BE
+  citation: 'Emanuel Swedenborg. A Brief Exposition of the Doctrine of the New Church Which Is Meant by
+    "The New Jerusalem" in the Book of Revelation (1769). Standard Edition, edited by William Ross Woofenden.
+    West Chester, PA: Swedenborg Foundation, 2009 (PDF from swedenborg.com). Cited by section.'
 - id: Divine Wisdom
   citation: 'Emanuel Swedenborg. Divine Wisdom (posthumous). Printed with Apocalypse Explained, vol. 6,
     translated by John C. Ager, revised by John Whitehead. Standard Edition. West Chester, PA: Swedenborg
@@ -204,8 +208,9 @@ parts:
     gloss: turning, return; course (Neugebauer "motion")
     verses:
     - '72:1'
-    swedenborg: []
-    note: No statement found by keyword search.
+    swedenborg:
+    - ref: AE 700b
+      text: “to return” signifies the Lord’s presence at that time
   - term: ብርሃናተ ሰማይ
     gloss: the lights (luminaries) of heaven
     verses:
@@ -1135,8 +1140,11 @@ parts:
     verses:
     - '72:3'
     - '72:8'
-    swedenborg: []
-    note: No statement found by keyword search.
+    swedenborg:
+    - ref: AC 5434
+      text: for in the internal sense “upright” signifies truth
+    - ref: AE 811c
+      text: “his ways which He will make straight” signify the truths proceeding from good
   - term: ክበበ
     gloss: roundness, circle
     verses:
@@ -1195,8 +1203,10 @@ parts:
     gloss: it ascends (rises)
     verses:
     - '72:5'
-    swedenborg: []
-    note: No statement found by keyword search.
+    swedenborg:
+    - ref: AC 4539
+      text: That “to go up” denotes toward the interiors is because interior things are what are called
+        higher things
   - term: ይገብእ; ገብአ; ምግባኡ
     gloss: it returns; its return
     verses:
@@ -1210,14 +1220,16 @@ parts:
     - '72:29'
     - '72:31'
     - '72:35'
-    swedenborg: []
-    note: No statement found by keyword search.
+    swedenborg:
+    - ref: AE 700b
+      text: “to return” signifies the Lord’s presence at that time
   - term: ይትመራሕ
     gloss: it is guided
     verses:
     - '72:5'
-    swedenborg: []
-    note: No statement found by keyword search.
+    swedenborg:
+    - ref: AC 8093
+      text: by “leading,” when by God, is signified Providence
   - term: ገጸ ሰማይ
     gloss: the face of heaven
     verses:
@@ -1358,8 +1370,9 @@ parts:
     gloss: open; they are opened
     verses:
     - '72:7'
-    swedenborg: []
-    note: No statement found by keyword search.
+    swedenborg:
+    - ref: AE 303
+      text: “to open” signifies to know
   - term: ላህብ
     gloss: flame
     verses:
@@ -1530,8 +1543,9 @@ parts:
     - '72:30'
     - '72:33'
     - '72:34'
-    swedenborg: []
-    note: No statement found by keyword search.
+    swedenborg:
+    - ref: AC 1613
+      text: That “length” signifies good, and “breadth” truth, may be seen explained before
   - term: ተኀጽር; ተሐጽጽ; ትኅጽር; ሕጸራ
     gloss: it grows short, decreases; shortness
     verses:
@@ -1770,8 +1784,10 @@ parts:
     verses:
     - '72:20'
     - '72:32'
-    swedenborg: []
-    note: No statement found by keyword search.
+    swedenborg:
+    - ref: AR 907
+      text: The length, and the breadth, and the height of it were equal signifies the quality of that
+        church from doctrine shown, that all things of it were from the good of love.
   - term: ዓመት
     gloss: year
     verses:
@@ -1837,8 +1853,9 @@ parts:
     - '72:27'
     - '72:29'
     - '72:37'
-    swedenborg: []
-    note: No statement found by keyword search.
+    swedenborg:
+    - ref: AC 10707
+      text: by “entering in and going out” is signified communication
   - term: ስሳ
     gloss: sixty
     verses:
@@ -1926,20 +1943,26 @@ parts:
     gloss: appearance, form
     verses:
     - '72:36'
-    swedenborg: []
-    note: No statement found by keyword search.
+    swedenborg:
+    - ref: AE 294c
+      text: “God created man into His own image” signifies so that man might be in the love of good and
+        truth, and might correspond to heaven as a likeness of it
+    - ref: AR 430
+      text: By “likenesses,” is signified their appearances in a representative image
   - term: አዘዘ እግዚእ
     gloss: the Lord commanded
     verses:
     - '72:36'
-    swedenborg: []
-    note: No statement found by keyword search.
+    swedenborg:
+    - ref: AC 6450
+      text: that “to command” signifies influx
   - term: ኢየሐጽጽ ወኢየዐርፍ
     gloss: it does not diminish and does not rest
     verses:
     - '72:37'
-    swedenborg: []
-    note: No statement found by keyword search.
+    swedenborg:
+    - ref: AC 6391
+      text: in the highest sense “rest” or “peace” signifies the Lord; in the relative sense, heaven
   - term: ይረውጽ
     gloss: it runs
     verses:
@@ -2352,8 +2375,9 @@ parts:
     gloss: its going out and its coming in
     verses:
     - '73:3'
-    swedenborg: []
-    note: No statement found by keyword search.
+    swedenborg:
+    - ref: AC 10707
+      text: by “entering in and going out” is signified communication
   - term: ይትዌለጥ
     gloss: it changes
     verses:
@@ -3073,8 +3097,9 @@ parts:
     gloss: it goes
     verses:
     - '74:4'
-    swedenborg: []
-    note: No statement found by keyword search.
+    swedenborg:
+    - ref: AC 8420
+      text: From this it is evident that “to walk” denotes to live
   - term: ክልኤቱ
     gloss: two
     verses:
@@ -3188,16 +3213,18 @@ parts:
     gloss: it goes round
     verses:
     - '74:6'
-    swedenborg: []
-    note: No statement found by keyword search.
+    swedenborg:
+    - ref: AE 391d
+      text: “to compass” signifies to embrace with worship, thus to be conjoined
   - term: ይገብእ
     gloss: it returns
     verses:
     - '74:6'
     - '74:7'
     - '74:8'
-    swedenborg: []
-    note: No statement found by keyword search.
+    swedenborg:
+    - ref: AE 700b
+      text: “to return” signifies the Lord’s presence at that time
   - term: ይጸንን
     gloss: it moves away
     verses:
@@ -3285,8 +3312,10 @@ parts:
     gloss: order
     verses:
     - '74:9'
-    swedenborg: []
-    note: No statement found by keyword search.
+    swedenborg:
+    - ref: AC 7931
+      text: By “order” is meant that order which has been in heaven from the time when the Lord from his
+        Divine human began to dispose all things in heaven and on earth
   - term: ይሠርቅ
     gloss: it rises
     verses:
@@ -3450,9 +3479,9 @@ parts:
     and in 5 years 1,820 days, so that in 8 years there are 2,912 days. For the moon alone the days
     amount in 3 years to 1,062 days, and in 5 years she falls 50 days behind: [i.e. to the sum (of
     1,770) there is to be added (1,000 and) 62 days.] And in 5 years there are 1,770 days, so that for
-    the moon the days in 8 years amount to 21,832 days. [For in 8 years she falls behind to the amount
-    of 80 days], all the days she falls behind in 8 years are 80. And the year is accurately completed
-    in conformity with their world-stations and the stations of the sun, which rise from the portals
+    the moon the days in 8 years amount to 2,832 days. [For in 8 years she falls behind to the amount of
+    80 days], all the days she falls behind in 8 years are 80. And the year is accurately completed in
+    conformity with their world-stations and the stations of the sun, which rise from the portals
     through which it (the sun) rises and sets 30 days.
   notes:
   - kind: manuscript
@@ -3485,9 +3514,9 @@ parts:
   - kind: manuscript
     ref: '74:14'
     note: 'Ed. 2: 1062 days (ዐሠርቱ ምእት ወስሳ ወክልኤቱ) and "sixty-two days" at the end of the verse. Beta maṣāḥǝft''s
-      transcription of Dillmann has ፲፻ወ፰ወ፪ and ፰ወ፪ (eight and two). Not checked on Dillmann''s printed
-      page. Charles: "1,062 days" and "(1,000 and) 62 days".'
-    source: bm ed. 2; bm ed. 1; charles_apot
+      transcription of Dillmann has ፲፻ወ፰ወ፪ and ፰ወ፪ (eight and two); Dillmann''s printed page has ፲፻ወ፷ወ፪
+      and ፷ወ፪ (1062 and 62), as in ed. 2. Charles: "1,062 days" and "(1,000 and) 62 days".'
+    source: bm ed. 2; bm ed. 1; dillmann 51; charles_apot
   images:
   - term: መዋዕል; መዋዕለ; መዋዕላት
     gloss: days
@@ -4077,10 +4106,15 @@ parts:
       contradiction between theory and practice is obviously due to a gloss that intruded into the text."'
     source: neugebauer 20
   - kind: manuscript
+    ref: '75:1'
+    note: 'Ed. 2: "which are not reckoned" (እለ ኢይትሐሰቡ). Beta maṣāḥǝft''s transcription of Dillmann has
+      እይትሐሰቡ; Dillmann''s printed page has ኢይትሐሰቡ, as in ed. 2.'
+    source: bm ed. 2; bm ed. 1; dillmann 51
+  - kind: manuscript
     ref: '75:2'
-    note: 'Ed. 2: 364 (ሠለስቱ ምእት ወስሳ ወረቡዕ). Beta maṣāḥǝft''s transcription of Dillmann has ፫፻ወ፰ወ፬. Not
-      checked on Dillmann''s printed page.'
-    source: bm ed. 2; bm ed. 1
+    note: 'Ed. 2: 364 (ሠለስቱ ምእት ወስሳ ወረቡዕ). Beta maṣāḥǝft''s transcription of Dillmann has ፫፻ወ፰ወ፬; Dillmann''s
+      printed page has ፫፻ወ፷ወ፬ (364), as in ed. 2.'
+    source: bm ed. 2; bm ed. 1; dillmann 51
   images:
   - term: መራሕያኒሆሙ
     gloss: their leaders
@@ -4150,8 +4184,12 @@ parts:
     gloss: they are added
     verses:
     - '75:1'
-    swedenborg: []
-    note: No statement found by keyword search.
+    swedenborg:
+    - ref: AE 304d
+      text: “nation to which Jehovah has added” signifies those who are in the good of love, whom he has
+        claimed to himself
+    - ref: AR 957
+      text: “To add” is also a prophetic word signifying to destroy
   - term: ምንባሮሙ; ምንባረ ዓለም
     gloss: their positions; the position of the world
     verses:
@@ -4444,8 +4482,9 @@ parts:
     gloss: they rule
     verses:
     - '75:3'
-    swedenborg: []
-    note: No statement found by keyword search.
+    swedenborg:
+    - ref: AE 629b
+      text: “His arm that shall rule” signifying His own power
   - term: ገጸ ሰማይ
     gloss: the face of heaven
     verses:
@@ -4517,8 +4556,9 @@ parts:
     gloss: they go round (return)
     verses:
     - '75:3'
-    swedenborg: []
-    note: No statement found by keyword search.
+    swedenborg:
+    - ref: AE 391d
+      text: “to compass” signifies to embrace with worship, thus to be conjoined
   - term: ሠረገላተ ሰማይ
     gloss: the chariots of heaven
     verses:
@@ -4690,8 +4730,9 @@ parts:
     - '75:4'
     - '75:5'
     - '75:7'
-    swedenborg: []
-    note: No statement found by keyword search.
+    swedenborg:
+    - ref: AE 303
+      text: “to open” signifies to know
   - term: ኡርኤል
     gloss: Uriel
     verses:
@@ -4756,8 +4797,12 @@ parts:
     gloss: 'its feet (Charles: "rays")'
     verses:
     - '75:4'
-    swedenborg: []
-    note: No statement found by keyword search.
+    swedenborg:
+    - ref: AC 2162
+      text: That “feet” signify natural things is evident from the representatives in the other life,
+        and from the derivative representatives among the most ancient people, and thus in the Word.
+    - ref: AE 69
+      text: In reference to the Lord, “feet” signify the ultimate of Divine order, and this is the natural
   - term: ሞቅ; ሞቀ
     gloss: heat
     verses:
@@ -4949,8 +4994,9 @@ parts:
     gloss: he commanded them
     verses:
     - '75:7'
-    swedenborg: []
-    note: No statement found by keyword search.
+    swedenborg:
+    - ref: AC 6450
+      text: that “to command” signifies influx
   - term: ኍልቆሙ
     gloss: their number
     verses:
@@ -4986,8 +5032,10 @@ parts:
     gloss: above them and below them
     verses:
     - '75:8'
-    swedenborg: []
-    note: No statement found by keyword search.
+    swedenborg:
+    - ref: AC 9730
+      text: consequently by “above” or “upward” is signified inward; and by “beneath” or “downward” is
+        signified outward
   - term: ይትመየጡ
     gloss: they turn (revolve)
     verses:
@@ -5367,8 +5415,9 @@ parts:
     verses:
     - '76:1'
     - '76:2'
-    swedenborg: []
-    note: No statement found by keyword search.
+    swedenborg:
+    - ref: AE 303
+      text: “to open” signifies to know
   - term: ነፋሳት; ነፋስ; ነፋሳተ
     gloss: winds; wind
     verses:
@@ -5396,8 +5445,11 @@ parts:
     gloss: they blow
     verses:
     - '76:1'
-    swedenborg: []
-    note: No statement found by keyword search.
+    swedenborg:
+    - ref: AE 419d
+      text: “The rain descended and the winds blew” signifies temptations
+    - ref: AE 644c
+      text: “and when ye see the south wind blowing” signifies the proclamation of His coming
   - term: ምድር
     gloss: earth
     verses:
@@ -5501,8 +5553,9 @@ parts:
     verses:
     - '76:3'
     - '76:7'
-    swedenborg: []
-    note: No statement found by keyword search.
+    swedenborg:
+    - ref: AC 3300
+      text: This being the “first” signifies that as to essence good is prior
   - term: ጽባሕ; ምሥራቅ; ጽባሓይ
     gloss: east; eastern
     verses:
@@ -5590,8 +5643,9 @@ parts:
     gloss: behind
     verses:
     - '76:3'
-    swedenborg: []
-    note: No statement found by keyword search.
+    swedenborg:
+    - ref: AC 7780
+      text: by “behind the millstones” is signified what is in the last place
   - term: አዜብ
     gloss: south
     verses:
@@ -5685,8 +5739,9 @@ parts:
     gloss: they are sent
     verses:
     - '76:4'
-    swedenborg: []
-    note: No statement found by keyword search.
+    swedenborg:
+    - ref: AC 2397
+      text: in the internal sense by being “sent” is everywhere signified to go forth
   - term: ይደመስስዋ
     gloss: they destroy it
     verses:
@@ -5743,8 +5798,13 @@ parts:
     - '76:13'
     aramaic:
     - וחרבן (4QEnastr^c 1 ii 14; 4QEnastr^b 23 1)
-    swedenborg: []
-    note: No statement found by keyword search.
+    - מ°ו°ת° (4QEnastr^b 23 1)
+    swedenborg:
+    - ref: AE 186a
+      text: while “death” signifies the life of hell, which life in the Word is called “death,” because
+        it is the privation of the life of heaven
+    note: At 76:13 the Aramaic has "death" (מ°ו°ת°) beside destruction, which the Ethiopic lacks; the
+      statement on death is given for that word.
     rules:
     - rule: anger and wrath are in man
       ref: AC 9143
@@ -5793,8 +5853,15 @@ parts:
     verses:
     - '76:6'
     - '76:11'
-    swedenborg: []
-    note: No statement found by keyword search.
+    aramaic:
+    - קדי°ם קד°[…] (4QEnastr^c 1 ii 5)
+    swedenborg:
+    - ref: AC 5434
+      text: for in the internal sense “upright” signifies truth
+    - ref: AE 811c
+      text: “his ways which He will make straight” signify the truths proceeding from good
+    note: 'At 76:6 the Aramaic has "the east wind, east-[…]" (Milik: "east-east"), where the Ethiopic
+      has "what is straight".'
   - term: ዝናም
     gloss: rain
     verses:
@@ -5824,9 +5891,18 @@ parts:
     - '76:11'
     - '76:13'
     - '76:14'
+    aramaic:
+    - לרפיא ארעא ולאחיתה (4QEnastr^c 1 ii 2)
     swedenborg:
     - ref: AC 1038
       text: “peace” signifies the kingdom of the Lord
+    - ref: AC 9163
+      text: “healing” denotes amending and restoration
+    - ref: AE 186a
+      text: in the Word “life” signifies the life of heaven with man
+    note: 'At 76:4 the Aramaic has "for the healing of the earth and for its revival" (לרפיא ארעא ולאחיתה),
+      where the Ethiopic has "blessing and peace"; at 76:14 it has no word for peace (Milik: "their complete
+      explanation").'
   - term: ጠል
     gloss: dew
     verses:
@@ -5862,8 +5938,9 @@ parts:
     verses:
     - '76:8'
     - '76:11'
-    swedenborg: []
-    note: No statement found by keyword search.
+    swedenborg:
+    - ref: AE 186a
+      text: in the Word “life” signifies the life of heaven with man
   - term: አናኵዕ
     gloss: locusts
     verses:
@@ -5941,8 +6018,10 @@ parts:
     verses:
     - '76:11'
     - '76:12'
-    swedenborg: []
-    note: No statement found by keyword search.
+    swedenborg:
+    - ref: AC 8450
+      text: “small as the hoar frost upon the earth,” signifies truth in the form of good consistent and
+        flowing
   - term: ሐመዳ
     gloss: snow
     verses:
@@ -6116,8 +6195,32 @@ parts:
       note: 'Checked: ''peace'' (ሰላም) stands only in chapter 76: at 76:4 and at the four middle gates
         (76:6, 76:8, 76:11, 76:13), and at no side gate. ''Blessing'' (በረከት) stands only at 76:4 and 76:13.
         ''Straight'' stands at 76:6 (ርትዕ) and 76:11 (ርትዕት). The identification of the four winds of blessing
-        and peace with the four middle gates holds in both editions and is the strongest finding of the
-        part.'
+        and peace with the four middle gates holds in both editions. It rests on the Ethiopic''s words,
+        though; see the next note for what the Aramaic has.'
+    - ref: 76:4; 76:6
+      note: 'The closer witness is set aside here. The Aramaic is the original language and centuries
+        older than any Ethiopic manuscript; where its letters are preserved, it weighs more. In it the
+        four winds are ''for the healing of the earth and for its revival'' (לרפיא ארעא ולאחיתה, preserved),
+        where the Ethiopic has ''blessing and peace''. At the middle eastern gate it has ''the east wind,
+        east-[…]'' (Milik: ''east-east'', as the third gate has ''east-north''), where the Ethiopic has
+        ''what is straight'' (ርትዕ). On the closer witness, then, the four are winds of healing and life,
+        and the middle wind is the quarter''s own wind, unmixed, while the side winds are compounded with
+        the neighbouring quarter. That supports the reading''s point about the middle and the sides more
+        directly than ርትዕ does. Black disputes Milik''s ''east-east''.'
+    - ref: '76:8'
+      note: '''Good fragrance'' at the middle southern gate is not in the Aramaic, which has ''which they
+        call the South'' and then ''dew''. Milik derives the fragrance from a Greek misreading (εὐοδία
+        read as εὐωδία). The reading counts the fragrance among the gifts of the middle gates; on the
+        closer witness it is not part of the text.'
+    - ref: 76:13; 76:14
+      note: 'The Aramaic of 76:13 has ''death'' beside destruction, which the Ethiopic lacks. At 76:14
+        it has ''the four quarters of heaven'' where the Ethiopic has ''four gates'', and ''their complete
+        explanation'' (Milik: a hendiadys of פרשהון and שלמהון) where the Ethiopic has ''all their law
+        and all their plague and all their peace''. Milik takes ''their plagues'' as added in the Ethiopic
+        or the Greek. The reading builds its summary of 76:14 on law, plague and peace together. On the
+        closer witness, what is completed and shown is the twelve gates of the four quarters and their
+        full explanation; the plague is the later witness''s word, and the reading should not rest on
+        it.'
     - ref: 76:5; 76:13; 80:8
       note: 'Checked: the first and last gates share ''devastation'' (ድምሳሴ), ''dryness'' (የብስ) and ''ruin''
         (ሀጕል), and the root of ''ruin'' is the verb of 80:8 (ያህጕሎሙ). ''Dryness'' is also the word of 82:19,
@@ -6259,8 +6362,9 @@ parts:
     aramaic:
     - קדמיא (4QEnastr^c 1 ii 15)
     - קדמיה (4QEnastr^b 23 3)
-    swedenborg: []
-    note: No statement found by keyword search.
+    swedenborg:
+    - ref: AC 3300
+      text: This being the “first” signifies that as to essence good is prior
   - term: ጽባሓዊ
     gloss: eastern (east)
     verses:
@@ -6358,6 +6462,9 @@ parts:
     - ref: Divine Wisdom 80
       text: “high” signifies in the Word what is internal, and the Lord is called “most high,” because
         he is in inmost things
+    - ref: AR 582
+      text: for “great” is predicated of good, and in the opposite sense of evil
+    note: The Aramaic has "the Great One" (רבא) where the Ethiopic has "the Most High".
     rules:
     - rule: the Lord appears according to the receiver
       ref: AC 6832
@@ -6370,9 +6477,14 @@ parts:
     gloss: he descends
     verses:
     - '77:1'
+    aramaic:
+    - ד°א°ר (4QEnastr^b 23 3)
     swedenborg:
     - ref: AC 1311
       text: “to come down to see” signifies judgment
+    - ref: AC 3384
+      text: for “to dwell” signifies to live
+    note: The Aramaic has "dwells" (ד°א°ר, two letters damaged) where the Ethiopic has "descends".
   - term: ቡሩክ ዘለዓለም
     gloss: the one blessed for ever
     verses:
@@ -6408,6 +6520,8 @@ parts:
     gloss: its name, "diminished"
     verses:
     - '77:2'
+    aramaic:
+    - רוחא רבא (4QEnastr^b 23 4)
     name_in_text:
     - '77:2: ወለነፋስ ዘእምዕራብ ስሙ ንቱግ እስመ በህየ የሐጽጹ ኵሉ ብርሃናተ ሰማይ ወይወርዱ — and the quarter of the west, its name
       is "diminished", because there all the lights of heaven wane and go down.'
@@ -6431,6 +6545,9 @@ parts:
       text: for “east” and “west” signify where the good of love is clear and obscure
     - ref: AC 3693
       text: the “going down of the sun” denotes the obscurity of each
+    - ref: AR 582
+      text: for “great” is predicated of good, and in the opposite sense of evil
+    note: The Aramaic calls the west "the great quarter" (רוחא רבא) where the Ethiopic names it "diminished".
     rules:
     - rule: names are things
       ref: AC 6674
@@ -6711,13 +6828,29 @@ parts:
         name'' (ዘስሙ) for the north; ''first'' (ቀዳማዊ), ''other'' (ካልእ), ''fourth'' (ራብዕ), and no ordinal
         for the west. ''Most High'' (ልዑል) stands only at 77:1. Apart from 77:1, ''go down'' (ወረደ) is said
         only of the lights: 72:8, 77:2, 78:13.'
+    - ref: '77:1'
+      note: The closer witness is set aside. The Aramaic has 'because there the Great One dwells' (ד°א°ר
+        רבא, two letters damaged), and its name for the south, darôm, is explained from those words. The
+        Greek translator read 'the Most High descends' (Black). So 'descends', and the link the reading
+        builds on it (the verb of the lights going down, 72:8; 77:2; 78:13), belong to the translation
+        and not to the original. 'Most High' (ልዑል) is 'the Great One' (רבא) there, so the reading through
+        Divine Wisdom 80, 'high' as what is internal, also rests on the later witness. On the Aramaic,
+        the south is named from the Great One's dwelling there.
+    - ref: '77:2'
+      note: The Aramaic calls the west 'the great quarter' (רוחא רבא, preserved), and explains the name
+        West from the bodies of heaven setting and entering there, with all the stars. The Ethiopic name
+        'diminished' (ንቱግ) is the opposite epithet. The reading of the west as the state in which what
+        shines is received less rests on the later witness's name. On the closer witness, the west is
+        great, and it is where the lights go in.
     - ref: '77:3'
-      note: 'Proposal, not established: the open point of why the garden of righteousness is in the north
-        can be approached from the reading''s own material. The north is where the lights go round between
-        setting and rising (72:5; 78:5), and in the Aramaic it is named from the bodies of heaven hidden
-        and gathered there before they go on to the east. A garden of righteousness in the north then
-        stands where what has passed from view is kept and brought round. The Ethiopic gives the north
-        no reason for its name.'
+      note: 'The closer witness changes the question the reading leaves open, ''why the garden of righteousness
+        is in the north''. In the Aramaic the three portions are of the earth (''the earth, one of them'',
+        ארעא חד מנ[…], preserved), not of the north, and the garden''s portion is joined to deserts (''for
+        deserts'', preserved). Milik judges the Ethiopic ''drastically shortened'', so that the division
+        applies to the north alone. The question arises from that shortening. What the Aramaic gives the
+        north is the reason for its name: there the bodies of heaven hide, gather and go round, and go
+        on to the east (צפנין ומתכנסין וסחרין … ואזלין למדנחי ש°מ°יא, preserved). The reading takes this
+        into account for the north; it should not keep the garden''s place in the north as a question.'
     - ref: '77:3'
       note: Two things are right. The reading tests AC 1605 (the north as those outside the church) against
         the landscape and does not carry it over, because the garden stands there. It also declines to
@@ -6837,14 +6970,21 @@ parts:
     - '77:4'
     aramaic:
     - תלגא (4QEnastr^b 23 10), snow
-    swedenborg: []
-    note: No statement found by keyword search.
+    swedenborg:
+    - ref: AC 8450
+      text: “small as the hoar frost upon the earth,” signifies truth in the form of good consistent and
+        flowing
+    - ref: AE 411d
+      text: “snow” signifies cold truths
+    note: The Aramaic has "snow comes down upon them" (חת עליהון תלגא°), where the Ethiopic has hoar-frost
+      going forth from them.
   - term: የኀልፍ ወየሐውር
     gloss: they pass and go
     verses:
     - '77:4'
-    swedenborg: []
-    note: No statement found by keyword search.
+    swedenborg:
+    - ref: AC 8420
+      text: From this it is evident that “to walk” denotes to live
   - term: መዋዕል ወዘመን ወዓመት
     gloss: days and season and year
     verses:
@@ -7128,10 +7268,13 @@ parts:
       - The two islands "on the earth", and the quality of five in the islands of the sea.
     notes:
     - ref: '77:4'
-      note: 'The reading says no statement of Swedenborg on hoar-frost is at hand. There is one, on the
-        manna: ''“small as the hoar frost upon the earth,” signifies truth in the form of good consistent
-        and flowing'' (AC 8450, of Exod 16:14). Checked against his text. It belongs to that passage.
-        What the hoar-frost does here is to go forth from the seven highest mountains.'
+      note: 'The closer witness is set aside. The Aramaic has ''snow comes down upon them'' (חת עליהון
+        תלגא°, preserved; Black: certain), where the Ethiopic has hoar-frost going forth from the mountains.
+        The reading gives both and then reads the Ethiopic. On the closer witness, snow comes down upon
+        the highest mountains from above, and nothing is said to go out of them. Swedenborg''s statement
+        on hoar-frost, ''“small as the hoar frost upon the earth,” signifies truth in the form of good
+        consistent and flowing'' (AC 8450, of the manna), belongs to his passage and to the later witness''s
+        image.'
     - ref: 77:4–8
       note: Seven is read three times as 'the holy', and two and four as conjunction and union, with little
         shown in the subject. The mountains are highest of all, the rivers greatest of all, the islands
@@ -7465,8 +7608,12 @@ parts:
     gloss: it is added
     verses:
     - '78:4'
-    swedenborg: []
-    note: No statement found by keyword search.
+    swedenborg:
+    - ref: AE 304d
+      text: “nation to which Jehovah has added” signifies those who are in the good of love, whom he has
+        claimed to himself
+    - ref: AR 957
+      text: “To add” is also a prophetic word signifying to destroy
   - term: መስፈርት
     gloss: measure
     verses:
@@ -7933,8 +8080,9 @@ parts:
     gloss: it is used up
     verses:
     - '78:8'
-    swedenborg: []
-    note: No statement found by keyword search.
+    swedenborg:
+    - ref: AC 1857
+      text: By “consummation” is signified the last time, when there is no longer any good
   - term: አውራኅ እሙራት
     gloss: certain months
     verses:
@@ -8053,6 +8201,11 @@ parts:
       note: 'Checked: ''two great lights'' (ክልኤቱ ብርሃናት ዐበይት) stands only here. HH 118 is used as a witness
         to the equal size without being made the meaning: done well.'
     - ref: '78:8'
+      note: The Aramaic counts the waning by taking 'one from' the number left (חד מן, preserved twice),
+        and Black reads the fourth day as one taken from eleven, leaving ten, where the Ethiopic has eleven.
+        The reading's sentence 'the light leaves as it came, by measure, a part each day' is what the
+        closer witness says outright. Where the counts differ, the Aramaic should be given first.
+    - ref: '78:8'
       note: 'Declining to give each number of the waning a sense of its own is right: no day of the waning
         does anything of its own.'
 - id: '12'
@@ -8130,9 +8283,9 @@ parts:
     source: neugebauer 29
   - kind: manuscript
     ref: '78:11'
-    note: 'Ed. 2: "until fifteen (ዐሥር ወኀምስ) days". Dillmann: ፲ወ፬ (fourteen); not checked on his printed
-      page. Charles and Neugebauer have fourteen.'
-    source: bm ed. 2; dillmann; charles_apot; neugebauer 28
+    note: 'Ed. 2: "until fifteen (ዐሥር ወኀምስ) days". Dillmann: ፲ወ፬ (fourteen), in the transcription and
+      on his printed page. Charles and Neugebauer have fourteen.'
+    source: bm ed. 2; dillmann 55; charles_apot; neugebauer 28
   - kind: manuscript
     ref: '78:11'
     note: Charles's electronic text opens a square bracket before "her light is accomplished in the heaven"
@@ -8162,8 +8315,10 @@ parts:
     gloss: order
     verses:
     - '78:10'
-    swedenborg: []
-    note: No statement found by keyword search.
+    swedenborg:
+    - ref: AC 7931
+      text: By “order” is meant that order which has been in heaven from the time when the Lord from his
+        Divine human began to dispose all things in heaven and on earth
   - term: ኡርኤል
     gloss: Uriel
     verses:
@@ -8440,8 +8595,10 @@ parts:
     gloss: it ascends
     verses:
     - '78:13'
-    swedenborg: []
-    note: No statement found by keyword search.
+    swedenborg:
+    - ref: AC 4539
+      text: That “to go up” denotes toward the interiors is because interior things are what are called
+        higher things
   - term: ሌሊት
     gloss: night
     verses:
@@ -8475,8 +8632,9 @@ parts:
     gloss: it is seen
     verses:
     - '78:13'
-    swedenborg: []
-    note: No statement found by keyword search.
+    swedenborg:
+    - ref: AC 896
+      text: In the Word “to see” signifies to understand and to have faith
   - term: የሐጽጽ
     gloss: it wanes
     verses:
@@ -8487,8 +8645,9 @@ parts:
     gloss: it is used up
     verses:
     - '78:14'
-    swedenborg: []
-    note: No statement found by keyword search.
+    swedenborg:
+    - ref: AC 1857
+      text: By “consummation” is signified the last time, when there is no longer any good
   - term: መዋዕለ ወርኅ
     gloss: the days of the month
     verses:
@@ -8642,8 +8801,10 @@ parts:
     gloss: its going out
     verses:
     - '78:16'
-    swedenborg: []
-    note: No statement found by keyword search.
+    swedenborg:
+    - ref: AE 445
+      text: “going out” signifying all things, because it signifies the ultimate, the effect, and the
+        conclusion
   - term: ያስተርኢ
     gloss: it appears
     verses:
@@ -8658,7 +8819,8 @@ parts:
     - '78:16'
     - '78:17'
     swedenborg: []
-    note: No statement found by keyword search.
+    note: No statement found by keyword search. At 78:17 the Aramaic (4QEnastr^b 26 5) has no number in
+      the preserved stretch.
     rules:
     - rule: numbers as qualities
       ref: AR 10
@@ -8678,6 +8840,9 @@ parts:
     - ref: AE 280c
       text: “man” also signifies the church, because the church with man is a church from the spiritual
         affection of truth and wisdom therefrom
+    - ref: HH 59
+      text: That heaven in its whole complex reflects a single man is an arcanum hitherto unknown in the
+        world, but fully recognized in the heavens.
   - term: መዓልተ
     gloss: by day
     verses:
@@ -8699,6 +8864,9 @@ parts:
     swedenborg:
     - ref: AC 31
       text: That “heaven” signifies the internal man and “earth” the external man before regeneration
+    - ref: HH 59
+      text: That heaven in its whole complex reflects a single man is an arcanum hitherto unknown in the
+        world, but fully recognized in the heavens.
   - term: ብርሃነ ዚኣሃ
     gloss: its own light
     verses:
@@ -8791,7 +8959,19 @@ parts:
         the root of ''take, receive'': its active form is the moon''s ''receives'' (ይነሥእ, 73:6–7), and
         the same reflexive form is used of the sun rising up (72:15) and of the moon rising (78:6). Checked
         in both editions. So the reason for the name is given in the word of receiving. The reading does
-        not see this; it would strengthen its point that the day is named for what comes upon the moon.'
+        not see this; it would strengthen its point that the day is named for what comes upon the moon.
+        The link holds only in the Ethiopic: the Aramaic that Milik places here (4QEnastr^b 25 4) has,
+        in damaged letters, the Hebrew word for ''new moons'', and Black doubts that the fragment belongs
+        to these verses.'
+    - ref: '78:17'
+      note: 'The closer witness is set aside. The reading keeps ''each twenty'' and calls Neugebauer''s
+        and Black''s judgments conjectures. But in the Aramaic the stretch is preserved and has no number:
+        ''…this appearance resembles the likeness of a man, and by day…'' (דמי חזוא דן כדמות אנש° ו°ביממא).
+        Black traces ''twenty'' to the Greek κατ'' εἰκόνα (''after the likeness'') read as κατ'' εἴκοσι
+        (''by twenties''). This is not a correction without a manuscript: the oldest manuscript has no
+        number. ''Twenty'' is the later witness''s corruption, and ''the likeness of a man'' is the text.
+        Black also reads in the Aramaic that the moon ''resembles the likeness of a mirror when the light
+        shines on it'', an image of light received.'
     - ref: '78:14'
       note: 'Checked: the empty circle ''stays'' (ይነብር) with the root of the stations in which the lights
         are set (74:2; 74:17; 75:1–2) and of the new work that abides (72:1). The form that receives keeps
@@ -8928,8 +9108,10 @@ parts:
     - '79:2'
     - '79:4'
     - '79:5'
-    swedenborg: []
-    note: No statement found by keyword search.
+    swedenborg:
+    - ref: AC 7931
+      text: By “order” is meant that order which has been in heaven from the time when the Lord from his
+        Divine human began to dispose all things in heaven and on earth
   - term: ከዋክብተ ሰማይ; ከዋክብት
     gloss: the stars of heaven; stars
     verses:
@@ -8997,8 +9179,10 @@ parts:
     gloss: its going out
     verses:
     - '79:2'
-    swedenborg: []
-    note: No statement found by keyword search.
+    swedenborg:
+    - ref: AE 445
+      text: “going out” signifying all things, because it signifies the ultimate, the effect, and the
+        conclusion
   - term: ትእዛዙ
     gloss: its law
     verses:
@@ -9228,16 +9412,21 @@ parts:
     gloss: you see
     verses:
     - '79:5'
-    swedenborg: []
-    note: No statement found by keyword search.
+    swedenborg:
+    - ref: AC 896
+      text: In the Word “to see” signifies to understand and to have faith
   - term: አርአያ ወአምሳል
     gloss: appearance and likeness
     verses:
     - '79:6'
     aramaic:
     - כדמות חזו (4QEnastr^b 26 4)
-    swedenborg: []
-    note: No statement found by keyword search.
+    swedenborg:
+    - ref: AE 294c
+      text: “God created man into His own image” signifies so that man might be in the love of good and
+        truth, and might correspond to heaven as a likeness of it
+    - ref: AR 430
+      text: By “likenesses,” is signified their appearances in a representative image
   - term: ኡርኤል
     gloss: Uriel
     verses:
@@ -9375,6 +9564,10 @@ parts:
         the skill reads five as a thing existing as a whole, with its structure throughout. The moon falls
         short by five days 'exactly'. The reading should say what that shows, rather than take the statement
         that suits a shortfall.
+    - ref: '79:1'
+      note: The Aramaic has 'now I am showing to you, my son' (וכען מחוא אנה לך ברי, preserved), a showing
+        still going on, where the Ethiopic has 'I have shown you all'. The link the reading draws between
+        79:1 and the same words at 80:1 holds only in the Ethiopic.
     - ref: 79:1; 79:6
       note: 'Checked: ''I have shown you all'' (አርአይኩከ ኵሎ) at 79:1 and 80:1; ''the whole order of the
         stars'' at 79:1 and 80:7; ''the great angel'' (መልአክ ዐቢይ) only at 79:6, where 72:1 and 74:2 have
@@ -9609,8 +9802,10 @@ parts:
     gloss: their goings out
     verses:
     - '80:1'
-    swedenborg: []
-    note: No statement found by keyword search.
+    swedenborg:
+    - ref: AE 445
+      text: “going out” signifying all things, because it signifies the ultimate, the effect, and the
+        conclusion
   - term: መዋዕለ ኃጥኣን
     gloss: the days of the sinners
     verses:
@@ -9662,8 +9857,10 @@ parts:
     gloss: they are shortened
     verses:
     - '80:2'
-    swedenborg: []
-    note: No statement found by keyword search.
+    swedenborg:
+    - ref: BE 92
+      text: By “shortening those days,” is meant the putting an end to the present church, and establishing
+        the new church
   - term: ዘርዐ
     gloss: seed
     verses:
@@ -9733,8 +9930,10 @@ parts:
     gloss: it does not grow
     verses:
     - '80:3'
-    swedenborg: []
-    note: No statement found by keyword search.
+    swedenborg:
+    - ref: AE 644c
+      text: “To irrigate the earth and to make it to bring forth and to bud” signifies to vivify the church
+        that it may bring forth the truth of doctrine and of faith, and the good of love and of charity
   - term: ፍሬ ዕፅ
     gloss: the fruit of the tree
     verses:
@@ -9748,21 +9947,25 @@ parts:
     gloss: it changes its order
     verses:
     - '80:4'
-    swedenborg: []
-    note: No statement found by keyword search.
+    swedenborg:
+    - ref: AC 7931
+      text: By “order” is meant that order which has been in heaven from the time when the Lord from his
+        Divine human began to dispose all things in heaven and on earth
   - term: ኢይትረአይ; ይትረአይ
     gloss: it is not seen; it is seen
     verses:
     - '80:4'
     - '80:5'
-    swedenborg: []
-    note: No statement found by keyword search.
+    swedenborg:
+    - ref: AC 896
+      text: In the Word “to see” signifies to understand and to have faith
   - term: ዓባር
     gloss: drought, famine (uncertain)
     verses:
     - '80:5'
-    swedenborg: []
-    note: No statement found by keyword search.
+    swedenborg:
+    - ref: AC 1460
+      text: That “famine” signifies a scarcity of knowledges is evident from the Word in other places
   - term: ጽንፈ ሠረገላት ዐቢይ
     gloss: the edge of the great chariot
     verses:
@@ -9838,8 +10041,9 @@ parts:
     gloss: it was commanded
     verses:
     - '80:6'
-    swedenborg: []
-    note: No statement found by keyword search.
+    swedenborg:
+    - ref: AC 6450
+      text: that “to command” signifies influx
   - term: ሥርዐተ ከዋክብት
     gloss: the order of the stars
     verses:
@@ -9855,8 +10059,9 @@ parts:
     gloss: it is shut
     verses:
     - '80:7'
-    swedenborg: []
-    note: No statement found by keyword search.
+    swedenborg:
+    - ref: AE 208b
+      text: “To open the doors that the gates may not be shut” signifies perpetual admission
   - term: ኅሊናሆሙ
     gloss: their thoughts
     verses:
@@ -9881,8 +10086,9 @@ parts:
     gloss: evil
     verses:
     - '80:8'
-    swedenborg: []
-    note: No statement found by keyword search.
+    swedenborg:
+    - ref: AC 6279
+      text: The reason why “evil” denotes hell is that hell itself is nothing but evil
   - term: መቅሠፍት
     gloss: plague, punishment
     verses:
@@ -10092,8 +10298,9 @@ parts:
     verses:
     - '81:1'
     - '81:2'
-    swedenborg: []
-    note: No statement found by keyword search.
+    swedenborg:
+    - ref: AC 2684
+      text: that to “look on” means to think
   - term: መጽሐፈ; መጽሐፍ
     gloss: book
     verses:
@@ -10183,8 +10390,9 @@ parts:
     gloss: the great Lord; the Lord
     verses:
     - '81:3'
-    swedenborg: []
-    note: No statement found by keyword search.
+    swedenborg:
+    - ref: AR 582
+      text: for “great” is predicated of good, and in the opposite sense of evil
   - term: ንጉሠ ስብሐት
     gloss: the King of glory
     verses:
@@ -10250,8 +10458,9 @@ parts:
     gloss: he dies
     verses:
     - '81:4'
-    swedenborg: []
-    note: No statement found by keyword search.
+    swedenborg:
+    - ref: AC 6645
+      text: that “to die” denotes to cease to be such
   - term: ጻድቅ ወኄር
     gloss: righteous and good
     verses:
@@ -10422,8 +10631,9 @@ parts:
   notes:
   - kind: manuscript
     ref: '81:5'
-    note: 'Both editions: "three holy ones" (ሠለስቱ, ፫). Charles: "those seven holy ones"; his note: "Seven
-      holy ones (a). β ''three holy ones''". Nickelsburg translates "seven", with "three" in β.'
+    note: 'Both editions: "three holy ones" (ሠለስቱ, ፫; Dillmann''s printed page, p. 57, has ፫). Charles:
+      "those seven holy ones"; his note: "Seven holy ones (a). β ''three holy ones''". Nickelsburg translates
+      "seven", with "three" in β.'
     source: bm ed. 2; dillmann; charles_apot; charles1912 175; nickelsburg 333–334
   - kind: text
     ref: '81:5'
@@ -10666,8 +10876,9 @@ parts:
     verses:
     - '81:8'
     - '81:9'
-    swedenborg: []
-    note: No statement found by keyword search.
+    swedenborg:
+    - ref: AC 6645
+      text: that “to die” denotes to cease to be such
   - term: ምዩጥ
     gloss: the one turned away (apostate)
     verses:
@@ -10717,8 +10928,9 @@ parts:
     gloss: they speak
     verses:
     - '81:10'
-    swedenborg: []
-    note: No statement found by keyword search.
+    swedenborg:
+    - ref: AC 3507
+      text: and “to speak” denotes to will and flow in
   - term: ሰብእየ
     gloss: my people
     verses:
@@ -10902,8 +11114,9 @@ parts:
     gloss: I tell
     verses:
     - '82:1'
-    swedenborg: []
-    note: No statement found by keyword search.
+    swedenborg:
+    - ref: AC 3507
+      text: and “to speak” denotes to will and flow in
   - term: እጽሕፍ
     gloss: I write
     verses:
@@ -10932,8 +11145,9 @@ parts:
     gloss: keep
     verses:
     - '82:1'
-    swedenborg: []
-    note: No statement found by keyword search.
+    swedenborg:
+    - ref: AC 8767
+      text: That “to keep” these denotes to live according to them
   - term: እዴሁ ለአቡከ
     gloss: the hand of your father
     verses:
@@ -10956,8 +11170,9 @@ parts:
     verses:
     - '82:2'
     - '82:3'
-    swedenborg: []
-    note: No statement found by keyword search.
+    swedenborg:
+    - ref: AC 5287
+      text: by “wisdom” is meant what is from good, by “intelligence” what is from truth
   - term: ውሉድከ; ውሉደ; ውሉዶሙ
     gloss: your children; children
     verses:
@@ -11140,9 +11355,9 @@ parts:
     source: neugebauer 33
   - kind: manuscript
     ref: '82:6'
-    note: 'Ed. 2: 364 (ሠለስቱ ምእት ወስሳ ወረቡዕ). Beta maṣāḥǝft''s transcription of Dillmann has ፫፻ወ፰ወ፬. Not
-      checked on Dillmann''s printed page.'
-    source: bm ed. 2; bm ed. 1
+    note: 'Ed. 2: 364 (ሠለስቱ ምእት ወስሳ ወረቡዕ). Beta maṣāḥǝft''s transcription of Dillmann has ፫፻ወ፰ወ፬; Dillmann''s
+      printed page has ፫፻ወ፷ወ፬ (364), as in ed. 2.'
+    source: bm ed. 2; bm ed. 1; dillmann 58
   - kind: manuscript
     ref: '82:7'
     note: 'Ed. 2: "Uriel the angel (ኡርኤል መልአክ), whom (ዘአዘዘ) the Lord of all creation commanded for me".
@@ -11339,8 +11554,12 @@ parts:
     gloss: they are added
     verses:
     - '82:4'
-    swedenborg: []
-    note: No statement found by keyword search.
+    swedenborg:
+    - ref: AE 304d
+      text: “nation to which Jehovah has added” signifies those who are in the good of love, whom he has
+        claimed to himself
+    - ref: AR 957
+      text: “To add” is also a prophetic word signifying to destroy
   - term: ይሌልዩ
     gloss: they separate
     verses:
@@ -11408,8 +11627,9 @@ parts:
     verses:
     - '82:6'
     - '82:7'
-    swedenborg: []
-    note: No statement found by keyword search.
+    swedenborg:
+    - ref: AE 299
+      text: “written” signifies what is implanted by the Lord
   - term: ቀዳሚት ኆኅት
     gloss: the first gate
     verses:
@@ -11509,8 +11729,9 @@ parts:
     gloss: its account (word)
     verses:
     - '82:7'
-    swedenborg: []
-    note: No statement found by keyword search.
+    swedenborg:
+    - ref: AC 1288
+      text: That a “word” signifies all doctrine concerning charity and the derivative faith
   - term: ብርሃናት
     gloss: lights, luminaries
     verses:
@@ -11557,8 +11778,9 @@ parts:
     gloss: he breathed upon me
     verses:
     - '82:7'
-    swedenborg: []
-    note: No statement found by keyword search.
+    swedenborg:
+    - ref: Divine Wisdom 89
+      text: which signifies that God breathed into him wisdom
   - term: ኡርኤል
     gloss: Uriel
     verses:
@@ -11988,23 +12210,27 @@ parts:
     gloss: they watch
     verses:
     - '82:10'
-    swedenborg: []
-    note: No statement found by keyword search.
+    swedenborg:
+    - ref: AC 8767
+      text: That “to keep” these denotes to live according to them
   - term: ይበውኡ
     gloss: they enter
     verses:
     - '82:10'
     - '82:11'
-    swedenborg: []
-    note: No statement found by keyword search.
+    swedenborg:
+    - ref: AC 10707
+      text: by “entering in and going out” is signified communication
   - term: ሥርዐታቲሆሙ; ሥርዐታት
     gloss: their orders; orders
     verses:
     - '82:10'
     - '82:11'
     - '82:14'
-    swedenborg: []
-    note: No statement found by keyword search.
+    swedenborg:
+    - ref: AC 7931
+      text: By “order” is meant that order which has been in heaven from the time when the Lord from his
+        Divine human began to dispose all things in heaven and on earth
   - term: ጊዜያቲሆሙ
     gloss: their times
     verses:
@@ -12168,8 +12394,12 @@ parts:
     verses:
     - '82:11'
     - '82:12'
-    swedenborg: []
-    note: No statement found by keyword search.
+    swedenborg:
+    - ref: AE 304d
+      text: “nation to which Jehovah has added” signifies those who are in the good of love, whom he has
+        claimed to himself
+    - ref: AR 957
+      text: “To add” is also a prophetic word signifying to destroy
   - term: ማእከለ
     gloss: between
     verses:
@@ -12303,8 +12533,9 @@ parts:
     gloss: they follow; he follows
     verses:
     - '82:14'
-    swedenborg: []
-    note: No statement found by keyword search.
+    swedenborg:
+    - ref: AC 5744
+      text: for “to follow” denotes a disposition to adjoin
   pre_reading:
     text: |-
       ## 82:9. The order of the stars
@@ -12525,8 +12756,9 @@ parts:
     gloss: he rules
     verses:
     - '82:15'
-    swedenborg: []
-    note: No statement found by keyword search.
+    swedenborg:
+    - ref: AE 629b
+      text: “His arm that shall rule” signifying His own power
   - term: ምልክኤል
     gloss: Melkiel
     verses:
@@ -12697,8 +12929,9 @@ parts:
     gloss: sweat (uncertain)
     verses:
     - '82:16'
-    swedenborg: []
-    note: No statement found by keyword search.
+    swedenborg:
+    - ref: AC 9959
+      text: for “sweat” denotes what is man’s own
   - term: ሞቅ
     gloss: heat
     verses:
@@ -12710,8 +12943,9 @@ parts:
     gloss: 'sorrow (Neugebauer: "dryness (?)")'
     verses:
     - '82:16'
-    swedenborg: []
-    note: No statement found by keyword search.
+    swedenborg:
+    - ref: AC 270
+      text: to “eat of the ground in great sorrow” signifies a miserable state of life
   - term: ዕፀው
     gloss: trees
     verses:
@@ -12913,8 +13147,12 @@ parts:
     verses:
     - '82:17'
     - '82:20'
-    swedenborg: []
-    note: No statement found by keyword search.
+    swedenborg:
+    - ref: AE 304d
+      text: “nation to which Jehovah has added” signifies those who are in the good of love, whom he has
+        claimed to himself
+    - ref: AR 957
+      text: “To add” is also a prophetic word signifying to destroy
   - term: ተፈጸመ
     gloss: it is completed
     verses:
@@ -13051,8 +13289,9 @@ parts:
     gloss: they mate and conceive
     verses:
     - '82:19'
-    swedenborg: []
-    note: No statement found by keyword search.
+    swedenborg:
+    - ref: AE 721c
+      text: “conception” signifying the reception of truth that is from good
   - term: ያስተጋብኡ
     gloss: they gather
     verses:
@@ -13283,6 +13522,14 @@ parts:
         day, ''rising'' (ሠርቀ, 78:12), and ''rules'' (ይመልክ) with the verb of 75:3 (ይምልኩ). Heluyasef''s
         proposed meaning, ''God adds'' (Charles), is used as the skill asks: a source meaning tested against
         what the text says of him, the one ''added''.'
+    - ref: 82:20; after 82:20
+      note: 'The reading speaks of ''each described rule'' and leaves the third and fourth leaders'' periods
+        open, since the Ethiopic stops at 82:20. The closer witness shows that the text went on: 4QEnastr^d
+        has rain coming down on the earth, seed, the grass of the earth, ''and winter came'', and the
+        leaves of all the trees (preserved), and Milik takes it for the description of winter that the
+        Ethiopic lost. On the Aramaic, the account of the four leaders'' seasons was complete; its ending
+        after two is a loss in transmission, not part of the composition, and the reading should not draw
+        anything from it.'
     - ref: '82:19'
       note: 'Checked: the sheep''s verbs are feminine plural (ይታለዋ, ይፀንሳ) and ''they gather'' is masculine
         plural (ያስተጋብኡ), as the reading says. ''Gather'' has the root of 81:9, where those who do righteousness

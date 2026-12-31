@@ -530,9 +530,9 @@ The vocabulary shows how old this inheritance is. The companion thesis *The Anci
 
 | Evidence | Date | Significance |
 |:---|:---|:---|
-| *'ed* (אֵד) — irrigation term in Gen 2:6 | Eblaite *i-du*, c. 2400 BCE | Alien to rain-fed Judean highlands; from riverine agriculture |
-| *tehom* (תְּהוֹם) — "deep" in Gen 1:2 | Eblaite *ti-a-ma-tum*, c. 2400 BCE | Common noun "ocean/abyss" at Ebla — shared Semitic root, older than the Babylonian myth |
-| *mabbul* (מַבּוּל) — "flood" in Gen 6–9 | Eblaite *ma-ba-lum*, Akkadian *bubbulu* | Technical term for catastrophic flooding; extinct in post-exilic Hebrew |
+| *'ed* (אֵד) — the water that rises in Gen 2:6 | Akkadian *edû*, "flood," from Sumerian *a.de.a* (Speiser); or Eblaite *i-du*, "rain cloud," c. 2400 BCE (Dahood) | On either derivation a word of the third millennium |
+| *tehom* (תְּהוֹם) — "deep" in Gen 1:2 | Eblaite *ti-é-ma-tum*, c. 2400 BCE | Common noun "ocean/abyss" at Ebla — shared Semitic root, older than the Babylonian myth |
+| *mabbul* (מַבּוּל) — "flood" in Gen 6–9 | Akkadian *bubbulu*, "flood" (derivation uncertain) | Reserved for the Flood; outside Genesis only in Ps 29:10 |
 | Pishon River (Gen 2:11–12) | Dried up between 3500 and 2000 BCE | A 500-mile paleo-river matches the description — by the Iron Age only dry wadis cut apart by dunes |
 | Genesis 1 *Listenwissenschaft* structure | Uruk IV, c. 3200 BCE | Taxonomic liturgy using classifier *min* ("kind") — cognitive structure alien to Persian-period prose |
 
@@ -839,7 +839,7 @@ From desert to scripture. From knowledge to law. From the Children of the East t
 | **Merneptah Stele** | c. 1208 BCE | Epigraphic | Earliest extra-biblical reference to "Israel" — determinative = people, not city |
 | **Solomonic wisdom** | c. 10th century BCE | Textual | 1 Kings 4:30–33 — Solomon measured against Bene Qedem |
 | **Balaam's book** | c. 800 BCE | Epigraphic | Deir 'Alla: "book of Balaam, son of Beor", seer of the gods; vision told through birds and beasts; bird names shared with Ebla, Leviticus, Job and Jeremiah |
-| **Genesis linguistic fossils** | 3rd–2nd millennium BCE | Philological | *'ed* (Eblaite), *tehom* (Eblaite), *mabbul* (Eblaite/Akkadian), Pishon paleo-river |
+| **Genesis linguistic fossils** | 3rd–2nd millennium BCE | Philological | *'ed* (Eblaite), *tehom* (Eblaite), *mabbul*, Pishon paleo-river |
 | **Patriarchal onomastics** | c. 1800 BCE (MBA) | Philological | Amorite Imperfective naming pattern (Jacob, Isaac, Ishmael) in Mari archives |
 | **Slave prices** | c. 1800 BCE (MBA) | Economic history | Joseph sold for 20 shekels = exact MBA price (vs. 90–120 in Persian period) |
 | **Treaty structures** | c. 1400–1200 BCE | Legal history | Deuteronomic covenant follows Hittite suzerainty treaty form (with Historical Prologue + blessings), not Neo-Assyrian form |

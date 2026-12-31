@@ -9,7 +9,7 @@ The reading file is generated. Do not edit it by hand: change the data or the sc
 | Folder | What it holds |
 |---|---|
 | `paths.py` | `ROOT` (this folder) and `WORK` (downloads and generated files, not committed; `./work` by default, or the folder in `READING_WORK`) |
-| `sources/` | `LIT1340EnochE.xml`, the TEI file of 1 Enoch from Beta maṣāḥǝft (CC BY-SA 4.0; editions 2 and 1, the latter Dillmann 1851), and `charles1917_ch83-90.txt`, Charles's 1917 translation of chapters 83–90 (public domain e-text) |
+| `sources/` | `LIT1340EnochE.xml`, the TEI file of 1 Enoch from Beta maṣāḥǝft (CC BY-SA 4.0; editions 2 and 1, the latter Dillmann 1851), and `charles_apot_ch83-90.txt`, Charles's translation of chapters 83–90 from *The Apocrypha and Pseudepigrapha of the Old Testament* (1913), the public-domain CCEL electronic text |
 | `ethiopic/` | `ext.py` and `v.py` read the TEI file (edition 2 by verse, Dillmann by chapter); `dump_dillmann.py` writes Dillmann's chapters to `WORK/geez/` |
 | `build/` | `parts.py` and `fix_parts.py` cut Charles into the 23 parts and restore the manuscript order (`parts.json`, `parts2.json`); `dill.py` divides Dillmann into verses by word alignment (`dill.json`); `aram.py` holds the preserved Aramaic letters; `build_yaml.py` builds the file; `prepare_agent_inputs.py` writes the agents' input files |
 | `swedenborg/` | `swed.py` (index of *Arcana Coelestia*, *Apocalypse Explained*, *Heaven and Hell*), `build_corpus.py` (index of the other theological works and the *Spiritual Diary*), `allidx.py` (lookup by work and section) |

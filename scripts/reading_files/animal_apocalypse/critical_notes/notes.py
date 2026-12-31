@@ -1,11 +1,11 @@
 N={
 '01':[
- ('85:1; 90:42',"Two of the open points can be closed from the book itself, outside 85–90. 'After this' and 'the first dream' look back to 1 Enoch 83–84. There Enoch tells Methuselah of two visions seen before he took a wife, 'the first when I was learning to write: the second before I took thy mother' (83:2), and tells the first: heaven collapsing and the earth swallowed in a great abyss (83:3–9). 85:3 dates the present vision 'before I took thy mother Edna', so it is the second (Charles 1917)."),
+ ('85:1; 90:42',"Two of the open points can be closed from the book itself, outside 85–90. 'After this' and 'the first dream' look back to 1 Enoch 83–84. There Enoch tells Methuselah of two visions seen before he took a wife, 'the first when I was learning to write: the second before I took thy mother' (83:2), and tells the first: heaven collapsing and the earth swallowed in a great abyss (83:3–9). 85:3 dates the present vision 'before I took thy mother Edna', so it is the second (Charles 1913)."),
  ('85:2',"The father–son reading rests on AC 3794 and AC 8890 as glosses, and the reading says so. It is the weakest step of the part; the turn from seeing to hearing, which the text shows, carries the part without it."),
 ],
 '02':[
  ('85:3–10',"The reading opens by fixing all cattle as 'affections of the natural mind' (HH 110) and says the whole part therefore moves in the natural mind. That is a dictionary use of one statement. In this vision the ox stands first and last (85:3; 90:37–38). New kinds come forth from oxen (89:10–12), and from the stars with the cows (86:4); the sheep beget only sheep and lambs (89:12, 89:48, 90:6). By function the ox is the affection for good from which the rest comes forth, and the sheep the affection for truth; HH 110 should be weighed against that, not set in front of it."),
- ('85:3',"'Why the vision is dated before the taking of Edna' is not only a question of this verse: 83:2 says both visions were seen before Enoch took a wife, the second 'before I took thy mother' (Charles 1917). Why the book dates them so stays open."),
+ ('85:3',"'Why the vision is dated before the taking of Edna' is not only a question of this verse: 83:2 says both visions were seen before Enoch took a wife, the second 'before I took thy mother' (Charles 1913). Why the book dates them so stays open."),
  ('85:4',"The reading lets the context decide the sense of red (struck, sought, lamented) and does not take Swedenborg's opposite sense of red over. That is the method working."),
  ('85:6; 89:38',"Checked: the verb 'seek' stands in 85–90 only at 85:6 and 89:38, as the reading says."),
 ],
@@ -72,7 +72,7 @@ N={
 '17':[
  ('90:1; 90:5',"Thirty-seven and twenty-three are left open and not added or subtracted. That follows the skill. Splitting fifty-eight into two and twenty-nine is arithmetic and gives nothing; the reading draws nothing from it."),
  ('90:2–4',"Flesh read as what is one's own (AC 3813) makes the stripping to the bone the loss of what the sheep held as theirs. Read with the preceding note on 89:31 (the sheep no longer call their Lord), the cry of 90:3 is over their flesh, not to him."),
- ('90:3',"Enoch crying in his sleep has a counterpart in the first vision, where he cried aloud and was woken as he lay (1 Enoch 83:5–6, Charles 1917)."),
+ ('90:3',"Enoch crying in his sleep has a counterpart in the first vision, where he cried aloud and was woken as he lay (1 Enoch 83:5–6, Charles 1913)."),
 ],
 '18':[
  ('90:7',"Checked: 'deaf' stands in 85–90 only at 90:7."),
@@ -97,7 +97,7 @@ N={
  ('90:38',"Checked: ነገር as a noun stands in 85–90 only here and at 85:2 (at 90:7 it is a verb), and the root 'change' only at 86:2 and here."),
 ],
 '23':[
- ('90:40',"Checked: 'Lord of righteousness' stands in 85–90 only at 90:40. After the first vision Enoch likewise blesses, there 'the Lord of judgement' (1 Enoch 83:11, Charles 1917)."),
- ('90:42',"'What the first dream contained' is answered in 1 Enoch 83:3–9: heaven collapsing and the earth swallowed in a great abyss (Charles 1917)."),
+ ('90:40',"Checked: 'Lord of righteousness' stands in 85–90 only at 90:40. After the first vision Enoch likewise blesses, there 'the Lord of judgement' (1 Enoch 83:11, Charles 1913)."),
+ ('90:42',"'What the first dream contained' is answered in 1 Enoch 83:3–9: heaven collapsing and the earth swallowed in a great abyss (Charles 1913)."),
 ],
 }

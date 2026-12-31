@@ -125,6 +125,7 @@ For 1 Enoch 85–90 the chain is: Aramaic original (fragments only, from Qumran)
 - **Check.** Compare with Henry Barclay Swete, ed., *The Old Testament in Greek according to the Septuagint*, vol. 3 (Cambridge: Cambridge University Press), appendix, Internet Archive `oldtestgreek00unknuoft`. Both are public domain.
 - **Damaged words.** Where a word is damaged (one in 89:43), put the gap in the text and give each editor's reading in a note.
 - **In the file** it is the field `greek` of each verse it covers.
+- **Papyrus.** P.Oxy. XVII 2069 frs. 1–2 (late fourth century) hold 85:10–86:2 on the recto and 87:1–3 on the verso, identified by Milik (1976, p. 75). The text is in Arthur S. Hunt, ed., *The Oxyrhynchus Papyri*, Part XVII (London: Egypt Exploration Society, 1927), pp. 6–8, Internet Archive `oxyrhynchuspapyrunse_81`. Read the page image and give only the letters on the papyrus, line by line, in the field `greek_papyrus`; leave out Hunt's restorations. Milik gives only the ranges, so placing each line in a verse is a comparison of its words with the Ethiopic, and the meta line says so. This witness was missed when the file was first built: search the editions' introductions for every witness before Stage 2 is closed.
 
 ### 4.5 The Aramaic
 
@@ -141,9 +142,9 @@ For 1 Enoch 85–90 the chain is: Aramaic original (fragments only, from Qumran)
 
 ### 4.6 The translation used as an aid
 
-- **Base.** R. H. Charles, trans., *The Book of Enoch* (London: SPCK, 1917), in the public-domain electronic text scanned and edited by Joshua Williams (Northwest Nazarene College, 1995).
+- **Base.** R. H. Charles, ed., *The Apocrypha and Pseudepigrapha of the Old Testament in English*, vol. 2, *Pseudepigrapha* (Oxford: Clarendon Press, 1913), in the public-domain electronic text scanned and edited by Joshua Williams (Northwest Nazarene College, 1995). Take the edition from the electronic text's own title lines: this one was first cited as Charles's 1917 SPCK translation, which it is not.
 - **Preparing it.** Strip the margin verse numbers and fix scan errors. Two were found: "beer folded" for "been folded" at 90:29, and "been lett, sind" for "been left, and". Cut it into the parts by the opening words of each part.
-- **Missing verses.** The 1917 scan lacks 90:13–15. Take them from Charles, *The Book of Enoch, or 1 Enoch* (Oxford: Clarendon Press, 1912). That scan is damaged; where broken words had to be filled in, say so in a note.
+- **Missing verses.** The electronic text lacks 90:13–15. Take them from Charles, *The Book of Enoch, or 1 Enoch* (Oxford: Clarendon Press, 1912). That scan is damaged; where broken words had to be filled in, say so in a note.
 - **Order.** Charles rearranges verses (89:48–49; 90:13–19). Restore the manuscript order, and say so in a note.
 - **Departures.** Wherever Charles's English departs from the Ethiopic, record it as a `manuscript` note (§5), not in the translation and not in a separate field.
 

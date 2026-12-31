@@ -10,13 +10,20 @@ meta:
     translated from Aramaic. Per verse: "ethiopic" is Beta maṣāḥǝft ed. 2; "ethiopic_dillmann" is Dillmann
     1851 (edition 1 in Beta maṣāḥǝft), divided into verses here by aligning it word by word with ed. 2,
     with the word divider ፡ written as a space; "greek" is the excerpt of 89:42–49 in Codex Vaticanus
-    graecus 1809, as printed by Flemming and Radermacher 1901 and checked against Swete. "aramaic" gives
-    the Qumran fragments (4QEn^c 4, 4QEn^d 2 i–iii, 4QEn^e 4 i–iii, 4QEn^f 1) by manuscript, fragment,
-    column and line: only the letters preserved on the fragments, read from Milik''s transcriptions (Milik
-    1976); […] marks a gap, where Milik''s restorations are left out; ° after a letter marks a letter
-    Milik prints as damaged or uncertain; vacat is a blank space in the manuscript. The fragments covering
-    each part are also listed under aramaic_witnesses. The analysis rests on the source text.'
-  translation: charles1917, as an aid only; restored to the manuscript order where Charles rearranges,
+    graecus 1809, as printed by Flemming and Radermacher 1901 and checked against Swete. "greek_papyrus"
+    gives the lines of P.Oxy. XVII 2069 frs. 1–2 (late fourth century), as printed by Hunt 1927 and read
+    from the page image, only the letters on the papyrus: […] a break (Hunt''s restoration left out),
+    a dot under a letter a doubtful letter, a dot on the line an illegible letter, ο̄ an o with the stroke
+    that stands for a final n. Milik identified fr. 1 recto + fr. 2 recto with 85:10–86:2 and fr. 1 verso
+    + fr. 2 verso with 87:1–3 (Milik 1976, p. 75); within those ranges the compiler placed each line in
+    its verse by comparing its words with the Ethiopic, and lines too damaged to compare stand under the
+    verse of the line before them. "aramaic" gives the Qumran fragments (4QEn^c 4, 4QEn^d 2 i–iii, 4QEn^e
+    4 i–iii, 4QEn^f 1) by manuscript, fragment, column and line: only the letters preserved on the fragments,
+    read from Milik''s transcriptions (Milik 1976); […] marks a gap, where Milik''s restorations are left
+    out; ° after a letter marks a letter Milik prints as damaged or uncertain; vacat is a blank space
+    in the manuscript. The fragments covering each part are also listed under greek_witnesses and aramaic_witnesses.
+    The analysis rests on the source text.'
+  translation: charles_apot, as an aid only; restored to the manuscript order where Charles rearranges,
     with his departures from the manuscripts given in the notes of each part. Verse numbers follow the
     Ethiopic as divided in Beta maṣāḥǝft ed. 2.
   images: 'Per part, images lists every image and element of the part as the source text names it: term
@@ -48,12 +55,16 @@ meta:
     and the correspondential reading workflow), that part of this file, and the source text and translation
     of the whole vision, and was told not to use any other source; it is given unedited. notes are the
     compiler's critical notes on that reading.
-  last_updated: '2026-12-30'
+  last_updated: '2026-12-31'
 sources:
-- id: charles1917
-  citation: 'R. H. Charles, trans. The Book of Enoch. Translations of Early Documents, Series I. London:
-    SPCK, 1917. Electronic text scanned and edited by Joshua Williams, Northwest Nazarene College, 1995.
+- id: charles_apot
+  citation: 'R. H. Charles, ed. The Apocrypha and Pseudepigrapha of the Old Testament in English. Vol.
+    2, Pseudepigrapha. Oxford: Clarendon Press, 1913. The Book of Enoch, section IV (chapters 83-90),
+    in the electronic text scanned and edited by Joshua Williams, Northwest Nazarene College, 1995, https://www.ccel.org/c/charles/otpseudepig/enoch/ENOCH_4.HTM.
     Public domain. Base text of the parts.'
+- id: hunt
+  citation: 'Arthur S. Hunt, ed. The Oxyrhynchus Papyri, Part XVII. London: Egypt Exploration Society,
+    1927. No. 2069, "Apocalyptic Fragment", pp. 6-8. Public domain. https://archive.org/details/oxyrhynchuspapyrunse_81.'
 - id: charles1912
   citation: 'R. H. Charles, trans. The Book of Enoch, or 1 Enoch. Translated from the Editor''s Ethiopic
     Text. Oxford: Clarendon Press, 1912. Public domain. Used for 90:13–15 and for Charles''s notes; cited
@@ -259,7 +270,7 @@ parts:
 
     "All" is said of what will be shown, and the word comes back at the end: Enoch "saw everything" (90:39), and all comes and is fulfilled (90:41).
 
-    "Another dream" is answered at the very end by "my first dream" (90:42). The book itself tells that first dream before this one: two visions seen before Enoch took a wife, the first of heaven collapsing and the earth swallowed in a great abyss (1 Enoch 83:2–9, in Charles 1917). That lies outside 85–90 and outside the source text of this file; it gives the frame in which the vision is "another", and nothing in the reading below rests on it.
+    "Another dream" is answered at the very end by "my first dream" (90:42). The book itself tells that first dream before this one: two visions seen before Enoch took a wife, the first of heaven collapsing and the earth swallowed in a great abyss (1 Enoch 83:2–9, in Charles 1913). That lies outside 85–90 and outside the source text of this file; it gives the frame in which the vision is "another", and nothing in the reading below rests on it.
 
     The vision is called both "dream" (ሕልም, 85:1; 90:42) and "vision" (ራእይ, 85:3; 90:40, 90:42), and 85:2 joins the two. Swedenborg says the dreams of the prophets were "as fully representative and significative as the visions, being almost of the same class" (*Arcana Coelestia* §1975). That supports reading what follows by what each thing does in it. It opens no image by itself.
 
@@ -306,7 +317,7 @@ parts:
         seen before he took a wife, ''the first when I was learning to write: the second before I took
         thy mother'' (83:2), and tells the first: heaven collapsing and the earth swallowed in a great
         abyss (83:3–9). 85:3 dates the present vision ''before I took thy mother Edna'', so it is the
-        second (Charles 1917).'
+        second (Charles 1913).'
     - ref: '85:2'
       note: The father–son reading rests on AC 3794 and AC 8890 as glosses, and the reading says so. It
         is the weakest step of the part; the turn from seeing to hearing, which the text shows, carries
@@ -346,6 +357,12 @@ parts:
     '85:10':
       ethiopic: ወወጠኑ እንዘ ይወልዱ አልሕምተ ብዙኃነ ጸዐድወ ወእለ ይመስልዎሙ ወተለዎ አሐዱ ለካልኡ።
       ethiopic_dillmann: ወወጠኑ እንዘ ይወልዱ አልህምተ ብዙኃነ ጸዐዳ ወእለ ይመስዎሙ ወተለዎ ፩ለካልኡ ።
+      greek_papyrus:
+      - 'P.Oxy. 2069 fr. 1 recto 1: κα̣ι̣ ε̣ . . […]ε̣ρ̣[…]ο ε'
+      - 'P.Oxy. 2069 fr. 1 recto 2: τερος τ[…]υ̣ ετερου̣[…]'
+  greek_witnesses:
+  - 'P.Oxy. XVII 2069 fr. 1 recto 1-2 (Hunt 1927, pp. 6-8), late fourth century: 85:10. Milik identified
+    fr. 1 recto + fr. 2 recto with 85:10-86:2 (Milik 1976, p. 75).'
   translation: |
     Before I took thy mother Edna, I saw in a vision on my bed, and behold a bull came forth from the
     earth, and that bull was white; and after it came forth a heifer, and along with this (latter) came
@@ -367,11 +384,11 @@ parts:
   - kind: manuscript
     ref: '85:3'
     note: 'Charles "two bulls": the Ethiopic has calves (ṭaʿwā).'
-    source: bm ed. 2; dillmann; charles1917
+    source: bm ed. 2; dillmann; charles_apot
   - kind: manuscript
     ref: '85:4'
     note: 'Charles "gored": the Ethiopic has "struck" (gʷadʾa); no horn is named.'
-    source: bm ed. 2; dillmann; charles1917
+    source: bm ed. 2; dillmann; charles_apot
   images:
   - term: ራእይ; ምስካብ
     gloss: vision; bed
@@ -809,7 +826,7 @@ parts:
     - ref: '85:3'
       note: '''Why the vision is dated before the taking of Edna'' is not only a question of this verse:
         83:2 says both visions were seen before Enoch took a wife, the second ''before I took thy mother''
-        (Charles 1917). Why the book dates them so stays open.'
+        (Charles 1913). Why the book dates them so stays open.'
     - ref: '85:4'
       note: The reading lets the context decide the sense of red (struck, sought, lamented) and does not
         take Swedenborg's opposite sense of red over. That is the method working.
@@ -824,6 +841,11 @@ parts:
         እልኩ አልሕምት።
       ethiopic_dillmann: ወካዕበ ርኢኩ በአዕይንትየ እንዘ እነውም ወርኢኩ ሰማየ መልዕልተ ወነዋ ፩ኮከብ ወድቀ እምሰማይ ወይትሌዐል ወይበልዕ ወይትረዐይ
         ማእከለ እልኩ አልህምት ።
+      greek_papyrus:
+      - 'P.Oxy. 2069 fr. 1 recto 3: ων αναβλεψας τ̣[…]εν'
+      - 'P.Oxy. 2069 fr. 1 recto 4: υπνω ειδον του̣[…]'
+      - 'P.Oxy. 2069 fr. 1 recto 5: και εθεωρουν[…]'
+      - 'P.Oxy. 2069 fr. 1 recto 6: εκ του ουρανου .[…]'
       aramaic:
       - '4QEn^f 1 1: מ°ן ע°ל°ה° […] כוכב° ח°[…]'
       - '4QEn^f 1 2: […] ביניהון'
@@ -831,6 +853,14 @@ parts:
       ethiopic: ወእም ዝ ርኢኩ አልሕምተ ዐቢያነ ወጸሊማነ ወናሁ ኵሎሙ ወለጡ ምዕያሞሙ ወምርአዮሙ ወእምጣዕዋሆሙ ወአኀዙ የዐውይዉ አሐዱ ምስለ ካልኡ።
       ethiopic_dillmann: ወእምዝ ርኢኩ አልህምተ ዐቢያነ ወጸሊማነ ወናሁ ኲሎሙ ወለጡ ምዕያሞሙ ወምርዓዮሙ ወአጣዕዋሆሙ ወአኀዙ የዓውይዉ ፩ምስለ ካልኡ
         ።
+      greek_papyrus:
+      - 'P.Oxy. 2069 fr. 1 recto 7: ων των μ̣ε̣γαλω[…]'
+      - 'P.Oxy. 2069 fr. 1 recto 8: το μετα̣[…]'
+      - 'P.Oxy. 2069 fr. 1 recto 9: […]ε̣ . ι̣ν̣[…]'
+      - 'P.Oxy. 2069 fr. 2 recto 18: […]λ̣οι̣ασ̣ . . την[…]'
+      - 'P.Oxy. 2069 fr. 2 recto 19: […] την νομην[…]'
+      - 'P.Oxy. 2069 fr. 2 recto 20: […] και ηρξαν[…]'
+      - 'P.Oxy. 2069 fr. 2 recto 21: […]ε̣ρ[…]'
       aramaic:
       - '4QEn^f 1 2: הא באדין חז°[…]'
       - '4QEn^f 1 3: […]ן ודיריהון […]ג°ל[…]ה°[…]'
@@ -853,6 +883,9 @@ parts:
     '86:6':
       ethiopic: ወአኀዙ እንከ ይበልዕዎሙ ለእልኩ አልሕምት ወነዋ ኵሎሙ ውሉደ ምድር አኀዙ ይርዓዱ ወያድለቀልቁ እምኔሆሙ ወይንፍጹ።
       ethiopic_dillmann: ወአኀዙ እንከ ይብልዕዎሙ ለእኩ አልህምት ወነዋ ኲሎሙ ውሉደ ምድር አኀዙ ይርዐዱ ወያድለቅልቁ እምኔሆሙ ወይንፍጹ ።
+  greek_witnesses:
+  - 'P.Oxy. XVII 2069 fr. 1 recto 3-9 and fr. 2 recto 18-21 (Hunt 1927, pp. 6-8): 86:1-2 (Milik 1976,
+    p. 75).'
   aramaic_witnesses:
   - '4QEn^f (4Q207) 1: 86:1–3. Milik 1976, sixth copy, Pl. XXI.'
   translation: |
@@ -875,7 +908,7 @@ parts:
   - kind: manuscript
     ref: '86:3'
     note: Nickelsburg and Charles translate "they became bulls"; Nickelsburg marks the clause as uncertain.
-    source: nickelsburg; charles1917
+    source: nickelsburg; charles_apot
   - kind: parallel
     ref: 1 En 6–11; Gen 6:1–4
     note: 'Nickelsburg: the names of the three animals sound in Aramaic like those of the three classes
@@ -884,11 +917,11 @@ parts:
   - kind: manuscript
     ref: '86:2'
     note: 'Charles "began to live with each other": Ethiopic "began to lament with one another".'
-    source: bm ed. 2; dillmann; charles1917
+    source: bm ed. 2; dillmann; charles_apot
   - kind: manuscript
     ref: '86:3'
     note: 'Charles "they became bulls": not in Beta maṣāḥǝft ed. 2 (see notes).'
-    source: bm ed. 2; dillmann; charles1917
+    source: bm ed. 2; dillmann; charles_apot
   images:
   - term: ሰማይ
     gloss: heaven
@@ -1344,20 +1377,38 @@ parts:
     '87:1':
       ethiopic: ወካዕበ ርኢክዎሙ ወአኀዘ እንዘ ይወግኦ አሐዱ ለካልኡ ወይውኅጦ አሐዱ ለካልኡ ወምድርኒ አኀዘት ትጽራሕ።
       ethiopic_dillmann: ወካዕበ ርኢክዎሙ ወአኀዙ እንዘ ይወግኦ ፩ለካልኡ ወይውኅጦ ፩ለካልኡ ወምድር አኀዘት ትጽራሕ ።
+      greek_papyrus:
+      - 'P.Oxy. 2069 fr. 1 verso 10: […] . . . […] ετερος'
+      - 'P.Oxy. 2069 fr. 1 verso 11: […]ι̣ ηρξατο πας α'
     '87:2':
       ethiopic: ወአንሣእኩ አዕይንትየ ካዕበ ውስተ ሰማይ ወርኢኩ በራእይ ወነዋ ወፅኡ እምሰማይ ከመ አምሳለ ሰብእ ጸዐዳ ወአሐዱ ወፅአ እምውእቱ መካን ወሠለስቱ
         ምስሌሆሙ።
       ethiopic_dillmann: ወአንሣእኩ አዕይንትየ ካዕበ ውስተ ሰማይ ወርኢኩ በራእይ ወነዋ ወጽኡ እምሰማይ ከመ አምሳለ ሰብእ ጸዐዳ ወ፩ወጽአ እምውእቱ
         መካን ወ፫ምስሌሁ ።
+      greek_papyrus:
+      - 'P.Oxy. 2069 fr. 1 verso 12: […]ν αναβλεψας'
+      - 'P.Oxy. 2069 fr. 1 verso 13: […] ε̣[…]ς̣ τον ουρανο̄'
+      - 'P.Oxy. 2069 fr. 1 verso 14: […]ρ̣αματι και ι'
+      - 'P.Oxy. 2069 fr. 1 verso 15: […]ν εκ του ουρανου'
+      - 'P.Oxy. 2069 fr. 1 verso 16: […]τ̣ω̣ . […]οις'
+      - 'P.Oxy. 2069 fr. 1 verso 17: […]ωδ̣ο̣ .[…]'
     '87:3':
       ethiopic: ወእሙንቱ ሠለስቱ እለ ወፅኡ ድኅረ አኀዙኒ በእዴየ ወአንሥኡኒ እምትውልደ ምድር ወአልዐሉኒ ዲበ መካን ነዋኅ ወአርአዩኒ ማኅፈደ ነዋኀ እምድር
         ወኮነ ሕጹጸ ኵሉ አውግር።
       ethiopic_dillmann: ወእሙንቱ ፫እለ ወጽኡ ድኅረ አኀዙኒ በእዴየ ወአንሥኡኒ እምትውልደ ምድር ወአልዐሉኒ ዲበ መካን ነዋኅ ወአርአዩኒ ማኅፈደ ነዋኀ
         እምድር ወኮነ ሕፁፀ ኲሉ አውግር ።
+      greek_papyrus:
+      - 'P.Oxy. 2069 fr. 2 verso 22: […]ν̣ . ε̣ . ε̣ . ς̣ ε̣χο̣[…]'
+      - 'P.Oxy. 2069 fr. 2 verso 23: […] της χειρος μ[…]'
+      - 'P.Oxy. 2069 fr. 2 verso 24: […] ϋϊων της[…]'
+      - 'P.Oxy. 2069 fr. 2 verso 25: […] . α̣τ̣[…]'
     '87:4':
       ethiopic: ወይቤሉኒ ንበር ዝየ እስከ ትሬኢ ኵሎ ዘይመጽእ ዲበ እሉ ነጌያት ወአግማል ወአእዱግ ወዲበ ከዋክብት ወዲበ አልሕምት ኵሎሙ።
       ethiopic_dillmann: ወይቤሉኒ ንበር ዝየ እስከ ትሬኢ ኲሎ ዘይመጽእ ዲበ እሉ ነጌያት ወአግማል ወአዕዱግ ወዲበ ከዋክብት ወዲበ አልህምታት ኲሎሙ
         ።
+  greek_witnesses:
+  - 'P.Oxy. XVII 2069 fr. 1 verso 10-17 and fr. 2 verso 22-25 (Hunt 1927, pp. 6-8): 87:1-3, identified
+    by Milik (Milik 1976, p. 75).'
   translation: |
     And again I saw how they began to gore each other and to devour each other, and the earth began to
     cry aloud. And I raised mine eyes again to heaven, and I saw in the vision, and behold there came
@@ -1376,7 +1427,7 @@ parts:
     ref: '87:2'
     note: 'Charles "four went forth … with them": the manuscripts divide between "four" and "one", and
       between "with them" and "with him"; both editions given here read "one" (see the manuscript note).'
-    source: charles1917; charles1912 188; bm ed. 2; dillmann
+    source: charles_apot; charles1912 188; bm ed. 2; dillmann
   images:
   - term: ይወግኦ; ይውኅጦ
     gloss: gore; swallow
@@ -2062,7 +2113,7 @@ parts:
   - kind: manuscript
     ref: '89:1'
     note: 'Charles "without his being terrified": both Ethiopic editions "while it trembled".'
-    source: bm ed. 2; dillmann; charles1917
+    source: bm ed. 2; dillmann; charles_apot
   images:
   - term: ምሥጢረ
     gloss: mystery, secret
@@ -2624,7 +2675,7 @@ parts:
   - kind: manuscript
     ref: '89:10'
     note: 'Charles "tigers", "squirrels": Nickelsburg "leopards", "conies".'
-    source: charles1917; nickelsburg
+    source: charles_apot; nickelsburg
   images:
   - term: አራዊተ ገዳም
     gloss: beasts of the field (wild beasts)
@@ -5137,15 +5188,15 @@ parts:
   - kind: manuscript
     ref: 89:41–50
     note: Charles's square brackets ("[another sheep]", "[little]") are his.
-    source: charles1917
+    source: charles_apot
   - kind: manuscript
     ref: '89:45'
     note: 'Charles "the lamb to another lamb": Ethiopic "sheep".'
-    source: bm ed. 2; dillmann; charles1917
+    source: bm ed. 2; dillmann; charles_apot
   - kind: manuscript
     ref: 89:48–49
     note: Restored to the Ethiopic order (Charles moves part of 89:48 after 89:49).
-    source: bm ed. 2; dillmann; charles1917
+    source: bm ed. 2; dillmann; charles_apot
   images:
   - term: ይትከሠታ አዕይንቲሆሙ; ይጼለሉ
     gloss: their eyes are opened; are blinded
@@ -7381,7 +7432,7 @@ parts:
   - kind: manuscript
     ref: '90:1'
     note: 'Charles "thirty-five": all Ethiopic manuscripts read thirty-seven.'
-    source: charles1917; dugan 138 n. 269
+    source: charles_apot; dugan 138 n. 269
   images:
   - term: ዘመን; በበ ጊዜሆሙ
     gloss: time; each in their time
@@ -7865,7 +7916,7 @@ parts:
         Lord), the cry of 90:3 is over their flesh, not to him.
     - ref: '90:3'
       note: Enoch crying in his sleep has a counterpart in the first vision, where he cried aloud and
-        was woken as he lay (1 Enoch 83:5–6, Charles 1917).
+        was woken as he lay (1 Enoch 83:5–6, Charles 1913).
 - id: '18'
   ref: 90:6–12
   title: The lambs; the horns; the great horn
@@ -8358,7 +8409,7 @@ parts:
   - kind: manuscript
     ref: 90:13–19
     note: Manuscript order restored (Charles reorders 90:13–19).
-    source: charles1917; bm ed. 2
+    source: charles_apot; bm ed. 2
   - kind: manuscript
     ref: 90:13–15
     note: From Charles 1912, pp. 210–212; the scan is damaged and the wording is reconstructed where it
@@ -8367,7 +8418,7 @@ parts:
   - kind: manuscript
     ref: 90:13–19
     note: Square brackets in 90:14 are Charles's.
-    source: charles1917; bm ed. 2
+    source: charles_apot; bm ed. 2
   images:
   - term: ኖላውያን; አንስርት; ሆባይ; ቋዓት
     gloss: shepherds; eagles; a bird of uncertain gloss; ravens
@@ -9321,11 +9372,11 @@ parts:
   - kind: manuscript
     ref: '90:28'
     note: 'Charles "they folded up": the manuscripts have the singular "he" (rolled up / immersed).'
-    source: charles1917; dugan 161 n. 322
+    source: charles_apot; dugan 161 n. 322
   - kind: manuscript
     ref: '90:29'
     note: '"beer folded" in the scan corrected to "been folded".'
-    source: charles1917
+    source: charles_apot
   images:
   - term: ጠወሞ; ተጠውመ; ተጠብለለት
     gloss: folded (rolled) it up; was folded with it; was rolled up
@@ -9983,7 +10034,7 @@ parts:
     ref: '90:38'
     note: 'Charles "became a lamb, and that lamb became": all manuscripts "became a word, and that word
       became".'
-    source: charles1917; dugan 183–184
+    source: charles_apot; dugan 183–184
   images:
   - term: ተወልደ … ላሕም ጸዐዳ
     gloss: a white ox was born
@@ -10531,7 +10582,7 @@ parts:
 
     He "gave glory". Glory belonged first to the Lord's face (89:22) and was given to the land (89:40); a ram had glory as his and "forsook" it (89:44, in the Ethiopic). Here the seer gives glory back to its source. The ram let it go; the seer returns it. The text does not join the two. Read together they are the two movements this whole vision has shown: what is given, turned toward the self, and what is given, known as given.
 
-    Inside the vision the Lord is "the Lord of the sheep". On waking Enoch names him "the Lord of righteousness", and the name stands only here in 85–90. "'White' … signifies truth, properly the Lord's righteousness and merit, and derivatively the Lord's righteousness and merit in man" (*Arcana Coelestia* §3993). The vision ended with all the sheep white (90:32) and all kinds white oxen (90:38). Read with that statement, the seer names the Lord on waking by the quality that the whiteness of all showed: his righteousness, in them. This is a reading resting on a witness; the text does not make it. In the book's account of the first vision, too, Enoch wakes and blesses, there "the Lord of judgement" (1 Enoch 83:11, Charles 1917); that lies outside the source text of this file.
+    Inside the vision the Lord is "the Lord of the sheep". On waking Enoch names him "the Lord of righteousness", and the name stands only here in 85–90. "'White' … signifies truth, properly the Lord's righteousness and merit, and derivatively the Lord's righteousness and merit in man" (*Arcana Coelestia* §3993). The vision ended with all the sheep white (90:32) and all kinds white oxen (90:38). Read with that statement, the seer names the Lord on waking by the quality that the whiteness of all showed: his righteousness, in them. This is a reading resting on a witness; the text does not make it. In the book's account of the first vision, too, Enoch wakes and blesses, there "the Lord of judgement" (1 Enoch 83:11, Charles 1913); that lies outside the source text of this file.
 
     **90:41. The weeping.** *Text.* "And after this I wept a great weeping, and my tears did not stop (ኢቆመ) until I could not endure it; when I see (ed. 2 እምዘይወርዱ, hard to construe; Dillmann "when I see, they come down", ይወርዱ) because of what I saw; for all comes out (ed. 2 ይወፅእ; Dillmann "comes", ይመጽእ) and is fulfilled (ይትፈጸም), and all the deeds of men (ምግባረ ሰብእ), each in its portion (በበ ክፍሉ), were shown to me (ተርእየ ሊተ)."
 
@@ -10545,7 +10596,7 @@ parts:
 
     **90:42. The night and the first dream.** *Text.* "(Dillmann: And) on that night I remembered my first dream (ሕልምየ ቀዳማዊ), and because of it I wept and was troubled (ተሀወኩ), because I had seen that vision."
 
-    *Reading.* The telling began with "another dream" (85:1) and ends with "my first dream" remembered. The two are held in one night. The book tells the first dream before this one (1 Enoch 83:3–9, Charles 1917): heaven collapsing and the earth swallowed in a great abyss; Enoch is told to pray that a remnant may remain on the earth, and he prays. That is outside the source text of this file and nothing in this reading rests on it. Within 85–90, what was seen last brings back what was seen first, and the grief takes in both. Whether "it" and "that vision" point to the first dream or to the vision just told is not settled.
+    *Reading.* The telling began with "another dream" (85:1) and ends with "my first dream" remembered. The two are held in one night. The book tells the first dream before this one (1 Enoch 83:3–9, Charles 1913): heaven collapsing and the earth swallowed in a great abyss; Enoch is told to pray that a remnant may remain on the earth, and he prays. That is outside the source text of this file and nothing in this reading rests on it. Within 85–90, what was seen last brings back what was seen first, and the grief takes in both. Whether "it" and "that vision" point to the first dream or to the vision just told is not settled.
 
     To be troubled is to be changed in state: Enoch does not come out of the seeing as he went in.
 
@@ -10600,7 +10651,7 @@ parts:
     notes:
     - ref: '90:40'
       note: 'Checked: ''Lord of righteousness'' stands in 85–90 only at 90:40. After the first vision
-        Enoch likewise blesses, there ''the Lord of judgement'' (1 Enoch 83:11, Charles 1917).'
+        Enoch likewise blesses, there ''the Lord of judgement'' (1 Enoch 83:11, Charles 1913).'
     - ref: '90:42'
       note: '''What the first dream contained'' is answered in 1 Enoch 83:3–9: heaven collapsing and the
-        earth swallowed in a great abyss (Charles 1917).'
+        earth swallowed in a great abyss (Charles 1913).'

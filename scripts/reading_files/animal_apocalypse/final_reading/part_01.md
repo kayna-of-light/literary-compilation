@@ -6,7 +6,7 @@ Only the Ethiopic is given for these two verses (Beta maṣāḥǝft ed. 2 and D
 
 "All" is said of what will be shown, and the word comes back at the end: Enoch "saw everything" (90:39), and all comes and is fulfilled (90:41).
 
-"Another dream" is answered at the very end by "my first dream" (90:42). The book itself tells that first dream before this one: two visions seen before Enoch took a wife, the first of heaven collapsing and the earth swallowed in a great abyss (1 Enoch 83:2–9, in Charles 1917). That lies outside 85–90 and outside the source text of this file; it gives the frame in which the vision is "another", and nothing in the reading below rests on it.
+"Another dream" is answered at the very end by "my first dream" (90:42). The book itself tells that first dream before this one: two visions seen before Enoch took a wife, the first of heaven collapsing and the earth swallowed in a great abyss (1 Enoch 83:2–9, in Charles 1913). That lies outside 85–90 and outside the source text of this file; it gives the frame in which the vision is "another", and nothing in the reading below rests on it.
 
 The vision is called both "dream" (ሕልም, 85:1; 90:42) and "vision" (ራእይ, 85:3; 90:40, 90:42), and 85:2 joins the two. Swedenborg says the dreams of the prophets were "as fully representative and significative as the visions, being almost of the same class" (*Arcana Coelestia* §1975). That supports reading what follows by what each thing does in it. It opens no image by itself.
 

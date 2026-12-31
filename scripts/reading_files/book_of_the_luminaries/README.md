@@ -15,6 +15,7 @@ The reading file is generated. Do not edit it by hand: change the data or the sc
 | `build/charles.py` | removes the margin verse numbers and scan errors from Charles and cuts him into the 20 parts (`build/parts.json`) |
 | `build/aram.py` | the letters preserved on the Qumran fragments (4QEnastr^b, 4QEnastr^c by verse; 4QEnastr^d after 82:20), read from the page images of Milik 1976, and the list of fragments per part |
 | `build/greek.py` | the letters preserved on P.Oxy. XVII 2069 fr. 3, read from the page image of Hunt 1927, and the list of Greek witnesses per part |
+| `build/notes.py` | the notes per part and on the whole text (stage 3): what researchers wrote, with source and page, and the comparisons of the witnesses; a note listing Charles's square brackets is made from `build/parts.json` |
 | `build/build_yaml.py` | builds the file into `WORK/reading.yaml` and checks it |
 
 ## Not committed
@@ -35,4 +36,4 @@ cp work/reading.yaml ../../../research/book-of-the-luminaries-in-correspondence/
 
 ## Checks
 
-`build/dill.py`: every chapter of Dillmann rejoins exactly from its verses; it lists the verses that do not end in a full stop (none). `build/build_yaml.py`: 20 parts, 154 verses, every verse of edition 2 present once and unchanged, every Aramaic line placed.
+`build/dill.py`: every chapter of Dillmann rejoins exactly from its verses; it lists the verses that do not end in a full stop (none). `build/build_yaml.py`: 20 parts, 154 verses, every verse of edition 2 present once and unchanged, every Aramaic line placed. It also checks that every source id named in a note is in the source list. The notes were further checked by script: every Ge'ez word quoted in a note occurs in the verse in one of the two editions (or, where the note names a page of Dillmann's print, was read there), and every quotation of a researcher was compared with the text of the source; the differences found were OCR noise in the scans, which were then read by eye.

@@ -1,14 +1,14 @@
 """Build research/book-of-the-luminaries-in-correspondence/reading.yaml (into WORK) from the
 committed data: build/parts.json (Charles by part), build/dill.json (Dillmann by verse),
 build/aram.py, build/greek.py, and edition 2 read from the Beta masahaeft TEI file.
-Stage 2 (source text). Later stages add notes, images and readings."""
+Stages 2 (source text) and 3 (notes, from build/notes.py). Later stages add images and readings."""
 import sys as _sys, os as _os
 _sys.path.insert(0, _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), '..'))
 from paths import ROOT, WORK
 _sys.path.insert(0, ROOT + 'ethiopic')
 _sys.path.insert(0, ROOT + 'build')
 from ext import VV
-import aram, greek
+import aram, greek, notes
 import json, textwrap, yaml, re
 
 P = json.load(open(ROOT + 'build/parts.json', encoding='utf-8'))
@@ -19,6 +19,10 @@ SOURCES = [
     ('dillmann', 'August Dillmann, ed. Liber Henoch aethiopice. Leipzig: Vogel, 1851. Read as edition 1 in Beta maṣāḥǝft; compared with the printed edition (Internet Archive bub_gb_DigVAAAAQAAJ) where the notes say so.'),
     ('milik', 'J. T. Milik, ed., with Matthew Black. The Books of Enoch: Aramaic Fragments of Qumrân Cave 4. Oxford: Clarendon Press, 1976. The Astronomical Book (4QEnastr^a-d = 4Q208-4Q211) on pp. 273-297; cited by siglum, fragment, column and line, and by page.'),
     ('hunt', 'Arthur S. Hunt, ed. The Oxyrhynchus Papyri, Part XVII. London: Egypt Exploration Society, 1927. No. 2069, "Apocalyptic Fragment", pp. 6-8. Public domain. https://archive.org/details/oxyrhynchuspapyrunse_81.'),
+    ('neugebauer', 'O. Neugebauer. The "Astronomical" Chapters of the Ethiopic Book of Enoch (72 to 82): Translation and Commentary. With Additional Notes on the Aramaic Fragments by Matthew Black. Det Kongelige Danske Videnskabernes Selskab, Matematisk-fysiske Meddelelser 40:10. Copenhagen: Munksgaard, 1981. Cited by page and footnote.'),
+    ('black', 'Matthew Black. "Additional Notes on the Aramaic Fragments." In Neugebauer 1981 (see neugebauer), pp. 34-40. Cited by page.'),
+    ('charles1912', 'R. H. Charles, trans. The Book of Enoch, or 1 Enoch. Translated from the Editor\'s Ethiopic Text. 2nd ed. Oxford: Clarendon Press, 1912. Public domain. Cited by page for Charles\'s notes and apparatus.'),
+    ('nickelsburg', 'George W. E. Nickelsburg. 1 Enoch 1: A Commentary on the Book of 1 Enoch, Chapters 1-36; 81-108. Hermeneia. Minneapolis: Fortress Press, 2001. Cited by page; the textual apparatus by verse.'),
     ('charles_apot', "R. H. Charles, ed. The Apocrypha and Pseudepigrapha of the Old Testament in English. Vol. 2, Pseudepigrapha. Oxford: Clarendon Press, 1913. The Book of Enoch, section III (chapters 72-82), in the electronic text scanned and edited by Joshua Williams, Northwest Nazarene College, 1995, https://www.ccel.org/c/charles/otpseudepig/enoch/ENOCH_3.HTM. Public domain. The translation of the parts."),
 ]
 
@@ -54,6 +58,14 @@ def src(ref):
     return out
 
 
+BRACKETS = notes.charles_brackets(ROOT + 'build/parts.json')
+
+
+def refkey(ref):
+    m = re.match(r'(\d+):(\d+)', ref)
+    return (int(m.group(1)), int(m.group(2))) if m else (999, 0)
+
+
 parts = []
 for p in P:
     i = p['id']
@@ -65,7 +77,7 @@ for p in P:
     if i == '20':
         d['aramaic_after_82_20'] = aram.AFTER_82_20
     d['translation'] = textwrap.fill(p['text'], 100) + '\n'
-    d['notes'] = []
+    d['notes'] = sorted(notes.NOTES[i] + ([BRACKETS[i]] if i in BRACKETS else []), key=lambda x: refkey(x['ref']))
     parts.append(d)
 
 META = {
@@ -89,7 +101,7 @@ META = {
                     '(Milik 1976, p. 284). The fragments covering each part, or the absence of any, are listed under aramaic_witnesses '
                     'and greek_witnesses. Part 20 also gives, under aramaic_after_82_20, the Aramaic that continues after 82:20 in 4QEnastr^d (4Q211) and has no counterpart in the Ethiopic; there ⸌ ⸍ encloses a letter the scribe wrote above the line. The analysis rests on the source text.'),
     'translation': 'charles_apot, as an aid only: the margin verse numbers of the printed page are removed from the electronic text, and scan errors are corrected (listed in scripts/reading_files/book_of_the_luminaries/build/charles.py). Verse numbers follow the Ethiopic as divided in Beta maṣāḥǝft ed. 2.',
-    'notes': 'Notes give what researchers have written on the text (editors, translators, commentators), each with its source, and the compiler\'s comparisons of the texts of the witnesses with each other (kind manuscript). They contain no reading and no interpretation.',
+    'notes': 'Notes give what researchers have written on the text (editors, translators, commentators), each with its source, and the compiler\'s comparisons of the texts of the witnesses with each other (kind manuscript). They contain no reading and no interpretation. In a source, "bm ed. 2" is the modern printed text and "bm ed. 1" Dillmann as transcribed in Beta maṣāḥǝft; "dillmann" with a number is the page of Dillmann\'s printed edition, checked on the scan; other numbers are pages.',
     'last_updated': '2026-12-31',
 }
 
@@ -101,7 +113,14 @@ def lit(dumper, data):
 
 
 yaml.add_representer(str, lit)
-doc = {'meta': META, 'sources': [{'id': a, 'citation': b} for a, b in SOURCES], 'whole_text_notes': [], 'parts': parts}
+ids = {a for a, b in SOURCES}
+for x in notes.WHOLE + [y for q in parts for y in q['notes']]:
+    for s in x['source'].split(';'):
+        sid = s.strip().split(' ')[0]
+        assert sid in ids, (x['ref'], sid)
+used = {s.strip().split(' ')[0] for x in notes.WHOLE + [y for q in parts for y in q['notes']] for s in x['source'].split(';')}
+print('sources not used by notes:', sorted(ids - used))
+doc = {'meta': META, 'sources': [{'id': a, 'citation': b} for a, b in SOURCES], 'whole_text_notes': notes.WHOLE, 'parts': parts}
 s = yaml.dump(doc, allow_unicode=True, sort_keys=False, width=100, default_flow_style=False)
 hdr = ('# The Book of the Luminaries read in correspondence: the natural parts, their text, and the notes on each.\n'
        '# Notes and image lists record facts and sources only; a reading is written only in the reading field of each part.\n')

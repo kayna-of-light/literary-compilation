@@ -20,7 +20,7 @@ FIXES = {
          ('void of 5 light', 'void of light'),                        # margin 15
          ('in the first 6 portal', 'in the first portal')],           # margin 16
 }
-SCAN = [('twenty- nine', 'twenty-nine'), ('one- and-thirty', 'one-and-thirty'), ("(lit. ' that ')", "(lit. 'that')")]
+SCAN = [('six portals in the cast]', 'six portals in the east]'), ('twenty- nine', 'twenty-nine'), ('one- and-thirty', 'one-and-thirty'), ("(lit. ' that ')", "(lit. 'that')")]
 
 raw = open(ROOT + 'sources/charles_apot_ch72-82.txt', encoding='utf-8').read()
 raw = re.sub(r'\s+', ' ', raw)

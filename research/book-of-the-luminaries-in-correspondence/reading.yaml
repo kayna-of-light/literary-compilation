@@ -31,7 +31,9 @@ meta:
     Verse numbers follow the Ethiopic as divided in Beta maṣāḥǝft ed. 2.'
   notes: Notes give what researchers have written on the text (editors, translators, commentators), each
     with its source, and the compiler's comparisons of the texts of the witnesses with each other (kind
-    manuscript). They contain no reading and no interpretation.
+    manuscript). They contain no reading and no interpretation. In a source, "bm ed. 2" is the modern
+    printed text and "bm ed. 1" Dillmann as transcribed in Beta maṣāḥǝft; "dillmann" with a number is
+    the page of Dillmann's printed edition, checked on the scan; other numbers are pages.
   last_updated: '2026-12-31'
 sources:
 - id: bm
@@ -51,12 +53,45 @@ sources:
 - id: hunt
   citation: 'Arthur S. Hunt, ed. The Oxyrhynchus Papyri, Part XVII. London: Egypt Exploration Society,
     1927. No. 2069, "Apocalyptic Fragment", pp. 6-8. Public domain. https://archive.org/details/oxyrhynchuspapyrunse_81.'
+- id: neugebauer
+  citation: 'O. Neugebauer. The "Astronomical" Chapters of the Ethiopic Book of Enoch (72 to 82): Translation
+    and Commentary. With Additional Notes on the Aramaic Fragments by Matthew Black. Det Kongelige Danske
+    Videnskabernes Selskab, Matematisk-fysiske Meddelelser 40:10. Copenhagen: Munksgaard, 1981. Cited
+    by page and footnote.'
+- id: black
+  citation: Matthew Black. "Additional Notes on the Aramaic Fragments." In Neugebauer 1981 (see neugebauer),
+    pp. 34-40. Cited by page.
+- id: charles1912
+  citation: 'R. H. Charles, trans. The Book of Enoch, or 1 Enoch. Translated from the Editor''s Ethiopic
+    Text. 2nd ed. Oxford: Clarendon Press, 1912. Public domain. Cited by page for Charles''s notes and
+    apparatus.'
+- id: nickelsburg
+  citation: 'George W. E. Nickelsburg. 1 Enoch 1: A Commentary on the Book of 1 Enoch, Chapters 1-36;
+    81-108. Hermeneia. Minneapolis: Fortress Press, 2001. Cited by page; the textual apparatus by verse.'
 - id: charles_apot
   citation: 'R. H. Charles, ed. The Apocrypha and Pseudepigrapha of the Old Testament in English. Vol.
     2, Pseudepigrapha. Oxford: Clarendon Press, 1913. The Book of Enoch, section III (chapters 72-82),
     in the electronic text scanned and edited by Joshua Williams, Northwest Nazarene College, 1995, https://www.ccel.org/c/charles/otpseudepig/enoch/ENOCH_3.HTM.
     Public domain. The translation of the parts.'
-whole_text_notes: []
+whole_text_notes:
+- kind: text
+  ref: 72–82
+  note: 'Neugebauer: "the text, as we have it, consists of two major versions, both covering essentially
+    the same material, to which are added several still more fragmentary pieces." He finds the two versions
+    in 72–76 and 77–79:1, fragments of further versions in 79:2–80:1, and in 82 a description of the hierarchy
+    of the stars that "evidently belongs to a quite different source".'
+  source: neugebauer 3
+- kind: text
+  ref: 72–82
+  note: 'Neugebauer: "It is also important to note that purely calendaric rules on fasts and feasts are
+    conspicuously absent, in marked contrast to the later Ethiopic ''computus'' of Judaic and Christian
+    origin."'
+  source: neugebauer 3
+- kind: manuscript
+  ref: 72–82
+  note: 'Black: "That the Ethiopic texts go back ultimately to this Aramaic Enoch is amply demonstrated
+    by the surviving fragment of En 78.6-8, 9-12 etc."'
+  source: black 34
 parts:
 - id: '01'
   ref: '72:1'
@@ -75,7 +110,18 @@ parts:
     according to their months, which Uriel, the holy angel, who was with me, who is their guide, showed
     me; and he showed me all their laws exactly as they are, and how it is with regard to all the years
     of the world and unto eternity, till the new creation is accomplished which dureth till eternity.
-  notes: []
+  notes:
+  - kind: text
+    ref: '72:1'
+    note: 'Neugebauer: "The expression hezabihomu, literally ''their tribes, populations'', obviously
+      refers to the hierarchical grouping of the stars. Similarly šeltānomu means ''their powers'', exercised
+      by the stars over the division of the year, the seasons and the epagomenal days."'
+    source: neugebauer 10
+  - kind: manuscript
+    ref: '72:1'
+    note: Black compares šeltānomu ("their powers") with 82:10 and with 4QEnastr^b 28 2 (Milik 1976, p.
+      295).
+    source: black 34
 - id: '02'
   ref: 72:2–37
   title: The sun through the six portals
@@ -238,7 +284,7 @@ parts:
     heating fire. The chariot on which he ascends, the wind drives, and the sun goes down from the
     heaven and returns through the north in order to reach the east, and is so guided that he comes to
     the appropriate (lit. 'that') portal and shines in the face of the heaven. In this way he rises in
-    the first month in the great portal, which is the fourth [those six portals in the cast]. And in
+    the first month in the great portal, which is the fourth [those six portals in the east]. And in
     that fourth portal from which the sun rises in the first month are twelve window-openings, from
     which proceed a flame when they are opened in their season. When the sun rises in the heaven, he
     comes forth through that fourth portal thirty, mornings in succession, and sets accurately in the
@@ -289,7 +335,106 @@ parts:
     rises is the great luminary, and is so named according to its appearance, according as the Lord
     commanded. As he rises, so he sets and decreases not, and rests not, but runs day and night, and his
     light is sevenfold brighter than that of the moon; but as regards size they are both equal.
-  notes: []
+  notes:
+  - kind: text
+    ref: 72:2–37
+    note: 'Neugebauer: the core of the chapter "is formed by twelve strictly parallel verses that describe
+      the variation of the length of daylight and night during the year", with a general introduction
+      (72:2–7) and general remarks (72:33–37); "This structure of the chapter has been obscured by dividing
+      the text into twenty-five verses unrelated to the original tabulation."'
+    source: neugebauer 9
+  - kind: manuscript
+    ref: 72:2–37
+    note: 'Square brackets in the translation are Charles''s: [those six portals in the east]; [and becomes
+      of equal length].'
+    source: charles_apot
+  - kind: text
+    ref: '72:3'
+    note: 'Neugebauer: the "windows" to the right and left of the gates are "presumably for the stars";
+      "It should be noted that ''right'' and ''left'' are not the same as ''south'' and ''north'' since
+      these associations are reversed with the change of direction of the observer." "Arranged in sequence"
+      "probably refers to the numbering of the gates from one to six or from south to north."'
+    source: neugebauer 10
+  - kind: manuscript
+    ref: '72:3'
+    note: 'Ed. 2: six gates in the east and six (ስድስቱ) in the west. Beta maṣāḥǝft''s transcription of
+      Dillmann has ፮ in the east and ፯ (seven) in the west; Dillmann''s printed page has ፮ (six) for both.'
+    source: bm ed. 2; bm ed. 1; dillmann 46
+  - kind: manuscript
+    ref: '72:6'
+    note: 'Ed. 2: "these six (ስድስቱ) gates". Beta maṣāḥǝft''s transcription of Dillmann has ፷ (sixty);
+      Dillmann''s printed page has ፮ (six).'
+    source: bm ed. 2; bm ed. 1; dillmann 47
+  - kind: text
+    ref: 72:6–7
+    note: 'Neugebauer: "Why is gate 4 called ''large''? Dillmann thinks of a comparison with the 12 windows
+      which eject flames (72,7). Are other gates not provided with such windows?"'
+    source: neugebauer 12
+  - kind: manuscript
+    ref: '72:7'
+    note: 'Ed. 2: twelve ኀዋኅው (openings, gates). Dillmann: twelve መሳክው (windows). Charles has "twelve
+      window-openings".'
+    source: bm ed. 2; dillmann; charles_apot
+  - kind: manuscript
+    ref: '72:12'
+    note: 'Ed. 2: the day grows by "two parts" (ክልኤተ እደ). Beta maṣāḥǝft''s transcription of Dillmann has
+      ፳ (twenty); Dillmann''s printed page has ፪ (two).'
+    source: bm ed. 2; bm ed. 1; dillmann 47
+  - kind: text
+    ref: 72:13; 72:19
+    note: 'Neugebauer: "The translation of teʾemerta ziʾahu as ''its sign'' is misleading since it could
+      be taken as a reference to zodiacal signs (which do not exist in Enoch''s astronomy)"; "the rising
+      of the sun in a specific gate is ''indicative'' or ''characteristic'' for the seasons."'
+    source: neugebauer 12
+  - kind: manuscript
+    ref: '72:14'
+    note: 'Ed. 2: the night becomes "six parts" (ስድስተ ክፍለ). Beta maṣāḥǝft''s transcription of Dillmann
+      has ፷ (sixty); Dillmann''s printed page has ፮ (six).'
+    source: bm ed. 2; bm ed. 1; dillmann 47
+  - kind: manuscript
+    ref: '72:22'
+    note: 'Ed. 2: the night grows longer "than the night" (እምሌሊት). Dillmann: "than the day" (እምዕለት).'
+    source: bm ed. 2; dillmann
+  - kind: manuscript
+    ref: 72:25; 72:31
+    note: Ed. 2 adds "on account of its sign" (በእንተ ትእምርተ ዚኣየ in 72:25, ዚኣሃ in 72:31); Dillmann lacks
+      it in both verses. In 72:25 ed. 2 also has "and rises" (ወይወፅእ) before "in the first gate", which
+      Dillmann lacks.
+    source: bm ed. 2; dillmann
+  - kind: manuscript
+    ref: '72:26'
+    note: 'Ed. 2: the day is "seven parts" (ሰብዐተ ክፍለ). Beta maṣāḥǝft''s transcription of Dillmann has
+      ፯ (seven); Dillmann''s printed page has ፮ (six). Neugebauer translates "the day is 6 parts".'
+    source: bm ed. 2; bm ed. 1; dillmann 48; neugebauer 7
+  - kind: manuscript
+    ref: '72:27'
+    note: 'Neugebauer: "A serious disturbance occurred in verse 28 where a gloss (27) intruded into the
+      text (with a repercussion still visible in 29)." He prints 72:27 in square brackets.'
+    source: neugebauer 7, 9
+  - kind: text
+    ref: '72:27'
+    note: 'Neugebauer: ʾarʾestihu, rendered "Bahnabschnitte" by Dillmann, means "simply the appearances
+      (literally the ''heads'', the ''beginnings'') in the consecutive gates. This interpretation is supported
+      by a variant in Tānā 9: ʾarʾayāhu". Black: Milik (1976, p. 282) equates ʾarʾestihu with an Aramaic
+      word for "its sections" in 4QEnastr^b.'
+    source: neugebauer 12; black 34
+  - kind: manuscript
+    ref: '72:28'
+    note: 'Ed. 2: the night is eleven parts "and the day one part" (ወመዓልት አሐደ ክፍለ). Dillmann, in the transcription
+      and on the printed page: "and the day ፯ (seven) parts". Ed. 2 also lacks "the night" (ሌሊት) after
+      "decreases".'
+    source: bm ed. 2; bm ed. 1; dillmann 48
+  - kind: manuscript
+    ref: '72:32'
+    note: Neugebauer prints in square brackets "[And the year is exactly 364 days (long)]".
+    source: neugebauer 9
+  - kind: manuscript
+    ref: '72:35'
+    note: 'Both editions read "sixty" (ስሳ, ፷). Neugebauer: "A number ''60'' (of risings and settings?)
+      in verse 35 is omitted in several manuscripts (among them Tānā 9). This seems to be the better version."
+      Charles: "As often as he returns sixty times (a–m). m, β ''as often as he returns, he returns sixty
+      times''."'
+    source: bm ed. 2; dillmann; neugebauer 13; charles1912 156
 - id: '03'
   ref: 73:1–8
   title: The moon
@@ -345,7 +490,61 @@ parts:
     invisible that night with the fourteen parts and the half of one of them. And she rises on that day
     with exactly a seventh part, and comes forth and recedes from the rising of the sun, and in her
     remaining days she becomes bright in the (remaining) thirteen parts.
-  notes: []
+  notes:
+  - kind: text
+    ref: 73:1–8
+    note: 'Neugebauer: "only the introduction is preserved (verses 1 to 3) while the tabulation breaks
+      off after day 2. No doubt originally all days until full moon (day 14) had been listed."'
+    source: neugebauer 14
+  - kind: manuscript
+    ref: 73:1–8
+    note: 'Square brackets in the translation are Charles''s: [in the commencement of the lunar day].'
+    source: charles_apot
+  - kind: manuscript
+    ref: '73:2'
+    note: 'Neugebauer: "Knibb''s MS has ''sun'' instead of ''heaven''. The parallel with 72,4 shows that
+      ''heaven'' is the better version." Both editions here read "heaven" (ሰማይ).'
+    source: neugebauer 14 n. 13; bm ed. 2; dillmann
+  - kind: manuscript
+    ref: 73:3–4
+    note: The words "and thus it rises" (ወከመ ዝ ይሠርቅ) begin 73:4 in ed. 2; in Dillmann they stand before
+      his full stop, at the end of 73:3, and are given there in this file.
+    source: bm ed. 2; dillmann
+  - kind: text
+    ref: 73:4–8
+    note: 'Neugebauer: "the term ṣebāḥ ''morning'' here stands for ''day''"; "To retain in astronomical
+      context the literal meaning of an idiom of this type leads to senseless translations".'
+    source: neugebauer 14
+  - kind: manuscript
+    ref: '73:4'
+    note: 'Neugebauer: "The conclusion of this verse is incorrectly assigned in part to the next verse."'
+    source: neugebauer 15
+  - kind: manuscript
+    ref: 73:6–8
+    note: 'Neugebauer: "The numbers in these verses are obviously corrupt as the many variants show, in
+      part probably caused by the usual confusion of sixes and sevens. Both translation and notes are
+      therefore only tentative".'
+    source: neugebauer 15
+  - kind: manuscript
+    ref: '73:6'
+    note: 'Black: "The correct translation of 1/14 is found at 78.6, manfaqa sābʿeta ʾeda, lit. ''half
+      of a seventh part'': so Enastr^b 6.8".'
+    source: black 35
+  - kind: manuscript
+    ref: 73:6–7
+    note: The words "it sets with the sun" (የዐርብ ምስለ ፀሓይ) begin 73:7 in ed. 2; in Dillmann they stand
+      before his full stop, at the end of 73:6, and are given there in this file.
+    source: bm ed. 2; dillmann
+  - kind: manuscript
+    ref: 73:6; 73:7
+    note: Ed. 2 has ሰብዐቱ ሰብዐተ in 73:6 and ሰብዐቱ ወስድስቱ ("seven and six") in 73:7. Dillmann has ፯ወ፯ (seven
+      and seven) in both verses; the printed page confirms 73:7.
+    source: bm ed. 2; dillmann 49
+  - kind: manuscript
+    ref: '73:7'
+    note: 'Neugebauer: "The number 1/7 . 1/7 . 1/2 at the end of verse 7 is perhaps a meaningless duplication
+      from verse 6."'
+    source: neugebauer 15
 - id: '04'
   ref: 74:1–9
   title: The course of the moon
@@ -402,7 +601,27 @@ parts:
     and she recedes and enters into the first portal in eight days. And she returns again in seven days
     into the fourth portal from which the sun goes forth. Thus I saw their position -how the moons rose
     and the sun set in those days.
-  notes: []
+  notes:
+  - kind: text
+    ref: 74:1–2
+    note: 'Neugebauer: "A reference to the angel Uriel supports our impression that this chapter was originally
+      not connected with the preceding or following chapter. Also full moon is here associated with day
+      15, not with day 14, as in chapter 73".'
+    source: neugebauer 17
+  - kind: manuscript
+    ref: '74:4'
+    note: 'Ed. 2: the moon "completes" (ይፌጽም) its settings. Dillmann: it "changes" (ይዌልጥ) them.'
+    source: bm ed. 2; dillmann
+  - kind: manuscript
+    ref: '74:6'
+    note: 'Neugebauer: "At the end of this verse the words ''enters for eight days the sixth gate'' do
+      not belong here and should be deleted."'
+    source: neugebauer 17
+  - kind: manuscript
+    ref: '74:7'
+    note: 'Neugebauer: "The assignment of seven days to the return to gate 4 … is a scribal error, perhaps
+      caused by a similar passage in verse 8."'
+    source: neugebauer 18–19 n. 18
 - id: '05'
   ref: 74:10–17
   title: The reckoning of the years
@@ -459,7 +678,40 @@ parts:
     of 80 days], all the days she falls behind in 8 years are 80. And the year is accurately completed
     in conformity with their world-stations and the stations of the sun, which rise from the portals
     through which it (the sun) rises and sets 30 days.
-  notes: []
+  notes:
+  - kind: manuscript
+    ref: 74:10–17
+    note: 'Neugebauer: "It is quite evident that these verses (10 to 17) are a later addition"; they "constitute
+      an abortive attempt to describe an octaeteris"; "I surmise that this whole group of verses is a
+      late addition, written under the influence of some computus treatise".'
+    source: neugebauer 17–19
+  - kind: text
+    ref: 74:10–16
+    note: 'Neugebauer gives no translation of these verses: "It seems pointless to attempt to give an
+      accurate translation of the confused nonsense which some scribes produced from some trivial arithmetical
+      relations".'
+    source: neugebauer 16
+  - kind: manuscript
+    ref: '74:10'
+    note: 'Dillmann has "is added" (ይትዌሰክ) before "five years"; ed. 2 lacks it. Charles: "if five years
+      are added together".'
+    source: bm ed. 2; dillmann; charles_apot
+  - kind: manuscript
+    ref: 74:10–17
+    note: 'Square brackets in the translation are Charles''s: [i.e. to the sum (of 1,770) there is to
+      be added (1,000 and) 62 days.]; [For in 8 years she falls behind to the amount of 80 days].'
+    source: charles_apot
+  - kind: manuscript
+    ref: '74:12'
+    note: Dillmann adds "for ever" (ለዓለም). For the number of days ed. 2 reads 364; Beta maṣāḥǝft's transcription
+      of Dillmann has ፫፻ወ፮ወ፬, and Dillmann's printed page has ፫፻ወ፷ወ፬ (364), as in 74:10.
+    source: bm ed. 2; bm ed. 1; dillmann 50
+  - kind: manuscript
+    ref: '74:14'
+    note: 'Ed. 2: 1062 days (ዐሠርቱ ምእት ወስሳ ወክልኤቱ) and "sixty-two days" at the end of the verse. Beta maṣāḥǝft''s
+      transcription of Dillmann has ፲፻ወ፰ወ፪ and ፰ወ፪ (eight and two). Not checked on Dillmann''s printed
+      page. Charles: "1,062 days" and "(1,000 and) 62 days".'
+    source: bm ed. 2; bm ed. 1; charles_apot
 - id: '06'
   ref: 75:1–3
   title: The four added days; Uriel over the lights
@@ -496,7 +748,17 @@ parts:
     face of the heaven and be seen on the earth, and be leaders for the day and the night, i.e. the sun,
     moon, and stars, and all the ministering creatures which make their revolution in all the chariots
     of the heaven.
-  notes: []
+  notes:
+  - kind: manuscript
+    ref: 75:1–2
+    note: 'Neugebauer on the four days "not counted in the computus of the year": "This admission of a
+      contradiction between theory and practice is obviously due to a gloss that intruded into the text."'
+    source: neugebauer 20
+  - kind: manuscript
+    ref: '75:2'
+    note: 'Ed. 2: 364 (ሠለስቱ ምእት ወስሳ ወረቡዕ). Beta maṣāḥǝft''s transcription of Dillmann has ፫፻ወ፰ወ፬. Not
+      checked on Dillmann''s printed page.'
+    source: bm ed. 2; bm ed. 1
 - id: '07'
   ref: 75:4–9
   title: Openings, windows and chariots
@@ -539,7 +801,28 @@ parts:
     corresponding to their number. And I saw chariots in the heaven, running in the world, above those
     portals in which revolve the stars that never set. And one is larger than all the rest, and it is
     that that makes its course through the entire world.
-  notes: []
+  notes:
+  - kind: text
+    ref: '75:4'
+    note: 'Neugebauer: "This picture has no parallel in the rest of the text and I suspect some confusion
+      with the gates traversed by the sun (cf. also verse 7) or with the twelve windows from which flames
+      are ejected (72,7)."'
+    source: neugebauer 21
+  - kind: manuscript
+    ref: 75:4–9
+    note: 'Square brackets in the translation are Charles''s: [And for the winds and the spirit of the
+      dew when they are opened, standing open in the heavens at the ends.].'
+    source: charles_apot
+  - kind: manuscript
+    ref: '75:5'
+    note: 'Neugebauer: "Probably an intrusion, in part duplicating verse 6."'
+    source: neugebauer 21
+  - kind: manuscript
+    ref: '75:8'
+    note: 'Both editions read "above them and below them". Neugebauer: "Some manuscripts add here ''and
+      below them'', which makes no sense. Unfortunately Knibb accepted this version (following Dillmann
+      but not Flemming)."'
+    source: bm ed. 2; dillmann; neugebauer 21 n. 22
 - id: 08
   ref: 76:1–14
   title: The twelve gates of the winds
@@ -657,7 +940,87 @@ parts:
     desolation, and burning and destruction. And the twelve portals of the four quarters of the heaven
     are therewith completed, and all their laws and all their plagues and all their benefactions have I
     shown to thee, my son Methuselah.
-  notes: []
+  notes:
+  - kind: text
+    ref: 76:1–14
+    note: 'Neugebauer: "In 76 and 77 the speaker faces east, the ''front of heaven'' (gasa samay), thus
+      north is ''left'' and south is ''right''."'
+    source: neugebauer 25
+  - kind: text
+    ref: 76:1–14
+    note: 'Neugebauer: "the twelve-wind arrangement contains four beneficial gates and only four qualities
+      for the remaining eight gates. This suggests an historical evolution from an 8-point rose of winds
+      to a 12-point arrangement". An abridged version of the list stands in 1 Enoch 34:2–36:1.'
+    source: neugebauer 23–24
+  - kind: manuscript
+    ref: 76:1–14
+    note: 'Square brackets in the translation are Charles''s: [after those on the left]; [four].'
+    source: charles_apot
+  - kind: manuscript
+    ref: '76:3'
+    note: 'Milik: the Aramaic (4QEnastr^c 1 ii 1) enumerates the twelve gates in the order "[E S] N [W],
+      just as in verses 5 to 13. At v. 3, the Ethiopic follows the order E N S W". Black: the Aramaic
+      has "and the three (gates) which are after them are on the north (lit. the left)", which "corresponds
+      to the clause in Ethiopic, ''and then those on the left''. Charles bracketed this clause (Charles,
+      Enoch, p. 163) as ''nonsense''. It is undoubtedly original: the preceding clause ''and (then) three
+      are in the direction of the north'' seems to be a doublet"; "there is no evidence in the fragment
+      for [Milik''s order] — only the north is mentioned."'
+    source: milik 286; black 35
+  - kind: manuscript
+    ref: '76:3'
+    note: 'Charles: "The order of the winds in this verse is undoubtedly wrong"; "the clause which I have
+      bracketed is nonsense in any case. It was added after the transposition."'
+    source: charles1912 163
+  - kind: manuscript
+    ref: '76:4'
+    note: 'Milik: the Aramaic has "[The winds which] are for the healing of the earth and for its revival";
+      "E shorter, ''the winds of benediction and of prosperity''". Further, E "is shorter and inverts
+      the order of the phrases"; after the waters the Aramaic enumerates animals, plants and reptiles.'
+    source: milik 286
+  - kind: manuscript
+    ref: '76:6'
+    note: 'Milik reads the wind of the middle eastern gate as "the east-east wind", like "the east-north
+      wind" of the third gate. Black: "''east-east'' is a meaningless tautology."'
+    source: milik 286–287; black 35
+  - kind: manuscript
+    ref: '76:7'
+    note: 'Neugebauer: "Verse 7 is corrupt, as is evident from the restriction to only one quality (heat
+      = moq, in some MSS misread to mot = death)."'
+    source: neugebauer 25
+  - kind: manuscript
+    ref: '76:8'
+    note: 'Milik: the Aramaic "which they call the South" "is translated in E by ''which is beside it,
+      come pleasant smells''". The Greek translator may have read another word and rendered εὐοδία, "good
+      route", which "was understood as εὐωδία, ''pleasant smell'', by the Abyssinian translator."'
+    source: milik 287
+  - kind: manuscript
+    ref: '76:10'
+    note: 'Milik: "The Ethiopic text of this verse varies a lot from one manuscript to another." Neugebauer:
+      "The text of this verse is corrupt but there is no doubt about the essential points, the order of
+      the gates and the quality of the winds." He calls the name baḥr given to the north wind a gloss.'
+    source: milik 287; neugebauer 22 n. 24, 25–26
+  - kind: manuscript
+    ref: 76:10; 76:12
+    note: Dillmann prints "which is called baḥr" (ዘስሙ ባሕር) and "three" (፫) in 76:10, and "four" (፬) in
+      76:12, in square brackets; ed. 2 has them without brackets.
+    source: bm ed. 2; dillmann
+  - kind: manuscript
+    ref: '76:13'
+    note: 'Milik: the Aramaic (4QEnastr^b 23 1) has "destruction and death and [heat] and desolation";
+      "E omits ''and death'', but in 76: 5 some Ethiopic manuscripts have wamot instead of wamoq ''and
+      heat''." Black: "mot may have fallen out of Eth. by haplography."'
+    source: milik 290; black 36
+  - kind: manuscript
+    ref: '76:14'
+    note: 'Black: the Aramaic has "the twelve gates of the four quarters of heaven"; "Eth.''s ''four gates''
+      (ḫewāḫewe) is a scribal error for nafāsāt … ''quarters'' (Flemming)". Charles: "MSS. read ''portals'',
+      i.e. θυρῶν corrupt for μερῶν". Milik: "''their punishments'' has been added in the Ethiopic version
+      (or even previously in the Greek translation)".'
+    source: black 36; charles1912 165; milik 290
+  - kind: manuscript
+    ref: '76:14'
+    note: Ed. 2 has "and all their peace" (ወኵሎ ሰላሞሙ); Dillmann has "and their peace" (ወሰላሞሙ).
+    source: bm ed. 2; dillmann
 - id: 09
   ref: 77:1–3
   title: The four quarters
@@ -701,7 +1064,46 @@ parts:
     the first of them is for the dwelling of men: and the second contains seas of water, and the abysses
     and forests and rivers, and darkness and clouds; and the third part contains the garden of
     righteousness.
-  notes: []
+  notes:
+  - kind: text
+    ref: 77:1–3
+    note: 'Neugebauer: "The cardinal directions are here enumerated in the order E-S-W-N, in contrast
+      to 76 and 33 to 36 … As in 76,2 we are facing east."'
+    source: neugebauer 26
+  - kind: manuscript
+    ref: '77:1'
+    note: 'Black: the Aramaic (4QEnastr^b 23 2) has "because there the Great One dwells"; "The Aram. assumes
+      an etymology from Heb. …; the translator reads the text as … καταβαίνει ὁ ὕψιστος". Milik''s translation
+      of the Aramaic: "and they call the south South (dārōm), because the Great One dwells (dāʾer rabbā)
+      there, and in it dwells [. . .] blessed forever." He calls it a "popular etymology".'
+    source: black 36; milik 289–290
+  - kind: text
+    ref: '77:1'
+    note: 'Milik: "I see in this passage an unmistakable reference to Mount Sinai (cf. En. 1: 4) and not
+      to the mountain-throne of God in En. 25: 3, as Charles suggests, because the latter was situated
+      in the north. See also Jub. 4: 26". Neugebauer: "where the Most High descends" is "explained in
+      an Amharic (unpublished) commentary as a reference to Mt. Sinai".'
+    source: milik 290; neugebauer 27
+  - kind: manuscript
+    ref: '77:1'
+    note: 'Neugebauer puts "and there in particular descends the one blessed in eternity" in braces: "Probably
+      a gloss."'
+    source: neugebauer 26 n. 29
+  - kind: manuscript
+    ref: '77:2'
+    note: 'Milik: "This verse is much shorter in E." Black''s reading of the Aramaic: "And the West is
+      called the great quarter, because there the heavenly luminaries wane, (celestial) bodies setting
+      and (celestial) bodies entering, and all the stars; and on this account it is called West".'
+    source: milik 291; black 36
+  - kind: manuscript
+    ref: '77:3'
+    note: 'Milik: "This verse has been drastically shortened in the Ethiopic version … with the result
+      that the division into three parts is represented as applying to the North alone, and not to the
+      whole earth." Milik''s translation of the Aramaic: "[And I saw three sections] of the earth: one
+      of them was for the dwelling of the sons of men in it; and one of them for all [the seas, and the
+      rivers; and one of them] for the deserts and for the Seven and for the Paradise of righteousness."
+      Black calls "the Seven" "a fascinating but unsupported guess".'
+    source: milik 289, 291; black 37
 - id: '10'
   ref: 77:4–8
   title: Seven mountains, seven rivers, seven islands
@@ -749,7 +1151,31 @@ parts:
     Erythraean Sea, and two into the Great Sea and discharge themselves there [and some say: into the
     desert]. Seven great islands I saw in the sea and in the mainland: two in the mainland and five in
     the Great Sea.
-  notes: []
+  notes:
+  - kind: manuscript
+    ref: '77:4'
+    note: 'Neugebauer puts "And days and seasons and years traverse them" in braces as probably a gloss,
+      and translates "traverse" for the traditional "pass away and vanish" (Charles), which "makes no
+      sense in the present context". "Some MSS (but not Tānā 9) have here wayaḥawer: ''and proceed''";
+      both editions here have ወየሐውር.'
+    source: neugebauer 26–27, 27 n. 30; bm ed. 2; dillmann
+  - kind: manuscript
+    ref: '77:4'
+    note: 'Milik''s translation of the Aramaic: "[And I saw] seven mountains, [higher than] all the mountains
+      [which are on the] earth; and snow comes down upon them". Black: "and snow comes down upon them"
+      is certain.'
+    source: milik 289; black 37
+  - kind: manuscript
+    ref: 77:4–8
+    note: 'Square brackets in the translation are Charles''s: [and some say: into the desert].'
+    source: charles_apot
+  - kind: text
+    ref: 77:5–8
+    note: 'Neugebauer: "The tendency of this geography is too mythological to allow accurate identifications.
+      It seems plausible, however, to take the Erythrean Sea for the Persian Gulf"; the two islands "on
+      land" "could be land between rivers, as Dillmann suggested (p. 238), Mesopotamia and Meroe. Milik
+      assumed a Greek version meaning ''near land.''"'
+    source: neugebauer 27
 - id: '11'
   ref: 78:1–9
   title: The names of sun and moon; the moon filling and waning
@@ -836,7 +1262,39 @@ parts:
     on the tenth to five, on the eleventh to four, on the twelfth to three, on the thirteenth to two, on
     the fourteenth to the half of a seventh, and all her remaining light disappears wholly on the
     fifteenth. And in certain months the month has twenty-nine days and once twenty-eight.
-  notes: []
+  notes:
+  - kind: text
+    ref: 78:1–2
+    note: 'Neugebauer: "A two-division of the year is reflected in the attribution of two names to the
+      sun"; "Corresponding to its four major phases the moon is given four names". Black: ʾEblā "can only
+      be [the Aramaic for] ''the white one''", ʾErāʿe "moon", and Benāsē "is probably corrupt in the first
+      syllable (Dillmann) unless it stands for [the Aramaic for] ''man'' (cf. 78.17)."'
+    source: neugebauer 29; black 37
+  - kind: manuscript
+    ref: 78:1–9
+    note: 'Square brackets in the translation are Charles''s: [the light becomes full in her].'
+    source: charles_apot
+  - kind: manuscript
+    ref: 78:6–7
+    note: 'Milik: "Verses 6 and 7 were more detailed in the original text than in the Ethiopic version".
+      His translation of the end of the Aramaic of 78:7: "and it accomplishes (lit. guides) (its) phases
+      by halves of sevenths."'
+    source: milik 292–293
+  - kind: text
+    ref: '78:7'
+    note: 'Neugebauer: "What the character of the ''year'' has to do in this context (verse 7) I do not
+      understand. Error for ''month'' (hollow/full)?"'
+    source: neugebauer 29
+  - kind: manuscript
+    ref: '78:8'
+    note: 'Black: the Aramaic (4QEnastr^c 1 iii 8) reads "and on the fourth day (the moon decreases) by
+      one part from eleven parts", "i.e. to ten parts (not as Milik ''eleven parts'')".'
+    source: black 38
+  - kind: manuscript
+    ref: '78:9'
+    note: 'Milik: "''the years'', is not found in verse 9 of the Ethiopic version" (4QEnastr^b 25 1).
+      Black: Milik''s identification of this fragment "is doubtful".'
+    source: milik 293; black 38
 - id: '12'
   ref: 78:10–17
   title: 'Another law: from where the moon receives light'
@@ -899,7 +1357,46 @@ parts:
     her going out she appears for three months (of) thirty days each, and for three months she appears
     (of) twenty-nine each. At night she appears like a man for twenty days each time, and by day she
     appears like the heaven, and there is nothing else in her save her light.
-  notes: []
+  notes:
+  - kind: manuscript
+    ref: '78:10'
+    note: 'Black: "Milik equates the fragment Enastr^b 25.1-4 with this verse but the identification is
+      doubtful. All that is now visible in the photograph are the words: ''Another calculation I was shown
+      with regard to it (the moon?).''"'
+    source: black 38
+  - kind: text
+    ref: '78:11'
+    note: 'Neugebauer: "Prof. E. Isaac suggests … translating baqedma dahay as ''facing the sun''."'
+    source: neugebauer 29
+  - kind: manuscript
+    ref: '78:11'
+    note: 'Ed. 2: "until fifteen (ዐሥር ወኀምስ) days". Dillmann: ፲ወ፬ (fourteen); not checked on his printed
+      page. Charles and Neugebauer have fourteen.'
+    source: bm ed. 2; dillmann; charles_apot; neugebauer 28
+  - kind: manuscript
+    ref: '78:11'
+    note: Charles's electronic text opens a square bracket before "her light is accomplished in the heaven"
+      and does not close it; in Charles 1912 the bracket closes after "heaven".
+    source: charles_apot; charles1912 168–169
+  - kind: manuscript
+    ref: '78:12'
+    note: 'Milik: the Aramaic (4QEnastr^b 25 4) uses the Hebrew word for "new moons".'
+    source: milik 293
+  - kind: manuscript
+    ref: '78:17'
+    note: 'Both editions read "twenty" (ዕሥራ, ፳). Neugebauer: "The reading 20 in the MSS is obviously a
+      scribal error, unfortunately not emended by Dillmann and thus retained ever since. The Aramaic version
+      has no number." Black: "There is nothing in the Aram. text about ''twenty (nine) days'', which could
+      have arisen in the Eth. text from the Greek κατ'' εἰκόνα read as κατ'' εἴκοσι".'
+    source: bm ed. 2; dillmann; neugebauer 29 n. 32; black 38
+  - kind: manuscript
+    ref: '78:17'
+    note: 'Black: the Aramaic (4QEnastr^b 26 4–5) is longer: "it resembles the likeness of a mirror when
+      the light shines on it. On some nights this appearance resembles the image of a man". Milik''s translation:
+      "[In the night] this appearance looks a little as if it was the image of a man; and in the day this
+      appearance [looks a little like the sun in the sky, and there is nothing else in her save] her light
+      only." Black: "There is no evidence to support Milik''s ''like the sun in the sky''."'
+    source: black 38–39; milik 294
 - id: '13'
   ref: 79:1–6
   title: '"I have shown you everything"'
@@ -950,7 +1447,28 @@ parts:
     the sun and the order of the stars exactly five days in the course of one period, and when this
     place which thou seest has been traversed. Such is the picture and sketch of every luminary which
     Uriel the archangel, who is their leader, showed unto me.
-  notes: []
+  notes:
+  - kind: manuscript
+    ref: '79:1'
+    note: 'Black: the Aramaic (4QEnastr^b 26 6) has "And now I am showing to you, my son …".'
+    source: black 39
+  - kind: manuscript
+    ref: 79:3–5
+    note: 'Black: the Aramaic (4QEnastr^b 26 2–4) preserves "in the sixth gate …" and "(twenty five weeks)
+      and two days. And it (the moon) falls behind the course of the sun …". Milik would "eliminate the
+      conjunction ''for'' in the Ethiopic version" in 79:3.'
+    source: black 39; milik 294
+  - kind: manuscript
+    ref: 79:3–4
+    note: 'Neugebauer: "Details remain obscure since the text is obviously corrupt." "Sixth gate" and
+      "first gate" "probably mean here ''a sixth gate'' and ''a first gate'', thus describing an interval
+      of six gates traversed by the sun".'
+    source: neugebauer 30
+  - kind: manuscript
+    ref: 79:3–4
+    note: The word "and the decrement" (ወታሕጻጺት) ends 79:3 in ed. 2; in Dillmann (ወታኅፃፂት) it begins 79:4,
+      after his full stop, and is given there in this file.
+    source: bm ed. 2; dillmann
 - id: '14'
   ref: 80:1–8
   title: The days of the sinners
@@ -1003,7 +1521,28 @@ parts:
     concerning them, [And they shall be altered from all their ways], Yea, they shall err and take them
     to be gods. And evil shall be multiplied upon them, And punishment shall come upon them So as to
     destroy all.'
-  notes: []
+  notes:
+  - kind: text
+    ref: '80:1'
+    note: 'Neugebauer: "The ''turning back'' probably refers to the return of the celestial bodies to
+      the east after their setting".'
+    source: neugebauer 31
+  - kind: manuscript
+    ref: 80:1–8
+    note: 'Square brackets in the translation are Charles''s: [And in those days the sun shall be seen
+      and he shall journey in the evening on the extremity of the great chariot in the west]; [And they
+      shall be altered from all their ways].'
+    source: charles_apot
+  - kind: manuscript
+    ref: 80:2–82:3
+    note: 'Neugebauer: "80,2 to 82,3 is an intrusion of non-astronomical material: apocalyptic and again
+      concluding words to Methuselah."'
+    source: neugebauer 31
+  - kind: manuscript
+    ref: '80:6'
+    note: 'Ed. 2: "and they do not turn (ወኢይትመየጡ) in their times". Dillmann: "and they are not seen (ወኢይትረአዩ)
+      in their times". Charles: "And not appear at the seasons prescribed to them".'
+    source: bm ed. 2; dillmann; charles_apot
 - id: '15'
   ref: 81:1–4
   title: The heavenly tablets
@@ -1034,7 +1573,37 @@ parts:
     And I extolled the Lord because of His patience, And blessed Him because of the children of men. And
     after that I said: ' Blessed is the man who dies in righteousness and goodness, Concerning whom
     there is no book of unrighteousness written, And against whom no day of judgement shall be found.'
-  notes: []
+  notes:
+  - kind: manuscript
+    ref: 81:1–82:4
+    note: 'Nickelsburg: "modern commentators have generally conceded that this passage has been imported
+      from another context"; 81:1–82:4a–c "is a piece of narrative, which concludes with another reference
+      to calendrical error (82:4d-6)". "The heavenly tablets that Enoch views (81:1) do not contain astronomical
+      laws, as one might expect from 80:1, but the records of all deeds of humanity".'
+    source: nickelsburg 334–335
+  - kind: manuscript
+    ref: '81:1'
+    note: 'Nickelsburg''s apparatus: β reads "O Enoch, look at the book of these tablets of heaven".'
+    source: nickelsburg 334, note 81:1a
+  - kind: manuscript
+    ref: '81:3'
+    note: 'Ed. 2: "I blessed the great Lord (ለእግዚእ ዐቢይ) and King of glory", "and I blessed and I wept
+      (ወበከይኩ) over the sons of Adam (አዳም)". Dillmann: "the Lord, the King of glory", "and I blessed over
+      the sons of the world (ዓለም)". Nickelsburg: "wept" (bakayku) in Tānā 9, following Uhlig, against
+      "I blessed" (bāraku) in other manuscripts; "Adam" against "of eternity" (ʿālam) in β.'
+    source: bm ed. 2; dillmann; nickelsburg 334
+  - kind: manuscript
+    ref: '81:4'
+    note: 'Ed. 2: "and no guilt was found against him on the day of judgment" (ጌጋይ በላዕሌሁ በዕለተ ኵነኔ). Dillmann
+      lacks "on the day of judgment". Nickelsburg: "There are two distinct sets of readings for this line"
+      ("guilt against him", "the day of judgment"); "A combined text occurs in t²"; he posits "a corruption
+      from laʿlēhu (''against him'') to baʿelata kwennanē (''on the day of judgment'')".'
+    source: bm ed. 2; dillmann; nickelsburg 334
+  - kind: parallel
+    ref: 81:4; 82:4; 99:10
+    note: 'Nickelsburg: the form of 82:4 "as a beatitude parallels 81:4, and its form and wording closely
+      parallel 99:10 in the Epistle."'
+    source: nickelsburg 336
 - id: '16'
   ref: 81:5–10
   title: Brought back to his door; one year with his son
@@ -1073,7 +1642,26 @@ parts:
     righteousness shall die on account of the deeds of men, And be taken away on account of the doings
     of the godless.' And in those days they ceased to speak to me, and I came to my people, blessing the
     Lord of the world.
-  notes: []
+  notes:
+  - kind: manuscript
+    ref: '81:5'
+    note: 'Both editions: "three holy ones" (ሠለስቱ, ፫). Charles: "those seven holy ones"; his note: "Seven
+      holy ones (a). β ''three holy ones''". Nickelsburg translates "seven", with "three" in β.'
+    source: bm ed. 2; dillmann; charles_apot; charles1912 175; nickelsburg 333–334
+  - kind: text
+    ref: '81:5'
+    note: 'Nickelsburg: "Although Enoch''s interpreter throughout chaps. 72-80 has been the angel Uriel,
+      81:5 unexpectedly mentions a plurality of holy ones who return him to earth."'
+    source: nickelsburg 335
+  - kind: manuscript
+    ref: '81:6'
+    note: 'Dillmann adds "to them" (ሎሙ) in "and testify to them, to all your sons". Nickelsburg''s apparatus:
+      some manuscripts read "your son" (waldeka) for "your children" (weludeka).'
+    source: bm ed. 2; dillmann; nickelsburg 334
+  - kind: manuscript
+    ref: '81:10'
+    note: 'Nickelsburg''s apparatus: "the Lord of eternity" (ʿālam); some manuscripts "of the ages" (ʿālamāt).'
+    source: nickelsburg 334
 - id: '17'
   ref: 82:1–3
   title: The books and the wisdom handed on
@@ -1098,7 +1686,25 @@ parts:
     thee], That they may give it to their children for generations, This wisdom (namely) that passeth
     their thought. And those who understand it shall not sleep, But shall listen with the ear that they
     may learn this wisdom, And it shall please those that eat thereof better than good food.
-  notes: []
+  notes:
+  - kind: manuscript
+    ref: '82:1'
+    note: 'Nickelsburg''s apparatus: "A few mss. of β omit" the line "and all of them I have revealed
+      to you".'
+    source: nickelsburg 333–334
+  - kind: manuscript
+    ref: 82:1–3
+    note: 'Square brackets in the translation are Charles''s: [And thy children that shall be to thee].'
+    source: charles_apot
+  - kind: manuscript
+    ref: '82:3'
+    note: 'Nickelsburg''s apparatus: one manuscript (t) reads "and they will not sleep, but they will
+      understand".'
+    source: nickelsburg 334
+  - kind: parallel
+    ref: 82:3; 92:3
+    note: 'Nickelsburg: "The language of 82:3a is paralleled in the introduction to the Epistle (92:3)."'
+    source: nickelsburg 336
 - id: '18'
   ref: 82:4–8
   title: The righteous and the reckoning of the days
@@ -1143,7 +1749,34 @@ parts:
     subjected the host of heaven. And he has power over night and day in the heaven to cause the light
     to give light to men -sun, moon, and stars, and all the powers of the heaven which revolve in their
     circular chariots.
-  notes: []
+  notes:
+  - kind: manuscript
+    ref: '82:4'
+    note: Nickelsburg prints "«who listen to the words of the wise»" and "«For they will be saved.»" in
+      his translation and refers to his commentary for the textual problem. Neither edition given here
+      has these words.
+    source: nickelsburg 334; bm ed. 2; dillmann
+  - kind: text
+    ref: '82:4'
+    note: 'Neugebauer: "In verse 4 ʾanqaṣ ''door'' (also ''division,'' ''chapter'' and ''cycle'') probably
+      means here not the gates but the divisions between the seasons."'
+    source: neugebauer 33
+  - kind: manuscript
+    ref: '82:6'
+    note: 'Ed. 2: 364 (ሠለስቱ ምእት ወስሳ ወረቡዕ). Beta maṣāḥǝft''s transcription of Dillmann has ፫፻ወ፰ወ፬. Not
+      checked on Dillmann''s printed page.'
+    source: bm ed. 2; bm ed. 1
+  - kind: manuscript
+    ref: '82:7'
+    note: 'Ed. 2: "Uriel the angel (ኡርኤል መልአክ), whom (ዘአዘዘ) the Lord of all creation commanded for me".
+      Dillmann: "Uriel, whom (ዘአዘዞ) the Lord of all the creation of the world (ፍጥረተ ዓለም) commanded for
+      me". Charles: the manuscripts read "whom He hath commanded for me", "which I have emended into za''azaza
+      lotu = ἐπέταξε. But ἐπέταξε is corrupt for ὑπέταξε."'
+    source: bm ed. 2; dillmann; charles1912 176
+  - kind: manuscript
+    ref: '82:8'
+    note: 'Ed. 2: "by day and by night" (በመዓልት ወበሌሊት). Dillmann: "by night and by day" (በሌሊት ወበመዓልት).'
+    source: bm ed. 2; dillmann
 - id: '19'
   ref: 82:9–14
   title: The orders of the stars and the names of the leaders
@@ -1200,7 +1833,42 @@ parts:
     Ijasusa'el, and 'Elome'el- these three follow the leaders of the orders, and there is one that
     follows the three leaders of the orders which follow those leaders of stations that divide the four
     parts of the year.
-  notes: []
+  notes:
+  - kind: manuscript
+    ref: 82:9–20
+    note: 'Neugebauer: "What follows in the remaining verses of Chapter 82 is obviously an addition taken
+      from a different source"; Dillmann also assumes their "Unächtheit". Charles: "Dillmann regards these
+      verses as a later addition to the book, but without adequate reason".'
+    source: neugebauer 33, n. 34; charles1912 176
+  - kind: manuscript
+    ref: '82:9'
+    note: 'Milik''s translation of the Aramaic (4QEnastr^b 28 1): "with regard] to their Zodiacal periods,
+      their new moons, their (daily) signs"; E "in their festivals", and the last term is "omitted in
+      E". Black: "There is no astronomical justification for taking [the word] as ''signs of the Zodiac''";
+      "Eth.''s ''months'' should be understood, in the light of Aram. …, as ''their new moons''".'
+    source: milik 295; black 39
+  - kind: manuscript
+    ref: '82:11'
+    note: 'Both editions: "three hundred and sixty-four with the heads of thousands". Charles: "For the
+      three hundred and sixty (days) there are heads (gqu). t, β ''for the three hundred and sixty-four
+      (days) with the heads''." Milik judges preferable the reading "who separate the months and the year
+      (into) three hundred and sixty-four (days) with the chiefs of a thousand".'
+    source: bm ed. 2; dillmann; charles1912 176; milik 296
+  - kind: text
+    ref: '82:11'
+    note: 'Neugebauer: "These leaders are presumably angels. Dillmann expressed their ranks by hellenistic
+      titles: 4 toparchs, 12 taxiarchs, 360 chiliarchs."'
+    source: neugebauer 33
+  - kind: manuscript
+    ref: '82:13'
+    note: 'The names in ed. 2: ምልክኤል, ሕልመልሜሌክ, ሚልኤል, ናሬል. In Dillmann: ምልክኤል, ህልእምሜሌክ, ሜልኤየል, ናሬል. Neugebauer:
+      Melkiel, Helemmemelek, Meleyal, Narel.'
+    source: bm ed. 2; dillmann; neugebauer 33
+  - kind: text
+    ref: '82:14'
+    note: 'Neugebauer: "The second half of verse 14 seems to express in a clumsy fashion the fact that
+      it is immaterial in a circular sequence of stars to distinguish between leading and following positions."'
+    source: neugebauer 34
 - id: '20'
   ref: 82:15–20
   title: Two of the four seasons
@@ -1270,4 +1938,43 @@ parts:
     dominion. These are the names, and the orders, and the leaders of those heads of thousands:
     Gida'ljal, Ke'el, and He'el, and the name of the head of a thousand which is added to them, Asfa'el:
     and the days of his dominion are at an end.
-  notes: []
+  notes:
+  - kind: manuscript
+    ref: '82:15'
+    note: 'Ed. 2: ምልክኤል, "called Tamaʿane (ተመዓኔ) and sun". Dillmann: ምልክያል, ተመዓኒ, and he adds እለ before
+      "rules".'
+    source: bm ed. 2; dillmann
+  - kind: text
+    ref: 82:15; 82:18
+    note: 'Neugebauer: "The names ''Southern Sun'' and ''Luminous Sun'', associated with seasonal leaders,
+      do not fit very well, respectively, spring and summer, where they are mentioned."'
+    source: neugebauer 34
+  - kind: text
+    ref: 82:16; 82:19
+    note: 'Neugebauer: "The ''signs'' are here clearly referring to climatic and agricultural characteristics
+      (cf. 72,13)."'
+    source: neugebauer 34
+  - kind: manuscript
+    ref: '82:18'
+    note: 'Ed. 2: "all the days of his dominion (ሥልጣኑ)"; the name ሕልመልሜሌክ. Dillmann: "all the days of
+      his light (ብርሃኑ)"; ህልዕምሜሌክ. Charles: "all the days of his light".'
+    source: bm ed. 2; dillmann; charles_apot
+  - kind: manuscript
+    ref: '82:19'
+    note: 'Ed. 2: ትእምርታተ, ይሁቡ, ይቡሰ ("they give their fruit dry"). Dillmann: ትእምርተ, ይሁብ, ይየብስ.'
+    source: bm ed. 2; dillmann
+  - kind: manuscript
+    ref: '82:20'
+    note: 'Neugebauer: "Only the name Asfael is preserved for the last season. Here the text ends abruptly."
+      Charles considers the name Asfael "merely an inversion" of Heloyaseph; Neugebauer: "There is, of
+      course, no reason visible for such a reduction".'
+    source: neugebauer 34, n. 36
+  - kind: manuscript
+    ref: after 82:20
+    note: 'Milik: "The Greek translator of the Astronomical Book had at his disposal only a single manuscript,
+      the last part of which … was mutilated. Alternatively, it was perhaps the Ethiopic translator who
+      had at his disposal a mutilated copy of the Greek version." After spring and summer "there must
+      inevitably have come, in the Aramaic original, the description of autumn and of winter. Now, the
+      description of winter is found in Enastr^d 1 i." Black: "Milik detects in this piece the missing
+      original of the description of autumn and winter which should have followed 82.20."'
+    source: milik 297; black 39

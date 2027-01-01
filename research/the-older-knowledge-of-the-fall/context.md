@@ -33,8 +33,8 @@ Each finding gives its source and what it can bear. Kephalaia references are pag
 **2.1 Yasna 30.6 (Gathas).** "The gods did not at all choose correctly between these two, since the deceptive one approached them as they were deliberating. Since they chose the worst thought, they then rushed into fury, with which they have afflicted the world and mankind" (Insler 1975, 33). Moulton 1913: "infatuation came upon them as they took counsel together … Then they rushed together to Violence, that they might enfeeble the world of man".
 - Heavenly beings; counsel together; a wrong choice; a rush together; harm to mankind. The same sequence as 1 Enoch 6–7, without women, arts or giants.
 - Yasna 32.3–5: they are "offspring stemming from evil thinking" and "have deceived mankind out of the good way of life and immortality, much as ye have deceived yourselves".
-- Yasna 30.9: "may we be those who shall heal this world". Insler (172) notes that this answers 30.6, which afflicted it. Compare 1 Enoch 10:7.
-- Date: the library places the Gathas near 1300 BCE by their language (*The Garment* §9). The date is debated; a dated discussion must be read.
+- Yasna 30.9: "may we be those who shall make this world healed" (Insler 172, who notes that this answers 30.6, which afflicted it). Compare 1 Enoch 10:7.
+- Date: the library places the Gathas near 1300 BCE by their language (*The Garment* §9). Malandra 2009 (*Encyclopædia Iranica*): about 1000 BCE "give or take a century or so", proposals from the middle of the second millennium to the sixth century.
 
 **2.2 The first couple (*Bundahishn* 15, West 1880; *Greater Bundahishn* 14).**
 - Their first words: that Ohrmazd created water, earth, plants, animals, stars, moon and sun.
@@ -82,3 +82,16 @@ Each finding gives its source and what it can bear. Kephalaia references are pag
 - The Iranian and Jewish traditions were in contact from the Persian period. Agreement between late texts proves nothing about age. Only the Gathas and the cuneiform tablets are old in themselves.
 - The sharpest agreement (Yasna 30.6 with 1 Enoch 6–7) may be descent, contact or the same insight reached twice. This has to be argued, not assumed.
 - No text read so far states a common source.
+
+## 7. Added in the second round
+- *Ṭēmu* in *Atrahasis*: Lambert and Millard take it here as "self" or "personality", and think a play on *eṭemmu* "quite possible" (1969, 153).
+- Yasna 28.2: "both existences, yes, of matter as well as of mind" (*astvatascā hyatcā manaŋhō*). Yasna 29.1: the soul of the cow cries under "fury and violence".
+- Genesis 3:6 and 6:2 share *saw*, *good* (*ṭôb*), *took*. Genesis 6:4 "men of the name"; 11:4 "let us make us a name".
+- Isaiah 14:4 calls the fall of the star a *mashal*; "thou hast said in thine heart" (14:13). Ezekiel 28:17: "thou hast corrupted thy wisdom by reason of thy brightness".
+- 1QS IV 23: "Until now the spirits of truth and injustice struggle in the hearts of men" (Vermes).
+- James 1:14-17; 3:15-16; 4:1-2. Jude 1, 6, 14: the watchers' story in the circle of James.
+- Philo, *On the Giants* 7, 60, 65-66: no fable, but kinds of human being; desertion of the allotted rank.
+- Apocryphon of John: "I am God … for he is ignorant of his strength, the place from which he had come"; "the book of Zoroaster".
+- *Bundahishn* 15.4: the soul before the body. *Greater Bundahishn* 28: the body as an illustration of the world.
+- Swedenborg: *AC* §§206, 569, 697, 3387; *HH* §89.
+- Not read: Hittite, Ugaritic and Greek accounts of rebellion in heaven; the Aramaic of the Book of Giants beyond Milik's description.

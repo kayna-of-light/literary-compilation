@@ -14,6 +14,6 @@ What did the broader community know about the fall and the make-up of a human be
 - *What Was Shown and What Was Taken* §6: these witnesses read only as they bear on 1 Enoch.
 
 ## State
-- Done: first reading of the sources listed in `context.md`.
-- To do before writing: *Kephalaia* 2, 6, 33–35, 39, 41 and 94 in the Coptic; the Aramaic of the Book of Giants; *Atrahasis* I 1–180; Genesis 3–4 and 11; a dated discussion of the Gathas.
-- Then: outline, writing, verification.
+- Reading done; see `context.md`.
+- Thesis written: `data/00_Master_Theses/So Also Is This Body_ The Trace of an Older Knowledge of the Fall and of the Human State.md`.
+- It follows the trace by age, and examines every witness for five signals of correspondential understanding.

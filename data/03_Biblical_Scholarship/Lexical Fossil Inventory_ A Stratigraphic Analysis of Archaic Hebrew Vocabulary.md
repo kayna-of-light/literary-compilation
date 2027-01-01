@@ -26,7 +26,7 @@ In contrast, the **Lexical Fossil** approach avoids the pitfalls of style by foc
 
 **2\. The Eblaite Stratum: The Uruk-Ebla Horizon (c. 3200–2400 BCE)**
 
-The deepest linguistic stratum identified in the Hebrew Bible corresponds to the "Uruk-Ebla Horizon." This stratum is characterized by technical vocabulary related to the hydrology, economy, and administration of the Early Bronze Age Mesopotamian basin. The primary control data for this stratum comes from the Royal Archives of Ebla (c. 2400 BCE), discovered in 1974, which revealed a Northwest Semitic language (*Eblaite*, which Pettinato classed as Paleo-Canaanite) that predates the Canaanite/Aramaic split (Pettinato 1981, 7, 56).
+The deepest linguistic stratum identified in the Hebrew Bible corresponds to the "Uruk-Ebla Horizon." This stratum is characterized by technical vocabulary related to the hydrology, economy, and administration of the Early Bronze Age Mesopotamian basin. The primary control data for this stratum comes from the Royal Archives of Ebla (c. 2400 BCE), discovered in 1974, which revealed a written Semitic language of northern Syria older than the division of Canaanite and Aramaic. Pettinato classed this language, *Eblaite*, as Paleo-Canaanite (Pettinato 1981, 7, 56). Specialists now class it with Akkadian and find in its names and vocabulary a further element from "speakers of other Semitic languages, presumably the ancestors of later Northwest Semitic" (Krebernik 1996, 249, quoted in Streck 2011, 350).
 
 ### **2.1 *'Ed* (אֵד): The Hydrology of Eden**
 
@@ -211,6 +211,7 @@ The following table synthesizes the data extracted from the Stratigraphy documen
 | **מַבּוּל** | *mabbul* | Gen 6–11; Ps 29:10 | Catastrophic Deluge | Akkadian | *bubbulu* ("flood") | BDB / *CAD* | Derivation uncertain, possibly Babylonian loan; only Genesis and Ps 29:10 |
 | **קְשִׂיטָה** | *qesitah* | Gen 33:19; Josh 24:32; Job 42:11 | Currency Unit | — | — | BDB | Unit of unknown value; rendered "lambs" in the LXX |
 | **מו** | *mw* | Job 9:30 | Water | Eblaite | *ma-wu* | Dahood / Pettinato | Archaic orthography; Masoretic vocalization confused with *bemo* |
+| **כִּימָה** | *kimah* | Job 9:9; 38:31; Amos 5:8 | The Pleiades | Eblaite | *kà-ma-tù* (= Sumerian *mul-mul*) | Dahood | Star name shared with Ebla; Akkadian has *zappu* |
 | **מִנְלָם** | *min'lam* | Job 15:29 | Wealth / Property | Eblaite | *ma-ni-lum* ("cow, possession") | Dahood / Pettinato | Hapax legomenon; commercial term of 3rd Mill. Syria |
 | **כֹּפֶר** | *kopher* | Gen 6:14 | Pitch / Bitumen | Akkadian | *kupru* | *CAD* | Bilingual pun (*kaphar* atonement); loan from Akkadian technology. |
 | **תֵּבָה** | *tebah* | Gen 6:14; Ex 2:3 | Ark / Box | Egyptian | *T-b-t* (chest, coffin) | BDB | Archaic container term; distinct from standard *'aron*. |
@@ -220,7 +221,7 @@ The following table synthesizes the data extracted from the Stratigraphy documen
 | **שָׁשֵׁר** | *shasher* | Jer 22:14 | Vermilion / Red Dye | Eblaite | *Sišeru* (Deity?) | Dahood | Linked to Eblaite deity of textile/dye prosperity |
 | **מַמְלָכָה** | *mamlakah* | Sam/Kings (Pre-Exilic) | Kingdom | Standard BH | N/A | WLC counts | Replaced by *malkut* in Post-Exilic texts (2 Sam 7:12 ∥ 1 Chr 17:11) |
 | **יְכַסְיֻמוּ** | *yekhasyumu* | Ex 15:5 | They covered them | Ugaritic | *yqtl* \+ *mu* | Notarius | Retains archaic *yqtl* preterite and the archaic suffix *\-mû* |
-| **עִבְרִי** | *Ivri* | Gen 10:21 (Eber) | Eber / Region | Eblaite | *Ebrium* | Pettinato | Royal name at Ebla; validates antiquity of the name type |
+| **עִבְרִי** | *Ivri* | Gen 10:21 (Eber) | Eber / Region | Eblaite | *Ebrium* (*Ibrium*) | Harrison / Archi | Name of the chief minister of Ebla, compared in the first reports; a likeness of names, not of persons |
 | **פֶּלֶג** | *Peleg* | Gen 10:25 | Division / Canal | Hebrew | *peleg* ("channel, canal") | BDB | Refers to irrigation canals/division of land. |
 | **רֶשֶׁף** | *Resheph* | Hab 3:5; Deut 32:24 | Pestilence / Plague God | Ugaritic / Eblaite | *Ršp* / *Rasap* | Dahood / Pettinato | Demythologized Canaanite deity fossilized as "plague" |
 | **תִּירָשׁ** | *Tirosh* | Gen 27:28; Hos 2:8 | New Wine | Ugaritic / Eblaite | *trṯ* / *te-rí-iš-tù* | Dahood | Archaic poetic parallel to *yayin*; fossilized in blessings |
@@ -257,6 +258,7 @@ The lexical evidence speaks only to age and transmission. The fossils mark a "Ur
 
 ### Scholarly Works
 
+- Archi, Alfonso. "Les femmes du roi Irkab-Damu." *Amurru* 1 (1996): 101–124.
 - *The Assyrian Dictionary of the Oriental Institute of the University of Chicago*. Vol. 2, *B*. Chicago: Oriental Institute, 1965.
 - *The Assyrian Dictionary of the Oriental Institute of the University of Chicago*. Vol. 4, *E*. Chicago: Oriental Institute, 1958.
 - *The Assyrian Dictionary of the Oriental Institute of the University of Chicago*. Vol. 8, *K*. Chicago: Oriental Institute, 1971.
@@ -267,13 +269,16 @@ The lexical evidence speaks only to age and transmission. The fossils mark a "Ur
 - Dahood, Mitchell. "The Temple and Other Sacred Places in the Ebla Tablets." In *The Temple in Antiquity: Ancient Records and Modern Perspectives*, edited by Truman G. Madsen, 77–89. Provo, UT: Religious Studies Center, Brigham Young University, 1984.
 - Futato, Mark D. "Because It Had Rained: A Study of Gen 2:5–7 with Implications for Gen 2:4–25 and Gen 1:1–2:3." *Westminster Theological Journal* 60 (1998): 1–21.
 - Harris, R. Laird. "The Mist, the Canopy, and the Rivers of Eden." *Bulletin of the Evangelical Theological Society* 11 (1968): 177–79.
+- Harrison, R. K. "The Ancient Kingdom of Ebla." *Faith and Thought* 104, no. 1 (1977): 45–48. https://biblicalstudies.org.uk/pdf/ft/104-1_45.pdf.
 - Kitchen, Kenneth A. *On the Reliability of the Old Testament*. Grand Rapids: Eerdmans, 2003.
+- Krebernik, Manfred. "The Linguistic Classification of Eblaite: Methods, Problems, and Results." In *The Study of the Ancient Near East in the Twenty-First Century*, edited by Jerrold S. Cooper and Glenn M. Schwartz, 233–249. Winona Lake, IN: Eisenbrauns, 1996. Cited after Streck 2011.
 - Noegel, Scott B., and Gary A. Rendsburg. *Solomon's Vineyard: Literary and Linguistic Studies in the Song of Songs*. Ancient Israel and Its Literature 1. Atlanta: Society of Biblical Literature, 2009.
 - Notarius, Tania. "Lexical Isoglosses of Archaic Hebrew: פְּלִילִים (Deut 32:31) and כֵּן (Judg 5:15) as Case Studies." *Hebrew Studies* 58 (2017): 81–97.
 - Pat-El, Na'ama, and Aren Wilson-Wright. "Features of Archaic Biblical Hebrew and the Linguistic Dating Debate." *Hebrew Studies* 54 (2013): 387–410.
 - Pettinato, Giovanni. *The Archives of Ebla: An Empire Inscribed in Clay*. With an afterword by Mitchell Dahood, S.J. Garden City, NY: Doubleday, 1981.
 - Sanders, Paul. Review of *Il Poema di Baal di Ilumilku*, by Giovanni Garbini. *Review of Biblical Literature*, June 2016.
 - Speiser, E. A. "*ʾED* in the Story of Creation." *Bulletin of the American Schools of Oriental Research* 140 (1955): 9–11.
+- Streck, Michael P. "Eblaite and Old Akkadian." In *The Semitic Languages: An International Handbook*, edited by Stefan Weninger, 340–359. Handbooks of Linguistics and Communication Science 36. Berlin: De Gruyter Mouton, 2011. https://doi.org/10.1515/9783110251586.340.
 - Tsumura, David Toshio. *The Earth and the Waters in Genesis 1 and 2: A Linguistic Investigation*. JSOT Supplement Series 83. Sheffield: Sheffield Academic Press, 1989.
 - Wiseman, P. J. *New Discoveries in Babylonia about Genesis*. London: Marshall, Morgan & Scott, 1936.
 - Young, Ian, Robert Rezetko, and Martin Ehrensvärd. *Linguistic Dating of Biblical Texts*. 2 vols. London: Equinox, 2008.

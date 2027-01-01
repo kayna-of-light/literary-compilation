@@ -11,7 +11,7 @@ This report provides a comprehensive inventory of these verified features. It an
 1. **Satellite Archaeology:** The identification of extinct hydrological features like the Pishon River.  
 2. **Geological Constraints:** The reconstruction of ancient coastlines and tectonic landscapes that constrain the dating of narratives.  
 3. **Extinct Features:** The verification of paleo-lakes and vanished wilderness routes.  
-4. **Place Name Archaeology:** The correlation of biblical toponyms with the Eblaite Geographical Atlas (EGA) and other Bronze Age archives.  
+4. **Place Name Archaeology:** The correlation of biblical toponyms with Bronze Age and Assyrian records.  
 5. **Trade Route Knowledge:** The economic stratigraphy of slave prices and commodity flows.
 
 The findings suggest that the editors of the Hebrew canon were not inventing a mythical past, but curating an exceptionally ancient textual tradition that encoded the hydro-geological reality of the Holocene Wet Phase and the geopolitical landscape of the Early Bronze Age.
@@ -47,7 +47,7 @@ The text provides a falsifiable geologic claim: the river flows through a land (
 
 * **Mahd adh Dhahab ("Cradle of Gold"):** The headwaters of the paleo-Kuwait River lie in the Hijaz Mountains, exactly encompassing the region of *Mahd adh Dhahab*, the largest and richest ancient gold mine in the Arabian Peninsula.10  
 * **Isotopic Confirmation:** Geochemical investigations reveal that gold from this region has a distinctive trace-element signature. Archaeological finds suggest that gold from the Hijaz was traded into Mesopotamia as early as the Uruk period (c. 3500 BCE) and Early Dynastic periods.12  
-* **Associated Mineralogy:** The text mentions "bdellium" (a resin) and "onyx." The Hijaz and Yemen (southern Arabia) are the primary ancient sources for bdellium gum (*Commiphora wightii*) and high-quality onyx/chalcedony, which appears in Eblaite trade logs as imports from this southern region.1
+* **Associated Mineralogy:** The text mentions "bdellium" (a resin) and "onyx." The Hijaz and Yemen (southern Arabia) are the primary ancient sources for bdellium gum (*Commiphora wightii*) and high-quality onyx/chalcedony.1
 
 ### **2.2 The Gihon River: The Karun/Karkheh System**
 
@@ -67,10 +67,10 @@ The mechanism for watering the earth in the Eden narrative is described as an *'
 
 #### **2.3.1 Philological and Hydrological Correlation**
 
-Comparative analysis with Eblaite and Sumerian archives has re-identified this term, shifting it from meteorology to irrigation engineering.
+Comparison with the languages of Mesopotamia and Ebla has traced this term to the third millennium.
 
-* **Sumerian/Eblaite Cognates:** The Hebrew *'ed* is a loanword from the Sumerian *a.dé* (referring to the annual flood or irrigation inundation) via the Eblaite *i-du* ("water source" or "flood").20  
-* **Geographic Specificity:** This term describes the specific hydrological reality of Southern Mesopotamia (Sumer), where agriculture depends not on rainfall (which is negligible) but on the management of the subterranean water table and the annual river rise. The text accurately reflects the hydraulic civilization of the alluvial plain, distinguishing it sharply from the rain-dependent agriculture of the Levant (Canaan).23
+* **Derivation:** E. A. Speiser traced Hebrew *'ed* through Akkadian *edû*, "flood," to Sumerian *a.de.a*, and read it of the rise of subterranean waters. Mitchell Dahood compared *i-du*, a month name of the Ebla calendar, and read "rain cloud" (*Lexical Fossil Inventory* §2.1).20  
+* **Geographic Specificity:** On Speiser's derivation the term describes the specific hydrological reality of Southern Mesopotamia (Sumer), where agriculture depends not on rainfall (which is negligible) but on the management of the subterranean water table and the annual river rise. The text accurately reflects the hydraulic civilization of the alluvial plain, distinguishing it sharply from the rain-dependent agriculture of the Levant (Canaan).23
 
 ## ---
 
@@ -155,13 +155,13 @@ GIS modeling and remote sensing have verified that this route follows a specific
 
 The decipherment of the Ebla archives (Tell Mardikh, c. 2400 BCE) and the Mari archives (c. 1800 BCE) has provided a "toponymic stratigraphy" that matches the Patriarchal narratives.
 
-### **5.1 The Eblaite Geographical Atlas and the "Cities of the Plain"**
+### **5.1 The Table of Nations as a Stratified Map**
 
-The mention of the "Cities of the Plain" (Sodom, Gomorrah, Admah, Zeboiim, Bela/Zoar) in Genesis 14 was long considered fictional due to the lack of extra-biblical references. The discovery of the Eblaite Geographical Atlas (EGA), a list of 289 toponyms, changed this calculus.
+Lists that set out the known world by its places were made in Mesopotamia and at Ebla in the third millennium (Kitchen 2003, 430–431). Genesis 10 gives such a list the form of a family. Its names lie in layers.
 
-* **Admah and Zeboiim:** These two cities are listed in the EGA (Tablets TM.75.G.1570 and others). Their presence in a 3rd-millennium administrative list confirms they were real, distinct political entities during the Early Bronze Age.15  
-* **Lasha:** Genesis 10:19 defines the Canaanite border "as far as Lasha." This site is unknown in later biblical geography and absent from Iron Age records. However, scholars like William Shea have identified *Lasha* in the EGA (Toponym \#217), suggesting it was a known landmark in the Early Bronze Age that subsequently vanished.15  
-* **Implication:** The pairing of Gaza, Sodom, and Lasha as border markers reflects the geopolitical map of the Eblaite commercial empire (c. 2400 BCE), not the borders of the Israelite monarchy.
+* **The layers:** Of the names that can be traced in dated sources, eleven were in use by the third millennium BCE, seventeen by the early second, and thirty-four by the late second (Kitchen 2003, 435).  
+* **Akkad:** Genesis 10:10 names Akkad among the first cities of Nimrod's kingdom, the only mention of it in the Bible. The capital of Sargon and Naram-Sin was founded in the twenty-fourth century BCE and destroyed in the twenty-first (Levin 2020).  
+* **Implication:** The passage on Nimrod also names Calah, the chief city of Assyria until about 700 BCE, and belongs to the Neo-Assyrian period (Hendel and Joosten 2018, 108–109). A first-millennium hand wrote down a memory of the third.
 
 ### **5.2 Patriarchal Onomastics and "The Division"**
 
@@ -169,8 +169,8 @@ The mention of the "Cities of the Plain" (Sodom, Gomorrah, Admah, Zeboiim, Bela/
 
 Genesis 10:25 states that in the days of Peleg, "the earth was divided" (*niplega*). While often interpreted as a linguistic split, philology suggests a geographic meaning.
 
-* **The Root P-L-G:** In Akkadian (*palagu*) and Eblaite, this root specifically refers to **canals** or irrigation districts.  
-* **Historical Context:** In the late 3rd millennium (Ur III period), Mesopotamia saw massive state-sponsored canalization projects that literally "divided the land" into irrigation districts. Alternatively, it may refer to the political fragmentation of the Ur III state. The name Peleg serves as a chronometer for the hydraulic engineering era of the Middle Bronze Age.15
+* **The Root P-L-G:** The Hebrew noun *peleg* means a channel or **canal** (*Lexical Fossil Inventory* §6).  
+* **Historical Context:** In the late 3rd millennium (Ur III period), Mesopotamia saw massive state-sponsored canalization projects that literally "divided the land" into irrigation districts. Alternatively, it may refer to the political fragmentation of the Ur III state. On this reading the name Peleg belongs to the canal country of Mesopotamia.15
 
 #### **5.2.2 The "Dimorphic" Society of Mari**
 
@@ -216,14 +216,13 @@ The following table synthesizes the confirmed features, their biblical source, t
 | **Pishon River** | Gen 2:11-12 | **Satellite Imagery**; Geomorphology (El-Baz) | **Pre-2000 BCE:** River dried up between 3500 and 2000 BCE. Text preserves "fossil knowledge" of Holocene Wet Phase. | 1 |
 | **Gihon River** | Gen 2:13 | **Satellite Imagery**; Hydrology of Karun/Karkheh | **3rd Millennium BCE:** Reflects hydrology before Shatt al-Arab progradation; "Cush" \= Kassite region. | 8 |
 | **Ur (Coastal)** | Gen 11:31 | **Geological Surveys**; Sedimentology | **c. 3000–2000 BCE:** Ur was a port city during Flandrian Transgression; inland by Iron Age. | 18 |
-| **Cities of Plain** | Gen 14; 19 | **Ebla Archives (EGA)**; Archaeological survey | **Early Bronze Age:** Admah/Zeboiim listed in Ebla Atlas (c. 2400 BCE); absent in Iron Age. | 15 |
-| **Lasha** | Gen 10:19 | **Ebla Archives**; Comparative Toponymy | **Early Bronze Age:** Boundary marker in Eblaite era; unknown in later biblical geography. | 15 |
-| **Eden's 'Ed (Mist)** | Gen 2:6 | **Philology** (Eblaite *i-du*, Sumerian *a.dé*) | **3rd Millennium:** Describes Mesopotamian irrigation/water table, not Levantine rain/mist. | 20 |
+| **Akkad** | Gen 10:10 | **Cuneiform records**; Comparative Toponymy | **3rd Millennium:** Capital of Sargon and Naram-Sin, destroyed in the 21st century BCE; the verse itself is Neo-Assyrian in date. | Levin 2020; Hendel and Joosten 2018 |
+| **Eden's 'Ed (Mist)** | Gen 2:6 | **Philology** (Sumerian *a.de.a*, or Eblaite *i-du*) | **3rd Millennium:** On either derivation a word of the 3rd millennium; on the first, of the Mesopotamian water table. | 20 |
 | **Slave Price** | Gen 37:28 | **Legal Texts** (Hammurabi, Mari) | **c. 1800 BCE:** 20 shekels is the specific MBA price; distinct from LBA (30) or Iron Age (50+). | 59 |
 | **Ways of Horus** | Ex 13:17 | **Satellite/Ground Survey**; Egyptian Forts | **New Kingdom (LBA):** Heavy militarization explains "lest they see war"; route verified at Tell el-Borg. | 44 |
 | **Sinai Paleo-Lakes** | Ex 14 | **Remote Sensing**; Sediment Coring | **Bronze Age:** Presence of wetlands/lakes (Lake Timsah/Ballah) in Suez region during wetter phases. | 39 |
 | **Havilah Gold** | Gen 2:11 | **Geochemistry**; Mining Archaeology | **Antiquity:** Mahd adh Dhahab ("Cradle of Gold") mine confirms gold source at Pishon headwaters. | 11 |
-| **Peleg's Division** | Gen 10:25 | **Philology** (Akkadian *palagu*) | **3rd Millennium:** Refers to canalization/irrigation networks of Mesopotamia. | 15 |
+| **Peleg's Division** | Gen 10:25 | **Philology** (Hebrew *peleg*, "canal") | Undated; fits the canal country of Mesopotamia. | 15 |
 
 ## ---
 
@@ -235,7 +234,7 @@ The integration of satellite archaeology, geology, and epigraphic data documents
 - The **Pishon River** (Kuwait River system) ceased to flow by about 2000 BCE as the climate changed, yet Genesis preserves accurate economic metadata (gold, bdellium) correlating to the Mahd adh Dhahab gold deposits at its headwaters
 - The **coastline of Ur** in the Bronze Age placed the city on the sea; by the Iron Age it was far inland
 - **Slave prices** in the Patriarchal narratives match MBA economic conditions (Kitchen's inflation curve)
-- **Toponyms** in the Eblaite Atlas (3rd millennium BCE) correlate with Genesis place names
+- **Toponyms** of Genesis 10 lie in layers from the 3rd to the 1st millennium BCE, Akkad among the oldest
 
 **What the data constrain:**
 - A wholly late composition would need to explain accurate description of geographic features that had ceased to exist 1,500+ years before the supposed date of writing
@@ -319,3 +318,7 @@ The geographic scaffold of Genesis rests on verifiable physical realities of the
 67. Ebla–biblical controversy \- Wikipedia, accessed on February 7, 2026, [https://en.wikipedia.org/wiki/Ebla%E2%80%93biblical\_controversy](https://en.wikipedia.org/wiki/Ebla%E2%80%93biblical_controversy)  
 68. Divine, Primordial Irrigation: Genesis 2:6 : r/AcademicBiblical \- Reddit, accessed on February 7, 2026, [https://www.reddit.com/r/AcademicBiblical/comments/1nkk681/divine\_primordial\_irrigation\_genesis\_26/](https://www.reddit.com/r/AcademicBiblical/comments/1nkk681/divine_primordial_irrigation_genesis_26/)  
 69. New Evidence from Egypt on the Location of the Exodus Sea Crossing: Part I \- Associates for Biblical Research, accessed on February 7, 2026, [https://biblearchaeology.org/research/exodus-from-egypt/3191-new-evidence-from-egypt-on-the-location-of-the-exodus-sea-crossing-part-i?highlight=WyJsb25nIiwiJ2xvbmciXQ==](https://biblearchaeology.org/research/exodus-from-egypt/3191-new-evidence-from-egypt-on-the-location-of-the-exodus-sea-crossing-part-i?highlight=WyJsb25nIiwiJ2xvbmciXQ%3D%3D)
+70. Hendel, Ronald, and Jan Joosten. *How Old Is the Hebrew Bible? A Linguistic, Textual, and Historical Study*. Anchor Yale Bible Reference Library. New Haven: Yale University Press, 2018.
+71. Kitchen, Kenneth A. *On the Reliability of the Old Testament*. Grand Rapids: Eerdmans, 2003.
+72. Levin, Yigal. "Nimrod, Mighty Hunter and King – Who Was He?" *TheTorah.com*, 20 October 2020. https://www.thetorah.com/article/nimrod-mighty-hunter-and-king-who-was-he.
+73. [Lexical Fossil Inventory: A Stratigraphic Analysis of Archaic Hebrew Vocabulary](Lexical%20Fossil%20Inventory_%20A%20Stratigraphic%20Analysis%20of%20Archaic%20Hebrew%20Vocabulary.md). The derivations of the archaic words, *peleg* among them.

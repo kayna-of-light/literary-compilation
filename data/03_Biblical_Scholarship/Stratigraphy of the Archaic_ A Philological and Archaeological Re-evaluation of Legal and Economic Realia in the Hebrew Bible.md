@@ -178,7 +178,7 @@ The *qesitah* is a monetary unit mentioned only in the Jacob narrative (Gen 33:1
 
 ### **5.2 Eblaite Cognates in Job and Genesis**
 
-The discovery of the Ebla archives (c. 2400 B.C.E.) revealed a Northwest Semitic language that shares unique isoglosses with biblical Hebrew, particularly in "difficult" or poetic passages (*The Paradigm That Cannot See*).
+The discovery of the Ebla archives (c. 2400 B.C.E.) revealed a written Semitic language of the third millennium. It is classed with Akkadian, but its vocabulary includes words from the ancestors of later Northwest Semitic (Streck 2011, 350), and several of these illuminate "difficult" or poetic passages of biblical Hebrew (*The Paradigm That Cannot See* §3.1).
 
 * ***Min'lam*** **(Job 15:29):** A *hapax legomenon* often translated as "wealth" or "perfection." In the Eblaite bilingual vocabulary, Sumerian *áb*, "cow," is rendered by *ma-ni-lum*, "cow, possession" (Pettinato 1981, 242), which Dahood equates with biblical *mnlm*, "his property" (Dahood 1981a, 303–4). This clarifies the biblical text and anchors the vocabulary in a pastoral, third-millennium context.  
 * ***'Ed*** **(Genesis 2:6):** Traditionally translated "mist." E. A. Speiser derived it from Akkadian *edû*, a loanword from Sumerian *a.de.a*, and read it of the rise of subterranean waters, citing the use of *edû* for irrigation (Speiser 1955, as summarized in Harris 1968, 177–78); the *Chicago Assyrian Dictionary* glosses *edû* "onrush of water, high water" (*CAD* E, s.v. *edû*). On this derivation the technical hydrological term reflects the riverine geography of Mesopotamia, not the rain-fed agriculture of Canaan, pointing to a Mesopotamian source tradition. Mitchell Dahood instead read Eblaite *i-du* and Hebrew *'ed* as "rain cloud" (Dahood 1981b).  
@@ -238,6 +238,7 @@ While these findings do not constitute "proof" of the Patriarchs' individual exi
 - Rendsburg, Gary. "Late Biblical Hebrew and the Date of 'P'." *Journal of the Ancient Near Eastern Society* 12 (1980): 65–80.
 - Selman, M. J. "The Social Environment of the Patriarchs." *Tyndale Bulletin* 27 (1976): 114–36.
 - Speiser, E. A. "*ʾED* in the Story of Creation." *Bulletin of the American Schools of Oriental Research* 140 (1955): 9–11.
+- Streck, Michael P. "Eblaite and Old Akkadian." In *The Semitic Languages: An International Handbook*, edited by Stefan Weninger, 340–359. Handbooks of Linguistics and Communication Science 36. Berlin: De Gruyter Mouton, 2011. https://doi.org/10.1515/9783110251586.340.
 - Tucker, Gene M. "The Legal Background of Genesis 23." *Journal of Biblical Literature* 85 (1966): 77–84.
 - Westbrook, Raymond. *Property and the Family in Biblical Law*. JSOT Supplement Series 113. Sheffield: JSOT Press, 1991.
 - Wiseman, P. J. *New Discoveries in Babylonia about Genesis*. London: Marshall, Morgan & Scott, 1936.

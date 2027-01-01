@@ -45,7 +45,7 @@ The position of the formula is that of a heading. In Numbers 3:1 and Ruth 4:18, 
 
 The plausibility of this structure is reinforced by the archival practices discovered at **Ebla (Tell Mardikh)** and **Nuzi (Yorghan Tepe)**.
 
-* **Ebla (c. 2350 BCE):** The Royal Archives contained over 17,000 tablets organized on wooden shelves. School tablets such as lexical lists close with colophons that name the scribe, his teacher, and the official in whose presence he wrote (Pettinato 1981, 231). The "Stratigraphy" document highlights that the Ebla tablets attest to the preservation of high-status names like **Ebrium** (cognate to Eber), validating the cultural setting of the Genesis genealogies as a list of historical figures rather than eponymous myths.1  
+* **Ebla (c. 2350 BCE):** The Royal Archives contained over 17,000 tablets organized on wooden shelves. School tablets such as lexical lists close with colophons that name the scribe, his teacher, and the official in whose presence he wrote (Pettinato 1981, 231). Names of the type found in Genesis, such as *Is-ra-il* and *Is-ma-il*, were borne there by living people (Pettinato 1981, 249).  
 * **Nuzi (c. 1450 BCE):** Family archives at Nuzi were passed down for generations. Adoption contracts were vital for establishing inheritance rights. The biblical preservation of the *toledot* formulas mirrors this Nuzi obsession with lineage and legal title deeds.14 The *toledot* was not just a story; it was a **title deed** asserting the family's legitimacy and right to the land, maintained in an archival format identical to the MBA norms.
 
 ## ---
@@ -190,7 +190,7 @@ The names of the Patriarchs—**Isaac** (*Yitzhak*), **Jacob** (*Ya'aqob*), **Is
 
 The discovery of the Ebla archives revolutionized the understanding of third-millennium Syria. It proved that writing was not limited to Mesopotamia and Egypt but flourished in the Levant. The archival practices—tagging tablets, organizing by subject (textiles, metals, diplomacy), and using colophons—provide a physical model for the written records from which Genesis was compiled (§2.2).
 
-* **Ebrium and Eber:** The appearance of the name *Ebrium* as a king or high official at Ebla establishes that the name *Eber* (the eponym of the Hebrews) was a prestige name in the 3rd millennium, not a late invention.6  
+* **Names:** The first reports compared *Eber*, the ancestor of the Hebrews, with *Ebrium* (*Ibrium*), the chief minister of Ebla (Harrison 1977, 45; Archi 1996). The likeness is one of names and not of persons. It belongs with the other names of biblical type in the archives (Pettinato 1981, 249).  
 * **Geographic Fidelity:** The "Stratigraphy" document argues that Genesis preserves **"fossil knowledge"** of geography that changed over time. The **Pishon River** (Gen 2:11) is identified with the Kuwait River system, a paleo-river that dried up between 3500 and 2000 BCE. Its description in Genesis implies a source text or tradition dating from when the river was still flowing—an "archival memory" of a physical landscape that an Iron Age author could no longer see.2
 
 ### **7.2 Mari: Prophecy and Administration**
@@ -274,3 +274,5 @@ The Genesis narratives bear structural features that date to the world from Ebla
 38. Pettinato, Giovanni. *The Archives of Ebla: An Empire Inscribed in Clay*. With an afterword by Mitchell Dahood, S.J. Garden City, NY: Doubleday, 1981.
 39. Wiseman, P. J. *New Discoveries in Babylonia about Genesis*. London: Marshall, Morgan & Scott, 1936.
 40. [Lexical Fossil Inventory: A Stratigraphic Analysis of Archaic Hebrew Vocabulary](Lexical%20Fossil%20Inventory_%20A%20Stratigraphic%20Analysis%20of%20Archaic%20Hebrew%20Vocabulary.md). The derivations of the archaic words in §6.1.
+41. Archi, Alfonso. "Les femmes du roi Irkab-Damu." *Amurru* 1 (1996): 101–124.
+42. Harrison, R. K. "The Ancient Kingdom of Ebla." *Faith and Thought* 104, no. 1 (1977): 45–48. https://biblicalstudies.org.uk/pdf/ft/104-1_45.pdf.

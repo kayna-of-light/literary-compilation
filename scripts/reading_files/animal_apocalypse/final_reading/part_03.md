@@ -1,4 +1,4 @@
-The Ethiopic is complete for 86:1–6; 4QEn^f 1 keeps a few words of 86:1–3. Up to here everything has come out of the earth and out of cattle. Now something comes down from above, and what it begets is of another kind.
+The Ethiopic is complete for 86:1–6; 4QEn^f 1 keeps a few words of 86:1–3, and the Greek of P.Oxy. XVII 2069 frs. 1–2 a few words of 86:1–2, among them "the pasture" (86:2). Up to here everything has come out of the earth and out of cattle. Now something comes down from above, and what it begets is of another kind.
 
 **86:1. One star.** *Text.* "And again I saw with my eyes as I slept, and I saw heaven above, and behold, one star fell (ወድቀ) from heaven, and it rose (ወይትሌዐል), and ate (ወይበልዕ), and was seen (ed. 2 ወይትረአይ) / pastured (Dillmann ወይትረዐይ) among those oxen." The Aramaic keeps "star" and "among them". No one throws the star, and no object of its eating is named.
 
@@ -12,9 +12,9 @@ The star "rose" after it fell. The verb is used of the flood rising over the enc
 
 "One with another" stands between "one following the other" (85:10) and "goring one another" (87:1). The bond between one and the next carries succession first, then shared lament, then mutual destruction.
 
-**86:3. Many stars.** *Text.* Enoch looked to heaven and saw many stars; "they came down and were cast (or cast themselves) down from heaven to that first star (ኀበ ዝኩ ኮከብ ቀዳማዊ), and in the midst of those calves and oxen they were (ኮኑ) with them, being seen (ed. 2) / pasturing (Dillmann) among them." The Aramaic keeps "and behold, many stars". The verb ኮኑ has no predicate. Charles's "became bulls" supplies one; it is not in the Ethiopic as given and is not read.
+**86:3. Many stars.** *Text.* Enoch looked to heaven and saw many stars; "they came down and were cast (or cast themselves) down from heaven to that first star (ኀበ ዝኩ ኮከብ ቀዳማዊ), and in the midst of those calves and oxen they were (ኮኑ) with them, being seen (ed. 2) / pasturing (Dillmann) among them." Ed. 2 has the oxen in the accusative (ወአልሕምተ ኮኑ): "and they became oxen with them". Dillmann has the unmarked form (ወአልህምት), which reads "in the midst of those calves and oxen they were with them". The Aramaic keeps "and behold, many stars" and, after a gap, the end of a word for bulls (]ריא) and "in the midst"; Milik restores "they turned into bulls". Charles and Nickelsburg translate "they became bulls".
 
-*Reading.* The one is followed by many, and they go "to that first star". What fell first becomes the centre the others gather to. Of their form nothing is said but that they were among the cattle.
+*Reading.* The one is followed by many, and they go "to that first star". What fell first becomes the centre the others gather to. In ed. 2 they "became oxen with them": what came down from heaven takes the outward form of what it came among. Knowledge of good and truth, fallen, looks like the good of the natural and lives among it as one of it. What it is shows only in what it begets (86:4). Dillmann has only "with them"; the Aramaic keeps a word for bulls at this point but not the verb. The reading follows ed. 2, which the Aramaic does not contradict.
 
 **86:4. The begetting.** *Text.* "And I looked at them, and behold, all of them let out their shame (ኀፍረታቲሆሙ) like horses, and began to mount the heifers of the oxen, and all of them (feminine) conceived and bore elephants, camels and asses."
 
@@ -32,4 +32,4 @@ For the elephant nothing of Swedenborg's was found, and its particular quality s
 
 *Reading.* The part opens with the star eating (86:1) and closes with the oxen eaten, with one verb. What came down and took to itself ends, through what it begot, in consuming the good that was there. The children of the earth tremble and flee. In the next part Enoch is lifted "from the generations of the earth" (87:3). The part ends with no help in it.
 
-**Open.** "Seen" or "pastured" (86:1, 86:3). Ed. 2's "from their calves". Whether the first star begets. The elephant. Who bites in 86:5. Who the children of the earth are. Whether "great and black" is one company or two.
+**Open.** "Seen" or "pastured" (86:1, 86:3). Whether the Aramaic had "became" in 86:3. Ed. 2's "from their calves". Whether the first star begets. The elephant. Who bites in 86:5. Who the children of the earth are. Whether "great and black" is one company or two.

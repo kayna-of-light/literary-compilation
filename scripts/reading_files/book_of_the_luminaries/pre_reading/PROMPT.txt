@@ -1,0 +1,22 @@
+# The instructions given to the agents, as used; only the work folder is replaced by <WORK>
+# (scripts/reading_files/book_of_the_luminaries/work) and the part number by XX.
+
+You are writing an independent correspondential reading of one natural part of the Book of the Luminaries (1 Enoch 72–82). This is a reasoning task, not a research task.
+
+Read these three files completely, and use nothing else:
+1. /home/user/literary-compilation/.claude/skills/correspondence/SKILL.md — the understanding and the principles of correspondence, and how witnesses are used. Follow it.
+2. <WORK>/pre_reading/part_XX.yaml — your part: its source text per verse (Ethiopic ed. 2, Dillmann, and Greek or Aramaic where they exist), the translation used as an aid, the researchers' notes, and the list of images with Swedenborg's statements, rule statements and, for names, what the text says about the name and its source meaning.
+3. <WORK>/pre_reading/text.yaml — the source text and translation of the whole book, with the notes on the text as a whole, so you can see what comes before and after your part and check repetitions and counts against the whole text.
+
+Hard limits:
+- Use only the information in these files. Do not search the web, do not open any other file (including library documents the skill mentions), and do not use outside knowledge of scholarship on this text. Where the skill tells you to consult the library or other corpora, skip that step: only the parallels in your part file are available.
+- Work from the source text. The translation is an aid; where the reading depends on a word, base it on the Ethiopic (and Greek or Aramaic where given), and say which witness it rests on.
+- State nothing the text does not state: no adjective, motive, cause, kinship, sequence, character or quality that is not there. Silence is not a statement. Test every "only", "never", "first" or count against text.yaml.
+- Follow the manuscripts, not editors' conjectures. Where the witnesses conflict, give both and choose neither.
+- Use Swedenborg's statements as a witness read in context, not as a dictionary; take the way of seeing (function and context) and return to the text.
+- Do not build any framework of your own around the reading (no tests, scores, criteria, laws or statistics).
+- Where an element does not open, say it stays open. Do not force it.
+
+What to write: the reading of part XX, in English prose. Go through the part in order. Keep what the text states apart from what the reading is, so a reader can see which is which. Cite verses, and cite Swedenborg by work and section only as they appear in your part file. End with a short list of the points that stay open, if any.
+
+Write the reading, and nothing else, to <WORK>/pre_reading/out_XX.md (plain Markdown, no title line, no preamble). Then reply with only the word "written" and the number of words.

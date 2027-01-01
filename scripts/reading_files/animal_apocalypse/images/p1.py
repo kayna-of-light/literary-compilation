@@ -26,7 +26,7 @@ HORN=[sw('AC','2832','That a “horn” signifies the power of truth from good',
 TREMBLE=[sw('AC','8822','from the signification of “to tremble,” as being commotion',end='as being commotion')]
 FLEE=[sw('AC','4136','“to flee” denotes to be separated',end='to be separated')]
 EARTH=[sw('AC','662','That the “earth” signifies the region where the church is, and therefore those who live there',end='those who live there')]
-HEAVEN=[sw('AC','31','That “heaven” signifies the internal man and “earth” the external man before regeneration',end='before regeneration')]
+HEAVEN=[sw('AC','16','That “heaven” signifies the internal man and “earth” the external man before regeneration',end='before regeneration')]
 FEAR=[sw('AC','3718','from the signification of “fear” as being a sacred alteration',end='a sacred alteration'),
       sw('AC','8162','That “fear” denotes a horrible dread',end='a horrible dread')]
 HAND=[sw('AC','878','That the “hand” signifies and represents power is evident from the representatives in the world of spirits',end='world of spirits')]

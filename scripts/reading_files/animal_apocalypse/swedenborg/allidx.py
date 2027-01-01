@@ -10,6 +10,27 @@ for (f,w),(t,h) in A.items():
     if w=='HH': continue
     WORKS.setdefault(w,[]).append((t,h))
 for (w,_),(t,h) in B.items(): WORKS.setdefault(w,[]).append((t,h))
+def _fix_merged(w, key, lo, hi):
+    """Arcana Coelestia 6-31 and Apocalypse Explained 1-20 were indexed under one number (AC 31,
+    AE 20): the Genesis 1 and Revelation 1 verse lines that open those volumes carry the same
+    numbers, so the labels lo..hi resolved to verse lines. Replace those headings by the real
+    section headings, found in order inside the merged text."""
+    for idx, (t, h) in enumerate(WORKS.get(w, [])):
+        for i, (p, l) in enumerate(h):
+            if l != key:
+                continue
+            e = h[i + 1][0] if i + 1 < len(h) else len(t)
+            pos, new = p + 1, []
+            for k in range(lo, hi + 1):
+                m = re.compile(r'(?<=\s)(?<!Verse )(?<!Verses )%d\. (?=[A-Z\u201c\[(])' % k).search(t, pos, e)
+                if m:
+                    new.append((m.start(), str(k))); pos = m.end()
+            if len(new) < (hi - lo) // 2:
+                return
+            keep = [(pp, ll) for (pp, ll) in h if not (ll.isdigit() and lo <= int(ll) <= hi and pp <= p)]
+            WORKS[w][idx] = (t, sorted(keep + new)); return
+_fix_merged('AC', '31', 6, 31)
+_fix_merged('AE', '20', 1, 20)
 NUMRE=re.compile(r'(?:(?<=\n)|^|(?<=[.”"\)] ))\s*(\d{1,5})([a-d])?\.\d?[ ]{1,3}(?=[A-Z“"\[(‘\'])')
 def label(t,h,pos):
     ps=[x[0] for x in h]; i=bisect.bisect_right(ps,pos)-1

@@ -1,4 +1,4 @@
-Only the Ethiopic is given for 90:13–19, and the manuscript order is kept (Charles reorders these verses and treats some as doublets).
+Only the Ethiopic is given for 90:13–19 (no Aramaic or Greek is preserved), and the manuscript order is kept (Charles reorders these verses and treats some as doublets).
 
 **90:13. The assault on the horn.** *Text.* "And I saw them until there came shepherds and eagles and those eagles (ed. 2; Dillmann "those kites") and ሆባይ, and the ravens cried out (ed. 2) / they cried to the ravens (Dillmann) that they should dash in pieces (ይቀጥቅጥዎ) the horn of that ram (ዳቤላ); and they struggled with him and fought, and he struggles with them, and he cried that his help (ረድኤቱ) might come."
 
@@ -12,7 +12,7 @@ The ram does not hold his strength as his own. He cries for "his help" to come. 
 
 The help is a showing: "he showed him all". No weapon is named. What the ram receives is sight of everything, which answers the horn and the opened eyes. "Show" and "all" are the words of 85:1, "I will show you all", and of 90:41, "all … was shown to me": the ram is given what the seer is given. The writer shows with one verb in both directions, to the Lord (89:70, 89:76; 90:17) and to the ram. What is seen above is given to be seen below.
 
-This is the only verse that speaks of the shepherds' "names". The one who helps is the one by whom the quality of those who shepherd is known and kept.
+This is the only verse that speaks of the shepherds' "names", and a name is the quality: "calling by name" is "to know what the thing is, thus its quality" (*Arcana Coelestia* §3302). The one who helps is the one by whom the quality of those who shepherd is known and kept.
 
 **90:15. The Lord comes in wrath.** *Text.* "And I saw until that Lord of the sheep came to them in wrath (በመዓት), and all who saw him fled, and all fell into shadow (ጽላሎት; Dillmann and several manuscripts "his shadow", ጽላሎቱ) from before his face." Who "them" are is not said.
 
@@ -34,7 +34,7 @@ Twelve is the whole. The vision's first twelve were the twelve sheep, the whole 
 
 **90:18. The staff, the earth.** *Text.* "And I saw until the Lord of the sheep came to them and took in his hand the staff of his wrath (በትረ መዓቱ) and struck (ዘበጣ) the earth, and the earth was split (ተሠጠት), and all the beasts and the birds of heaven fell (ወድቁ) from among those sheep, and sank (ተሰጥሙ) in the earth, and it covered (ተከድነት) over them."
 
-*Reading.* "Struck" is the verb of the Lord striking the wolves (89:20). The blow falls on the earth, and what falls is what was among the sheep: the devourers are taken from their midst. The wrath is reported as written; "the anger is attributed to Jehovah, that is, to the Lord, but it is in man" (*Arcana Coelestia* §9143). The earth "split" as the sea split (89:24); the beasts "sank", the verb of the flood and the sea (89:6, 89:27); the earth "covered" them, the verb of the vessel covered over those it kept (89:1). One covering keeps; this one closes over. They "fell", the verb of the star (86:1), and the verb of those who fall down in homage at 90:30.
+*Reading.* The staff is power, "great power, such as man has from the Lord" (*Apocalypse Revealed* §485). "Struck" is the verb of the Lord striking the wolves (89:20). The blow falls on the earth, and what falls is what was among the sheep: the devourers are taken from their midst. The wrath is reported as written; "the anger is attributed to Jehovah, that is, to the Lord, but it is in man" (*Arcana Coelestia* §9143). The earth "split" as the sea split (89:24); the beasts "sank", the verb of the flood and the sea (89:6, 89:27), and "to be swallowed by the earth" is "damnation and hell" (*Arcana Coelestia* §8306); the earth "covered" them, the verb of the vessel covered over those it kept (89:1). One covering keeps; this one closes over. They "fell", the verb of the star (86:1), and the verb of those who fall down in homage at 90:30.
 
 This is how evils are separated: "cast out from the center where they were before, to the circumferences, … and yet are retained, for they cannot be entirely destroyed" (*Arcana Coelestia* §5134). The beasts are removed from among the sheep. They are not ended: they flee in the next verse, and they are gathered as good at 90:33.
 
@@ -42,7 +42,7 @@ Whether the comings of 90:15 and 90:18 are one or two is not settled by the text
 
 **90:19. The great sword.** *Text.* "And I saw until a great sword was given (ተውህበ) to the sheep, and the sheep went out (ወወፅኡ) against those beasts of the field to kill them, and all the beasts and the birds of heaven fled from before their face." The giver is not named.
 
-*Reading.* At 88:2 a sword was given to the kinds born of the stars, and they struck one another. Here a sword is given to the sheep, and it goes against what devoured them. It is given, not taken; and it is laid down and sealed at 90:34. At 90:15 they fled "from before his face"; here the beasts flee "from before their face", in the same words. The sheep who were silent while they were devoured (90:11) now bear what drives the devourers off. Their face has this from what was given them.
+*Reading.* "A sword" is "truth combating against evils and falsities, and destroying them" (*Apocalypse Revealed* §323). At 88:2 a sword was given to the kinds born of the stars, and they struck one another. Here a sword is given to the sheep, and it goes against what devoured them. It is given, not taken; and it is laid down and sealed at 90:34. At 90:15 they fled "from before his face"; here the beasts flee "from before their face", in the same words. The sheep who were silent while they were devoured (90:11) now bear what drives the devourers off. Their face has this from what was given them.
 
 All the beasts and birds were swallowed in 90:18, and here beasts and birds flee, and they are present again at 90:30 and 90:33. The tension stays.
 

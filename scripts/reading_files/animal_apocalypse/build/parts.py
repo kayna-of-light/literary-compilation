@@ -2,7 +2,7 @@ import sys as _sys, os as _os
 _sys.path.insert(0, _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), '..'))
 from paths import ROOT, WORK
 import re,json
-t=re.sub(r'\s+',' ',open(ROOT+'sources/charles1917_ch83-90.txt',errors='replace').read())
+t=re.sub(r'\s+',' ',open(ROOT+'sources/charles_apot_ch83-90.txt',errors='replace').read())
 t=t[t.index('[Chapter 85]'):t.index('Scanned and Edited')]
 t=re.sub(r'\[Chapter \d+\]','',t)
 t=re.sub(r'(?<![\w-])(\d{1,2}b?|1,2)(?![\w-])','',t)   # margin verse numbers

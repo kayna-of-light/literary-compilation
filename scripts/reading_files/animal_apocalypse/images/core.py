@@ -9,10 +9,18 @@ for key,(t,h) in _D.items():
     for i,(p,lab) in enumerate(h):
         e=h[i+1][0] if i+1<len(h) else len(t)
         IDX[(key[1],lab)]=t[p:e]
+# Arcana Coelestia 6-31 and Apocalypse Explained 1-20 resolve to Genesis 1 and Revelation 1 verse
+# lines in this older index; take those sections from the corrected index in swedenborg/allidx.py.
+_MERGED={'AC':range(6,32),'AE':range(1,21)}
+def _lookup(w,lab):
+    if w in _MERGED and str(lab).isdigit() and int(lab) in _MERGED[w]:
+        _sys.path.insert(0, ROOT+'swedenborg'); import allidx
+        return allidx.section_text(w,lab)
+    return IDX.get((w,lab))
 END=re.compile(r'[.?!](?:”|\))?(?= [A-Z“\[(]|\s*$)')
 ERR=[]
 def sw(w,lab,start,end=None,on=None):
-    t=IDX.get((w,lab))
+    t=_lookup(w,lab)
     if t is None: ERR.append(f'MISSING section {w} {lab}'); return None
     t=re.sub(r"\s+"," ",t); i=t.find(start)
     if i<0: ERR.append(f'START not found {w} {lab}: {start}'); return None

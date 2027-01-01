@@ -88,6 +88,10 @@ sources:
 - id: dugan
   citation: 'Elena Dugan. "The Nature of the Beast: The Animal Apocalypse(s) of Enoch." PhD diss., Princeton
     University, 2021. http://arks.princeton.edu/ark:/88435/dsp01sx61dq363. Cited by page.'
+- id: jastrow
+  citation: 'Marcus Jastrow. A Dictionary of the Targumim, the Talmud Babli and Yerushalmi, and the Midrashic
+    Literature. 2 vols. London: Luzac; New York: Putnam, 1903. Public domain. Cited s.v. (as given at
+    sefaria.org).'
 - id: tiller
   citation: 'Patrick A. Tiller. A Commentary on the Animal Apocalypse of I Enoch. Early Judaism and Its
     Literature 4. Atlanta: Scholars Press, 1993.'
@@ -3256,7 +3260,7 @@ parts:
 
     Beasts are affections: "the gentle and useful beasts signify good affections and inclinations, but the fierce and useless ones signify evil affections and inclinations" (*Arcana Coelestia* §9231). "Birds" signify "such things as are of the understanding and thought and thence of design, in each sense, both evil and good" (*Apocalypse Revealed* §757). These fierce kinds are states of the self that devour: in Swedenborg's words on the wild beast of the field, "the affections of falsity that arise from the delights of the loves of self and of the world" (*Arcana Coelestia* §9335). This verse says nothing of what they do. What each is shows where it acts: the wolves (89:13–27), dogs, foxes and boars (89:42–49), lions, leopards and hyenas (89:55–66), the birds (90:2–16). And they return at the end, gathered into the house and good (90:33), fearing and petitioning the white ox (90:37), and changed into white oxen (90:38). What devours here is not destroyed there. It is turned.
 
-    One name is uncertain. The beast translated "wolves" (አዝእብት) is, Tiller notes, "usually translated 'wolf' on the basis of its cognates in other Semitic languages, but in Ethiopic it means 'hyena'", and he reads the Aramaic letters of 89:14 (ד°ביא°) as "bears" (Tiller 1993, 28 n. 20); Milik translates them "wolves". The letters allow both readings, and this reading does not choose between the two scholars. Both animals are read where the beast acts, in 89:13–27.
+    One name is uncertain. The beast translated "wolves" (አዝእብት) is, Tiller notes, "usually translated 'wolf' on the basis of its cognates in other Semitic languages, but in Ethiopic it means 'hyena'" (Tiller 1993, 28 n. 20). The Aramaic keeps the word twice, as ד°ביא° at 89:14 and […]ביא at 89:27, with the first letter damaged or lost, and the Greek of these verses does not survive. Written without vowel letters, as here, the plural of the Aramaic word for wolf (דֵּיבָא) and of the word for bear (דּוֹב) can both take this form, and the later copyists of the Aramaic translations confused the two words (Jastrow 1903, s.v. דֵּיבָא, דּוֹב). Milik translates "wolves" (Milik 1976, 241–243) but files the word under דב, "bear", in his glossary (Milik 1976, 372); Tiller reads "bears". The letters allow both, and this reading does not choose. Both animals are read where the beast acts, in 89:13–27.
 
     ኅብር is a word for colour as well as kind, and the phrase "variety of nations" is uncertain. The many kinds and colours opened here stand against the end, where all become one kind and one colour (90:38).
 
@@ -3409,6 +3413,24 @@ parts:
       show that the original word was" דביא ("bear"); he refers to these animals as bears. Milik translates
       the Aramaic word "wolves".'
     source: tiller 28 n. 20; milik
+  - kind: manuscript
+    ref: 89:14; 89:27
+    note: 'The Aramaic keeps the beast''s name twice, both times in 4QEn^e: ד°ביא° at 89:14 (4 ii 17;
+      first and last letters damaged) and […]ביא at 89:27 (4 iii 14; first letter lost). Milik''s glossary
+      lists only these two occurrences. The Greek of these verses does not survive.'
+    source: milik 241; milik 243; milik 372; milik Pls. XX–XXI
+  - kind: manuscript
+    ref: 89:13–27
+    note: 'Milik''s glossary files the word under דב ("bear"): "דב: דביא ’azĕ’ĕbĕt 89:14 Enᵉ 4 ii 17 (241/359),
+      89:27 Enᵉ 4 iii 14 (243/359)". His translation has "wolves" (pp. 241–243).'
+    source: milik 372
+  - kind: manuscript
+    ref: 89:13–27
+    note: 'Jastrow: דֵּיבָא "(= h. זְאֵב), wolf", plural דֵּיבִין; דּוֹב "bear", plural דּוּבִּין. He
+      records the two words confused in the copies: Targum Isaiah 11:6 "wolf" (Regia דּוּבָא); Targum
+      Isaiah 11:7 "bear" written דיבא; Targum Yerushalmi Gen 49:27 "wolf" (the second recension דּוֹב).
+      Under דֵּב "wolf": Genesis Rabbah 99 reads the לדב of Dan 7:5 ("bear") as "deb (wolf)".'
+    source: jastrow s.v. דֵּיבָא; jastrow s.v. דּוֹב; jastrow s.v. דֵּב
   images:
   - term: ልህቁ; ልህቀ
     gloss: grew up
@@ -3785,7 +3807,7 @@ parts:
 
     *Reading.* The whole parts with one of its own, and the first handing over of a sheep in the vision is done by the sheep. In the history the vision traces, this is Joseph sold by his brothers, and Swedenborg reads the selling as being "to alienate in respect to those who are in faith separate" (*Arcana Coelestia* §4758): the whole gives up one of its own when what holds it is faith apart from good. The verb becomes the vision's verb for the fate of the flock: the Lord will "deliver" the sheep to the shepherds (89:60), the shepherds "deliver" them to destruction and to the beasts (89:63, 89:68, 89:74), and later shepherds "receive" them into their hands (90:1). What begins as sheep giving up one of themselves becomes the shape of the whole history.
 
-    The sheep does not pass straight to the wolves. It goes through the wild asses, truth standing apart from good. They neither keep it nor eat it; they hand it on. That is how an affection for truth comes into the grip of seizing: through truth that has no good in it to hold on to. The wolf is the eagerness to seize (*Arcana Coelestia* §6441). If the older witness has bears, as Tiller reads it (part 07), a "bear" signifies "the natural man in respect to its power from the sense of the letter of the Word, in both senses, also in respect to the eagerness to falsify that sense" (*Apocalypse Explained* §781d). Both statements describe what the beast does here: it takes and holds the affection for truth, and grows strong over it. The second gives the power its source: the natural mind, holding to the letter of what it knows. The sheep "grew" there, the verb used of the twelve. What is against it does not stop its growth.
+    The sheep does not pass straight to the wolves. It goes through the wild asses, truth standing apart from good. They neither keep it nor eat it; they hand it on. That is how an affection for truth comes into the grip of seizing: through truth that has no good in it to hold on to. The wolf is the eagerness to seize (*Arcana Coelestia* §6441). If the Aramaic word is "bears", as Tiller reads it and as Milik's glossary files it (part 07), a "bear" signifies "the natural man in respect to its power from the sense of the letter of the Word, in both senses, also in respect to the eagerness to falsify that sense" (*Apocalypse Explained* §781d). Both statements describe what the beast does here: it takes and holds the affection for truth, and grows strong over it. The second gives the power its source: the natural mind, holding to the letter of what it knows. The sheep "grew" there, the verb used of the twelve. What is against it does not stop its growth.
 
     **89:14. The eleven led.** *Text.* *Aramaic:* "and the ram led …" (ודבר דכרא), "… eleven sheep, all of them", "… beside the wolves"; Milik translates "And the ram led forth [all of the eleven sheep to live and to pasture with it] beside the wolves". *Ethiopic:* "And the Lord (እግዚእ) brought the eleven sheep to dwell with him and to pasture with him among the wolves, and they multiplied and became many flocks of sheep."
 

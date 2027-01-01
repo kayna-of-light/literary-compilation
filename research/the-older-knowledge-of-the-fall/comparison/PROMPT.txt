@@ -1,0 +1,13 @@
+Read the file {PACK} completely. It holds 19 ancient and modern passages, T01 to T19, in random order. All tell of a fall, a rebellion, a loss or a first ruin. OCR noise, brackets and line numbers can be ignored.
+
+Score every passage on five features. Use only what the passage itself says. Do not use what you know about the text, its author or how it has been interpreted.
+
+A. Two orders, one the form of the other: the passage says that something visible or bodily and something invisible or inner belong together as form and source, or as two connected worlds.
+B. The event is placed in the person: the passage says that what it tells also takes place in the heart, the thought, the flesh or the life of human beings, or of the one addressed. Ordinary motives of a character in a story (he was angry, she wanted) do NOT count by themselves.
+C. The name is the quality: beings are called by the state or quality they are (for example a being called Fury, or Good Thinking).
+D. State before event: an inner turn (of heart, thought, will or desire) is told first, and the outer ruin is told as following from it.
+E. The text asks to be read: it calls itself a parable, a mystery or an allegory, says it is no mere tale, or says that its events are signs or need interpretation.
+
+Scores: 0 = absent; 1 = shown without being said; 2 = said openly. Be strict: when in doubt between two scores give the lower one. Do not try to guess what the scoring is for and do not try to make the passages agree.
+
+Write your result to {OUT} as CSV with the header id,A,B,C,D,E,reason and one line per passage. In "reason" give, in double quotes, the few words of the passage that decided the highest scores (use single quotes inside). Open no other file and use no web. Then reply only with "written".

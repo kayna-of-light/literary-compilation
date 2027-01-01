@@ -1,10 +1,11 @@
 meta:
   work: The Astronomical Book (1 Enoch 72–82)
-  method: The correspondential-reading method (.claude/skills/correspondential-reading/SKILL.md on branch
-    claude/zealous-einstein-5kkaws).
+  method: Written by an earlier version of the method, the correspondential-reading skill, since replaced
+    by the skills correspondence and correspondential-reading-workflow. It does not follow their file
+    format. Its notes hold proposed readings, which the workflow keeps out of the notes.
   source_text: The Ethiopic (Gəʿəz) of Beta maṣāḥǝft ed. 2, verse by verse, with the word divider left
-    out. Verses quoted in a note were compared with Dillmann 1851 in the same file; differences found
-    are noted. The rest was not collated. The Aramaic (4QEnastr) is used through Black's notes in Neugebauer
+    out. Only selected passages were compared with Dillmann 1851, and not every verse quoted in a note;
+    the differences seen are noted. The Aramaic (4QEnastr) is used through Black's notes in Neugebauer
     1981, not from Milik's edition.
   translation: Renderings in the notes are made for this file from the Ethiopic. Neugebauer 1981 and Charles
     1912 were used as aids. A full translation is not included.

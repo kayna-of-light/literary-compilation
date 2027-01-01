@@ -4,12 +4,12 @@ State on 1 January 2027. The question, prediction and scoring are in `../compari
 
 | File | What it is |
 |---|---|
-| `pack_public.md` | the 19 passages in the random order the readers get (T01–T19); 12 in full |
+| `pack_public.md` | the 19 passages in the random order the readers get (T01–T19); 13 in full |
 | `PROMPT.txt` | the instruction for a blind reader |
 | `key.json` | which passage is which (W = witness on the trace, C = comparison text); never give this to a reader |
 | `scores_reader2.csv` | the scores of the one reader who finished; not opened or evaluated |
 
-**To restore the full pack.** Seven passages (T01, T05, T09, T12, T16, T17, T19) are in translations under copyright and are not included. Their place gives the translation, the length and the first and last words; fill them in from the editions in the thesis's Works Cited. Remove the bracketed notes before giving the pack to a reader, because they name the source.
+**To restore the full pack.** Six passages (T01, T05, T09, T12, T16, T19) are in translations under copyright and are not included. Their place gives the translation, the length and the first and last words; fill them in from the editions in the thesis's Works Cited. Remove the bracketed notes before giving the pack to a reader, because they name the source.
 
 **Comparison texts.** From Project Gutenberg: Josephus (2848), Hesiod (348), Ovid (21765), Byron (23475), Moore (8187).
 

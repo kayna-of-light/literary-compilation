@@ -472,7 +472,77 @@ Obriareus and Cottus and Gyes, he bound them in cruel bonds, because he
 
 ## T17
 
-[NOT INCLUDED: translation under copyright. *Bundahishn*, the first couple. Anklesaria 1956. 752 words. Begins: "Ohrmazd spoke to Mashye and Mashyane thus: 'You are man,". Ends: "the mother devoured one, and the father one.".]
+Ohrmazd spoke to Mashye and Mashyane thus: 'You are man, you
+are the ancestry of the world, and you are created perfect in
+devotion by me; perform devotedly the duty of the law, think good
+thoughts, speak good words, do good deeds, and worship no demons!'
+7. Both of them first thought this, that one of them should please
+the other, as he is a man for him; and the first deed done by
+them was this, when they went out they washed themselves thoroughly;
+and the first words spoken by them were these, that Ohrmazd created
+the water and earth, plants and animals, the stars, moon, and
+sun, and all prosperity whose origin and effect are from the manifestation
+of righteousness. 8. And, afterwards, antagonism rushed into their
+minds, and their minds were thoroughly corrupted, and they exclaimed
+that the evil spirit created the water and earth, plants and animals,
+and the other things as aforesaid. 9. That false speech was spoken
+through the will of the demons, and the evil spirit possessed
+himself of this first enjoyment from them; through that false
+speech they both became wicked, and their souls are in hell until
+the future existence.
+10.
+And they had gone thirty days without food, covered with clothing
+of herbage (giyah); and after the thirty days they went forth
+into the wilderness, came to a white-haired goat, and milked the
+milk from the udder with their mouths. 11. When they had devoured
+the milk Mashye said to Mashyane thus: 'My delight was owing to
+it when I had not devoured the milk, and my delight is more delightful
+now when it is devoured by my vile body.' 12. That second false
+speech enhanced the power of the demons, and the taste of the
+food was taken away by them, so that out of a hundred parts one
+part remained.
+13.
+Afterwards, in another thirty days and nights they came to
+a sheep, fat and white-jawed, and they slaughtered it; and fire
+was extracted by them out of the wood of the lote-plum and box-tree,
+through the guidance of the heavenly angels, since both woods
+were most productive of fire for them; and the fire was stimulated
+by their mouths; and the first fuel kindled by them was dry grass,
+kendar, lotos, date palm leaves, and myrtle; and they made a roast
+of the sheep. 14. And they dropped three handfuls of the meat
+into the fire, and said: 'This is the share of the fire.' One
+piece of the rest they tossed to the sky, and said: 'This is the
+share of the angels.' A bird, the vulture, advanced and carried
+some of it away from before them, as a dog ate the first meat.
+15. And, first, a clothing of skins covered them; afterwards,
+it is said, woven garments were prepared from a cloth woven in
+the wilderness. 16. And they dug out a pit in the earth, and iron
+was obtained by them and beaten out with a stone, and without
+a forge they beat out a cutting edge from it; and they cut wood
+with it, and prepared a wooden shelter from the sun (pesh-khur).
+17.
+Owing to the gracelessness which they practiced, the demons
+became more oppressive, and they themselves carried on unnatural
+malice between themselves; they advanced one against the other,
+and smote and tore their hair and cheeks. 18. Then the demons
+shouted out of the darkness thus: 'You are man; worship the demon!
+so that your demon of malice may repose.' 19. Mashye went forth
+and milked a cow's milk, and poured it out towards the northern
+quarter; through that the demons became more powerful, and owing
+to them they both became so dry-backed that in fifty winters they
+had no desire for intercourse, and though they had had intercourse
+they would have had no children. 20. And on the completion of
+fifty years the source of desire arose, first in Mashye and then
+in Mashyane, for Mashye said to Mashyane thus: 'When I see thy
+shame my desires arise.' Then Mashyane spoke thus: 'Brother Mashye!
+when I see thy great desire I am also agitated.' 21. Afterwards,
+it became their mutual wish that the satisfaction of their desires
+should be accomplished, as they reflected thus: 'Our duty even
+for those fifty years was this.'
+22.
+From them was born in nine months a pair, male and female;
+and owing to tenderness for offspring the mother devoured one,
+and the father one.
 
 ## T18
 
